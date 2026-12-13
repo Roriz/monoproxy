@@ -121,3 +121,9 @@ api.enrichreader.com {
 app.activegenie.ai {
 	reverse_proxy 127.0.0.1:3001
 }
+
+# homecam server (homecamd-server on 127.0.0.1:8790; the homecam repo, docs/SERVER.md)
+homecam.roriz.dev {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:8790
+}
