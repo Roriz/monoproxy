@@ -88,7 +88,7 @@ Stripe takes payments on its own page. I never see or store your card number. St
 
 **The website** sets no cookies and has no analytics, ads or trackers. The web server keeps no access logs.
 
-**The cloud web app** sets one cookie, `hc_session`, to keep you logged in for 30 days. Nothing else.
+**The cloud web app** sets one cookie, `hc_session`, to keep you logged in for 30 days. To open faster, it also keeps what you last saw in your browser's storage on your device: your account's email and plan, your homes' and cameras' names and settings, and lists of videos and recaps. No pictures or video. Logging out deletes it, and opening the app deletes what is over 7 days old.
 
 **The camera page** keeps the camera's key, and video not yet sent, in your browser's storage on your device.
 
