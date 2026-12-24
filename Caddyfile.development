@@ -48,3 +48,22 @@ enrichreader.localhost {
 		}
 	}
 }
+
+oldphonehomecam.localhost {
+	root * ./public/oldphonehomecam.com
+
+	encode zstd gzip
+
+	handle {
+		try_files {path} {path}/
+		file_server
+	}
+
+	handle_errors {
+		@notFound expression {err.status_code} == 404
+		handle @notFound {
+			rewrite * /404.html
+			file_server
+		}
+	}
+}

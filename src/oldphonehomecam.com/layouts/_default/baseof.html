@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- $pageTitle := cond .IsHome .Site.Params.homeTitle (printf "%s · %s" .Title .Site.Params.siteName) }}
+  {{- $pageDesc := .Description | default .Site.Params.description }}
+  <title>{{ $pageTitle }}</title>
+  <meta name="description" content="{{ $pageDesc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="{{ .Site.Params.siteName }}">
+  <meta property="og:title" content="{{ $pageTitle }}">
+  <meta property="og:description" content="{{ $pageDesc }}">
+  <meta property="og:type" content="{{ cond .IsHome "website" "article" }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ "images/og-image.jpg" | absURL }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Old Phone Home Cam showing a sunlit home kitchen with a sleeping cat on a rug.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $pageTitle }}">
+  <meta name="twitter:description" content="{{ $pageDesc }}">
+  <meta name="twitter:image" content="{{ "images/og-image.jpg" | absURL }}">
+  {{- $cssHash := substr (readFile "static/style.css" | md5) 0 8 }}
+  <link rel="stylesheet" href="/style.css?v={{ $cssHash }}">
+</head>
+<body class="{{ if .IsHome }}is-home{{ else }}is-doc{{ end }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-row">
+      <a class="brand" href="/">
+        <svg class="brand-icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="17" height="17" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="10" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="10" cy="10" r="1.5" fill="currentColor"/>
+        </svg>
+        <span>{{ .Site.Params.siteName }}</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="/#how-it-works">How it works</a>
+        <a href="/#setup">Set up</a>
+        <a href="/#cloud">Cloud</a>
+        <a href="/#questions">Questions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <footer class="site-footer">
+    {{- $p := .Site.Params }}
+    {{- $apkHref := cond (ne $p.apkUrl "") $p.apkUrl "/#where-android-app" }}
+    {{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl "/#help" }}
+    {{- $contact := $p.contactEmail }}
+    {{- $hasRealEmail := and (ne $contact "") (not (hasPrefix $contact "[")) }}
+    <div class="footer-row">
+      <span>{{ $p.siteName }}</span>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="{{ $p.repoUrl }}" rel="noopener">Read the code (AGPL-3.0)</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="{{ $apkHref }}">Get the Android app</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="{{ $p.issuesUrl }}" rel="noopener">Help (GitHub issues)</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="{{ $portalHref }}"{{ if ne $p.stripePortalUrl "" }} rel="noopener"{{ end }}>Billing</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="/privacy/">Privacy</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="/terms/">Terms</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <span>Contact ({{ if $hasRealEmail }}<a href="mailto:{{ $contact }}">{{ $contact }}</a>{{ else }}{{ $contact }}{{ end }}: privacy, account, refund and legal matters only)</span>
+    </div>
+  </footer>
+</body>
+</html>

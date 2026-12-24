@@ -1,0 +1,47 @@
+baseURL = 'https://oldphonehomecam.com/'
+languageCode = 'en'
+title = 'Old Phone Home Cam'
+
+# Publish compiled files directly to the Caddy-served directory
+publishDir = '../../public/oldphonehomecam.com'
+
+# Keep output clean: only landing page, legal pages, sitemap, robots, and 404
+disableKinds = ["RSS", "taxonomy", "term"]
+
+enableGitInfo = true
+
+[frontmatter]
+  lastmod = ['lastmod', ':git', 'date']
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[params]
+  # Search metadata (from homecam/docs/design/07-landing.md)
+  siteName = 'Old Phone Home Cam'
+  homeTitle = 'Old Phone Home Cam: turn old phones into free home security cameras'
+  description = 'Turn the old Android phones and laptops in your drawer into home security cameras. They keep only what moves, and your video stays at home. Free and open source, or $5 a month and I run it for you.'
+
+  # ---------------------------------------------------------------------------
+  # Launch links
+  # ---------------------------------------------------------------------------
+  repoUrl = 'https://github.com/oldphonehomecam/oldphonehomecam'
+  issuesUrl = 'https://github.com/oldphonehomecam/oldphonehomecam/issues'
+  # APK download URL (e.g. '/downloads/old-phone-home-cam.apk' or a GitHub release URL).
+  # Leave empty until the APK is published; links fall back to the FAQ entry on the page.
+  apkUrl = ''
+  # Stripe Payment Link & Customer Portal — leave empty until ready
+  stripePaymentUrl = ''
+  stripePortalUrl = ''
+
+  # ---------------------------------------------------------------------------
+  # Contact & legal parameters (used across the landing page, /privacy/, /terms/)
+  # ---------------------------------------------------------------------------
+  contactEmail = 'contact@oldphonehomecam.com'
+  operatorName = 'Radamés Roriz (ENRICH DESENVOLVIMENTO DE SOFTWARES LTDA., CNPJ 65.786.669/0001-04)'
+  country = 'Brazil'
+  legalDate = 'December 24, 2026'
+  emailProvider = 'Resend (United States)'
+  mailboxProvider = 'Google Workspace (United States)'
+  backupRule = 'Rolling server backups are overwritten automatically after about a week'
+  taxYears = '5'

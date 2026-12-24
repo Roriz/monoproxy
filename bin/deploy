@@ -107,7 +107,7 @@ RELEASE=$(mktemp -d "$RELEASES_DIR/monoproxy-$(date -u +%Y%m%d%H%M%S)-XXXXXXXX")
 tar --no-same-owner -xzf "$STAGE/release.tar.gz" -C "$RELEASE"
 # tar applies the archive root's mode, so the release mode is set after extraction.
 chmod 755 "$RELEASE"
-[[ -s "$RELEASE/public/enrichreader.com/index.html" && -s "$RELEASE/src/enrichreader.com/lib/web-guide/server.mjs" ]]
+[[ -s "$RELEASE/public/enrichreader.com/index.html" && -s "$RELEASE/public/oldphonehomecam.com/index.html" && -s "$RELEASE/src/enrichreader.com/lib/web-guide/server.mjs" ]]
 if [[ -f "$SHARED_ENV" ]]; then ln -s "$SHARED_ENV" "$RELEASE/.env.production"; fi
 
 # Validate the ready runtime and Caddy config before replacing anything live.

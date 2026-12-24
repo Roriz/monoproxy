@@ -122,8 +122,70 @@ app.activegenie.ai {
 	reverse_proxy 127.0.0.1:3001
 }
 
-# homecam server (homecamd-server on 127.0.0.1:8790; the homecam repo, docs/SERVER.md)
-homecam.roriz.dev {
+# homecam server (homecamd-server on 127.0.0.1:8790): api.oldphonehomecam.com, and the old name
+homecam.roriz.dev, api.oldphonehomecam.com {
 	encode zstd gzip
 	reverse_proxy 127.0.0.1:8790
+}
+
+# Old Phone Home Cam landing site
+www.oldphonehomecam.com {
+	redir https://oldphonehomecam.com{uri} permanent
+}
+
+oldphonehomecam.com {
+	root * {$MONOPROXY_ROOT:/apps/monoproxy}/public/oldphonehomecam.com
+
+	# No cookies, no analytics, no external scripts or fonts (docs/legal/privacy.md §6).
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), geolocation=(), microphone=()"
+		Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self'; media-src 'self'"
+	}
+
+	encode zstd gzip
+
+	@static {
+		file
+		path *.ico *.css *.js *.png *.jpg *.jpeg *.svg *.gif *.webp *.mp4 *.webm
+	}
+	header @static Cache-Control "public, max-age=3600, must-revalidate"
+
+	@html {
+		file
+		path *.html
+	}
+	header @html Cache-Control "no-cache"
+
+	handle {
+		try_files {path} {path}/
+		file_server
+	}
+
+	handle_errors {
+		@notFound expression {err.status_code} == 404
+		handle @notFound {
+			rewrite * /404.html
+			file_server
+		}
+	}
+}
+
+# Old Phone Home Cam demo, for Google Play review: its own server (its own owner password, not the
+# real one) and a demo home linked to it. demo-home passes only what a camera uses.
+demo.oldphonehomecam.com {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:8791
+}
+
+demo-home.oldphonehomecam.com {
+	@camera path /ws/view /api/discover
+	handle @camera {
+		reverse_proxy 127.0.0.1:8866
+	}
+	handle {
+		respond 404
+	}
 }

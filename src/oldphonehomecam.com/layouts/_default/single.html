@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="doc-back">
+  <a href="/">‹ {{ .Site.Params.siteName }}</a>
+</div>
+<article class="doc">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</article>
+{{ end }}

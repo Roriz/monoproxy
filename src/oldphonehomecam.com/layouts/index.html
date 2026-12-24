@@ -1,0 +1,873 @@
+{{ define "main" }}
+{{- $p := .Site.Params -}}
+{{- $apkHref := cond (ne $p.apkUrl "") $p.apkUrl "#where-android-app" -}}
+{{- $stripeHref := cond (ne $p.stripePaymentUrl "") $p.stripePaymentUrl "#cloud" -}}
+{{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl "#help" -}}
+{{- $contact := $p.contactEmail -}}
+{{- $hasRealEmail := and (ne $contact "") (not (hasPrefix $contact "[")) -}}
+
+<!-- 1. Full-Screen Interactive Camera Hero -->
+<section class="hero-fs" aria-labelledby="hero-title" data-watch-demo>
+  <!-- Background full-bleed camera layers -->
+  <div class="hero-bg-stage">
+    {{- if fileExists "static/images/watch-page.png" }}
+    <img class="stage-layer is-active" src="/images/watch-page.png" alt="The Old Phone Home Cam watch page showing three home cameras, with one live feed open." loading="eager">
+    {{- else }}
+    {{- if fileExists "static/videos/cam-kitchen.mp4" }}
+    <video class="stage-layer is-active" src="/videos/cam-kitchen.mp4" poster="/images/cam-kitchen.webp" width="1280" height="720" autoplay muted loop playsinline preload="auto" aria-label="Kitchen camera live feed showing a sunlit oak kitchen with a tabby cat moving around." data-stage-layer="kitchen"></video>
+    {{- else }}
+    <img class="stage-layer is-active" src="/images/cam-kitchen.webp" width="1280" height="720" alt="Kitchen camera view showing a sunlit oak kitchen with a sleeping cat on a rug." data-stage-layer="kitchen" loading="eager">
+    {{- end }}
+    {{- if fileExists "static/videos/cam-hallway.mp4" }}
+    <video class="stage-layer" src="/videos/cam-hallway.mp4" poster="/images/cam-hallway.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Front hallway camera feed showing sunlit shadows moving gently across the entryway." data-stage-layer="hallway"></video>
+    {{- else }}
+    <img class="stage-layer" src="/images/cam-hallway.webp" width="1280" height="720" alt="Front hallway camera view showing an empty sunlit entryway with an oak bench and glass front door." data-stage-layer="hallway" loading="eager">
+    {{- end }}
+    {{- if fileExists "static/videos/cam-yard.mp4" }}
+    <video class="stage-layer" src="/videos/cam-yard.mp4" poster="/images/cam-yard.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Back yard camera feed overlooking a sunlit wooden deck and breeze-swayed trees." data-stage-layer="yard"></video>
+    {{- else }}
+    <img class="stage-layer" src="/images/cam-yard.webp" width="1280" height="720" alt="Back yard camera view overlooking a sunlit wooden patio deck and garden." data-stage-layer="yard" loading="eager">
+    {{- end }}
+    {{- end }}
+
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <span class="vf vf-tl" aria-hidden="true"></span>
+    <span class="vf vf-tr" aria-hidden="true"></span>
+    <span class="vf vf-bl" aria-hidden="true"></span>
+    <span class="vf vf-br" aria-hidden="true"></span>
+
+    <!-- Live camera telemetry (top-right on desktop, top-left on mobile stage) -->
+    <div class="hero-telemetry">
+      <span class="pic-badge">
+        <span class="dot-live is-pulsing" aria-hidden="true" data-hud-live-dot></span>
+        <span data-hud-badge>Live</span>
+        <span aria-hidden="true">·</span>
+        <strong data-hud-room>Kitchen</strong>
+        <span class="hud-device" data-hud-device>· Android 11 on charger</span>
+      </span>
+      <span class="pic-badge hud-meta nums">
+        <span data-hud-clock>14:18:04 · 1080p</span>
+        <span aria-hidden="true">·</span>
+        <span data-hud-storage>0.3 GB today</span>
+      </span>
+    </div>
+
+    <!-- In-room spatial portals anchored to visible doors -->
+    <div class="portal-layer is-active" data-portal-group="kitchen">
+      <button type="button" class="portal-pin portal-kitchen-yard" data-switch-cam="yard" aria-label="Switch to Back yard camera through the patio door">
+        <span class="portal-dot" aria-hidden="true"></span>
+        <span>Back yard ↗</span>
+      </button>
+    </div>
+
+    <div class="portal-layer" data-portal-group="hallway">
+      <button type="button" class="portal-pin portal-hallway-kitchen" data-switch-cam="kitchen" aria-label="Switch to Kitchen camera through the interior doorway">
+        <span class="portal-dot" aria-hidden="true"></span>
+        <span>Kitchen ↗</span>
+      </button>
+    </div>
+
+    <div class="portal-layer" data-portal-group="yard">
+      <button type="button" class="portal-pin portal-yard-kitchen" data-switch-cam="kitchen" aria-label="Switch to Kitchen camera through the patio door">
+        <span class="portal-dot" aria-hidden="true"></span>
+        <span>Kitchen ↗</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Hero copy + primary CTA -->
+  <div class="hero-foreground">
+    <div class="hero-copy-block">
+      <div class="hero-status-pill">
+        <span class="dot dot-ok" aria-hidden="true"></span>
+        <span>All good · 3 cameras · Home Wi-Fi</span>
+      </div>
+      <h1 id="hero-title">Your old phones are home cameras now.</h1>
+      <p class="hero-lead">Turn the old Android phones and laptops in your drawer into security cameras that keep only what moves. Free and open source, and your video stays in your house.</p>
+
+      <div class="hero-actions">
+        <button type="button" class="hero-cta" data-copy-prompt>Copy the setup prompt</button>
+        <span class="hero-links">
+          <a href="{{ $apkHref }}">Get the Android app</a>
+          <span class="hero-sep" aria-hidden="true">·</span>
+          <a href="#cloud">Or let me run it: $5/month</a>
+        </span>
+        <span class="copy-status hero-status" role="status" aria-live="polite" data-copy-status></span>
+        <p class="hero-hint">Paste it into Claude Code, Codex or any AI coding agent, on a Linux computer that stays on.</p>
+      </div>
+    </div>
+
+    <!-- Bottom bar: Floating PiP Switcher + 24-hour movement strip -->
+    <div class="hero-dock">
+      <div class="pip-dock" role="group" aria-label="Switch home camera">
+        <button type="button" class="pip-tile is-active" data-pip-cam="kitchen" data-switch-cam="kitchen" aria-pressed="true" aria-label="View Kitchen camera">
+          <img src="/images/cam-kitchen.webp" width="1280" height="720" alt="" loading="eager">
+          <span class="pip-label"><span class="dot-live is-pulsing" aria-hidden="true"></span>Kitchen</span>
+        </button>
+        <button type="button" class="pip-tile" data-pip-cam="hallway" data-switch-cam="hallway" aria-pressed="false" aria-label="View Front hallway camera">
+          <img src="/images/cam-hallway.webp" width="1280" height="720" alt="" loading="eager">
+          <span class="pip-label">Front hallway</span>
+        </button>
+        <button type="button" class="pip-tile" data-pip-cam="yard" data-switch-cam="yard" aria-pressed="false" aria-label="View Back yard camera">
+          <img src="/images/cam-yard.webp" width="1280" height="720" alt="" loading="eager">
+          <span class="pip-label">Back yard</span>
+        </button>
+      </div>
+
+      <div class="dock-timeline">
+        <div class="hourbar-head">
+          <span class="small strong" data-stage-detail>Kitchen · Recording movement · 10 s pre-roll · screen off</span>
+          <span class="small dock-muted nums" data-hour-readout>14:00 · 2 videos kept</span>
+        </div>
+        <div class="hourbar-bars" role="group" aria-label="Movement by hour" data-hourbar></div>
+        <div class="hourbar-labels nums" aria-hidden="true">
+          <span>00</span><span>06</span><span>12</span><span>18</span><span>24</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="page-bands">
+
+<!-- 2. Why I built it -->
+<section class="section" id="story" aria-labelledby="story-title">
+  <h2 class="section-title" id="story-title">Why I built it</h2>
+  <div class="story-panel">
+    <p>I used a phone camera app for years. When I paid for its subscription again, the browser viewer I relied on had been cut back, even on the paid plan. So I built my own, to never need them again. It has recorded my kitchen every day since December 2026, and it's free for anyone who wants it.</p>
+  </div>
+</section>
+
+<!-- 3. How it works -->
+<section class="section" id="how-it-works" aria-labelledby="how-title">
+  <h2 class="section-title" id="how-title">How it works</h2>
+  <div class="paths">
+    <div class="panel">
+      <h3>Free, on your own computer</h3>
+      <ol class="step-list">
+        <li>Paste the <a href="#setup">setup prompt</a> into your AI agent, on a Linux computer that stays on.</li>
+        <li>Open the app on an old Android phone, or the camera page on any laptop, and press Start. Approve it once.</li>
+        <li>Watch on any phone or computer at home: live, the day's videos and a recap of each day.</li>
+      </ol>
+    </div>
+
+    <div class="panel">
+      <h3>With my cloud, no computer needed</h3>
+      <ol class="step-list">
+        <li>Subscribe: <span class="nums">$5</span> a month, the first month free.</li>
+        <li>Open the app on your old phones and press Start.</li>
+        <li>Watch from anywhere.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Why it's different (Visual Proof Bento Grid) -->
+<section class="section" id="why-different" aria-labelledby="diff-title">
+  <h2 class="section-title" id="diff-title">Why it's different</h2>
+  <ul class="bento-grid">
+    <!-- Lead 2-column Bento card: storage bar comparison -->
+    <li class="bento-item bento-wide">
+      <div class="bento-wide-copy">
+        <strong>It keeps movement, not hours of an empty room.</strong>
+        <p>Full quality while something moves, with the <span class="nums">10</span> seconds before it, and a picture a minute otherwise. About <span class="nums">0.5</span> to <span class="nums">0.9</span> GB a day per camera, where recording all day takes <span class="nums">5.4</span> GB. Lamps, sunlight and the camera's own brightness changes don't count as movement.</p>
+      </div>
+      <div class="bento-visual storage-compare" aria-label="Storage comparison: 0.5 to 0.9 GB a day versus 5.4 GB recording all day">
+        <div class="metric-headline nums">~7× smaller</div>
+        <div class="bar-row">
+          <div class="bar-label">
+            <span>Movement + 10 s pre-roll</span>
+            <strong class="nums">0.5–0.9 GB/day</strong>
+          </div>
+          <div class="bar-track">
+            <span class="bar-fill bar-fill-ours" style="width: 15%"></span>
+          </div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label">
+            <span class="muted">Recording all day</span>
+            <span class="muted nums">5.4 GB/day</span>
+          </div>
+          <div class="bar-track">
+            <span class="bar-fill bar-fill-all" style="width: 100%"></span>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <!-- Card 2: Local-first topology -->
+    <li class="bento-item">
+      <strong>Your video can stay home.</strong>
+      <p>On your own computer it records and you watch without the internet. Nothing leaves the house unless you choose the cloud.</p>
+      <div class="bento-visual flow-visual" aria-hidden="true">
+        <span class="flow-node">Cameras</span>
+        <span class="flow-link">Home Wi-Fi</span>
+        <span class="flow-node flow-node-home">Your PC</span>
+      </div>
+    </li>
+
+    <!-- Card 3: Wi-Fi resilience -->
+    <li class="bento-item">
+      <strong>Nothing is lost when the Wi-Fi drops.</strong>
+      <p>A camera keeps recording while it's cut off, up to <span class="nums">2</span> GB, and sends it all when it's back.</p>
+      <div class="bento-visual buffer-visual" aria-hidden="true">
+        <span class="pill-warn"><span class="dot dot-warn"></span>Wi-Fi off · <span class="nums">2 GB</span> buffer</span>
+        <span class="muted">→</span>
+        <span class="pill-ok"><span class="dot dot-ok"></span>Synced</span>
+      </div>
+    </li>
+
+    <!-- Card 4: Plain files tree -->
+    <li class="bento-item">
+      <strong>Your video is plain files.</strong>
+      <p>Folders by camera and by day, on your computer, open from the watch page. Copy them and back them up with what you already use.</p>
+      <pre class="bento-visual file-tree" aria-label="Example video folder layout">homecam/kitchen/2026-12-15/
+  08-14-motion.mp4
+  14-02-motion.mp4
+  day-recap.mp4</pre>
+    </li>
+
+    <!-- Card 5: No logins at home -->
+    <li class="bento-item">
+      <strong>No logins to watch at home.</strong>
+      <p>Anyone on your home Wi-Fi can watch. Only the owner approves cameras and deletes video.</p>
+      <div class="bento-visual access-visual" aria-hidden="true">
+        <div class="access-row">
+          <span>Home Wi-Fi</span>
+          <span class="spec-pill">Watch live &amp; recaps</span>
+        </div>
+        <div class="access-row">
+          <span>Owner</span>
+          <span class="spec-pill">Approve &amp; delete</span>
+        </div>
+      </div>
+    </li>
+
+    <!-- Card 6: Never fails silently -->
+    <li class="bento-item bento-wide bento-compact-row">
+      <div class="bento-wide-copy">
+        <strong>A camera never fails silently.</strong>
+        <p>It's recording, or it says why not. Stopping it takes one tap.</p>
+      </div>
+      <div class="bento-visual status-demo" aria-hidden="true">
+        <span class="pill-ok"><span class="dot dot-ok"></span>Recording</span>
+        <span class="pill-danger"><span class="dot dot-danger"></span>Stopped · storage full</span>
+        <span class="chip-stop">Stop camera</span>
+      </div>
+    </li>
+  </ul>
+
+  <!-- Drop screenshots at static/images/day-recap.png and static/images/video-folder.png -->
+  {{- if or (fileExists "static/images/day-recap.png") (fileExists "static/images/video-folder.png") }}
+  <div class="shot-pair">
+    {{- if fileExists "static/images/day-recap.png" }}
+    <figure class="shot">
+      <img src="/images/day-recap.png" alt="A day's recap showing movement highlights from one camera." loading="lazy">
+      <figcaption>A day's recap.</figcaption>
+    </figure>
+    {{- end }}
+    {{- if fileExists "static/images/video-folder.png" }}
+    <figure class="shot">
+      <img src="/images/video-folder.png" alt="Plain video files organized in folders by camera and by day." loading="lazy">
+      <figcaption>Plain video files in folders by camera and by day.</figcaption>
+    </figure>
+    {{- end }}
+  </div>
+  {{- end }}
+</section>
+
+<!-- 5. Cameras you can use (Aperture-inspired hardware spec cards) -->
+<section class="section" id="cameras" aria-labelledby="cameras-title">
+  <h2 class="section-title" id="cameras-title">Cameras you can use</h2>
+  <div class="device-grid">
+    <article class="device-card">
+      <div class="device-head">
+        <svg class="device-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="12" cy="18" r="1" fill="currentColor"/>
+          <line x1="10" y1="5" x2="14" y2="5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <h3>An old Android phone (Android 10 and later)</h3>
+      </div>
+      <p>The app. It records with the screen off, at full quality on the charger</p>
+      <div class="spec-pills">
+        <span class="spec-pill">Android 10+</span>
+        <span class="spec-pill">Screen off</span>
+        <span class="spec-pill">On charger</span>
+      </div>
+    </article>
+
+    <article class="device-card">
+      <div class="device-head">
+        <svg class="device-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M1.5 19h21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <h3>A laptop, a PC, an iPhone</h3>
+      </div>
+      <p>A page in the browser, open while it records. A secure address, no warning to click through</p>
+      <div class="spec-pills">
+        <span class="spec-pill">Browser page</span>
+        <span class="spec-pill">Secure address</span>
+      </div>
+    </article>
+
+    <article class="device-card">
+      <div class="device-head">
+        <svg class="device-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <circle cx="12" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="12" cy="10" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M8 20h8M12 16v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <h3>A webcam on the home computer</h3>
+      </div>
+      <p>Built in</p>
+      <div class="spec-pills">
+        <span class="spec-pill">Built in</span>
+        <span class="spec-pill">USB or laptop cam</span>
+      </div>
+    </article>
+  </div>
+
+  <!-- Drop photos at static/images/phone-on-shelf.jpg and static/images/laptop-camera.jpg -->
+  {{- if or (fileExists "static/images/phone-on-shelf.jpg") (fileExists "static/images/laptop-camera.jpg") }}
+  <div class="shot-pair">
+    {{- if fileExists "static/images/phone-on-shelf.jpg" }}
+    <figure class="shot">
+      <img src="/images/phone-on-shelf.jpg" width="1280" height="720" alt="An old Android phone on a shelf, plugged into its charger, recording with the screen off." decoding="async">
+      <figcaption>An old phone on a shelf, plugged in, recording with the screen off.</figcaption>
+    </figure>
+    {{- end }}
+    {{- if fileExists "static/images/laptop-camera.jpg" }}
+    <figure class="shot">
+      <img src="/images/laptop-camera.jpg" width="1280" height="720" alt="A laptop with the Old Phone Home Cam camera page open in the browser." decoding="async">
+      <figcaption>A laptop with the camera page open.</figcaption>
+    </figure>
+    {{- end }}
+  </div>
+  {{- end }}
+</section>
+
+<!-- 6. Set it up with your AI agent (Vaultgold/Akor dark terminal card) -->
+<section class="section" id="setup" aria-labelledby="setup-title">
+  <h2 class="section-title" id="setup-title">Set it up with your AI agent</h2>
+
+  <div class="terminal-card" data-setup-tabs>
+    <div class="terminal-bar">
+      <div class="terminal-tabs" role="tablist" aria-label="Setup method">
+        <button type="button" class="term-tab is-active" role="tab" aria-selected="true" data-tab="agent">AI coding agent</button>
+        <button type="button" class="term-tab" role="tab" aria-selected="false" data-tab="manual">Manual install</button>
+      </div>
+      <div class="terminal-copy-wrap">
+        <span class="copy-status term-status" role="status" aria-live="polite" data-copy-status></span>
+        <button type="button" class="term-copy-btn" data-copy-active>Copy the setup prompt</button>
+      </div>
+    </div>
+
+    <div class="terminal-body">
+      <pre class="terminal-code" id="setup-prompt" data-pane="agent">Set up Old Phone Home Cam on this Linux computer as my home camera hub. Clone {{ $p.repoUrl }} and follow "Setting up a home" in its AGENTS.md, step by step.</pre>
+      <pre class="terminal-code" id="manual-cmd" data-pane="manual" hidden>git clone {{ $p.repoUrl }}.git
+cd oldphonehomecam
+./install.sh --check
+./install.sh</pre>
+    </div>
+  </div>
+
+  <div class="setup-grid">
+    <div class="setup-col">
+      <p class="strong">What it does:</p>
+      <ul>
+        <li>asks you what to call the home and where to keep the video;</li>
+        <li>checks what the computer has and installs what's missing (you run the one command that needs your computer's password);</li>
+        <li>builds and starts it, and starts it again after a restart;</li>
+        <li>gives your home a secure address, free;</li>
+        <li>tells you how to open the way in for your home Wi-Fi, if the computer's firewall is on;</li>
+        <li>leaves the owner password to you, in your own terminal: the AI never sees it;</li>
+        <li>tells you the address to open on your phone.</li>
+      </ul>
+    </div>
+
+    <div class="panel setup-req">
+      <p>You need a Linux computer that stays on, with <span class="nums">1</span> GB of memory (an old laptop or a mini PC), and about <span class="nums">0.5</span> to <span class="nums">0.9</span> GB of disk per camera per day. When space runs low it deletes the oldest video first.</p>
+      <p class="setup-manual">Rather do it by hand? <a href="{{ $p.repoUrl }}" rel="noopener">Clone the repo</a> and run <code>./install.sh</code>. You can read <a href="{{ $p.repoUrl }}/blob/main/AGENTS.md" rel="noopener">AGENTS.md</a> to see every step the agent follows.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Compared -->
+<!-- Reminder from 07-landing.md: re-verify Ring and Alfred plan cells before launch. -->
+<section class="section" id="compared" aria-labelledby="compared-title">
+  <h2 class="section-title" id="compared-title">Compared</h2>
+  <p class="scroll-hint" aria-hidden="true">Scroll sideways to compare all columns →</p>
+  <div class="table-wrap">
+    <table class="compared-table">
+      <thead>
+        <tr>
+          <th scope="col"><span class="sr-only">Feature</span></th>
+          <th scope="col" class="col-ours">Old Phone Home Cam</th>
+          <th scope="col">Ring</th>
+          <th scope="col">Alfred</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Cameras</th>
+          <td class="col-ours">The phones and laptops you have</td>
+          <td>Ring cameras, bought</td>
+          <td>Phones you have</td>
+        </tr>
+        <tr>
+          <th scope="row">Free</th>
+          <td class="col-ours">Everything, on your own computer</td>
+          <td>No recording without a plan</td>
+          <td>Up to 2 cameras</td>
+        </tr>
+        <tr>
+          <th scope="row">Paid</th>
+          <td class="col-ours nums">$5/month per home, all cameras</td>
+          <td class="nums">$4.99/month one camera, $9.99 all cameras at one place</td>
+          <td class="nums">$35.99/year, up to 4 cameras</td>
+        </tr>
+        <tr>
+          <th scope="row">Video kept in the cloud</th>
+          <td class="col-ours nums">Up to 180 days</td>
+          <td class="nums">Up to 180 days</td>
+          <td class="nums">14 or 30 days (by plan)</td>
+        </tr>
+        <tr>
+          <th scope="row">Where the video can live</th>
+          <td class="col-ours">Your computer, or my cloud</td>
+          <td>Ring's cloud</td>
+          <td>Alfred's cloud</td>
+        </tr>
+        <tr>
+          <th scope="row">Open source</th>
+          <td class="col-ours">Yes (AGPL-3.0)</td>
+          <td>No</td>
+          <td>No</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 8. Free or cloud (Cumulus ledger header + comparison) -->
+<section class="section" id="cloud" aria-labelledby="cloud-title">
+  <h2 class="section-title" id="cloud-title">Free or cloud</h2>
+
+  <div class="ledger-summary">
+    <div class="ledger-box">
+      <div class="ledger-kicker">Free, open source</div>
+      <div class="ledger-price nums">$0 <span class="ledger-unit">on your own computer</span></div>
+    </div>
+    <div class="ledger-box ledger-box-cloud">
+      <div class="ledger-kicker">Cloud</div>
+      <div class="ledger-price nums">$5<span class="ledger-unit">/month per home · first month free</span></div>
+    </div>
+  </div>
+
+  <div class="table-wrap cloud-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col"><span class="sr-only">Capability</span></th>
+          <th scope="col"><strong>Free</strong>, open source</th>
+          <th scope="col" class="col-ours"><strong>Cloud</strong>, <span class="nums">$5</span>/month per home</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Record and keep video</th>
+          <td>On your computer</td>
+          <td class="col-ours">On your computer, or with me</td>
+        </tr>
+        <tr>
+          <th scope="row">Watch at home, live view, recaps</th>
+          <td><span class="check-mark" aria-label="Included">✓</span></td>
+          <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
+        </tr>
+        <tr>
+          <th scope="row">A secure address for your home</th>
+          <td><span class="check-mark" aria-label="Included">✓</span></td>
+          <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Watch from anywhere</th>
+          <td><span class="muted" aria-hidden="true">—</span><span class="sr-only">Not included</span></td>
+          <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
+        </tr>
+        <tr>
+          <th scope="row">No computer needed</th>
+          <td><span class="muted" aria-hidden="true">—</span><span class="sr-only">Not included</span></td>
+          <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
+        </tr>
+        <tr>
+          <th scope="row">A copy away from home</th>
+          <td><span class="muted" aria-hidden="true">—</span><span class="sr-only">Not included</span></td>
+          <td class="col-ours"><span class="check-mark" aria-hidden="true">✓</span>, up to <span class="nums">180</span> days</td>
+        </tr>
+        <tr class="plan-cta-row">
+          <th scope="row"><span class="sr-only">Start</span></th>
+          <td>
+            <div class="plan-cta-stack">
+              <button type="button" class="secondary" data-copy-prompt>Copy the setup prompt</button>
+              <span class="copy-status" role="status" aria-live="polite" data-copy-status></span>
+            </div>
+          </td>
+          <td class="col-ours">
+            <div class="plan-cta-stack">
+              <a class="button" href="{{ $stripeHref }}"{{ if ne $p.stripePaymentUrl "" }} rel="noopener"{{ end }}>Start the free month</a>
+              <span class="copy-status" aria-hidden="true"></span>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Mobile stacked plan cards -->
+  <div class="cloud-cards">
+    <div class="plan-card">
+      <h3>Free, open source</h3>
+      <p class="plan-card-price nums">$0 <span class="small muted">on your own computer</span></p>
+      <ul class="plan-features">
+        <li>Record and keep video on your computer</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> Watch at home, live view, recaps</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> A secure address for your home</li>
+      </ul>
+      <div class="plan-card-cta">
+        <button type="button" class="secondary" data-copy-prompt>Copy the setup prompt</button>
+        <span class="copy-status" role="status" aria-live="polite" data-copy-status></span>
+      </div>
+    </div>
+
+    <div class="plan-card plan-card-cloud">
+      <h3>Cloud, <span class="nums">$5</span>/month per home</h3>
+      <p class="plan-card-price nums">$5<span class="small muted">/month · first month free</span></p>
+      <ul class="plan-features">
+        <li>Record and keep video on your computer, or with me</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> Watch at home, live view, recaps</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> A secure address for your home</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> Watch from anywhere</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> No computer needed</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> A copy away from home, up to <span class="nums">180</span> days</li>
+      </ul>
+      <div class="plan-card-cta">
+        <a class="button" href="{{ $stripeHref }}"{{ if ne $p.stripePaymentUrl "" }} rel="noopener"{{ end }}>Start the free month</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="plan-note">Cancel any time in the <a href="{{ $portalHref }}"{{ if ne $p.stripePortalUrl "" }} rel="noopener"{{ end }}>billing portal</a>. When a subscription ends, its account is read-only for <span class="nums">30</span> days, then deleted. Video on your own computer is never touched.</p>
+</section>
+
+<!-- 9. Questions -->
+<section class="section" id="questions" aria-labelledby="questions-title">
+  <h2 class="section-title" id="questions-title">Questions</h2>
+
+  <div class="faq-list">
+    <article class="faq-item">
+      <h3>Can I use an old phone as a security camera?</h3>
+      <p>Yes. Any Android phone from Android 10 on runs the app. Leave it on its charger, point it at the room and press Start. It records with the screen off.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Can I turn an old laptop into a security camera?</h3>
+      <p>Yes, two ways. Open the camera page in its browser and leave it open, or make the laptop itself the home computer and use its webcam.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Does it work on an iPhone?</h3>
+      <p>As a camera through the browser, with the page open and the screen on. There's no iPhone app yet. Any iPhone can watch.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Do I need a subscription?</h3>
+      <p>No. Everything works at home for free on your own computer. The cloud is for watching from anywhere, a copy away from home, or not running a computer at all.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Does it work without the internet?</h3>
+      <p>On your own computer, yes: recording and watching at home need only your Wi-Fi.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>How much storage does it use?</h3>
+      <p>About <span class="nums">0.5</span> to <span class="nums">0.9</span> GB a day per camera, because it keeps video only while something moves. A <span class="nums">500</span> GB disk holds well over a year of one camera.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Will it send me alerts?</h3>
+      <p>Not yet.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Does it record sound?</h3>
+      <p>Not yet.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Does it know what moved?</h3>
+      <p>No. It finds movement, not what moved, so a TV in view records like movement. Point cameras away from screens.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Which computer can be the home computer?</h3>
+      <p>Linux, for now. Windows and Mac come later. Or skip it with the cloud.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>What does your server know about my home?</h3>
+      <p>Without the cloud: a random name for your home, so it gets a secure address, and a short code each time that address's certificate renews. When a phone looks the name up, my server answers with your home's address on your Wi-Fi, which is part of the name itself; it doesn't keep it. Never video, never pictures. With the cloud: what <a href="/privacy/">the privacy policy</a> lists.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Is it really free?</h3>
+      <p>The home computer, the Android app and the web app (watching and the camera page) are open source (AGPL-3.0) and stay free. I earn from the cloud.</p>
+    </article>
+
+    <article class="faq-item" id="where-android-app">
+      <h3>Where's the Android app?</h3>
+      <p>A direct download from this page. It's not in the Play Store yet.</p>
+    </article>
+
+    <article class="faq-item" id="help">
+      <h3>I need help.</h3>
+      <p>Open an issue on <a href="{{ $p.issuesUrl }}" rel="noopener">GitHub</a>. For billing, use the <a href="{{ $portalHref }}"{{ if ne $p.stripePortalUrl "" }} rel="noopener"{{ end }}>billing portal</a> linked in your receipt. For privacy, account or refund problems that can't be public, write to {{ if $hasRealEmail }}<a href="mailto:{{ $contact }}">{{ $contact }}</a>{{ else }}{{ $contact }}{{ end }}.</p>
+    </article>
+  </div>
+</section>
+</div>
+
+<script>
+(function () {
+  var promptEl = document.getElementById('setup-prompt');
+  var manualEl = document.getElementById('manual-cmd');
+  var promptText = promptEl ? promptEl.textContent.trim() : '';
+
+  function copyFallback(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function showStatus(btn, msg) {
+    var container = btn.closest('.hero-actions, .terminal-copy-wrap, .plan-cta-stack, .plan-card-cta') || btn.parentElement;
+    var status = container && container.querySelector('[data-copy-status]');
+    if (!status) return;
+    status.textContent = msg;
+    clearTimeout(status._t);
+    status._t = setTimeout(function () { status.textContent = ''; }, 4000);
+  }
+
+  function copyText(btn, text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showStatus(btn, '✓ Copied.');
+      }, function () {
+        showStatus(btn, copyFallback(text) ? '✓ Copied.' : 'Select and copy the text below.');
+      });
+    } else {
+      showStatus(btn, copyFallback(text) ? '✓ Copied.' : 'Select and copy the text below.');
+    }
+  }
+
+  document.querySelectorAll('[data-copy-prompt]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      copyText(btn, promptText);
+    });
+  });
+
+  // Setup terminal tab switcher (AI agent prompt vs Manual ./install.sh)
+  var setupCard = document.querySelector('[data-setup-tabs]');
+  if (setupCard && promptEl && manualEl) {
+    var activeTab = 'agent';
+    var termCopyBtn = setupCard.querySelector('[data-copy-active]');
+    setupCard.querySelectorAll('[data-tab]').forEach(function (tabBtn) {
+      tabBtn.addEventListener('click', function () {
+        activeTab = tabBtn.getAttribute('data-tab');
+        setupCard.querySelectorAll('[data-tab]').forEach(function (t) {
+          var on = t === tabBtn;
+          t.classList.toggle('is-active', on);
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        promptEl.hidden = activeTab !== 'agent';
+        manualEl.hidden = activeTab !== 'manual';
+        if (termCopyBtn) {
+          termCopyBtn.textContent = activeTab === 'agent' ? 'Copy the setup prompt' : 'Copy commands';
+        }
+      });
+    });
+    if (termCopyBtn) {
+      termCopyBtn.addEventListener('click', function () {
+        var text = activeTab === 'agent' ? promptEl.textContent.trim() : manualEl.textContent.trim();
+        copyText(termCopyBtn, text);
+      });
+    }
+  }
+
+  // Option 1: Full-Bleed Camera Stage with In-Room Portals + Floating PiP Switcher
+  var demo = document.querySelector('[data-watch-demo]');
+  if (demo) {
+    var cams = {
+      kitchen: {
+        name: 'Kitchen',
+        live: true,
+        badge: 'Live',
+        device: '· Android 11 on charger',
+        clock: '14:18:04 · 1080p',
+        storage: '0.3 GB today',
+        detail: 'Kitchen · Recording movement · 10 s pre-roll · screen off',
+        hours: [0,0,0,0,0,0,0,1,2,0,0,0,1,0,2,0,-1,-1,-1,-1,-1,-1,-1,-1],
+        defaultHour: 14
+      },
+      hallway: {
+        name: 'Front hallway',
+        live: false,
+        badge: 'Today 14:18',
+        device: '· Old laptop browser',
+        clock: '1 pic/min · quiet',
+        storage: '0.2 GB today',
+        detail: 'Front hallway · Quiet room · keeping 1 picture a minute',
+        hours: [0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,-1,-1,-1,-1,-1,-1,-1,-1],
+        defaultHour: 8
+      },
+      yard: {
+        name: 'Back yard',
+        live: false,
+        badge: 'Today 13:45',
+        device: '· Android 10 on charger',
+        clock: '6 videos · 1080p',
+        storage: '0.2 GB today',
+        detail: 'Back yard · Sunlight ignored · 6 movement clips saved',
+        hours: [0,0,0,0,0,0,1,0,0,2,1,0,0,2,0,0,-1,-1,-1,-1,-1,-1,-1,-1],
+        defaultHour: 13
+      }
+    };
+
+    var activeId = 'kitchen';
+    var hudLiveDot = demo.querySelector('[data-hud-live-dot]');
+    var hudBadge = demo.querySelector('[data-hud-badge]');
+    var hudRoom = demo.querySelector('[data-hud-room]');
+    var hudDevice = demo.querySelector('[data-hud-device]');
+    var hudClock = demo.querySelector('[data-hud-clock]');
+    var hudStorage = demo.querySelector('[data-hud-storage]');
+    var stageDetail = demo.querySelector('[data-stage-detail]');
+    var hourbarEl = demo.querySelector('[data-hourbar]');
+    var readoutEl = demo.querySelector('[data-hour-readout]');
+
+    function pad2(n) { return n < 10 ? '0' + n : '' + n; }
+
+    function setHourReadout(hour, count) {
+      if (!readoutEl) return;
+      if (count > 0) {
+        readoutEl.textContent = pad2(hour) + ':00 · ' + count + (count === 1 ? ' video' : ' videos') + ' kept';
+      } else {
+        readoutEl.textContent = pad2(hour) + ':00 · no movement (pictures only)';
+      }
+    }
+
+    function renderHours(cam) {
+      if (!hourbarEl) return;
+      hourbarEl.innerHTML = '';
+      var max = Math.max.apply(null, cam.hours.map(function (v) { return v > 0 ? v : 1; }));
+      cam.hours.forEach(function (count, h) {
+        var col = document.createElement('button');
+        col.type = 'button';
+        col.className = 'hbar-col' + (h === cam.defaultHour ? ' is-selected' : '');
+        col.setAttribute('aria-label', pad2(h) + ':00, ' + (count < 0 ? 'later today' : count + ' videos'));
+        if (count < 0) {
+          col.disabled = true;
+          col.classList.add('is-future');
+        } else if (count === 0) {
+          var tick = document.createElement('span');
+          tick.className = 'hbar-tick';
+          col.appendChild(tick);
+        } else {
+          var bar = document.createElement('span');
+          bar.className = 'hbar-fill';
+          bar.style.height = Math.round(6 + 26 * (count / max)) + 'px';
+          col.appendChild(bar);
+        }
+        if (count >= 0) {
+          col.addEventListener('click', function () {
+            hourbarEl.querySelectorAll('.hbar-col').forEach(function (b) { b.classList.remove('is-selected'); });
+            col.classList.add('is-selected');
+            setHourReadout(h, count);
+          });
+        }
+        hourbarEl.appendChild(col);
+      });
+      setHourReadout(cam.defaultHour, cam.hours[cam.defaultHour]);
+    }
+
+    var sec = 4;
+    var min = 18;
+
+    function selectCam(id) {
+      var cam = cams[id];
+      if (!cam) return;
+      activeId = id;
+      if (hudLiveDot) hudLiveDot.style.display = cam.live ? '' : 'none';
+      if (hudBadge) hudBadge.textContent = cam.badge;
+      if (hudRoom) hudRoom.textContent = cam.name;
+      if (hudDevice) hudDevice.textContent = cam.device;
+      if (hudClock) hudClock.textContent = cam.live ? ('14:' + pad2(min) + ':' + pad2(sec) + ' · 1080p') : cam.clock;
+      if (hudStorage) hudStorage.textContent = cam.storage;
+      if (stageDetail) stageDetail.textContent = cam.detail;
+
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      demo.querySelectorAll('[data-stage-layer]').forEach(function (el) {
+        var on = el.getAttribute('data-stage-layer') === id;
+        el.classList.toggle('is-active', on);
+        if (el.tagName === 'VIDEO') {
+          if (on && !reducedMotion) {
+            var p = el.play();
+            if (p && p.catch) p.catch(function () {});
+          } else {
+            el.pause();
+          }
+        }
+      });
+      demo.querySelectorAll('[data-portal-group]').forEach(function (group) {
+        var on = group.getAttribute('data-portal-group') === id;
+        group.classList.toggle('is-active', on);
+        group.querySelectorAll('button').forEach(function (b) { b.tabIndex = on ? 0 : -1; });
+      });
+      demo.querySelectorAll('[data-pip-cam]').forEach(function (tile) {
+        var on = tile.getAttribute('data-pip-cam') === id;
+        tile.classList.toggle('is-active', on);
+        tile.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      renderHours(cam);
+    }
+
+    demo.querySelectorAll('[data-switch-cam]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        selectCam(btn.getAttribute('data-switch-cam'));
+      });
+    });
+
+    if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      setInterval(function () {
+        sec += 1;
+        if (sec >= 60) { sec = 0; min = (min + 1) % 60; }
+        if (activeId === 'kitchen' && hudClock) {
+          hudClock.textContent = '14:' + pad2(min) + ':' + pad2(sec) + ' · 1080p';
+        }
+      }, 1000);
+    }
+
+    selectCam('kitchen');
+  }
+})();
+</script>
+{{ end }}

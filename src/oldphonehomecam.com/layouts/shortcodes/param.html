@@ -1,0 +1,2 @@
+{{- $key := .Get 0 -}}
+{{- with index .Site.Params $key -}}{{ . }}{{- else -}}[{{ $key | upper }}]{{- end -}}
