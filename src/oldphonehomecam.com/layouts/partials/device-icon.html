@@ -2,6 +2,7 @@
 {{- if eq . "phone" }}<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 5h4"/><circle cx="12" cy="18" r=".6"/>
 {{- else if eq . "laptop" }}<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M1.5 19h21"/>
 {{- else if eq . "webcam" }}<circle cx="12" cy="10" r="6"/><circle cx="12" cy="10" r="2.2"/><path d="M8 20h8M12 16v4"/>
+{{- else if eq . "wificam" }}<circle cx="12" cy="13" r="4.5"/><circle cx="12" cy="13" r="1.4"/><path d="M12 17.5V21M8.5 21h7M5.5 7.5a9.2 9.2 0 0 1 13 0"/>
 {{- else if eq . "computer" }}<rect x="3" y="8" width="18" height="9" rx="2"/><path d="M6.5 12.5h5"/><circle cx="17" cy="12.5" r=".6"/><path d="M6 20h12"/>
 {{- else if eq . "board" }}<rect x="3" y="5" width="18" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M6 8.5v7M18 8.5v2M18 13.5v2"/>
 {{- else if eq . "copies" }}<rect x="3" y="4" width="14" height="7" rx="1.8"/><rect x="7" y="13" width="14" height="7" rx="1.8"/><path d="M6 7.5h4M10 16.5h4"/>

@@ -27,7 +27,7 @@ enableGitInfo = true
   # ---------------------------------------------------------------------------
   repoUrl = 'https://github.com/oldphonehomecam/oldphonehomecam'
   # The home computer's release that the pages download ({release} in the pages' commands)
-  release = 'v0.1.1'
+  release = 'v0.1.2'
   issuesUrl = 'https://github.com/oldphonehomecam/oldphonehomecam/issues'
   # Stripe Payment Link & Customer Portal — leave empty until ready
   stripePaymentUrl = ''
