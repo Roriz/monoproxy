@@ -1,7 +1,7 @@
 ---
 title: "A Linux computer"
 heading: "Install the home computer on Linux"
-description: "Turn an old laptop or a mini PC with Linux into the computer that keeps your home cameras' video. With an AI coding agent, or by hand with four commands."
+description: "Turn an old laptop or a mini PC with Linux into the computer that keeps your home cameras' video. With an AI coding agent, or by hand with a ready-made package."
 job: home
 status: works
 icon: computer
@@ -19,7 +19,7 @@ The home computer keeps the video, serves the page your family opens, and makes 
 
 ## What you need
 
-- A Linux computer that stays on, with 1 GB of memory. Building it the first time wants about 2 GB.
+- A Linux computer that stays on, with 1 GB of memory. Building it yourself wants about 2 GB.
 - About 0.5 to 0.9 GB of disk per camera per day.
 - Your home Wi-Fi or a network cable.
 
@@ -35,6 +35,22 @@ It asks for the home's name and where to keep the video, and installs what's mis
 
 ## Or by hand
 
+This takes the ready-made package, which is a test version for now. It's for Debian 12, Ubuntu 24.04 or anything newer:
+
+```sh
+sudo apt update && sudo apt install -y ffmpeg curl
+curl -LO https://github.com/oldphonehomecam/oldphonehomecam/releases/download/v0.1.0/oldphonehomecam-linux-x86_64.tar.gz
+tar xzf oldphonehomecam-linux-x86_64.tar.gz
+cd oldphonehomecam
+./install.sh
+```
+
+It asks for the home's name, where to keep the video and the owner password. Then open the address it prints, like `http://192.168.1.10:8766/`, on a phone on the same Wi-Fi.
+
+## Or build it yourself
+
+For any other Linux, or to always have the newest code:
+
 1. Get the code and see what's missing:
 
    ```sh
@@ -49,9 +65,7 @@ It asks for the home's name and where to keep the video, and installs what's mis
    ./install.sh
    ```
 
-   It asks for the home's name, where to keep the video and the owner password. The first build takes 10 to 30 minutes on a small computer.
-
-3. Open the address it prints, like `http://192.168.1.10:8766/`, on a phone on the same Wi-Fi.
+   The first build takes 10 to 30 minutes on a small computer.
 
 ## Check that it works
 
@@ -61,4 +75,4 @@ The page shows your home's name, with "Watch the cameras" and "Use this device a
 
 - **Phones can't open the page.** The computer's firewall may be on: the installer prints the command that opens it to your home network only. A guest Wi-Fi also keeps devices apart.
 - **An old laptop stops when you close the lid.** Set it to stay awake with the lid closed, in its power settings.
-- **To update it later,** run `git pull && ./install.sh` in the same folder. It asks nothing.
+- **To update it later,** unpack a [new package](https://github.com/oldphonehomecam/oldphonehomecam/releases) over the old one, or run `git pull` if you built it yourself. Then run `./install.sh` again. It asks nothing.

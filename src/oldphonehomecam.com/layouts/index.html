@@ -365,9 +365,9 @@
 
     <div class="terminal-body">
       <pre class="terminal-code" id="setup-prompt" data-pane="agent">Set up Old Phone Home Cam on this Linux computer as my home camera hub. Clone {{ $p.repoUrl }} and follow "Setting up a home" in its AGENTS.md, step by step.</pre>
-      <pre class="terminal-code" id="manual-cmd" data-pane="manual" hidden>git clone {{ $p.repoUrl }}.git
+      <pre class="terminal-code" id="manual-cmd" data-pane="manual" hidden>curl -LO {{ $p.repoUrl }}/releases/download/v0.1.0/oldphonehomecam-linux-x86_64.tar.gz
+tar xzf oldphonehomecam-linux-x86_64.tar.gz
 cd oldphonehomecam
-./install.sh --check
 ./install.sh</pre>
     </div>
   </div>
@@ -387,8 +387,8 @@ cd oldphonehomecam
     </div>
 
     <div class="panel setup-req">
-      <p>You need a Linux computer that stays on, with <span class="nums">1</span> GB of memory (an old laptop or a mini PC), and about <span class="nums">0.5</span> to <span class="nums">0.9</span> GB of disk per camera per day. When space runs low it deletes the oldest video first.</p>
-      <p class="setup-manual">Rather do it by hand? <a href="/install/home-computer/#or-by-hand">Follow the steps</a>. You can read <a href="{{ $p.repoUrl }}/blob/main/AGENTS.md" rel="noopener">AGENTS.md</a> to see every step the agent follows.</p>
+      <p>You need a Linux computer that stays on, with <span class="nums">1</span> GB of memory (an old laptop, a mini PC or a Raspberry Pi), and about <span class="nums">0.5</span> to <span class="nums">0.9</span> GB of disk per camera per day. When space runs low it deletes the oldest video first.</p>
+      <p class="setup-manual">Rather do it by hand? <a href="/install/home-computer/#or-by-hand">Get the ready-made package</a>, for a PC or <a href="/install/raspberry-pi/">a Raspberry Pi</a>. You can read <a href="{{ $p.repoUrl }}/blob/main/AGENTS.md" rel="noopener">AGENTS.md</a> to see every step the agent follows.</p>
     </div>
   </div>
 </section>
@@ -581,7 +581,7 @@ cd oldphonehomecam
       </article>
       <article class="faq-item">
         <h4>Which computer can be the home computer?</h4>
-        <p><a href="/install/home-computer/">Linux</a>, for now. Windows comes next. Or skip it with the cloud, when it opens.</p>
+        <p><a href="/install/home-computer/">Linux</a>, for now, on a PC or <a href="/install/raspberry-pi/">a Raspberry Pi</a>. Windows comes next. Or skip it with the cloud, when it opens.</p>
       </article>
       <article class="faq-item" id="where-android-app">
         <h4>Where's the Android app?</h4>

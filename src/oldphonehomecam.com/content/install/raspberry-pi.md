@@ -19,24 +19,41 @@ gain: "A small, quiet home computer you can leave on all year. Its own camera ca
 ## What you need
 
 - A Raspberry Pi with the **64-bit** Raspberry Pi OS. In a terminal, `getconf LONG_BIT` must say `64`.
-- 2 GB of memory to build it the first time. Once built, it runs in 1 GB.
+- 1 GB of memory or more.
 - A USB disk for the video, of 64 GB or more. The home always leaves 20 GB free, and memory cards wear out when they're written to all day.
 
 ## Install it
 
-1. Plug in the USB disk, and set it to be there after every restart.
-2. Install the tools:
+There's nothing to build: this takes the ready-made package, which is a test version for now.
+
+1. Plug in the USB disk, and set it up so it's there after every restart. For a disk with one Linux partition, `/dev/sda1` in the list `lsblk` shows:
 
    ```sh
-   sudo apt update && sudo apt install -y build-essential pkg-config git curl gzip brotli binaryen ffmpeg
+   sudo mkdir -p /mnt/video
+   echo "UUID=$(lsblk -no UUID /dev/sda1) /mnt/video ext4 defaults,nofail 0 2" | sudo tee -a /etc/fstab
+   sudo mount -a && sudo chown $USER /mnt/video
    ```
 
-3. Follow the [Linux steps](/install/home-computer/), with an AI agent or by hand. When it asks where to keep the video, give a folder on the USB disk. To use the Pi's camera, say **yes** when it asks about the webcam.
+2. Get the package and install it:
 
-The first build can take 30 minutes or more.
+   ```sh
+   sudo apt update && sudo apt install -y ffmpeg curl
+   curl -LO https://github.com/oldphonehomecam/oldphonehomecam/releases/download/v0.1.0/oldphonehomecam-linux-arm64.tar.gz
+   tar xzf oldphonehomecam-linux-arm64.tar.gz
+   cd oldphonehomecam
+   ./install.sh
+   ```
+
+3. Answer its questions: the home's name, where to keep the video (`/mnt/video`), and the owner password. To use the Pi's own camera, say **yes** when it asks about the webcam.
+4. Open the address it prints, like `http://192.168.1.10:8766/`, on a phone on the same Wi-Fi.
+
+## Check that it works
+
+The page shows your home's name. If you added the Pi's camera, log in as the owner to see it, then walk past it: a video shows on the page.
 
 ## If something's wrong
 
-- **`getconf LONG_BIT` says `32`.** That's the 32-bit system. Install the 64-bit one.
-- **The build stops at `wasm-opt`.** The system's `binaryen` is too old. Get a current one from [its releases page](https://github.com/WebAssembly/binaryen/releases).
-- **The build runs out of memory.** Close other programs, or add swap space.
+- **"This system is 32-bit."** Install the 64-bit Raspberry Pi OS.
+- **It says no webcam was found.** `rpicam-hello --list-cameras` must list your camera. If it doesn't, check its cable.
+- **To update it later,** get the new package, unpack it over this one, and run `./install.sh` again. It asks nothing.
+- **All packages** are on [the releases page](https://github.com/oldphonehomecam/oldphonehomecam/releases).
