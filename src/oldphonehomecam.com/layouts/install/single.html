@@ -1,0 +1,51 @@
+{{ define "main" }}
+<div class="doc-back">
+  <a href="/install/">‹ All devices</a>
+</div>
+<div class="install">
+  <article class="doc">
+    <div class="install-title">
+      {{ partial "device-icon.html" .Params.icon }}
+      <h1>{{ .Params.heading }}</h1>
+    </div>
+    {{ partial "device-status.html" .Params.status }}
+    {{- with .Params.image }}
+    <img class="install-photo" src="/images/{{ . }}" width="1280" height="720" alt="{{ $.Params.imageAlt }}">
+    {{- end }}
+    {{ .Content }}
+  </article>
+  <nav class="install-others" aria-labelledby="others-title">
+    <h2 id="others-title">Other devices</h2>
+    <ul>
+      {{- $here := . }}
+      {{- range slice "home" "camera" "watch" }}
+      {{- range (where $here.CurrentSection.RegularPages "Params.job" .).ByWeight }}
+      <li>{{ if eq . $here }}<span aria-current="page">{{ .Title }}</span>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</li>
+      {{- end }}
+      {{- end }}
+    </ul>
+    <p class="small muted">Stuck? <a href="{{ .Site.Params.issuesUrl }}" rel="noopener">Ask on GitHub</a>.</p>
+  </nav>
+</div>
+<script>
+document.querySelectorAll('[data-copy-code]').forEach(function (btn) {
+  var box = btn.closest('.code-box');
+  var code = box.querySelector('code');
+  var status = box.querySelector('[role=status]');
+  function say(msg) {
+    status.textContent = msg;
+    clearTimeout(status._t);
+    status._t = setTimeout(function () { status.textContent = ''; }, 4000);
+  }
+  // without the clipboard, the text is left selected to copy by hand
+  function select() {
+    getSelection().selectAllChildren(code);
+    say('Selected. Copy it now.');
+  }
+  btn.addEventListener('click', function () {
+    if (!navigator.clipboard) return select();
+    navigator.clipboard.writeText(code.textContent.trim()).then(function () { say('✓ Copied.'); }, select);
+  });
+});
+</script>
+{{ end }}

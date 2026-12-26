@@ -1,0 +1,87 @@
+{
+  "source": {
+    "edition": "Texto integral de 1897 · Standard Ebooks (domínio público) · guia em português",
+    "cover_sha256": "fbc5d8c59e915d0a193a8eaa53fd7aa6e20f5748651f506bddd75bc74a1d87f2",
+    "banner_sha256": "fbc5d8c59e915d0a193a8eaa53fd7aa6e20f5748651f506bddd75bc74a1d87f2"
+  },
+  "app_published": false,
+  "default_position": {
+    "l": 1,
+    "c": "5"
+  },
+  "enums": {
+    "undead": "Morto-vivo"
+  },
+  "hidden_entities": [
+    "god",
+    "german",
+    "pass",
+    "hawkins",
+    "journal",
+    "castle-of-dracula",
+    "draculas"
+  ],
+  "links": [
+    {
+      "kind": "site",
+      "label": "Ler esta edição · Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/bram-stoker/dracula"
+    }
+  ],
+  "assets": {
+    "thumb": {
+      "path": "/guia/dracula/cover-thumb-69e020bb.webp",
+      "width": 48,
+      "height": 72,
+      "type": "image/webp",
+      "bytes": 778
+    },
+    "cover": {
+      "path": "/guia/dracula/cover-cover-3011102e.webp",
+      "width": 192,
+      "height": 288,
+      "type": "image/webp",
+      "bytes": 6020
+    },
+    "about": {
+      "path": "/guia/dracula/cover-about-f656f263.webp",
+      "width": 144,
+      "height": 216,
+      "type": "image/webp",
+      "bytes": 3664
+    },
+    "shelf": {
+      "path": "/guia/dracula/cover-shelf-aab54178.webp",
+      "width": 512,
+      "height": 768,
+      "type": "image/webp",
+      "bytes": 29416
+    },
+    "og": {
+      "path": "/guia/dracula/og-public-domain-4fb4dc3f.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 54526
+    }
+  },
+  "visual": {
+    "archetype": "grimdark-embers",
+    "hero_backdrop_url": "/guia-assets/dracula/banner.webp",
+    "hero_backdrop_credit": "Caspar David Friedrich (1810 · Domínio Público)",
+    "accent_override": "#c23b3b"
+  },
+  "same_as": {
+    "book": [
+      "https://pt.wikipedia.org/wiki/Dr%C3%A1cula",
+      "https://en.wikipedia.org/wiki/Dracula"
+    ],
+    "authors": {
+      "Bram Stoker": [
+        "https://pt.wikipedia.org/wiki/Bram_Stoker"
+      ]
+    }
+  },
+  "public_domain_example": true,
+  "example_basis": "Obra em domínio público (1897); guia sem spoiler traduzido para português."
+}

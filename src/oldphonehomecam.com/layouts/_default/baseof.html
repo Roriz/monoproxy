@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {{- $pageTitle := cond .IsHome .Site.Params.homeTitle (printf "%s · %s" .Title .Site.Params.siteName) }}
+  {{- $pageTitle := cond .IsHome .Site.Params.homeTitle (printf "%s · %s" (.Params.heading | default .Title) .Site.Params.siteName) }}
   {{- $pageDesc := .Description | default .Site.Params.description }}
   <title>{{ $pageTitle }}</title>
   <meta name="description" content="{{ $pageDesc }}">
@@ -40,7 +40,7 @@
       </a>
       <nav class="nav" aria-label="Main">
         <a href="/#how-it-works">How it works</a>
-        <a href="/#setup">Set up</a>
+        <a href="/install/">Install</a>
         <a href="/#cloud">Cloud</a>
         <a href="/#questions">Questions</a>
       </nav>
@@ -53,7 +53,7 @@
 
   <footer class="site-footer">
     {{- $p := .Site.Params }}
-    {{- $apkHref := cond (ne $p.apkUrl "") $p.apkUrl "/#where-android-app" }}
+    {{- $apkHref := cond (ne $p.apkUrl "") $p.apkUrl "/install/android/" }}
     {{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl "/#help" }}
     {{- $contact := $p.contactEmail }}
     {{- $hasRealEmail := and (ne $contact "") (not (hasPrefix $contact "[")) }}

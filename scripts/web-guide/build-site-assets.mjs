@@ -20,9 +20,19 @@ const shelfImages = listed.length >= 3 ? await Promise.all(listed.slice(0, 3).ma
   const cover = guide.presentation.assets?.shelf ?? guide.presentation.assets?.cover;
   const x = 355 + index * 165;
   if (!cover) return `<rect x="${x}" y="235" width="145" height="218" rx="6" fill="#292d42"/><text x="${x + 72}" y="355" text-anchor="middle" font-family="Georgia,serif" font-size="40" fill="#edf0fa">${escape(guide.title[0])}</text>`;
-  if (!/^\/web-guide\/assets\/[a-z0-9-]+\.(?:webp|png|jpe?g)$/.test(cover.path)) throw new Error('Shelf sharing image needs a local bitmap cover');
-  const image = await readFile(new URL(`../../src/enrichreader.com/static${cover.path}`, import.meta.url));
-  return `<image x="${x}" y="235" width="145" height="218" href="data:${cover.type};base64,${image.toString('base64')}" preserveAspectRatio="xMidYMid meet"/>`;
+  if (!/^\/(?:web-guide\/assets|guia\/[a-z0-9-]+|guia-assets\/[a-z0-9-]+)\/[a-z0-9-]+\.(?:webp|png|jpe?g)$/.test(cover.path)) throw new Error(`Shelf sharing image needs a local bitmap cover: ${cover.path}`);
+  const srcPath = new URL(`../../src/enrichreader.com/static${cover.path}`, import.meta.url).pathname;
+  let mime = cover.type;
+  let image;
+  if (mime === 'image/webp') {
+    const converted = join(temporary, `cover-${index}.png`);
+    execFileSync('magick', [srcPath, converted]);
+    image = await readFile(converted);
+    mime = 'image/png';
+  } else {
+    image = await readFile(srcPath);
+  }
+  return `<image x="${x}" y="235" width="145" height="218" href="data:${mime};base64,${image.toString('base64')}" preserveAspectRatio="xMidYMid meet"/>`;
 })) : [];
 try {
   for (const [name, card] of Object.entries(cards)) {

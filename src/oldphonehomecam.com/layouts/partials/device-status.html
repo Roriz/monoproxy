@@ -1,0 +1,4 @@
+{{- if eq . "works" }}<span class="pill-ok">Works today</span>
+{{- else if eq . "test" }}<span class="pill-warn">Private test</span>
+{{- else if eq . "untried" }}<span class="spec-pill">Not tried yet</span>
+{{- else }}{{ errorf "unknown device status %q" . }}{{ end -}}

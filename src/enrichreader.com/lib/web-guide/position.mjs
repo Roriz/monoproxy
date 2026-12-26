@@ -96,10 +96,34 @@ export function resolveCut(map, position) {
   return boundary;
 }
 
+/** Safe opening-arc default position when a reader lands on a clean wiki URL. */
+export function defaultPosition(guide) {
+  const configured = guide.presentation?.default_position ?? guide.default_position;
+  if (configured) {
+    const resolved = resolvePosition(guide, new URLSearchParams({ l: String(configured.l), c: String(configured.c) }));
+    if (resolved.state === 'positioned') return resolved.position;
+  }
+  const book1 = guide.books.find(book => book.status !== 'announced');
+  const live = (book1?.items ?? []).filter(item => !item.retired);
+  if (!book1 || !live.length) return { l: 1, c: '1' };
+  const firstArc = guide.context?.story?.arcs?.find(arc => arc.start === 1 && Number.isSafeInteger(arc.end) && arc.end > 0);
+  if (firstArc && firstArc.end <= Math.max(4, Math.ceil(live.length * 0.3))) {
+    const next = live.find(item => item.ordinal > firstArc.end);
+    if (next) return { l: book1.l, c: String(next.ordinal) };
+  }
+  if (live[0].kind === 'section') {
+    const firstChapter = live.find(item => item.kind === 'chapter');
+    if (firstChapter) return { l: book1.l, c: String(firstChapter.ordinal) };
+  }
+  const target = live[Math.min(3, live.length - 1)];
+  return { l: book1.l, c: String(target.ordinal) };
+}
+
 /** Explicit allowlist: no spine ids, titles, cuts, or retired stops reach the picker. */
 export function pickerMap(map) {
   return {
     series: map.series,
+    default_position: defaultPosition(map),
     books: map.books.map(book => {
       const publicBook = { l: book.l, status: book.status, release: book.release ?? null };
       if (book.status !== 'announced') {

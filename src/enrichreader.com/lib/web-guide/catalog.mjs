@@ -15,13 +15,27 @@ const artifact = (entry, key, suffix, optional = false) => read(typeof entry[key
 export async function loadCatalog() {
   const entries = (await read('catalog.json')).map(entry => typeof entry === 'string' ? { series: entry } : entry);
   const guides = await Promise.all(entries.map(async entry => {
-    const [guide, presentation, context, baseline] = await Promise.all([artifact(entry, 'data', ''), artifact(entry, 'presentation', '-presentation'), entry.context ? artifact(entry, 'context', '-context') : null, artifact(entry, 'baseline', '-map-baseline')]);
+    const [guide, presentation, context, baseline, ptData, ptContext] = await Promise.all([
+      artifact(entry, 'data', ''),
+      artifact(entry, 'presentation', '-presentation'),
+      entry.context ? artifact(entry, 'context', '-context') : null,
+      artifact(entry, 'baseline', '-map-baseline'),
+      entry.pt_br_data ? read(entry.pt_br_data) : null,
+      entry.pt_br_context ? read(entry.pt_br_context) : null,
+    ]);
     if (guide.series !== entry.series) throw new Error('Catalog identity mismatch');
     guide.presentation = presentation;
     guide.context = context;
     guide.state = guide.presentation.state ?? guide.state;
     guide.ownership = guide.presentation.ownership ?? guide.ownership;
-    guide.look = { ...guide.look, ...guide.presentation.look, cover: guide.presentation.assets?.cover?.path ?? null };
+    const visual = guide.presentation.visual ?? {};
+    const baseLook = visual.archetype ? (guide.presentation.look ?? {}) : { ...guide.look, ...guide.presentation.look };
+    guide.look = {
+      ...baseLook,
+      ...(visual.archetype ? { archetype: visual.archetype } : {}),
+      ...(visual.accent_override ? { accent_override: visual.accent_override } : {}),
+      cover: visual.cover_url ?? guide.presentation.assets?.cover?.path ?? null,
+    };
     validateMap(guide, baseline);
     if (guide.context?.story) {
       const threadMap = await artifact(entry, 'thread_map', '-thread-map', true);
@@ -29,6 +43,20 @@ export async function loadCatalog() {
       validateThreadMap(guide.context.story.threads, threadMap);
     }
     validateGuideConfig(guide);
+    if (ptData) {
+      if (ptData.series !== entry.series) throw new Error('Catalog PT-BR identity mismatch');
+      const ptGuide = {
+        ...ptData,
+        presentation: guide.presentation,
+        context: ptContext,
+        state: guide.state,
+        ownership: guide.ownership,
+        look: guide.look,
+      };
+      validateMap(ptGuide, baseline);
+      validateGuideConfig(ptGuide);
+      guide.locales = { 'pt-BR': ptGuide };
+    }
     return guide;
   }));
   if (new Set(guides.map(guide => guide.series)).size !== guides.length) throw new Error('Duplicate catalog slug');

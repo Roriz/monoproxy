@@ -53,5 +53,10 @@
     "authors": { "Mary Shelley": ["https://en.wikipedia.org/wiki/Mary_Shelley"] }
   },
   "public_domain_example": true,
-  "example_basis": "Owner-authorized public-domain first example; no author approval implied."
+  "example_basis": "Owner-authorized public-domain first example; no author approval implied.",
+  "default_position": { "l": 1, "c": "5" },
+  "visual": {
+    "archetype": "literary-noir",
+    "accent_override": "#c89b3c"
+  }
 }

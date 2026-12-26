@@ -1,0 +1,4993 @@
+{
+  "provenance": {
+    "package_sha256": "61df6d4f99e565791c35425ecc30691c451db4bfdc793ac0a39089205297b402"
+  },
+  "world": [
+    {
+      "slug": "archangel",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Archangel",
+            "definition": "Uma cidade russa para onde Walton planeja viajar dentro de duas semanas ou três, pretendendo alugar um navio lá para sua expedição polar. Ele descreve a estrada de correio entre São Petersburgo e Arcanjo como uma em que não tem nenhum desejo de arriscar a própria vida."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "england",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "England",
+            "definition": "A Inglaterra é o país para o qual o narrador dirige sua carta, e onde sua irmã Margaret reside."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "greenland",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Greenland",
+            "definition": "A Groenlândia é um local associado à caça à baleia; o narrador se contratou duas vezes como contramestre em um baleeiro groenlandês, desempenhando-se admiravelmente e recebendo a segunda dignidade a bordo do navio."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "london",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "London",
+            "definition": "Londres é a cidade da qual o narrador partiu, agora distante ao sul, enquanto caminha pelas ruas de São Petersburgo em sua viagem para o norte."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 22,
+          "set": {
+            "definition": "Londres é a cidade da qual é datada a introdução de Frankenstein, com a data de 15 de outubro de 1831."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "north-pacific-ocean",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "North Pacific Ocean",
+            "definition": "A região oceânica que Walton imagina alcançar navegando pelos mares que cercam o polo; é o destino das viagens documentadas na biblioteca de seu tio Thomas e o objetivo geográfico de sua expedição planejada."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "north-sea",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "North Sea",
+            "definition": "O Mar do Norte é uma massa de água na qual o narrador navegou com baleeiros em várias expedições como parte da preparação física para sua viagem ao Ártico."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "petersburgh",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Petersburgh",
+            "definition": "Uma cidade do norte para onde Walton chegou e de onde escreve atualmente, sentindo uma brisa fria que ele associa às regiões geladas para as quais avança. Serve como ponto de escala em sua viagem ao norte a partir de Londres."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "russia",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Russia",
+            "definition": "A Rússia é um país pelo qual o narrador está atualmente viajando, descrito como melhor atravessado de trenó no inverno; ele planeja viajar de São Petersburgo a Arcanjo antes de partir em sua expedição."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "st-petersburgh",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "St. Petersburgh",
+            "definition": "St. Petersburgh é a cidade russa onde o narrador escreve sua carta datada de 11 de dezembro, e de onde ele pretende seguir para Arcanjo a fim de contratar um navio para sua expedição polar."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "africa",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "Africa",
+            "definition": "A África é mencionada por Walton como um dos possíveis grandes cabos do sul pelos quais ele poderia retornar, se sobreviver à sua expedição ártica."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "america",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "America",
+            "definition": "A América é mencionada por Walton como um dos possíveis grandes cabos ao sul pelos quais ele poderia voltar se sobreviver à sua expedição ártica."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "english",
+      "versions": [
+        {
+          "ordinal": 4,
+          "set": {
+            "display_name": "English",
+            "definition": "A língua falada pelo estranho resgatado do gelo; ele dirige-se ao Capitão Walton em inglês, ainda que com sotaque estrangeiro."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "definition": "Inglês é a língua falada pela velha ama de leite contratada na prisão onde Victor desperta. Ela se dirige a ele em inglês, embora seja uma voz que ele reconhece por causa de seus sofrimentos."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "austria",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Austria"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "france",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "France",
+            "definition": "A França é um dos países visitados pelos pais de Victor durante sua viagem pela Europa após o casamento, depois da Itália."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 10,
+          "set": {
+            "definition": "A França é um país vizinho citado como contraste com Genebra em termos de costumes sociais, onde os servos têm um status inferior ao da mais igualitária república de Genebra."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "geneva",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Geneva",
+            "definition": "Genebra é a cidade de origem da família de Victor, onde ela é distinta, e para onde o sr. Frankenstein levou Caroline Beaufort após a morte do pai dela, colocando-a sob a proteção de um parente. É também onde o pai de Victor mais tarde se casou com Caroline."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "germany",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Germany",
+            "definition": "A Alemanha é um dos países europeus visitados pelos pais do narrador durante suas viagens pós-casamento, depois de sua estadia na Itália."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 18,
+          "set": {
+            "definition": "A Alemanha é o país para o qual a família De Lacey foi exilada depois que seu julgamento na França os privou da fortuna. É também o destino que Safie escolheu para se reunir com Felix, viajando até lá a partir da Itália após descobrir seu exílio por meio de papéis que encontrou entre os pertences de seu pai."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "italians",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Italians"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "italy",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Italy",
+            "definition": "A Itália é o país onde Victor nasceu (em Nápoles) e onde seus pais se estabeleceram e viajaram durante seus primeiros anos de casamento. É também a pátria do pai de Elizabeth Lavenza, um nobre milanês que lutou pela liberdade italiana e se tornou vítima de sua fraqueza."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "lake-of-como",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Lake of Como",
+            "definition": "O Lago de Como é um lago pitoresco além das fronteiras da Itália onde os pais de Victor passaram uma semana durante suas viagens, e onde encontraram pela primeira vez a cabana empobrecida cujos habitantes incluíam a jovem Elizabeth Lavenza."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "lucerne",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Lucerne",
+            "definition": "Lucerna é uma cidade para onde Beaufort se retirou com sua filha depois de cair da prosperidade à pobreza, escolhendo viver lá desconhecido e em miséria em vez de permanecer em um país onde seu antigo posto era conhecido."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "milan",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Milan",
+            "definition": "Milão é uma cidade italiana mencionada como o lugar de origem de um nobre milanês — o pai de Elizabeth Lavenza — e como um destino próximo para onde o pai de Victor viajou sozinho enquanto sua esposa permaneceu em casa."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "naples",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Naples",
+            "definition": "Nápoles é a cidade italiana onde o narrador, seu filho mais velho, nasceu. Serviu como ponto de partida para as viagens dos pais pela Europa após seu casamento."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "reuss",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Reuss",
+            "definition": "A Reuss é um rio cujas margens ficava a casa de Beaufort na cidade de Lucerna, para onde ele se havia retirado na pobreza e no anonimato."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "alpine",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Alpine",
+            "definition": "Alpino refere-se à região montanhosa que cerca a casa do narrador na Suíça, caracterizada por formas sublimes, mudanças de estação e verões turbulentos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 13,
+          "set": {
+            "definition": "Os vales alpinos, perto da casa do narrador, são uma região de paisagem natural bravia e duradoura que o narrador visita na infância e a que retorna seis anos depois, buscando em sua magnificência e eternidade alívio para suas tristezas."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "bellerive",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Bellerive",
+            "definition": "Bellerive é uma campanha na margem oriental do Lago Genebra, situada a cerca de uma légua da cidade de Genebra. Serviu como a principal residência da família do narrador depois que seus pais se estabeleceram em seu país natal."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "jura",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Jura",
+            "definition": "As montanhas de Jura são uma cordilheira localizada perto da casa do narrador em Bellerive, da qual se observavam aproxima-se violentas tempestades."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "swiss",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Swiss",
+            "definition": "Suíço refere-se à nacionalidade ou à região de origem do narrador, caracterizada por cenas majestosas, montanhas sublimes e um clima alpino."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "set": {
+            "definition": "Suíço refere-se à nacionalidade ou à região de origem do narrador, caracterizada por cenas majestosas, montanhas sublimes e um clima alpino. Neste capítulo, a diligência suíça é o serviço de coche pelo qual Clerval viaja até Ingolstadt."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 23,
+          "set": {
+            "definition": "Suíço refere-se à nacionalidade ou à região de origem do narrador, caracterizada por cenas majestosas, montanhas sublimes e um clima alpino."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "thonon",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Thonon",
+            "definition": "Thonon é um local conhecido por suas termas, para onde a família do narrador viajou em uma excursão de prazer quando ele tinha treze anos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "ingolstadt",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Ingolstadt",
+            "definition": "Ingolstadt é uma cidade universitária, distante da Genebra natal de Frankenstein, para onde ele viaja aos dezessete anos para concluir sua educação. É sede de professores entre os quais o Sr. Krempe e M. Waldman, e é o lugar onde Frankenstein inicia seus estudos de filosofia natural e química."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 8,
+          "set": {
+            "definition": "Ingolstadt é uma cidade universitária, distante da Genebra natal de Frankenstein, onde ele estuda filosofia natural e química sob professores entre os quais M. Krempe e M. Waldman. Em mais de dois anos lá, ele faz descobertas significativas em instrumentos químicos e conquista grande estima, antes de voltar sua atenção à fisiologia e ao segredo da vida."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "greece",
+      "versions": [
+        {
+          "ordinal": 8,
+          "set": {
+            "display_name": "Greece",
+            "definition": "A Grécia é uma civilização antiga citada pelo narrador como exemplo histórico do que acontece quando uma busca é permitida prevalecer sobre a tranquilidade doméstica: ela foi escravizada porque seu povo permitiu tal interferência."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "mexico",
+      "versions": [
+        {
+          "ordinal": 8,
+          "set": {
+            "display_name": "Mexico",
+            "definition": "O México é um império cuja destruição o narrador cita como exemplo histórico das consequências de permitir que uma empreitada interfira na tranquilidade doméstica."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "peru",
+      "versions": [
+        {
+          "ordinal": 8,
+          "set": {
+            "display_name": "Peru",
+            "definition": "O Peru é uma nação cujo império é citado pelo narrador como exemplo histórico de destruição causada quando uma empreitada prevalece sobre a calma dos afetos domésticos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "greek",
+      "versions": [
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "Greek",
+            "definition": "O grego é uma língua clássica cujo estudo o pai de Clerval se opôs, insistindo que ele poderia se sair muito bem sem ela. Serve como emblema do saber erudito que Clerval teve de persuadir o pai a permitir que ele buscasse."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "arabic",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Arabic",
+            "definition": "O árabe é uma das línguas orientais que Clerval estudou na universidade para abrir caminho para a vida que planejava no Oriente; Victor juntou-se a ele nos estudos apenas como distração temporária, e achou sua literatura calmante e elevadora. Clerval mais tarde inventava contos à imitação dos escritores árabes durante a viagem a pé do casal."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "east",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "East",
+            "definition": "O Oriente é a região para a qual Clerval voltou suas ambições, abrangendo o estudo das línguas persa, árabe e sânscrito como um caminho para a empreitada e uma carreira planejada."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "persian",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Persian",
+            "definition": "Persa é uma das línguas orientais estudadas por Clerval na universidade, ao lado do árabe e do sânscrito, como parte de seu plano de seguir uma vida de empreitadas no Oriente. Victor também leu escritos persas por diversão temporária, achando sua melancolia reconfortante e suas imagens de sóis quentes e jardins de rosas distintas da poesia da Grécia e de Roma. Henry mais tarde compôs contos à imitação de escritores persas e árabes."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "roman-catholic",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Roman Catholic",
+            "definition": "O catolicismo romano é a denominação cristã à qual Madame Moritz pertencia. Seu confessor reforçou nela a crença de que as mortes de seus filhos prediletos eram um julgamento divino por sua parcialidade em relação a Justine."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "rome",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Rome",
+            "definition": "Roma é mencionada como parte da tradição clássica da poesia máscula e heroica da Grécia e de Roma, em contraste com o caráter melancólico e elevador da literatura oriental."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "sanskrit",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Sanskrit",
+            "definition": "Sânscrito é uma das línguas orientais que Clerval estudou na universidade como parte de seu plano de voltar sua atenção para o Oriente. Frankenstein juntou-se a ele no estudo de persa, árabe e sânscrito como uma distração temporária para fugir à reflexão sobre suas antigas ciências."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "alps",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Alps",
+            "definition": "Os Alpes são a cordilheira branca e nevada visível além da casa onde Mary Shelley ficou acordada durante a visão fantasmagórica que concebeu Frankenstein. Eles fazem parte do cenário suíço à beira do lago do encontro de 1816."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "copet",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Copêt",
+            "definition": "Copêt é uma vila situada na margem do lago perto de Genebra, entre o promontório de Bellerive e a área sobre a qual pairou a parte mais violenta da tempestade."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "juras",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Juras",
+            "definition": "O Jura é uma cordilheira visível a partir das margens do Lago Genebra, surgindo em clarões tênues durante a tempestade e mais tarde descrita por Victor como tendo 'vertentes negras' enquanto ele se aproxima de sua cidade natal."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "lausanne",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Lausanne",
+            "definition": "Lausanne é uma cidade à beira do lago perto de Genebra onde Victor parou por dois dias durante sua melancólica viagem de volta, descobrindo que a paisagem calma e plácida foi restaurando gradualmente seu ânimo antes de ele seguir em direção à sua cidade natal."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "mont-blanc",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Mont Blanc",
+            "definition": "O Monte Branco é uma montanha nevada proeminente visível das margens do Lago Genebra, cujo cume é iluminado por relâmpagos durante as tempestades e cujo pico brilhante Victor descobre ao se aproximar de sua cidade natal pelo lago."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "mont-saleve",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Mont Salêve",
+            "definition": "Mont Salêve é uma colina que limita Plainpalais a sul, com ascensões rochosas quase perpendiculares; durante uma tempestade violenta perto de Genebra, Victor testemunhou a criatura que havia criado escalando suas rochas íngremes antes de desaparecer de vista."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "mole",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Môle",
+            "definition": "O Môle é uma montanha pontiaguda a leste do lago, perto de Genebra, parcialmente visível através das nuvens de tempestade enquanto Victor observa a tempestade das colinas acima de Plainpalais."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "plainpalais",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Plainpalais",
+            "definition": "Plainpalais é uma área aberta no lado sul de Genebra delimitada pelo Mont Salêve, onde a família caminhou na noite em que o jovem William foi assassinado e onde Victor mais tarde atravessou o lago para visitar o local da morte do menino."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "saleve",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Salêve",
+            "definition": "Salêve é uma colina que limita o Plainpalais a sul, cujas rochas e cume foram de onde se viu a Criatura — que Victor acredita ser a assassina — escalar e desaparecer."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "savoy",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Savoy",
+            "definition": "Os Alpes de Saboia são uma cordilheira visível ao longe a partir dos arredores de Genebra, cujos trovoões ecoam durante a tempestade que Victor presencia perto de Plainpalais."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "secheron",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Secheron",
+            "definition": "Secheron é uma vila situada a meia légua de Genebra, onde Victor foi obrigado a passar a noite ao chegar aos arredores da cidade depois do escurecer, pois os portões da cidade já estavam fechados."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "switzerland",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Switzerland",
+            "definition": "A Suíça é o país visitado por Mary Shelley, Percy Shelley, Lord Byron e Polidori no verão de 1816. É o cenário de sua estada à beira de um lago, onde chuvas incessantes os obrigaram a ficar em casa e deram origem à famosa competição de contos de fantasma que resultou em Frankenstein."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "chene",
+      "versions": [
+        {
+          "ordinal": 12,
+          "set": {
+            "display_name": "Chêne",
+            "definition": "Chêne é uma vila situada a cerca de uma légua de Genebra, onde Justine passou a noite da noite em que William foi assassinado, na casa de uma tia."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "andes",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Andes",
+            "definition": "Os Andes são uma cordilheira distante invocada pelo narrador como um lugar hipotético de exílio; ele diz que faria uma peregrinação ao seu pico mais alto se pudesse ali arremessar sua criação até a base, expressando a extremidade de seu desejo de destruir o monstro."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "arve",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Arve",
+            "definition": "O Arve é um rio que enfurece entre as rochas e forma uma ravina pela qual o narrador viaja em direção a Chamounix. Seu som é uma presença constante durante toda a jornada, e continua a correr ruidosamente sob a janela do narrador na vila de Chamounix."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "chamounix",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Chamounix",
+            "definition": "Chamounix é um vale montanhoso que o narrador visita na infância e revisita seis anos depois, ao qual se chega atravessando a garganta do Arve e o vale de Servox, antes de passar pela ponte de Pélissier. É delimitado por altas montanhas nevadas e imensas geleiras, sob a vigilância do Monte Branco, e é descrito como mais maravilhoso e sublime, mas menos belo e pitoresco do que Servox. O narrador chega à vila de Chamounix exausto e encontra apenas breve alívio no sono."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "omnipotence",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Omnipotence",
+            "definition": "Onipotência é o poder supremo que o narrador percebe exibido na paisagem alpina — as montanhas imensas, precipícios, o rio furioso e as cachoeiras — um poder tão mighty que, de pé diante dele, ele deixa de temer ou se curvar diante de qualquer ser menos omnipotente do que o criador e governante dos elementos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "pelissier",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Pélissier",
+            "definition": "Pélissier é uma ponte que o narrador atravessa durante sua jornada pelos Alpes, marcando o ponto onde a garganta formada pelo rio se abre diante dele e onde ele começa a subir a montanha que a domina."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "servox",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Servox",
+            "definition": "Servox é um vale pelo qual o narrador passa a caminho de Chamounix, descrito como mais belo e pitoresco do que Chamounix, mas menos maravilhoso e sublime, apresentando castelos em ruínas, campos férteis e o impetuoso Arve."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "arveiron",
+      "versions": [
+        {
+          "ordinal": 14,
+          "set": {
+            "display_name": "Arveiron",
+            "definition": "O Arveiron é um rio cujas nascentes brotam de um glacial que avança lentamente do cume da montanha, barrando o vale. O narrador fica ao lado dele em meio a montanhas vastas e pinheiros despedaçados, encontrando em sua grandeza sublime uma medida de consolação."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "montanvert",
+      "versions": [
+        {
+          "ordinal": 14,
+          "set": {
+            "display_name": "Montanvert",
+            "definition": "Montanvert é uma montanha na região do vale, ascendida por um caminho íngreme cortado em curvas contínuas. Seu cume domina um vasto mar de gelo — uma geleira de quase uma légua de largura — com o Monte Branco erguendo-se em frente com majestade terrível. É o local onde o narrador encontra sua criatura."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "hell",
+      "versions": [
+        {
+          "ordinal": 15,
+          "set": {
+            "display_name": "hell",
+            "definition": "O inferno é mencionado como o reino associado a um lago de fogo no qual demônios sofriam, invocado na comparação do narrador que equipara o aspecto da cabana do pastor ao do Pandemônio, após a provação daqueles demônios."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "pandemonium",
+      "versions": [
+        {
+          "ordinal": 15,
+          "set": {
+            "display_name": "Pandemonium",
+            "definition": "Pandemônio é um local invocado como alusão literária, descrito como o lugar que apareceu aos demônios do inferno após seu sofrimento em um lago de fogo. O narrador o usa como símile para transmitir quão a cabana do pastor parecia um refúgio exquisito e divino em comparação com o que Pandemônio teria parecido àqueles demônios."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "american",
+      "versions": [
+        {
+          "ordinal": 17,
+          "set": {
+            "display_name": "American",
+            "definition": "O hemisfério americano é mencionado como o Novo Mundo cuja descoberta é descrita nas Ruinas dos Impérios de Volney. A Criatura e Safie choram juntas sobre o destino de seus habitantes originais."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "asiatics",
+      "versions": [
+        {
+          "ordinal": 17,
+          "set": {
+            "display_name": "Asiatics",
+            "definition": "Os asiáticos são mencionados como um povo descrito nas Ruinas dos Impérios de Volney como indolente, entre as várias nações cujas histórias a Criatura conhece por meio das lições que Felix dá a Safie."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "grecians",
+      "versions": [
+        {
+          "ordinal": 17,
+          "set": {
+            "display_name": "Grecians",
+            "definition": "Os gregos antigos são mencionados como um povo de gênio espantoso e atividade mental, na conta histórica que a Criatura aprende nas Ruinas dos Impérios de Volney."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "romans",
+      "versions": [
+        {
+          "ordinal": 17,
+          "set": {
+            "display_name": "Romans",
+            "definition": "Os Romanos são um povo antigo cujas guerras primitivas e admirável virtude, seguidas pelo posterior degenerescimento e pelo declínio do seu poderoso império, estão entre as narrativas históricas que a criatura encontra nas Ruinas dos Impérios de Volney, lidas em voz alta a Safie por Felix."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "ruins-of-empires",
+      "versions": [
+        {
+          "ordinal": 17,
+          "set": {
+            "display_name": "Ruins of Empires",
+            "definition": "Ruinas dos Impérios é um livro de Volney, escrito em estilo declamatório que imita autores orientais. Felix o escolheu para instruir Safie, e por meio dele a Criatura adquire um conhecimento superficial da história, dos impérios, dos governos, das religiões e dos costumes de diferentes nações."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "object"
+    },
+    {
+      "slug": "asia",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Asia",
+            "definition": "A Ásia é o continente do qual o pai de Safie veio originalmente e para o qual ele desejava retornar; era lá que ficava a pátria de sua mãe, a terra da liberdade. Safie adoeceu diante da perspectiva de retornar para lá e ser confinada em um harém, pois lhe fora ensinado a valorizar a independência de espírito e o intelecto elevado."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "constantinople",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Constantinople",
+            "definition": "Constantinopla é a cidade de onde Safie chegou originalmente para juntar-se ao pai, e para onde o mercador turco pretendia navegar com um navio alugado a fim de levá-lo aos domínios turcos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "leghorn",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Leghorn",
+            "definition": "Livorno é uma cidade italiana onde o mercador turco aguardou uma oportunidade favorável para entrar nos domínios turcos depois que Felix conduziu os fugitivos até lá, e onde foi combinado que Safie permaneceria em um convento. É também a terra natal do criado que mais tarde adoeceu durante a viagem à Alemanha com Safie."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "lyons",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Lyons",
+            "definition": "Lyon é uma cidade francesa que Felix atravessou com os fugitivos em sua rota de Paris pelo Monte Cenis até Livorno, onde o mercador turco pretendia aguardar uma oportunidade de entrar nos domínios turcos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "mont-cenis",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Mont Cenis",
+            "definition": "Mont Cenis é um passo de montanha que Felix conduziu os fugitivos turcos através, em sua rota da França para Livorno."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "paris",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Paris",
+            "definition": "Paris é uma cidade grande e luxuosa na França onde o mercador turco havia vivido por muitos anos antes de ser preso, onde a família De Lacey um vez viveu na prosperidade, e onde Felix se entregou à lei numa tentativa de libertar De Lacey e Agatha."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "turkey",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Turkey",
+            "definition": "A Turquia é a terra do pai de Safie, um lugar que ela achava abominável por causa de sua religião e de seus sentimentos, e para onde o pai pretendia voltar com seus bens. Um habitante de Livorno que a acompanhava entendia a língua comum da Turquia."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "turks",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Turks",
+            "definition": "Os Turcos são o grupo que capturou e escravizou a mãe de Safie, e cujos domínios o mercador turco esperava alcançar. O governo francês ficou furioso com a fuga do mercador turco de sua prisão e perseguiu Felix, seu libertador."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "paradise-lost",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Paradise Lost",
+            "definition": "Paraíso Perdido é um livro encontrado pela Criatura entre os papéis e volumes que descobriu numa mala. É um poema épico que retrata um Deus omnipotente em guerra com suas criaturas, que a Criatura lê como história verdadeira e que desperta profundos sentimentos de admiração, reverência e dolorosa autocomparação."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "object"
+    },
+    {
+      "slug": "sorrows-of-werther",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Sorrows of Werther",
+            "definition": "Um romance encontrado pela criatura em um porta-roupas de couro, entre os livros que descobriu na floresta. Contém uma história simples e comovente, junto com opiniões filosóficas e dissertações sobre a morte e o suicídio, e produziu na criatura desânimo e sombriedade, servindo também como fonte inesgotável de especulação e admiração."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "object"
+    },
+    {
+      "slug": "europe",
+      "versions": [
+        {
+          "ordinal": 21,
+          "set": {
+            "display_name": "Europe",
+            "definition": "A Europa é o continente do qual a criatura exige ser banida para sempre, como parte de um acordo negociado em que o criador fará uma companheira feminina para ele. A criatura jura partir e nunca retornar enquanto existirem o sol, o céu e o fogo do amor."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "south-america",
+      "versions": [
+        {
+          "ordinal": 21,
+          "set": {
+            "display_name": "South America",
+            "definition": "A América do Sul é a vasta e selvagem região das Américas para a qual a Criatura propõe retirar-se no exílio com uma companheira fêmea da sua espécie, descrevendo-a como um lugar onde eles poderiam viver em paz à base de bolotas e bagas, entre folhas secas e luz do sol."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "britain",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Britain",
+            "definition": "A Grã-Bretanha é o país para o qual Victor e Clerval viajam, por mar, a partir de Roterdã; Victor vê primeiro seus penhascos brancos em dezembro e reconhece lugares ao longo do Tâmisa, como o Forte de Tilbury, Gravesend, Woolwich, Greenwich, Londres, a Catedral de São Paulo e a Torre."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 23,
+          "set": {
+            "definition": "A Grã-Bretanha é o país para o qual Victor e Clerval viajam, por mar, a partir de Roterdã; Victor vê primeiro seus penhascos brancos em dezembro e reconhece lugares ao longo do Tâmisa, como o Forte de Tilbury, Gravesend, Woolwich, Greenwich, Londres, a Catedral de São Paulo e a Torre. Durante sua estadia, Victor acha a companhia alheia insuportável e sente uma barreira intransponível entre si e seus semelhantes, selada pelo sangue de William e Justine. De partirda Grã-Bretanha, Clerval dá prosseguimento ao seu plano de visitar a Índia, acreditando que seu conhecimento de suas línguas e de sua sociedade contribuirá para a colonização e o comércio europeus."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "cologne",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Cologne",
+            "definition": "Colônia é uma cidade que fica para trás na descida do Reno, marcando o ponto a partir do qual o rio alcança as planícies da Holanda."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "gravesend",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Gravesend",
+            "definition": "Uma cidade às margens do Tâmisa, na Inglaterra, vista pelo narrador enquanto viajava rio acima em direção a Londres; era um dos lugares ingleses de que ele ouvira falar até em seu próprio país."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "greenwich",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Greenwich",
+            "definition": "Greenwich é uma cidade às margens do Tâmisa, familiar ao narrador mesmo vinda de seu próprio país, avistada enquanto ele viaja em direção a Londres."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "holland",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Holland",
+            "definition": "A Holanda é a região plana alcançada após descer o Reno além de Colônia, cujas planícies carecem da paisagem pitoresca da viagem pelo rio e exigem transporte terrestre em vez de continuidade navegando."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "la-valais",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "La Valais",
+            "definition": "Uma região montanhosa na Suíça que Henry Clerval havia visitado e descrito como entre as mais belas paisagens de seu próprio país."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "manheim",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Manheim",
+            "definition": "Manheim é uma cidade às margens do Reno onde o narrador e Clerval passam um dia durante sua descida de Estrasburgo a Roterdã."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "mayence",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Mayence",
+            "definition": "Uma cidade às margens do Reno, alcançada pelos viajantes no quinto dia após sua partida de Estrasburgo, abaixo da qual o curso do rio se torna muito mais pitoresco."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "pays-de-vaud",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Pays de Vaud",
+            "definition": "Uma região na Suíça que Henry Clerval havia visitado e mencionada ao lado das montanhas de Valais como entre as paisagens de seu país natal."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rhine",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Rhine",
+            "definition": "O rio ao longo do qual os viajantes desceram de barco de Estrasburgo a Roterdã, serpenteando entre colinas íngremes passando por castelos em ruínas, vinhedos e cidades populosas; o narrador havia ordenado que seus instrumentos químicos fossem embalados antes de partir nessa viagem."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rotterdam",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Rotterdam",
+            "definition": "Rotterdam é uma cidade portuária holandesa alcançada descendo o Reno a partir de Estrasburgo, servindo como o ponto onde Victor e Clerval embarcam para a Inglaterra."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "spanish",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Spanish",
+            "definition": "Espanhol refere-se à Armada Espanhola, um acontecimento histórico recordado pelo narrador ao passar pelo Forte de Tilbury, no Tâmises."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "st-paul",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "St. Paul",
+            "definition": "St. Paul's é a grande catedral de Londres, cuja torre se ergue acima de todas as outras torres enquanto os viajantes se aproximam da cidade."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "strasbourg",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Strasbourg",
+            "definition": "Estrasburgo é uma cidade da Alsácia onde Victor chega após dias de viagem sem rumo e espera dois dias até Clerval se juntar a ele; serve como ponto de partida da viagem de barco que combinaram pelo Reno até Roterdã."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "thames",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Thames",
+            "definition": "O Tâmisa é o rio que o narrador e Clerval percorrem ao chegar à Inglaterra, cujas margens apresentam uma nova cena de terra plana mas fértil, marcada por cidades associadas a histórias históricas."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "tilbury-fort",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Tilbury Fort",
+            "definition": "Um forte às margens do Tâmisa, na Inglaterra, que o narrador viu durante sua viagem rio acima e que lhe trouxe à memória a lembrança da Armada Espanhola."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "tower",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Tower",
+            "definition": "Um marco em Londres, famoso na história inglesa, cujas torres estavam entre as primeiras construções inglesas que o narrador viu ao se aproximar da cidade."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "uri",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Uri",
+            "definition": "Um lago suíço que Henry Clerval havia visitado, onde montanhas nevadas descem quase perpendicularmente até a água e onde ele testemunhou uma tempestade."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "woolwich",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Woolwich",
+            "definition": "Woolwich é uma cidade às margens do Tâmisa, conhecida pelo narrador mesmo de sua distante pátria, observada durante sua passagem em direção a Londres."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "arthur-s-seat",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Arthur’s Seat",
+            "definition": "Arthur's Seat é uma elevação cênica nos arredores de Edimburgo, listada entre os arredores mais encantadores da cidade, ao lado do Poço de São Bernardo e das colinas de Pentland. Contribuiu para a alegria e a admiração de Clerval durante a visita deles a Edimburgo."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "coupar",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Coupar",
+            "definition": "Coupar é um local na Escócia atravessado pelo narrador e por Clerval em sua viagem de Edimburgo a Perth, junto com St. Andrew's e as margens do Tay."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "cumberland",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Cumberland",
+            "definition": "Cumberland é um condado do norte da Inglaterra visitado pelo narrador e por Clerval durante sua viagem pela Inglaterra, onde passaram dois meses e fizeram conhecidos cuja companhia quase arrancou do narrador um momento de felicidade. Sua paisagem, com manchas de neve, lagos e riachos rochosos, lembrava ao narrador as montanhas suíças."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "derby",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Derby",
+            "definition": "Derby é um local que os viajantes atravessaram enquanto seguiam para o norte, depois do qual passaram dois meses em Cumberland e Westmorland."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "edinburgh",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Edinburgh",
+            "definition": "Edimburgo é uma cidade escocesa notável pela beleza e regularidade de sua cidade nova, seu castelo romântico e arredores encantadores, incluindo o Arthur's Seat, a Fonte de São Bernardo e os Pentland Hills. Clerval gostou menos dela do que de Oxford, por falta de antiguidade, mas ainda assim encontrou muito o que admirar. O narrador a visitou com olhos sem vida, impaciente para seguir em direção a Perth."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "european",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "European",
+            "definition": "Europeu refere-se ao continente mais amplo que Clerval pretendia auxiliar por meio do progresso da colonização e do comércio, recorrendo a seu conhecimento das línguas e da sociedade indianas. A Grã-Bretanha era o único lugar onde acreditava poder levar adiante a execução de seu plano."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "india",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "India",
+            "definition": "A Índia é uma terra distante que Clerval planejava visitar, acreditando que seu conhecimento de suas línguas e sociedade ajudaria a promover a colonização e o comércio europeus lá."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "isis",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Isis",
+            "definition": "O Támis é um rio que corre ao lado de Oxford através de prados verdejantes, formando uma extensão plácida que reflete as torres, as agulhas e as cúpulas da cidade entre árvores centenárias."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "matlock",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Matlock",
+            "definition": "Matlock é uma vila na Inglaterra cujo campo ao redor lembrava a paisagem da Suíça, embora em escala menor. O narrador visitou sua caverna e suas coleções de história natural, mas o nome Chamounix, pronunciado ali, o fez tremer e apressou sua partida, pois a cena estava associada a uma memória terrível."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "orkneys",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Orkneys",
+            "definition": "As Orcades são um grupo remoto de ilhas na costa norte da Escócia. Victor escolhe uma das ilhas mais remotas das Orcades como local para concluir a criação de uma companheira feminina para o monstro, atraído pelo seu isolamento. A ilha específica que ele escolhe é um rochedo árido com pouca terra cultivável, cujos poucos habitantes vivem em extrema pobreza, e onde ele aluga uma das três sórdidas cabanas existentes."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "oxford",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Oxford",
+            "definition": "Oxford é uma cidade universitária inglesa antiga e pitoresca às margens do rio Isis, historicamente notável por ter permanecido fiel a Charles I quando a nação aderiu à causa do parlamento. O narrador e Clerval a visitaram, explorando seus arredores e identificando locais ligados à história inglesa, incluindo o túmulo de Hampden. Clerval achou sua antiguidade mais agradável do que Edimburgo."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "pentland-hills",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Pentland Hills",
+            "definition": "As Colinas de Pentland estão entre os encantadores arredores de Edimburgo que compensaram Clerval pela preferência da antiguidade de Oxford, enchendo-o de alegria e admiração."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "perth",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Perth",
+            "definition": "Perth é uma cidade na Escócia onde um antigo visitante de Genebra residia e convidou o narrador e Clerval a juntar-se a ele. Eles viajaram até lá desde Edimburgo através de Coupar, St. Andrew's, e ao longo das margens do Tay, chegando como ponto de encontro onde o narrador desejava partir sozinho por um tempo."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "scotland",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Scotland",
+            "definition": "A Escócia é o país onde Mary Wollstonecraft Shelley passou parte considerável de sua infância, fazendo visitas ocasionais às suas regiões mais pitorescas. Ela faz parte da ampla paisagem de sua infância, embora sua residência habitual fosse nas margens setentrionais do Tay, perto de Dundee."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "st-andrew",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "St. Andrew",
+            "definition": "St. Andrew's é um local escocês que Victor e Clerval atravessam em sua viagem de Edimburgo a Perth."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "st-bernard-s-well",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "St. Bernard’s Well",
+            "definition": "St. Bernard's Well é uma dos pontos pitorescos dos arredores de Edimburgo que contribuíram para a animação e a admiração de Clerval durante a visita deles."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "tay",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Tay",
+            "definition": "O Tay é um corpo de água na Escócia perto de Dundee, cujas margens setentrionais eram a residência habitual de Mary Shelley quando menina. Ela as descreve como vazias e sombrias ao recordá-las, mas recorda-as com carinho como a região onde comunicava livremente com as criaturas da sua imaginação."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "westmorland",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Westmorland",
+            "definition": "Westmorland é um condado do norte da Inglaterra visitado pelo narrador e por Clerval, junto com Cumberland, onde passaram dois meses. Seus lagos e seus habitantes conquistaram o afeto do narrador antes de partirem para o norte em direção à Escócia."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "windsor",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Windsor",
+            "definition": "Windsor é uma cidade inglesa com uma floresta bela, contendo carvalhos majestosos, caça e rebanhos de veados, que Victor e Clerval visitam brevemente após deixarem Londres no início de suas viagens. Também está planejada como uma etapa em uma viagem posterior para o norte da Inglaterra."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "atlantic",
+      "versions": [
+        {
+          "ordinal": 24,
+          "set": {
+            "display_name": "Atlantic",
+            "definition": "O vasto oceano que o narrador teme acabar sendo arrastado enquanto navega à deriva em seu bote, sem bússola nem conhecimento geográfico suficiente, representando o perigo último da fome ou do afogamento."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "englishmen",
+      "versions": [
+        {
+          "ordinal": 24,
+          "set": {
+            "display_name": "Englishmen",
+            "definition": "O narrador invoca a cortesia esperada dos ingleses para com os estrangeiros, contrastando-a com a grosseria e a hostilidade que de fato encontra ao desembarcar numa cidade irlandesa."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "indian",
+      "versions": [
+        {
+          "ordinal": 24,
+          "set": {
+            "display_name": "Indian",
+            "definition": "Uma empresa comercial na qual os amigos de Clerval em Londres se associaram, motivando seu desejo de retornar e partir em uma viagem mais longa; pede-se ao narrador que se junte a Clerval antes de sua partida."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "french",
+      "versions": [
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "French",
+            "definition": "O francês é a língua que o sr. Kirwin usa ao dirigir-se ao narrador durante sua recuperação na prisão, indicando que Kirwin é capaz de se comunicar com o narrador nesse idioma."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "havre-de-grace",
+      "versions": [
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Havre-de-Grace",
+            "definition": "Havre-de-Grace é uma cidade portuária francesa para a qual Victor e seu pai embarcam num navio partindo das costas da Irlanda a fim de escapar da Irlanda e finalmente chegar a Genebra."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "ireland",
+      "versions": [
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Ireland",
+            "definition": "A Irlanda é o país cujas costas Victor e seu pai deixam por mar após os assassinatos de William, Justine e Clerval. Victor contempla a costa detestada com alegria febril ao partir, saudando a escuridão que a esconde de sua vista."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 26,
+          "set": {
+            "definition": "A Irlanda é o país onde Victor e seu pai estavam presentes durante os assassinatos de vítimas inocentes; o pai de Victor deseja apagar toda memória das cenas que ali ocorreram e nunca permite que Victor fale de suas infortúnios."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "irish",
+      "versions": [
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Irish",
+            "definition": "A Irlanda, ou as costas irlandesas, é o país do qual Victor e seu pai fogem por mar após o assassinato de Clerval. Victor contempla a costa detestada da Irlanda com alegria febril enquanto navega para longe dela."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "orkney-islands",
+      "versions": [
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Orkney Islands",
+            "definition": "As Ilhas Orkney são o local remoto onde o narrador desembarcou depois de ser desviado de sua rota por um vento norte, e onde foi encontrado com o corpo de Clerval. Servem como o lugar de sua prisão e de sua posterior absolvição, já que o júri rejeita a acusação ao ficar provado que ele estava nas ilhas no momento em que o corpo foi descoberto."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rhone",
+      "versions": [
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Rhône",
+            "definition": "O Ródano é um rio querido por Victor desde a sua primeira infância na Suíça, associado às paisagens do lago azul de sua pátria. Em seu estado desesperado numa prisão irlandesa, Victor experimenta um mal du pays, uma saudade de ver o rio mais uma vez."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "como",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "display_name": "Como",
+            "definition": "Como é um lago cujas margens guardam uma pequena propriedade pertencente a Elizabeth, devolvida a ela pelo governo austríaco, perto do qual se ergue a Villa Lavenza."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "drance",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "display_name": "Drance",
+            "definition": "O Drance é um rio cujo curso através das fendas das colinas mais altas e dos vales das colinas mais baixas é observado pelos viajantes enquanto seguem pela margem do lago em direção a Evian."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "evian",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "display_name": "Evian",
+            "definition": "Evian é uma cidade à beira do lago, marcada por uma torre rodeada de bosques e sobreposta por montanhas; é o lugar onde os viajantes desembarcam ao pôr do sol e onde Victor e Elizabeth concordam em dormir durante sua viagem nupcial por água."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "montalegre",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "display_name": "Montalègre",
+            "definition": "Montalègre é um local com margens agradáveis visíveis do lago enquanto Victor e Elizabeth viajam de água em sua viagem de casamento."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "villa-lavenza",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "display_name": "Villa Lavenza",
+            "definition": "A Villa Lavenza é uma propriedade situada às margens do belo lago de Como, pertencente a Elizabeth, onde ficou acordado que Victor e Elizabeth passarão seus primeiros dias de felicidade conjugal."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "black-sea",
+      "versions": [
+        {
+          "ordinal": 28,
+          "set": {
+            "display_name": "Black Sea",
+            "definition": "O Mar Negro é uma massa de água para a qual a Criatura fugiu a bordo de um navio. Frankenstein tomou o mesmo navio para persegui-lo, mas a Criatura escapou."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "frozen-ocean",
+      "versions": [
+        {
+          "ordinal": 28,
+          "set": {
+            "display_name": "Frozen Ocean",
+            "definition": "O Oceano Congelado é o mar vastíssimo e gelado pelo qual o perseguidor segue a Criatura depois de chegar à costa. É uma paisagem de montanhas de gelo imensas e acidentadas, mares agitados e frio extremo, que o perseguidor atravessa de trenó aparelhado para as irregularidades do oceano, suportando misérias que só o sentimento de justa retaliação poderia sustentar."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "greeks",
+      "versions": [
+        {
+          "ordinal": 28,
+          "set": {
+            "display_name": "Greeks",
+            "definition": "Os gregos são mencionados como exemplo histórico: quando contemplaram o Mediterrâneo a partir das colinas da Ásia, choraram de alegria e o saudaram com êxtase como o limite de seus trabalhos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "mediterranean",
+      "versions": [
+        {
+          "ordinal": 28,
+          "set": {
+            "display_name": "Mediterranean",
+            "definition": "O Mediterrâneo é o mar que o perseguidor vislumbrou durante meses de perseguição pela Europa e pela Ásia, e que mais tarde contemplou novamente a partir das colinas da Ásia — embora desta vez coberto de gelo em vez de água azul. Marca um limite na perseguição do perseguidor à Criatura."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "tartary",
+      "versions": [
+        {
+          "ordinal": 28,
+          "set": {
+            "display_name": "Tartary",
+            "definition": "A Tartária é uma vasta região da Rússia pela qual Frankenstein perseguiu a Criatura a pé, seguindo seu rastro por um deserto coberto de neve onde a habitação humana era escassa e ele se sustentava de animais selvagens."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    }
+  ],
+  "mentions": [
+    {
+      "ordinal": 1,
+      "counts": {
+        "england": 1,
+        "saville": 1,
+        "st-petersburgh": 2,
+        "london": 1,
+        "petersburgh": 1,
+        "margaret": 3,
+        "thomas": 1,
+        "north-pacific-ocean": 1,
+        "homer": 1,
+        "shakespeare": 1,
+        "north-sea": 1,
+        "greenland": 1,
+        "russia": 1,
+        "archangel": 1,
+        "r-walton": 1
+      },
+      "present": [
+        "archangel",
+        "england",
+        "greenland",
+        "homer",
+        "london",
+        "margaret",
+        "north-pacific-ocean",
+        "north-sea",
+        "petersburgh",
+        "r-walton",
+        "russia",
+        "saville",
+        "shakespeare",
+        "st-petersburgh",
+        "thomas"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "counts": {
+        "england": 1,
+        "saville": 1,
+        "archangel": 2,
+        "thomas": 1,
+        "margaret": 1,
+        "englishman": 1,
+        "america": 1,
+        "africa": 1,
+        "r-walton": 1
+      },
+      "present": [
+        "africa",
+        "america",
+        "archangel",
+        "england",
+        "englishman",
+        "margaret",
+        "r-walton",
+        "saville",
+        "thomas"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "counts": {
+        "england": 2,
+        "saville": 1,
+        "archangel": 1,
+        "margaret": 1
+      },
+      "present": [
+        "archangel",
+        "england",
+        "margaret",
+        "r-walton",
+        "saville"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "counts": {
+        "england": 1,
+        "saville": 1,
+        "english": 1,
+        "margaret": 2
+      },
+      "present": [
+        "england",
+        "english",
+        "margaret",
+        "r-walton",
+        "saville"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "counts": {
+        "lucerne": 1,
+        "beaufort": 3,
+        "reuss": 1,
+        "caroline-beaufort": 2,
+        "geneva": 1,
+        "italy": 4,
+        "france": 1,
+        "naples": 1,
+        "germany": 1,
+        "milan": 2,
+        "lake-of-como": 1,
+        "italians": 1,
+        "austria": 1,
+        "elizabeth-lavenza": 2,
+        "victor": 1
+      },
+      "present": [
+        "austria",
+        "beaufort",
+        "caroline-beaufort",
+        "elizabeth-lavenza",
+        "france",
+        "geneva",
+        "germany",
+        "italians",
+        "italy",
+        "lake-of-como",
+        "lucerne",
+        "milan",
+        "naples",
+        "reuss",
+        "victor"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "counts": {
+        "alpine": 1,
+        "swiss": 1,
+        "elizabeth-lavenza": 2,
+        "bellerive": 2,
+        "henry-clerval": 2,
+        "geneva": 2,
+        "king-arthur": 1,
+        "victor": 1,
+        "thonon": 1,
+        "cornelius-agrippa": 3,
+        "paracelsus": 2,
+        "isaac-newton": 1,
+        "albertus-magnus": 2,
+        "jura": 1
+      },
+      "present": [
+        "albertus-magnus",
+        "alpine",
+        "bellerive",
+        "cornelius-agrippa",
+        "elizabeth-lavenza",
+        "geneva",
+        "henry-clerval",
+        "isaac-newton",
+        "jura",
+        "king-arthur",
+        "paracelsus",
+        "swiss",
+        "thonon",
+        "victor"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "counts": {
+        "ingolstadt": 4,
+        "geneva": 1,
+        "elizabeth-lavenza": 4,
+        "henry-clerval": 4,
+        "krempe": 4,
+        "paracelsus": 2,
+        "albertus-magnus": 1,
+        "m-waldman": 5,
+        "frankenstein": 1,
+        "cornelius-agrippa": 1
+      },
+      "present": [
+        "albertus-magnus",
+        "cornelius-agrippa",
+        "elizabeth-lavenza",
+        "frankenstein",
+        "geneva",
+        "henry-clerval",
+        "ingolstadt",
+        "krempe",
+        "m-waldman",
+        "paracelsus"
+      ]
+    },
+    {
+      "ordinal": 8,
+      "counts": {
+        "krempe": 2,
+        "m-waldman": 2,
+        "ingolstadt": 1,
+        "geneva": 1,
+        "cornelius-agrippa": 1,
+        "arabian": 1,
+        "greece": 1,
+        "peru": 1,
+        "america": 1,
+        "mexico": 1,
+        "caesar": 1
+      },
+      "present": [
+        "america",
+        "arabian",
+        "caesar",
+        "cornelius-agrippa",
+        "geneva",
+        "greece",
+        "ingolstadt",
+        "krempe",
+        "m-waldman",
+        "mexico",
+        "peru"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "counts": {
+        "god": 2,
+        "ingolstadt": 3,
+        "elizabeth-lavenza": 4,
+        "dante": 1,
+        "frankenstein": 2,
+        "henry-clerval": 11,
+        "swiss": 1,
+        "greek": 1,
+        "victor": 1
+      },
+      "present": [
+        "dante",
+        "elizabeth-lavenza",
+        "frankenstein",
+        "god",
+        "greek",
+        "henry-clerval",
+        "ingolstadt",
+        "swiss",
+        "victor"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "counts": {
+        "henry-clerval": 13,
+        "elizabeth-lavenza": 3,
+        "victor": 3,
+        "ingolstadt": 3,
+        "ernest": 1,
+        "england": 1,
+        "france": 1,
+        "justine-moritz": 5,
+        "madame-moritz": 2,
+        "geneva": 3,
+        "m-moritz": 1,
+        "ariosto": 1,
+        "angelica": 1,
+        "roman-catholic": 1,
+        "william": 1,
+        "louisa-biron": 1,
+        "englishman": 1,
+        "frenchwoman": 1,
+        "manon": 1,
+        "miss-mansfield": 1,
+        "madame-tavernier": 1,
+        "john-melbourne": 1,
+        "louis-manoir": 1,
+        "m-duvillard": 1,
+        "m-waldman": 2,
+        "frankenstein": 1,
+        "m-clerval": 1,
+        "krempe": 2,
+        "cornelius-agrippa": 1,
+        "east": 1,
+        "greece": 1,
+        "persian": 2,
+        "rome": 1,
+        "sanskrit": 1,
+        "arabic": 2
+      },
+      "present": [
+        "angelica",
+        "arabic",
+        "ariosto",
+        "cornelius-agrippa",
+        "east",
+        "elizabeth-lavenza",
+        "england",
+        "englishman",
+        "ernest",
+        "france",
+        "frankenstein",
+        "frenchwoman",
+        "geneva",
+        "greece",
+        "henry-clerval",
+        "ingolstadt",
+        "john-melbourne",
+        "justine-moritz",
+        "krempe",
+        "louis-manoir",
+        "louisa-biron",
+        "m-clerval",
+        "m-duvillard",
+        "m-moritz",
+        "m-waldman",
+        "madame-moritz",
+        "madame-tavernier",
+        "manon",
+        "miss-mansfield",
+        "persian",
+        "roman-catholic",
+        "rome",
+        "sanskrit",
+        "victor",
+        "william"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "counts": {
+        "victor": 7,
+        "william": 8,
+        "ernest": 6,
+        "plainpalais": 3,
+        "elizabeth-lavenza": 7,
+        "god": 4,
+        "henry-clerval": 6,
+        "geneva": 3,
+        "lausanne": 1,
+        "jura": 2,
+        "mont-blanc": 2,
+        "secheron": 1,
+        "bellerive": 1,
+        "copet": 1,
+        "savoy": 1,
+        "mole": 1,
+        "saleve": 1,
+        "juras": 1,
+        "alps": 1,
+        "switzerland": 1,
+        "mont-saleve": 2,
+        "ingolstadt": 1,
+        "caroline-beaufort": 1,
+        "justine-moritz": 7
+      },
+      "present": [
+        "alps",
+        "bellerive",
+        "caroline-beaufort",
+        "copet",
+        "elizabeth-lavenza",
+        "ernest",
+        "geneva",
+        "god",
+        "henry-clerval",
+        "ingolstadt",
+        "jura",
+        "juras",
+        "justine-moritz",
+        "lausanne",
+        "mole",
+        "mont-blanc",
+        "mont-saleve",
+        "plainpalais",
+        "saleve",
+        "savoy",
+        "secheron",
+        "switzerland",
+        "victor",
+        "william"
+      ]
+    },
+    {
+      "ordinal": 12,
+      "counts": {
+        "justine-moritz": 19,
+        "elizabeth-lavenza": 14,
+        "william": 3,
+        "geneva": 1,
+        "chene": 1,
+        "frankenstein": 2,
+        "victor": 1,
+        "god": 2
+      },
+      "present": [
+        "chene",
+        "elizabeth-lavenza",
+        "frankenstein",
+        "geneva",
+        "god",
+        "justine-moritz",
+        "victor",
+        "william"
+      ]
+    },
+    {
+      "ordinal": 13,
+      "counts": {
+        "justine-moritz": 5,
+        "victor": 3,
+        "bellerive": 1,
+        "geneva": 1,
+        "elizabeth-lavenza": 3,
+        "andes": 1,
+        "william": 2,
+        "god": 1,
+        "alpine": 1,
+        "chamounix": 3,
+        "arve": 2,
+        "alps": 1,
+        "omnipotence": 1,
+        "servox": 1,
+        "mont-blanc": 2,
+        "pelissier": 1
+      },
+      "present": [
+        "alpine",
+        "alps",
+        "andes",
+        "arve",
+        "bellerive",
+        "chamounix",
+        "elizabeth-lavenza",
+        "geneva",
+        "god",
+        "justine-moritz",
+        "mont-blanc",
+        "omnipotence",
+        "pelissier",
+        "servox",
+        "victor",
+        "william"
+      ]
+    },
+    {
+      "ordinal": 14,
+      "counts": {
+        "arveiron": 1,
+        "montanvert": 2,
+        "mont-blanc": 1,
+        "frankenstein": 2,
+        "adam": 1
+      },
+      "present": [
+        "adam",
+        "arveiron",
+        "frankenstein",
+        "mont-blanc",
+        "montanvert"
+      ]
+    },
+    {
+      "ordinal": 15,
+      "counts": {
+        "ingolstadt": 1,
+        "pandemonium": 1,
+        "hell": 1
+      },
+      "present": [
+        "hell",
+        "ingolstadt",
+        "pandemonium"
+      ]
+    },
+    {
+      "ordinal": 16,
+      "counts": {
+        "felix": 5,
+        "agatha": 3
+      },
+      "present": [
+        "agatha",
+        "felix"
+      ]
+    },
+    {
+      "ordinal": 17,
+      "counts": {
+        "felix": 9,
+        "agatha": 6,
+        "safie": 4,
+        "arabian": 5,
+        "volney": 1,
+        "grecians": 1,
+        "ruins-of-empires": 1,
+        "american": 1,
+        "asiatics": 1,
+        "romans": 1
+      },
+      "present": [
+        "agatha",
+        "american",
+        "arabian",
+        "asiatics",
+        "felix",
+        "grecians",
+        "romans",
+        "ruins-of-empires",
+        "safie",
+        "volney"
+      ]
+    },
+    {
+      "ordinal": 18,
+      "counts": {
+        "de-lacey": 3,
+        "france": 3,
+        "agatha": 3,
+        "paris": 5,
+        "safie": 9,
+        "constantinople": 2,
+        "felix": 11,
+        "muhammadan": 1,
+        "turk": 8,
+        "turks": 2,
+        "asia": 1,
+        "mont-cenis": 1,
+        "leghorn": 5,
+        "lyons": 1,
+        "arabian": 4,
+        "italy": 3,
+        "germany": 2,
+        "turkey": 1
+      },
+      "present": [
+        "agatha",
+        "arabian",
+        "asia",
+        "constantinople",
+        "de-lacey",
+        "felix",
+        "france",
+        "germany",
+        "italy",
+        "leghorn",
+        "lyons",
+        "mont-cenis",
+        "muhammadan",
+        "paris",
+        "safie",
+        "turk",
+        "turkey",
+        "turks"
+      ]
+    },
+    {
+      "ordinal": 19,
+      "counts": {
+        "paradise-lost": 2,
+        "sorrows-of-werther": 3,
+        "plutarch": 2,
+        "werther": 2,
+        "solon": 1,
+        "romulus": 1,
+        "numa": 1,
+        "theseus": 1,
+        "lycurgus": 1,
+        "adam": 2,
+        "god": 3,
+        "satan": 2,
+        "felix": 3,
+        "safie": 3,
+        "agatha": 3,
+        "eve": 1,
+        "creator": 1,
+        "de-lacey": 2
+      },
+      "present": [
+        "adam",
+        "agatha",
+        "creator",
+        "de-lacey",
+        "eve",
+        "felix",
+        "god",
+        "lycurgus",
+        "numa",
+        "paradise-lost",
+        "plutarch",
+        "romulus",
+        "safie",
+        "satan",
+        "solon",
+        "sorrows-of-werther",
+        "theseus",
+        "werther"
+      ]
+    },
+    {
+      "ordinal": 20,
+      "counts": {
+        "de-lacey": 3,
+        "felix": 5,
+        "agatha": 1,
+        "arabian": 1,
+        "safie": 1,
+        "geneva": 2,
+        "switzerland": 1,
+        "jura": 1,
+        "frankenstein": 1
+      },
+      "present": [
+        "agatha",
+        "arabian",
+        "de-lacey",
+        "felix",
+        "frankenstein",
+        "geneva",
+        "jura",
+        "safie",
+        "switzerland"
+      ]
+    },
+    {
+      "ordinal": 21,
+      "counts": {
+        "south-america": 1,
+        "europe": 1,
+        "chamounix": 1,
+        "geneva": 1
+      },
+      "present": [
+        "chamounix",
+        "europe",
+        "geneva",
+        "south-america"
+      ]
+    },
+    {
+      "ordinal": 22,
+      "counts": {
+        "england": 6,
+        "geneva": 1,
+        "elizabeth-lavenza": 6,
+        "victor": 1,
+        "strasbourg": 3,
+        "henry-clerval": 7,
+        "frankenstein": 1,
+        "rhine": 2,
+        "rotterdam": 2,
+        "london": 2,
+        "mayence": 1,
+        "manheim": 1,
+        "lucerne": 1,
+        "la-valais": 1,
+        "uri": 1,
+        "pays-de-vaud": 1,
+        "switzerland": 1,
+        "holland": 1,
+        "cologne": 1,
+        "britain": 1,
+        "gravesend": 1,
+        "tilbury-fort": 1,
+        "thames": 1,
+        "spanish": 1,
+        "greenwich": 1,
+        "woolwich": 1,
+        "tower": 1,
+        "st-paul": 1
+      },
+      "present": [
+        "britain",
+        "cologne",
+        "elizabeth-lavenza",
+        "england",
+        "frankenstein",
+        "geneva",
+        "gravesend",
+        "greenwich",
+        "henry-clerval",
+        "holland",
+        "la-valais",
+        "london",
+        "lucerne",
+        "manheim",
+        "mayence",
+        "pays-de-vaud",
+        "rhine",
+        "rotterdam",
+        "spanish",
+        "st-paul",
+        "strasbourg",
+        "switzerland",
+        "thames",
+        "tilbury-fort",
+        "tower",
+        "uri",
+        "victor",
+        "woolwich"
+      ]
+    },
+    {
+      "ordinal": 23,
+      "counts": {
+        "london": 3,
+        "henry-clerval": 10,
+        "william": 1,
+        "justine-moritz": 1,
+        "britain": 1,
+        "india": 1,
+        "european": 1,
+        "scotland": 4,
+        "geneva": 1,
+        "perth": 2,
+        "england": 1,
+        "windsor": 2,
+        "edinburgh": 3,
+        "oxford": 5,
+        "cumberland": 3,
+        "matlock": 2,
+        "falkland": 1,
+        "goring": 1,
+        "isis": 1,
+        "charles-i": 1,
+        "hampden": 1,
+        "chamounix": 1,
+        "servox": 1,
+        "alps": 1,
+        "switzerland": 4,
+        "derby": 1,
+        "swiss": 1,
+        "rhine": 1,
+        "westmorland": 2,
+        "elizabeth-lavenza": 1,
+        "pentland-hills": 1,
+        "st-bernard-s-well": 1,
+        "arthur-s-seat": 1,
+        "st-andrew": 1,
+        "tay": 1,
+        "coupar": 1,
+        "orkneys": 1
+      },
+      "present": [
+        "alps",
+        "arthur-s-seat",
+        "britain",
+        "chamounix",
+        "charles-i",
+        "coupar",
+        "cumberland",
+        "derby",
+        "edinburgh",
+        "elizabeth-lavenza",
+        "england",
+        "european",
+        "falkland",
+        "geneva",
+        "goring",
+        "hampden",
+        "henry-clerval",
+        "india",
+        "isis",
+        "justine-moritz",
+        "london",
+        "matlock",
+        "orkneys",
+        "oxford",
+        "pentland-hills",
+        "perth",
+        "rhine",
+        "scotland",
+        "servox",
+        "st-andrew",
+        "st-bernard-s-well",
+        "swiss",
+        "switzerland",
+        "tay",
+        "westmorland",
+        "william",
+        "windsor"
+      ]
+    },
+    {
+      "ordinal": 24,
+      "counts": {
+        "europe": 1,
+        "scotland": 1,
+        "england": 1,
+        "rhine": 1,
+        "switzerland": 1,
+        "elizabeth-lavenza": 2,
+        "london": 1,
+        "henry-clerval": 2,
+        "geneva": 1,
+        "perth": 1,
+        "indian": 1,
+        "atlantic": 1,
+        "englishmen": 1,
+        "kirwin": 3
+      },
+      "present": [
+        "atlantic",
+        "elizabeth-lavenza",
+        "england",
+        "englishmen",
+        "europe",
+        "geneva",
+        "henry-clerval",
+        "indian",
+        "kirwin",
+        "london",
+        "perth",
+        "rhine",
+        "scotland",
+        "switzerland"
+      ]
+    },
+    {
+      "ordinal": 25,
+      "counts": {
+        "daniel-nugent": 3,
+        "kirwin": 9,
+        "henry-clerval": 10,
+        "william": 1,
+        "justine-moritz": 2,
+        "english": 1,
+        "french": 1,
+        "geneva": 4,
+        "god": 1,
+        "ernest": 2,
+        "elizabeth-lavenza": 2,
+        "orkney-islands": 1,
+        "ingolstadt": 2,
+        "rhone": 1,
+        "image": 1,
+        "irish": 1,
+        "havre-de-grace": 1,
+        "ireland": 1
+      },
+      "present": [
+        "daniel-nugent",
+        "elizabeth-lavenza",
+        "english",
+        "ernest",
+        "french",
+        "geneva",
+        "god",
+        "havre-de-grace",
+        "henry-clerval",
+        "image",
+        "ingolstadt",
+        "ireland",
+        "irish",
+        "justine-moritz",
+        "kirwin",
+        "orkney-islands",
+        "rhone",
+        "william"
+      ]
+    },
+    {
+      "ordinal": 26,
+      "counts": {
+        "paris": 3,
+        "william": 1,
+        "justine-moritz": 1,
+        "henry-clerval": 2,
+        "victor": 5,
+        "ireland": 1,
+        "elizabeth-lavenza": 17,
+        "switzerland": 1,
+        "geneva": 2,
+        "ingolstadt": 1,
+        "god": 1,
+        "como": 1,
+        "villa-lavenza": 1,
+        "evian": 2,
+        "jura": 1,
+        "mont-saleve": 1,
+        "mont-blanc": 2,
+        "montalegre": 1,
+        "drance": 1,
+        "alps": 1
+      },
+      "present": [
+        "alps",
+        "como",
+        "drance",
+        "elizabeth-lavenza",
+        "evian",
+        "geneva",
+        "god",
+        "henry-clerval",
+        "ingolstadt",
+        "ireland",
+        "jura",
+        "justine-moritz",
+        "mont-blanc",
+        "mont-saleve",
+        "montalegre",
+        "paris",
+        "switzerland",
+        "victor",
+        "villa-lavenza",
+        "william"
+      ]
+    },
+    {
+      "ordinal": 27,
+      "counts": {
+        "victor": 1,
+        "elizabeth-lavenza": 5,
+        "william": 1,
+        "justine-moritz": 1,
+        "henry-clerval": 1,
+        "geneva": 2,
+        "ernest": 2,
+        "alps": 1
+      },
+      "present": [
+        "alps",
+        "elizabeth-lavenza",
+        "ernest",
+        "geneva",
+        "god",
+        "henry-clerval",
+        "justine-moritz",
+        "victor",
+        "william"
+      ]
+    },
+    {
+      "ordinal": 28,
+      "counts": {
+        "geneva": 2,
+        "william": 2,
+        "elizabeth-lavenza": 5,
+        "black-sea": 1,
+        "mediterranean": 2,
+        "rhone": 1,
+        "russia": 1,
+        "tartary": 1,
+        "henry-clerval": 5,
+        "greeks": 1,
+        "asia": 1,
+        "frozen-ocean": 1,
+        "victor": 1,
+        "justine-moritz": 1,
+        "margaret": 3,
+        "felix": 2,
+        "frankenstein": 12,
+        "safie": 1,
+        "england": 5,
+        "switzerland": 1
+      },
+      "present": [
+        "asia",
+        "black-sea",
+        "elizabeth-lavenza",
+        "england",
+        "felix",
+        "frankenstein",
+        "frozen-ocean",
+        "geneva",
+        "god",
+        "greeks",
+        "henry-clerval",
+        "justine-moritz",
+        "margaret",
+        "mediterranean",
+        "r-walton",
+        "rhone",
+        "russia",
+        "safie",
+        "switzerland",
+        "tartary",
+        "victor",
+        "william"
+      ]
+    }
+  ],
+  "story": {
+    "main_pov": "victor",
+    "scenes": [
+      {
+        "id": "sc.0008.01",
+        "ordinal": 1,
+        "index": 1,
+        "tension": 2,
+        "summary": "Escrevendo a Mrs. Saville de São Petersburgo, o narrador da carta expressa sua exaltação ao chegar e sua confiança crescente no sucesso de sua empreitada polar, evocando visões de climas gelados de luz eterna e da promessa de descoberta.",
+        "cast": [
+          "homer",
+          "margaret",
+          "saville",
+          "shakespeare",
+          "thomas"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0008.02",
+        "ordinal": 1,
+        "index": 2,
+        "tension": 2,
+        "summary": "R. Walton escreve uma carta à sua irmã Margaret na qual relata seis anos de preparação física e intelectual para uma grande viagem ao Ártico, descreve a viagem de trenó pela Rússia em direção a Arcanjo e explica seu plano de alugar um navio e uma tripulação lá antes de partir em junho, sem saber se algum dia retornará.",
+        "cast": [
+          "margaret",
+          "r-walton"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "r-walton"
+      },
+      {
+        "id": "sc.0009.01",
+        "ordinal": 2,
+        "index": 1,
+        "tension": 2,
+        "summary": "Escrevendo de Arcanjel, Victor descreve seu lento progresso na contratação de um navio e no recrutamento de marinheiros para sua empreitada, ao mesmo tempo em que expressa um profundo anseio por um amigo de mesma índole para compartilhar suas ambições e temperar seu ardor. Relata ter contratado um inglês como seu tenente, um homem de coragem notável que conheceu primeiro a bordo de um baleeiro.",
+        "cast": [
+          "margaret",
+          "saville",
+          "thomas"
+        ],
+        "setting": null,
+        "setting_name": "Archangel",
+        "pov": null
+      },
+      {
+        "id": "sc.0009.02",
+        "ordinal": 2,
+        "index": 2,
+        "tension": 2,
+        "summary": "O narrador descreve o capitão do navio como um homem gentil, de coração generoso e excelente temperamento, contando como o capitão abdicou generosamente de seu próprio cortejo a uma dama russa quando ela amava outro, cedendo-lhe sua fazenda e o dinheiro de seu prêmio. O narrador afirma que sua decisão de navegar permanece firme, embora a viagem esteja adiada até que o tempo permita, e expressa confiança em sua própria prudência.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.03",
+        "ordinal": 2,
+        "index": 3,
+        "tension": 3,
+        "summary": "Robert Walton conclui sua carta à irmã expressando a sensação trêmula, meio prazerosa e meio temerosa, com a qual se prepara para navegar rumo a regiões inexploradas, reconhecendo um profundo amor pelo maravilhoso que o impulsiona para além dos caminhos comuns. Ele pede que ela continue escrevendo-lhe e assina como seu irmão afetuoso.",
+        "cast": [
+          "r-walton"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "r-walton"
+      },
+      {
+        "id": "sc.0010.01",
+        "ordinal": 3,
+        "index": 1,
+        "tension": 2,
+        "summary": "Em uma carta datada de 7 de julho, o escritor dirige-se a sua irmã Sra. Saville na Inglaterra, relatando que está seguro e bem avançado em sua viagem para o norte a partir de Arcanjel. Embora blocos flutuantes de gelo indiquem perigos crescentes, ele permanece de bom humor e expressa confiança de que sua vontade determinada acabará por prevalecer.",
+        "cast": [
+          "margaret",
+          "saville"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.01",
+        "ordinal": 4,
+        "index": 1,
+        "tension": 4,
+        "summary": "Em uma carta datada de 5 de agosto, o narrador descreve como seu navio foi quase cercado por gelo e névoa espessa em 31 de julho. Quando a névoa se dissipou, testemunharam um ser gigantesco numa trenó puxado por cães atravessando as vastas planícies de gelo a norte, uma aparição que suscitou sua admiração absoluta; mais tarde naquele dia o gelo se partiu e libertou o navio.",
+        "cast": [
+          "saville"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.02",
+        "ordinal": 4,
+        "index": 2,
+        "tension": 3,
+        "summary": "Um europeu desconhecido, terrivelmente emaciado e quase congelado, é resgatado de um trenó à deriva e trazido para o navio, onde se recupera lentamente sob os cuidados do capitão e revela que vinha perseguindo um homem a quem chama seu demônio.",
+        "cast": [
+          "margaret"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.03",
+        "ordinal": 4,
+        "index": 3,
+        "tension": 3,
+        "summary": "Em 19 de agosto, o estranho no convés conta ao Capitão Walton que sofreu infortúnios sem paralelo e se oferece para recount sua história como exemplo cautelar, declarando que seu destino está irrevogavelmente determinado e que ele aguarda apenas um evento antes de encontrar a paz. Walton, profundamente comovido, resolve registrar a narrativa do estranho em suas próprias palavras todas as noites.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0012.01",
+        "ordinal": 5,
+        "index": 1,
+        "tension": 2,
+        "summary": "O narrador, genebrês de nascimento e de família ilustre, conta como o casamento tardio de seu pai foi motivado por sua determinação de encontrar seu amigo empobrecido Beaufort, que se retirara com sua filha Caroline para Lucerna. Depois de dez meses, o pai do narrador encontrou Beaufort em estado de miséria, mas logo ele adoeceu, deixando Caroline trabalhar incansavelmente para sustentar ambos.",
+        "cast": [
+          "beaufort",
+          "caroline-beaufort"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0012.02",
+        "ordinal": 5,
+        "index": 2,
+        "tension": 2,
+        "summary": "Depois que a morte de seu pai a deixou órfã e indigente, Caroline Beaufort foi colocada sob os cuidados de meu pai, que mais tarde se tornou seu marido; dois anos após esses eventos eles se casaram e viajaram pela Itália, Alemanha e França, onde eu nasci em Nápoles. Durante uma visita perto do Lago de Como, minha mãe descobriu uma bela garota loira vivendo na pobreza com pais adotivos camponeses, e ela foi trazida para nossa casa como Elizabeth Lavenza, minha mais que irmã e adorada companheira.",
+        "cast": [
+          "beaufort",
+          "caroline-beaufort",
+          "elizabeth-lavenza",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.01",
+        "ordinal": 6,
+        "index": 1,
+        "tension": 1,
+        "summary": "O narrador relata uma infância feliz passada com Elizabeth e seus pais em Genebra e em Bellerive, às margens do lago, onde travou uma estreita amizade com Henry Clerval. Seu temperamento apaixonado era dirigido por um desejo ardente de desvendar os segredos físicos e metafísicos do mundo natural.",
+        "cast": [
+          "elizabeth-lavenza",
+          "henry-clerval",
+          "king-arthur"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.02",
+        "ordinal": 6,
+        "index": 2,
+        "tension": 2,
+        "summary": "Clerval sonhava em se tornar um benfeitor galante e aventureiro da humanidade, enquanto a presença gentil de Elizabeth suavizava e inspirava tanto Clerval quanto o narrador, orientando suas naturezas para a bondade e a nobreza.",
+        "cast": [
+          "elizabeth-lavenza",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.03",
+        "ordinal": 6,
+        "index": 3,
+        "tension": 2,
+        "summary": "Refletindo sobre as origens de sua paixão pela filosofia natural, o narrador recorda ter descoberto um volume de Cornelius Agrippa durante uma viagem aos banhos perto de Thonon, aos treze anos de idade. Seu pai descartou o livro como lixo, mas não explicou que os princípios de Agrippa haviam sido superados pela ciência moderna, deixando o narrador para perseguir os textos antigos com ardor indiminuído.",
+        "cast": [
+          "cornelius-agrippa",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.04",
+        "ordinal": 6,
+        "index": 4,
+        "tension": 3,
+        "summary": "O narrador descreve como, quando menino em Genebra, se apaixonou pelas obras de Cornelius Agrippa, Paracelso e Alberto Magno, dedicando-se à alquimia e ao elixir da vida, até que uma violenta tempestade perto de Bellerive destruiu uma carvalheira e a explicação de um convidado sobre o galvanismo o fez abandonar esses estudos pela matemática. Reflete que essa mudança repentina de rumo foi, em retrospecto, a última tentativa de um espírito guardião de desviá-lo de sua ruína destinada.",
+        "cast": [
+          "albertus-magnus",
+          "cornelius-agrippa",
+          "isaac-newton",
+          "paracelsus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0014.01",
+        "ordinal": 7,
+        "index": 1,
+        "tension": 3,
+        "summary": "Depois da morte de sua mãe, que contraio febre escarlatina cuidando de Elizabeth, o narrador se prepara para partir para a universidade de Ingolstadt, passando semanas consolando aqueles que deixa para trás, em especial Elizabeth, que esconde o próprio luto para confortar os outros. Na manhã de sua partida, Clerval, seu pai e Elizabeth o acompanham até o caminho, e ele segue sozinho na longa jornada até Ingolstadt, refletindo melancolicamente sobre seu isolamento, até que seu ânimo se renova com a perspectiva do conhecimento.",
+        "cast": [
+          "elizabeth-lavenza",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0014.02",
+        "ordinal": 7,
+        "index": 2,
+        "tension": 3,
+        "summary": "Depois de visitar o professor Krempe, que descartou os estudos de alquimia do narrador como sem valor, o narrador assistiu a uma aula de química do senhor Waldman em Ingolstadt, cujo relato apaixonado das realizações miraculosas da química moderna inspirou o narrador a resolver abrir novos caminhos e explorar poderes desconhecidos.",
+        "cast": [
+          "albertus-magnus",
+          "frankenstein",
+          "krempe",
+          "m-waldman",
+          "paracelsus"
+        ],
+        "setting": null,
+        "setting_name": "Ingolstadt",
+        "pov": "frankenstein"
+      },
+      {
+        "id": "sc.0014.03",
+        "ordinal": 7,
+        "index": 3,
+        "tension": 2,
+        "summary": "Depois de resolver se dedicar à ciência, o narrador visitou M. Waldman, que gentilmente o aconselhou a seguir todos os ramos da filosofia natural e lhe mostrou os equipamentos do laboratório, fornecendo uma lista de livros para adquirir — um dia que decidiu seu destino futuro.",
+        "cast": [
+          "cornelius-agrippa",
+          "m-waldman",
+          "paracelsus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.01",
+        "ordinal": 8,
+        "index": 1,
+        "tension": 3,
+        "summary": "O narrador dedicou-se inteiramente à filosofia natural e à química em Ingolstadt, conquistando a estima dos professores Krempe e Waldman por seu progresso rápido e por descobertas em instrumentos químicos. Depois de dois anos de estudo intenso, voltou-se para a fisiologia e a anatomia, passando dias e noites em criptas e ossários examinando a decomposição, até descobrir por fim a causa da geração e da vida e tornar-se capaz de conferir animação à matéria inanimada.",
+        "cast": [
+          "cornelius-agrippa",
+          "krempe",
+          "m-waldman"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.02",
+        "ordinal": 8,
+        "index": 2,
+        "tension": 3,
+        "summary": "O narrador descreve como, tendo descoberto o segredo de conferir vida à matéria inanimada, resolveu criar um ser humano de estatura gigantesca, passando meses reunindo materiais em ossários, salas de dissecação e matadouros para seu trabalho, realizado numa câmara solitária no topo de sua casa. Relata o desgaste físico dessa busca obsessiva — pálido de tanto estudar, esquálido de tanto reclusão, tremendo ao lembrar-se de seus laborações ímpias — e, ainda assim, impelido adiante por um impulso quase frenético rumo à conclusão.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.03",
+        "ordinal": 8,
+        "index": 3,
+        "tension": 3,
+        "summary": "O narrador ficou tão completamente absorto na sua busca de criar vida que negligenciou a beleza das estações que passavam, abandonou a correspondência com seu pai e suffered severo deterioração física e mental — uma febre lenta, nervosismo e isolamento social —, sustentando-se apenas pela energia pura de seu propósito.",
+        "cast": [
+          "caesar"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0016.01",
+        "ordinal": 9,
+        "index": 1,
+        "tension": 5,
+        "summary": "Numa noite sombria de novembro, o narrador completou sua criação enquanto a criatura abria seu olho amarelo e opaco e se movia convulsivamente. Ele ficou atordoado de horror diante do infeliz que havia formado, notando o contraste horripilante entre seus belos traços e seus olhos aquosos, sua pele enrugada e seus lábios negros e esticados.",
+        "cast": [
+          "god"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0016.02",
+        "ordinal": 9,
+        "index": 2,
+        "tension": 4,
+        "summary": "Após concluir sua criação, Victor Frankenstein foi dominado pelo horror e pela repugnância diante da aparência repulsiva do ser, fugiu para o pátio e passou uma noite miserável em que encontrou a criatura antes de escapar para as ruas de Ingolstadt ao amanhecer. Lá foi inesperadamente reunido com Henry Clerval, cuja chegada lhe trouxe alívio momentâneo de sua angústia.",
+        "cast": [
+          "dante",
+          "elizabeth-lavenza",
+          "frankenstein",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": "Ingolstadt",
+        "pov": "frankenstein"
+      },
+      {
+        "id": "sc.0016.03",
+        "ordinal": 9,
+        "index": 3,
+        "tension": 4,
+        "summary": "Victor e Clerval chegam à faculdade, onde Victor descobre seu quarto vazio e alegra com a fuga da criatura, mas sua euforia rapidamente dá lugar a uma alucinação e a uma febre nervosa que o mantém acamado por meses. Clerval cuida dele até a recuperação durante o inverno, escondendo a gravidade da doença da família de Victor, e por fim o encoraja a escrever para seu pai e sua prima.",
+        "cast": [
+          "elizabeth-lavenza",
+          "god",
+          "henry-clerval",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "victor"
+      },
+      {
+        "id": "sc.0017.01",
+        "ordinal": 10,
+        "index": 1,
+        "tension": 2,
+        "summary": "Clerval entrega a Victor uma carta de Elizabeth, que descreve a situação de sua família e de seus amigos em Genebra, relata a história de como Justine Moritz entrou para a casa deles e insta Victor a escrever e confirmar sua recuperação.",
+        "cast": [
+          "angelica",
+          "ariosto",
+          "elizabeth-lavenza",
+          "ernest",
+          "henry-clerval",
+          "john-melbourne",
+          "justine-moritz",
+          "louis-manoir",
+          "louisa-biron",
+          "m-duvillard",
+          "m-moritz",
+          "madame-moritz",
+          "madame-tavernier",
+          "manon",
+          "miss-mansfield",
+          "victor",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0017.02",
+        "ordinal": 10,
+        "index": 2,
+        "tension": 2,
+        "summary": "Após se recuperar de sua doença, o narrador apresenta Clerval aos professores em Ingolstadt, suporta seus elogios por suas realizações científicas com crescente angústia e volta-se então para as línguas orientais como distração. A primavera chega e ele e Clerval partem para uma viagem a pé pelo campo ao redor, durante a qual o ânimo do narrador é totalmente restaurado.",
+        "cast": [
+          "cornelius-agrippa",
+          "elizabeth-lavenza",
+          "frankenstein",
+          "henry-clerval",
+          "krempe",
+          "m-clerval",
+          "m-waldman"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "frankenstein"
+      },
+      {
+        "id": "sc.0018.01",
+        "ordinal": 11,
+        "index": 1,
+        "tension": 4,
+        "summary": "O narrador volta para encontrar uma carta de seu pai, que começa a dar a notícia devastadora de que o jovem William foi assassinado.",
+        "cast": [
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.02",
+        "ordinal": 11,
+        "index": 2,
+        "tension": 4,
+        "summary": "Alphonse Frankenstein relata a Victor as circunstâncias do assassinato de William: o menino foi encontrado enforcado em Plainpalais depois de uma longa caminhada noturna, e Elizabeth, ao ver o corpo, descobriu que o retrato em miniatura da mãe de Alphonse havia desaparecido e gritou que ela havia assassinado sua filha amada. Alphonse insta Victor a voltar para casa e levar consolo à família enlutada.",
+        "cast": [
+          "elizabeth-lavenza",
+          "ernest",
+          "god",
+          "victor",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.03",
+        "ordinal": 11,
+        "index": 3,
+        "tension": 4,
+        "summary": "Depois de ler a notícia do assassinato de William, Frankenstein é dominado pela dor e resolve retornar imediatamente a Genebra. Clerval oferece o consolo que pode durante sua caminhada pelas ruas antes de Frankenstein partir sozinho em uma jornada melancólica, desacelerando à medida que se aproxima de sua cidade natal e temendo que mudança alguma tenha provocado.",
+        "cast": [
+          "henry-clerval",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.04",
+        "ordinal": 11,
+        "index": 4,
+        "tension": 4,
+        "summary": "Chegando perto de Genebra ao anoitecer, o narrador atravessou o lago até Plainpalais e, enquanto observava uma tempestade violenta, vislumbrou uma figura gigantesca e.hideonda que tomou pelo assassino de seu irmão William; a criatura escalou as rochas do Monte Salêve e desapareceu. Depois de uma noite miserável a céu aberto, ele resolveu ao amanhecer guardar silêncio sobre o que havia testemunhado, raciocinando que ninguém acreditaria em seu relato, e entrou na casa de seu pai no início da manhã.",
+        "cast": [
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.05",
+        "ordinal": 11,
+        "index": 5,
+        "tension": 4,
+        "summary": "Victor volta para casa e encontra sua família devastada pelo assassinato de William e pelo julgamento iminente de Justine Moritz, acusada do crime. Victor insiste na inocência de Justine, sabendo em segredo que o verdadeiro assassino é sua própria criação, enquanto Elizabeth e seu pai compartilham sua esperança de que ela será absolvida.",
+        "cast": [
+          "caroline-beaufort",
+          "elizabeth-lavenza",
+          "ernest",
+          "god",
+          "justine-moritz",
+          "victor",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "victor"
+      },
+      {
+        "id": "sc.0019.01",
+        "ordinal": 12,
+        "index": 1,
+        "tension": 4,
+        "summary": "O narrador acompanha sua família à corte para o julgamento de Justine, sofrendo intensamente por saber que ela é inocente em razão de seus próprios atos. Justine aparece calma, porém constrangida, e quando chamada a defender-se, relata ter passado a noite num celeiro perto de Chêne e expressa total incapacidade de explicar como a imagem da criança assassinada chegou ao seu poder, enquanto as testemunhas chamadas em seu favor falam bem dela, mas são tímidas em seu apoio.",
+        "cast": [
+          "elizabeth-lavenza",
+          "justine-moritz",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.02",
+        "ordinal": 12,
+        "index": 2,
+        "tension": 4,
+        "summary": "Durante o julgamento de Justine, Elizabeth Lavenstein falou em sua defesa, testemunhando sobre seu caráter amável e o cuidado que ela tivera com Madame Frankenstein e outras pessoas. Apesar desse apelo, Justine foi condenada e havia confessado; Victor, Elizabeth e o pai dela então a visitaram na prisão, onde Justine negou a confissão e Elizabeth expressou sua angústia por haver confiado em sua inocência.",
+        "cast": [
+          "elizabeth-lavenza",
+          "frankenstein",
+          "justine-moritz",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "victor"
+      },
+      {
+        "id": "sc.0019.03",
+        "ordinal": 12,
+        "index": 3,
+        "tension": 5,
+        "summary": "Justine, falsamente condenada e aguardando a execução, manteve sua inocência diante de Elizabeth e do narrador, confessando que havia jurado falsamente sob a pressão de seu confessor. Apesar dos apelos passionados de Elizabeth e do conhecimento reprimido da verdade pelo narrador, Justine foi executada no cadafalso, aprofundando a angústia do narrador e prenunciando mais tragédias para sua família.",
+        "cast": [
+          "elizabeth-lavenza",
+          "frankenstein",
+          "god",
+          "justine-moritz",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "frankenstein"
+      },
+      {
+        "id": "sc.0020.01",
+        "ordinal": 13,
+        "index": 1,
+        "tension": 4,
+        "summary": "Após a execução de Justine, Victor Frankenstein é consumido pelo remorso e pelo desespero, evitando toda companhia e encontrando apenas breve consolo na casa da família em Bellerive, onde rema pelo lago à noite e é tentado a tirar a própria vida. Seu pai e Elizabeth ambos notam a transformação nele; Elizabeth fala da injustiça da morte de Justine e da liberdade do verdadeiro assassino, ao mesmo tempo em que suplica a Victor que abandone suas paixões sombrias.",
+        "cast": [
+          "elizabeth-lavenza",
+          "god",
+          "justine-moritz",
+          "victor",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "victor"
+      },
+      {
+        "id": "sc.0020.02",
+        "ordinal": 13,
+        "index": 2,
+        "tension": 3,
+        "summary": "Buscando alívio para a dor quase dois meses após a morte de Justine, o narrador viajou pela garganta do Arve e entrou no vale de Chamounix, passando pela ponte de Pélissier. Rodeado pela magnificência do Monte Branco e das geleiras, ele alternou entre momentos fugazes de prazer e desespero avassalador, até que finalmente chegou à vila de Chamounix e encontrou um sono abençoado.",
+        "cast": [
+          "justine-moritz",
+          "omnipotence"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.01",
+        "ordinal": 14,
+        "index": 1,
+        "tension": 2,
+        "summary": "O narrador passou um dia vagueando pelo vale, parando junto às nascentes da geleira do Arveiron, onde a grandiosidade sublime das montanhas, do gelo e das avalanches trouxe consolo e tranquilidade, aplacando sua dor e desviando sua mente dos pensamentos que o assombravam havia um mês.",
+        "cast": [],
+        "setting": null,
+        "setting_name": "Arveiron",
+        "pov": null
+      },
+      {
+        "id": "sc.0021.02",
+        "ordinal": 14,
+        "index": 2,
+        "tension": 3,
+        "summary": "Ao despertar em estado de melancolia, o narrador resolve subir Montanvert sozinho, esperando que a grandiosidade sublime da geleira levante seu ânimo. A ascensão por uma paisagem desolada, varrida pela chuva, de árvores quebradas e ravinas de neve, em vez de aliviar, aprofunda seu desânimo, o que o leva a refletir sobre como a sensibilidade humana nos torna escravos de todo sentimento passageiro.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.03",
+        "ordinal": 14,
+        "index": 3,
+        "tension": 4,
+        "summary": "Após cruzar o glaciar perto de Monte Monte Branco, com o Monte Branco se erguendo acima, o narrador é confrontado por sua criatura, que avança com velocidade sobre-humana sobre as fendas. O narrador lança maldições e ameaças contra o demônio, que exige que ele cumpra suas condições ou promete continuar matando os amigos restantes do narrador.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.04",
+        "ordinal": 14,
+        "index": 4,
+        "tension": 4,
+        "summary": "A criatura suplica a Frankenstein que ouça sua história antes de proferir julgamento, argumentando que a miséria só a fez ser má e que seu criador lhe deve compaixão. Frankenstein, embora inicialmente furioso e recusando ouvir, acaba sendo movido pela curiosidade e por um incipiente senso de dever para com sua criatura, e concorda em segui-lo de volta ao cabana na montanha para ouvir sua história.",
+        "cast": [
+          "adam",
+          "frankenstein"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "frankenstein"
+      },
+      {
+        "id": "sc.0022.01",
+        "ordinal": 15,
+        "index": 1,
+        "tension": 3,
+        "summary": "O narrador relata o período mais remoto de sua existência, descrevendo como passou gradualmente de um estado de sensação confusa e indistinta para uma percepção mais clara, enquanto vagueava pela floresta perto de Ingolstadt. Ao longo de dias e noites sucessivos, aprendeu a distinguir a luz da escuridão, encontrou alimento e bebida, descobriu abrigo sob uma capa e começou a reconhecer as formas e os sons do mundo natural ao seu redor.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0022.02",
+        "ordinal": 15,
+        "index": 2,
+        "tension": 3,
+        "summary": "Após descobrir o fogo e aprender a usá-lo para se aquecer e cozinhar, o narrador foi forçado a partir quando a comida ficou escassa e atravessou a paisagem invernal em direção ao sol poente. Encontrou um casebre de pastor onde um velho fugiu apavorado ao ver seu aspecto, e depois encontrou uma aldeia cujos habitantes o atacaram com projéteis, obrigando-o a refugiar-se em um casebre baixo e despido.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0022.03",
+        "ordinal": 15,
+        "index": 3,
+        "tension": 2,
+        "summary": "Tendo conseguido uma toca ao lado de uma cabana com pão e uma taça roubados, o narrador observou os habitantes da cabana por uma pequena fenda — um homem idoso de cabelos prateados que tocava um instrumento melancólico, uma jovem gentil e um rapaz desanimado — e foi profundamente comovido pela bondade e pela música deles, observando-os durante todo o dia até que se recolhessem ao anoitecer.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0023.01",
+        "ordinal": 16,
+        "index": 1,
+        "tension": 2,
+        "summary": "O narrador observa as rotinas diárias dos habitantes da cabana e descobre sua pobreza, aprendendo seus nomes — Felix, Agatha e o velho cego chamado de 'pai' — e, em segredo, cortando lenha para aliviar seu trabalho e adquirindo gradualmente sua língua ao longo do inverno.",
+        "cast": [
+          "agatha",
+          "felix"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0023.02",
+        "ordinal": 16,
+        "index": 2,
+        "tension": 2,
+        "summary": "Com a chegada da primavera, a criatura observa Felix, Agatha e o velho cego através das estações, executando secretamente tarefas para eles durante a noite, enquanto continua a aprender a língua deles. Ele se torna cada vez mais esperançoso de que pode se apresentar aos casebreiros e conquistar seu favor, embora sua consciência da própria deformidade o impeça.",
+        "cast": [
+          "agatha",
+          "felix"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0024.01",
+        "ordinal": 17,
+        "index": 1,
+        "tension": 3,
+        "summary": "Uma bela senhora chamada Safie chega a cavalo e é calorosamente recebida pelos habitantes da cabana, dissipando sua tristeza e trazendo alegria a Felix em particular. Ela não consegue, num primeiro momento, comunicar-se com eles, mas começa a aprender a língua deles junto com o narrador, que usa as mesmas lições para melhorar o próprio entendimento; à medida que a primavera avança, a casa prospera sob sua presença alegre.",
+        "cast": [
+          "agatha",
+          "felix",
+          "safie"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0024.02",
+        "ordinal": 17,
+        "index": 2,
+        "tension": 3,
+        "summary": "A criatura descreve como, enquanto aprendia secretamente a linguagem e lia as Ruinas dos Impérios de Volney conforme Felix instruía Safie, adquiriu um conhecimento doloroso da história humana, da sociedade e dos conceitos de família e relacionamentos, aprofundando sua angústia por estar isolado e sem amigos. Reflete sobre sua própria deformidade e exclusão do mundo bondoso dos moradores da cabana — Felix, Agatha, o velho e Safie — cuja gentileza admirava, mas com a qual jamais poderia compartilhar.",
+        "cast": [
+          "agatha",
+          "felix",
+          "safie",
+          "volney"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0025.01",
+        "ordinal": 18,
+        "index": 1,
+        "tension": 3,
+        "summary": "O narrador relata a história da família De Lacey, originária da França, cuja vida confortável em Paris foi desfeita quando o pai turco de Safie, mercador, foi injustamente preso e condenado à morte. Felix, o filho, arriscou tudo para libertar o prisioneiro, movido em parte pelo afeto crescente que sentia por Safie, cuja própria mãe fora uma árabe cristã e que ansiava pela liberdade e pela independência negadas às mulheres na cultura de seu pai.",
+        "cast": [
+          "agatha",
+          "de-lacey",
+          "felix",
+          "muhammadan",
+          "safie"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0025.02",
+        "ordinal": 18,
+        "index": 2,
+        "tension": 3,
+        "summary": "Felix conta como o mouro, depois de ser libertado da prisão por Felix, quebrou a promessa de unir Felix a Safie e conspirou em segredo para levá-la de volta à Turquia sozinho. Quando chegou a notícia de que De Lacey e Agatha haviam sido presos pela fuga de Felix, Felix se entregou às autoridades francesas na esperança de libertá-los, embora eles tenham acabado exilados; ao saber da ruína de Felix, o mouro com crueldade lhe enviou uma mesquinha ajuda e ordenou que Safie abandonasse seu amado. Safie, desobedecendo o pai, descobriu o exílio de Felix na Alemanha e fugiu da Itália para reencontrá-lo na cabana perto de De Lacey.",
+        "cast": [
+          "agatha",
+          "de-lacey",
+          "felix",
+          "leghorn",
+          "safie"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0026.01",
+        "ordinal": 19,
+        "index": 1,
+        "tension": 2,
+        "summary": "Certa noite, durante sua coleta habitual de alimentos e lenha, a criatura descobriu uma mala de couro contendo roupas e três livros — Paraíso Perdido, Vidas Paralelas, de Plutarch, e Os Sofrimentos do Jovem Werther — cujo conteúdo o encheu de deleite e reflexão profunda. Os livros despertaram respostas emocionais e intelectuais profundas: Os Sofrimentos do Jovem Werther evocou desânimo e autoexame, enquanto Vidas Paralelas, de Plutarch, inspirou admiração pelos heróis de eras passadas e um ardor voraz pela virtude, tudo o que aguçou suas perguntas insolúveis sobre sua própria identidade e existência.",
+        "cast": [
+          "lycurgus",
+          "numa",
+          "plutarch",
+          "romulus",
+          "solon",
+          "theseus",
+          "werther"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0026.02",
+        "ordinal": 19,
+        "index": 2,
+        "tension": 3,
+        "summary": "A criatura reflete sobre a leitura de Paraíso Perdido, que interpreta como história verdadeira e com a qual se identifica com Satã, e não com Adão, devido ao seu profundo isolamento e miséria. Descobre então o diário do criador entre papéis de um laboratório, revelando o relato completo de sua criação numa linguagem tão arrepiante que aprofunda seu auto-ódio e sua angústia por ter sido abandonado até mesmo por aquele que o fez.",
+        "cast": [
+          "adam",
+          "god",
+          "satan"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0026.03",
+        "ordinal": 19,
+        "index": 3,
+        "tension": 3,
+        "summary": "O narrador observava a felicidade crescente de Felix, Agatha e Safie na cabana enquanto seu próprio isolamento se aprofundava, e, com o passar do outono, resolveu buscar a compaixão dos habitantes da cabana, embora a visão do próprio reflexo o enchesse de desespero e ele amaldiçoasse seu criador por tê-lo abandonado.",
+        "cast": [
+          "adam",
+          "agatha",
+          "creator",
+          "eve",
+          "felix",
+          "safie"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0026.04",
+        "ordinal": 19,
+        "index": 4,
+        "tension": 4,
+        "summary": "Após um inverno inteiro de observação, a criatura aproveitou a ocasião em que Safie, Agatha e Felix saíram da cabana, deixando o velho e cego De Lacey sozinho, e entrou para defender sua causa como um desconhecido digno de simpatia. Quando instado a nomear os amigos que procurava, revelou sua identidade segurando a mão do velho, e então Felix, Safie e Agatha retornaram e reagiram com horror, Felix atacando violentamente a criatura, que fugiu de volta para seu casebre.",
+        "cast": [
+          "agatha",
+          "de-lacey",
+          "felix",
+          "god",
+          "safie"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0027.01",
+        "ordinal": 20,
+        "index": 1,
+        "tension": 4,
+        "summary": "Depois do violento confronto no casebre, a criatura vagueou pela floresta em agonia antes de declarar guerra eterna à espécie e ao seu criador. Ao voltar e descobrir que a família De Lacey havia fugido — Felix dizendo a um proprietário que eles jamais poderiam morar no casebre de novo —, a criatura o incendiou até o chão e resolveu viajar em direção a Genebra para confrontar seu criador.",
+        "cast": [
+          "agatha",
+          "de-lacey",
+          "felix",
+          "safie"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0027.02",
+        "ordinal": 20,
+        "index": 2,
+        "tension": 3,
+        "summary": "Dando continuidade ao seu relato, a criatura descreve ter atravessado um outono e um inverno rigorosos antes de, numa manhã de primavera, penetrar numa floresta e salvar uma menina que caiu num rio. Um camponês tomou-o por agressor e atirou-lhe, mergulhando-o no desespero e consolidando seu juramento de vingança contra toda a humanidade.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0027.03",
+        "ordinal": 20,
+        "index": 3,
+        "tension": 4,
+        "summary": "A criatura relata como, ao agarrar uma bela criança na esperança de encontrar companhia, foi recebida com terror e repulsa diante de sua aparência; ao saber que o menino pertencia a M. Frankenstein, estrangulou-o em vingança e depois plantou o retrato da criança junto a uma mulher adormecida num celeiro, para incriminá-la pelo assassinato. Em seguida, fugiu para as montanhas, consumido pela solidão e determinado a obrigar seu criador a moldar uma companheira para ele.",
+        "cast": [
+          "felix",
+          "frankenstein"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0028.01",
+        "ordinal": 21,
+        "index": 1,
+        "tension": 4,
+        "summary": "A criatura exige que seu criador molde uma companheira feminina para ele e, quando Victor recusa inicialmente com fúria, a criatura ameaça com um ódio e uma vingança inextinguíveis, antes de suplicar mais uma vez com promessas de exílio para os sertões da América do Sul. Victor, dividido entre a compaixão e a repulsa diante da aparência repulsiva da criatura, começa a debater-se com a obrigação moral que sente como seu criador.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0028.02",
+        "ordinal": 21,
+        "index": 2,
+        "tension": 4,
+        "summary": "Depois que a criatura insiste que seus vícios decorrem da solidão forçada e exige uma companheira fêmea, o narrador reflete longamente sobre o poder da criatura e a injustiça de uma recusa, e então consente sob a condição de que a criatura jure deixar a Europa para sempre. A criatura jura um juramento e parte imediatamente, descendo a montanha e desaparecendo através do mar de gelo.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0028.03",
+        "ordinal": 21,
+        "index": 3,
+        "tension": 3,
+        "summary": "Descendo lentamente pelas veredas da montanha ao anoitecer, o narrador chegou a um ponto de descanso a meio caminho, junto a uma fonte, onde os pinheiros escuros e as estrelas lhe inspiraram sentimentos de profunda solenidade e desespero, levando-a a chorar amargamente e a invocar os elementos para esmagar a sensação e a memória.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0028.04",
+        "ordinal": 21,
+        "index": 4,
+        "tension": 3,
+        "summary": "O narrador chegou à vila de Chamounix antes do amanhecer e retornou sem descanso a Genebra, onde sua aparência cadavérica causou intensa alarme entre sua família. Resolveu dedicar-se a uma tarefa que mais abominava para salvá-los.",
+        "cast": [],
+        "setting": null,
+        "setting_name": "Geneva",
+        "pov": null
+      },
+      {
+        "id": "sc.0029.01",
+        "ordinal": 22,
+        "index": 1,
+        "tension": 3,
+        "summary": "Depois de retornar a Genebra, o narrador teve dificuldade em retomar seu trabalho por medo e repugnância, enquanto sua saúde e seu ânimo melhoravam gradualmente. Seu pai observou essa recuperação, mas notou uma infelicidade persistente e, após um passeio solitário à beira do lago, confrontou-o sobre o que suspeitava ser a causa.",
+        "cast": [],
+        "setting": null,
+        "setting_name": "Geneva",
+        "pov": null
+      },
+      {
+        "id": "sc.0029.02",
+        "ordinal": 22,
+        "index": 2,
+        "tension": 3,
+        "summary": "O pai de Victor o pressionou a apressar seu casamento com Elizabeth, mas Victor, preso à promessa feita ao monstro, escondeu suas verdadeiras razões e obteve o consentimento do pai para uma viagem à Inglaterra, onde pretendia destruir a criatura. Foi arranjado que Clerval o acompanharia, e Victor partiu no fim de setembro, tendo mandado embalar seus instrumentos químicos, consolado pela crença de que o monstro o seguiria e deixaria sua família a salvo.",
+        "cast": [
+          "elizabeth-lavenza",
+          "henry-clerval",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "victor"
+      },
+      {
+        "id": "sc.0029.03",
+        "ordinal": 22,
+        "index": 3,
+        "tension": 2,
+        "summary": "Após uma viagem a Estrasburgo, o narrador e Clerval partiram rio abaixo pelo Reno de barco em direção a Roterdã, atravessando paisagens belas e variadas, incluindo castelos em ruínas e colinas íngremes, embora a alegria de Clerval diante da paisagem contrastasse fortemente com o desânimo do narrador.",
+        "cast": [
+          "frankenstein",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "frankenstein"
+      },
+      {
+        "id": "sc.0029.04",
+        "ordinal": 22,
+        "index": 4,
+        "tension": 2,
+        "summary": "Enquanto os viajantes desciam o rio durante a época das colheitas, Henry Clerval expressava seu encantamento com a paisagem, declarando-a mais atraente do que os lagos e as montanhas da Suíça. O narrador então reflete sobre a natureza poética de Clerval e seu amor profundo pelo mundo natural, lamentando sua perda, mas encontrando consolo na crença de que o espírito do amigo ainda o visita.",
+        "cast": [
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0029.05",
+        "ordinal": 22,
+        "index": 5,
+        "tension": 2,
+        "summary": "O viajante partiu de Colônia pelas planícies da Holanda, chegando a Roterdã antes de atravessar por mar até a Inglaterra. Numa manhã clara do fim de dezembro, avistaram pela primeira vez os penhascos brancos da Grã-Bretanha e seguiram pelo Tâmisa passando por Tilbury Fort, Gravesend, Woolwich, Greenwich e Londres.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0030.01",
+        "ordinal": 23,
+        "index": 1,
+        "tension": 3,
+        "summary": "Victor e Clerval se instalam em Londres por vários meses, período em que Victor se concentra em reunir conhecimento científico, enquanto Clerval explora a cidade com entusiasmo e persegue seu plano de visitar a Índia. Uma carta de um antigo visitante da Escócia acaba por levá-los a viajar ao norte, até Perth.",
+        "cast": [
+          "henry-clerval",
+          "justine-moritz",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": "London",
+        "pov": null
+      },
+      {
+        "id": "sc.0030.02",
+        "ordinal": 23,
+        "index": 2,
+        "tension": 3,
+        "summary": "O narrador e Henry Clerval viajam pela Inglaterra e pela Escócia — visitando Windsor, Oxford, Matlock e os lagos do Cumberland — embora o prazer do narrador seja constantemente sombreado pelo receio da vingança do daemon contra seus entes queridos, um medo que se intensifica quanto mais ele se afasta de sua promessa de criar uma companheira para ele.",
+        "cast": [
+          "charles-i",
+          "elizabeth-lavenza",
+          "falkland",
+          "goring",
+          "hampden",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0030.03",
+        "ordinal": 23,
+        "index": 3,
+        "tension": 3,
+        "summary": "Depois de deixar Edimburgo com Clerval, o narrador separou-se de seu amigo para viajar sozinho pelas Terras Altas do norte, escolhendo por fim uma das ilhas mais remotas de Orkney como local para seus trabalhos solitários, onde alugou uma cabana abandonada e em ruínas e se estabeleceu entre seus habitantes indigentes.",
+        "cast": [
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0030.04",
+        "ordinal": 23,
+        "index": 4,
+        "tension": 4,
+        "summary": "Trabalhando em solidão em uma tarefa imunda e cada vez mais horrível, o narrador ficou inquieto e nervoso, temendo a cada momento encontrar seu perseguidor, mas prosseguiu rumo à conclusão com uma esperança trêmula misturada a sombrias pressentimentos do mal.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0031.01",
+        "ordinal": 24,
+        "index": 1,
+        "tension": 4,
+        "summary": "Enquanto trabalhava em seu laboratório, uma certa noite, o narrador refletiu sobre os perigos de criar uma companheira feminina para seu daemon e, ao ver o daemon na janela, despedaçou a criatura pela metade antes de jurar nunca retomar seus trabalhos. Mais tarde, contemplando o mar tranquilo, ele ouviu alguém desembarcar perto de sua casa.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0031.02",
+        "ordinal": 24,
+        "index": 2,
+        "tension": 5,
+        "summary": "A criatura entra no quarto do narrador à noite e exige uma companheira feminina, recountando as dificuldades que enfrentou pela Suíça, pelo Reno, pela Inglaterra e pela Escócia. Quando o narrador recusa resolutamente, a criatura jura vingança e promete infligir-lhe uma miséria duradoura.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0031.03",
+        "ordinal": 24,
+        "index": 3,
+        "tension": 4,
+        "summary": "Depois que o demônio partiu com a promessa de voltar na noite de núpcias do narrador, Victor andava de um lado para o outro em seu quarto, furioso e desesperado, chorando ao pensar na dor de Elizabeth e resolvendo resistir ao seu inimigo. Ao amanhecer, ele saiu de casa e caminhou pela praia, desejando que o mar fosse uma barreira intransponível que o impedisse de trazer mais ruína àqueles que amava.",
+        "cast": [
+          "elizabeth-lavenza"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0031.04",
+        "ordinal": 24,
+        "index": 4,
+        "tension": 3,
+        "summary": "Depois de receber uma carta de Clerval instando-o a encontrá-lo em Perth, o narrador guarda seus instrumentos químicos e resolve nunca criar outra criatura. Ele navega mar adentro sob a cobertura da escuridão para destruir no cesto os restos de sua obra inacabada, mas adormece e acorda encontrando seu bote preso por um forte vento nordeste, à deriva impotente em direção ao oceano aberto, aterrorizado com a ideia de morrer de fome ou de afogamento. Após horas de perigo, o vento se aquieta, ele avista terra, faz uma vela com suas roupas e segue rumo a um pequeno porto inglês, onde é recebido por uma multidão surprendida.",
+        "cast": [
+          "elizabeth-lavenza",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0031.05",
+        "ordinal": 24,
+        "index": 5,
+        "tension": 4,
+        "summary": "O narrador é recebido com hostilidade por uma multidão irlandesa enfurecida, que o acusa de ter participação no assassinato de um cavalheiro encontrado morto na noite anterior, e é levado diante de um magistrado chamado o senhor Kirwin para prestar contas de si.",
+        "cast": [
+          "kirwin"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0032.01",
+        "ordinal": 25,
+        "index": 1,
+        "tension": 4,
+        "summary": "Diante de um magistrado, o narrador ouviu testemunhas declararem sobre a descoberta de um corpo estrangulado na margem e sobre seu próprio barco atracando nas proximidades; quando as marcas dos dedos no pescoço da vítima foram descritas, ele ficou visivelmente agitado, o que o magistrado observou com desaprovação.",
+        "cast": [
+          "daniel-nugent"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0032.02",
+        "ordinal": 25,
+        "index": 2,
+        "tension": 4,
+        "summary": "A pedido do Sr. Kirwin, o narrador é levado à pousada onde o cadáver jaz e, ao ver o corpo sem vida de Henry Clerval no caixão, é tomado por horror e dor, sendo carregado para fora em convulsões.",
+        "cast": [
+          "henry-clerval",
+          "kirwin"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0032.03",
+        "ordinal": 25,
+        "index": 3,
+        "tension": 4,
+        "summary": "Depois de se recuperar de uma febre de dois meses numa prisão, o narrador é visitado pelo senhor Kirwin, que revela ter escrito para a família do narrador em Genebra e que o pai do narrador chegou. O narrador, inicialmente apavorado com a possibilidade de o visitante ser o monstro vindo zombá-lo, alegra-se imensamente ao saber que é seu pai e pergunta ansiosamente por Elizabeth e Ernest.",
+        "cast": [
+          "elizabeth-lavenza",
+          "ernest",
+          "god",
+          "henry-clerval",
+          "justine-moritz",
+          "kirwin",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0032.04",
+        "ordinal": 25,
+        "index": 4,
+        "tension": 3,
+        "summary": "Depois de três meses na prisão, o narrador é libertado quando o júri rejeita a acusação por causa de um álibi que o coloca nas Ilhas Orkney; ele e seu pai navegam da Irlanda em direção a Genebra, o narrador atormentado por visões dos olhos assassinados de Clerval e do monstro, consumido pelo desespero, mas movido pelo dever de vigiar Elizabeth e Ernest e de caçar o assassino.",
+        "cast": [
+          "elizabeth-lavenza",
+          "ernest",
+          "henry-clerval",
+          "kirwin"
+        ],
+        "setting": null,
+        "setting_name": "Ireland",
+        "pov": null
+      },
+      {
+        "id": "sc.0033.01",
+        "ordinal": 26,
+        "index": 1,
+        "tension": 3,
+        "summary": "Depois que a viagem terminou e eles chegaram a Paris, o narrador, sobrecarregado e exausto, evitava a sociedade por culpa pelos assassinatos de Justine, William e Henry, enquanto seu pai tentava em vão consolá-lo.",
+        "cast": [
+          "henry-clerval",
+          "justine-moritz",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": "Paris",
+        "pov": null
+      },
+      {
+        "id": "sc.0033.02",
+        "ordinal": 26,
+        "index": 2,
+        "tension": 4,
+        "summary": "Victor, falando com seu pai durante um período de reclusão, declarou-se o assassino de vítimas inocentes, mas recusou-se a explicar mais, convencido de que seria tido como louco. Seu pai, persuadido de que as ideias de Victor estavam delirantes, mudou de assunto e evitou qualquer menção às infortúnios passados, enquanto Victor se acalmava aos poucos, reprimindo a vontade de confessar.",
+        "cast": [
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "victor"
+      },
+      {
+        "id": "sc.0033.03",
+        "ordinal": 26,
+        "index": 3,
+        "tension": 3,
+        "summary": "Alguns dias antes de o narrador partir de Paris para a Suíça, Elizabeth lhe enviou uma carta expressando alívio com sua proximidade e preocupação com seu sofrimento, e depois perguntou se ele amava outra mulher, referindo-se ao plano da infância de sua união.",
+        "cast": [
+          "elizabeth-lavenza",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0033.04",
+        "ordinal": 26,
+        "index": 4,
+        "tension": 3,
+        "summary": "Elizabeth Lavenza escreve a Victor, expressando seu profundo amor por ele, mas insistindo que o casamento deles deve ser produto da livre escolha dele, e não de um senso de obrigação. Pede apenas que não deixe que seu afeto se some aos seus fardos, e assina-se como sua prima e companheira de brincadeiras.",
+        "cast": [
+          "elizabeth-lavenza",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0033.05",
+        "ordinal": 26,
+        "index": 5,
+        "tension": 3,
+        "summary": "Uma carta datada de Genebra, em maio de 17—, que revive a memória do narrador da ameaça do demônio de matá-lo na noite de seu casamento, e ele reflete que, seja a criatura destruí-lo ou ser destruída, o resultado o deixará morto ou irrevogavelmente só.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0033.06",
+        "ordinal": 26,
+        "index": 6,
+        "tension": 4,
+        "summary": "Victor Frankenstein resolve prosseguir imediatamente com seu casamento com Elizabeth, raciocinando que adiá-lo não salvaria sua própria vida, mas poderia apenas apressar sua destruição, e que ele deve priorizar a felicidade de Elizabeth e de seu pai acima de seu medo das ameaças do monstro.",
+        "cast": [
+          "elizabeth-lavenza",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0033.07",
+        "ordinal": 26,
+        "index": 7,
+        "tension": 3,
+        "summary": "O narrador escreveu uma carta calma e afetuosa a Elizabeth, expressando profunda devoção enquanto ocultava um segredo terrível que pretendia revelar apenas no dia seguinte ao casamento, suplicando-lhe que não o mencionasse antes.",
+        "cast": [
+          "elizabeth-lavenza"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0033.08",
+        "ordinal": 26,
+        "index": 8,
+        "tension": 3,
+        "summary": "O narrador retornou a Genebra, onde Elizabeth notou seu estado esquálido e o próprio declínio de sua vivacidade. Sua breve tranquilidade deu lugar a acessos de loucura e desespero, dos quais apenas a voz gentil e a compaixão de Elizabeth podiam atraí-lo temporariamente, embora o remorso não oferecesse paz duradoura.",
+        "cast": [
+          "elizabeth-lavenza"
+        ],
+        "setting": null,
+        "setting_name": "Geneva",
+        "pov": null
+      },
+      {
+        "id": "sc.0033.09",
+        "ordinal": 26,
+        "index": 9,
+        "tension": 4,
+        "summary": "Victor aceitou casar-se com Elizabeth em dez dias, escondendo seu pavor de que a ameaça do monstro tornava o desfecho inevitável, enquanto os preparativos eram feitos e o casal planejava passar a lua de mel na Villa Lavenza, às margens de Como.",
+        "cast": [
+          "elizabeth-lavenza",
+          "god",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "victor"
+      },
+      {
+        "id": "sc.0033.10",
+        "ordinal": 26,
+        "index": 10,
+        "tension": 3,
+        "summary": "Victor e Elizabeth viajam por água no dia de seu casamento, passando pelo Monte Salêve, Montalègre e Monte Branco antes de desembarcar em Evian ao pôr do sol. Embora o dia fosse por fora belo e Elizabeth tentasse se mostrar alegre, sua melancolia persistiu, e Victor sentiu seus velhos cuidados e medos renascerem ao tocar terra firme.",
+        "cast": [
+          "elizabeth-lavenza",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "victor"
+      },
+      {
+        "id": "sc.0034.01",
+        "ordinal": 27,
+        "index": 1,
+        "tension": 4,
+        "summary": "Depois de desembarcar às oito horas, Victor e Elizabeth caminham pela margem antes de se recolherem a uma pousada, quando uma tempestade violenta se levanta sobre o lago. Victor, consumido pelo medo e segurando uma pistola escondida, é incapaz de explicar sua agitação a Elizabeth, que treme diante de seu sofrimento.",
+        "cast": [
+          "elizabeth-lavenza",
+          "victor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "victor"
+      },
+      {
+        "id": "sc.0034.02",
+        "ordinal": 27,
+        "index": 2,
+        "tension": 5,
+        "summary": "Depois de instar sua esposa a se recolher por segurança, o narrador vasculhou a casa em vão, até que um grito terrível vindo do quarto dela o fez correr para dentro e encontrá-la sem vida, arremessada sobre a cama, vítima do assassino que ele temia.",
+        "cast": [
+          "elizabeth-lavenza"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0034.03",
+        "ordinal": 27,
+        "index": 3,
+        "tension": 5,
+        "summary": "Victor encontrou o corpo assassinado de sua esposa na pousada, atirou no monstro na janela, mas errou quando ele mergulhou no lago, e depois partiu para Genebra, onde seu pai morreu pouco depois dele. Consumido pelo luto e pela fúria, Victor foi internado como louco, mas ao ser liberado jurou vingança e pediu a um magistrado que o ajudasse a capturar o assassino.",
+        "cast": [
+          "elizabeth-lavenza",
+          "ernest",
+          "henry-clerval",
+          "justine-moritz",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0034.04",
+        "ordinal": 27,
+        "index": 4,
+        "tension": 3,
+        "summary": "O narrador entrega sua história a um magistrado genebense e exige a perseguição da criatura, mas o magistrado, intimidado pela fúria do narrador, porém convencido de que ele parece louco, expressa dúvida sobre alguma vez capturar o monstro, e o narrador sai furioso para considerar outros meios de agir.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.01",
+        "ordinal": 28,
+        "index": 1,
+        "tension": 4,
+        "summary": "Consumido pela fúria e pelo desejo de vingança, o narrador resolveu deixar Genebra para sempre, levando dinheiro e as joias de sua mãe. Depois de vaguear pelo mundo suportando grandes privações, retornou ao cemitério onde estavam enterrados William, Elizabeth e seu pai, em busca de alguma pista para rastrear seu inimigo.",
+        "cast": [
+          "elizabeth-lavenza",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.02",
+        "ordinal": 28,
+        "index": 2,
+        "tension": 4,
+        "summary": "Tendo jurado vingança contra o demônio responsável pelo assassinato de seus amigos, o narrador deparou-se com uma risada diabólica ecoando pelas montanhas e uma voz que se declarava satisfeita por ele ter escolhido viver. Ele se lançou na direção do som, mas a figura o escapou, embora a lua cheia tenha iluminado brevemente sua forma sinistra enquanto fugia.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.03",
+        "ordinal": 28,
+        "index": 3,
+        "tension": 3,
+        "summary": "O narrador relata a perseguição de meses ao daemon pelo Ródano, pelo Mediterrâneo e pelas terras selvagens da Tartária e da Rússia, suportando frio, fome e sede enquanto recebia ocasionalmente provisões e orientações misteriosas que o sustentaram através daquelas paisagens áridas.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.04",
+        "ordinal": 28,
+        "index": 4,
+        "tension": 3,
+        "summary": "Enquanto o narrador perseguia seu criador para o norte, através de frio e neve cada vez mais severos, sustentado apenas pelos sonhos de sua amada Elizabeth, de seu pai e de Clerval, o demônio deixava inscrições provocadoras em árvores e pedras para incitá-lo a seguir em frente. Ao finalmente chegar à beira do oceano congelado, o narrador ajoelhou-se em gratidão ao seu espírito guia, resolvido a confrontar seu adversário apesar da dureza da paisagem.",
+        "cast": [
+          "elizabeth-lavenza",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.05",
+        "ordinal": 28,
+        "index": 5,
+        "tension": 4,
+        "summary": "Após providenciar um trenó e cães, o narrador perseguiu o demônio pelas nevascas até chegar a uma aldeia litorânea e soube que o demônio já havia partido através do gelo do mar com provisões roubadas e cães tomados. Consumido pela raiva e pela vingança, o narrador trocou seu trenó de terra por um adequado ao Oceano Congelado e partiu sozinho sobre os gelos traiçoeiros, suportando enormes adversidades e montanhas rugosas de gelo em sua busca implacável.",
+        "cast": [],
+        "setting": null,
+        "setting_name": "Frozen Ocean",
+        "pov": null
+      },
+      {
+        "id": "sc.0035.06",
+        "ordinal": 28,
+        "index": 6,
+        "tension": 5,
+        "summary": "Depois de semanas de perseguição por um terreno gelado, o narrador finalmente avista o trenó de seu inimigo e vai ganhando terreno por dois dias, até que a separação se torna definitiva quando uma onda de fundo racha o gelo sob ele, deixando-o à deriva em um bloco flutuante que diminui a cada instante.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.07",
+        "ordinal": 28,
+        "index": 7,
+        "tension": 4,
+        "summary": "O narrador moribundo relata como chegou ao navio após meses de sofrimento sobre um bloco de gelo, perdendo vários cães e quase perecendo, e suplica a Walton que jure vingança contra seu inimigo caso sobreviva à morte do narrador.",
+        "cast": [
+          "elizabeth-lavenza",
+          "henry-clerval",
+          "justine-moritz",
+          "victor",
+          "william"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.08",
+        "ordinal": 28,
+        "index": 8,
+        "tension": 3,
+        "summary": "Walton registra em suas cartas a Margaret que o relato de Frankenstein sobre a criatura a deixou em horror, e que as emoções de Frankenstein oscilavam violentamente entre raiva e desespero enquanto narrava. Walton observa que Frankenstein se recusou a explicar como a criatura foi formada, advertindo contra tamanha curiosidade, e mais tarde corrigiu e ampliou as anotações de Walton para garantir que sua história fosse preservada por completo.",
+        "cast": [
+          "felix",
+          "frankenstein",
+          "margaret",
+          "safie"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.09",
+        "ordinal": 28,
+        "index": 9,
+        "tension": 3,
+        "summary": "Uma semana se passou, durante a qual o narrador foi profundamente afetado pela história extraordinária e pelos modos elevados do hóspede, sentindo que o hóspede acredita que suas visitas oníricas são seres reais de um mundo distante, o que confere uma solenidade às suas divagações. Suas conversas se estendem além de sua própria história para a literatura em geral, onde o hóspede exibe um conhecimento e uma eloquência ilimitados que commovem o narrador a lágrimas.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.10",
+        "ordinal": 28,
+        "index": 10,
+        "tension": 3,
+        "summary": "Victor conta a seu companheiro como sua ambição juvenil e seu orgulho de criar um ser sensível e racional um dia o sustentaram, mas agora, com todas as suas esperanças destruídas, ele se compara a um arcanjo acorrentado no inferno eterno. Ele lamenta ter finalmente encontrado um amigo nos mares desertos a quem anseia manter, mas teme perdê-lo.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.11",
+        "ordinal": 28,
+        "index": 11,
+        "tension": 3,
+        "summary": "Victor Frankenstein diz a Walton que nenhum novo vínculo pode substituir a perdida Elizabeth e Clerval, e que ele deve perseguir e destruir o ser a quem deu vida antes de poder permitir que morra.",
+        "cast": [
+          "elizabeth-lavenza",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.12",
+        "ordinal": 28,
+        "index": 12,
+        "tension": 4,
+        "summary": "No dia dois de setembro, o narrador escreve uma carta à sua irmã Margaret a partir de um navio preso entre montanhas de gelo sem perspectiva de escape, expressando o receio de que seus próprios planos colocaram sua tripulação em perigo e imaginando a angústia de Margaret por nunca mais ter notícias dele. Descreve como um infeliz hóspede sustenta o moral com encorajamento eloquente, embora tema que cada dia de atraso aprofunde o desespero até a revolta.",
+        "cast": [
+          "margaret"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.13",
+        "ordinal": 28,
+        "index": 13,
+        "tension": 4,
+        "summary": "Walton registra os momentos finais de Frankenstein a bordo do navio enquanto retornam em direção à Inglaterra: o criador adoecido insiste que não pode abandonar seu propósito de destruir a criatura, desmaia após declarar sua resolução e tem apenas algumas horas de vida segundo o cirurgião. Em suas últimas palavras, Frankenstein insta Walton a completar a destruição da criatura, refletindo que teve razão em recusar-lhe uma companheira e que a malignidade do ser tornou sua morte uma necessidade.",
+        "cast": [
+          "frankenstein"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.14",
+        "ordinal": 28,
+        "index": 14,
+        "tension": 4,
+        "summary": "Em seu leito de morte a bordo do navio, Victor Frankenstein suplica a Walton que evite a ambição e o adverte contra a criatura, e então morre nos braços de Walton. Walton escreve à sua irmã Margaret sobre sua dor e resolve buscar consolo na Inglaterra, mas é interrompido por um som rouco vindo do compartimento onde a criatura ainda permanece ao lado do corpo de Victor.",
+        "cast": [
+          "frankenstein",
+          "margaret"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.15",
+        "ordinal": 28,
+        "index": 15,
+        "tension": 4,
+        "summary": "O narrador relata como entrou na cabana e encontrou os restos de seu amigo infeliz, enquanto uma forma gigantesca e desajeitada pairava sobre o caixão. Ao ouvir a aproximação do narrador, a figura saltou em direção à janela, revelando um rosto de repugnante feiura que fez o narrador fechar os olhos involuntariamente, antes de a criatura se virar de volta com gestos da mais selvagem fúria.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.16",
+        "ordinal": 28,
+        "index": 16,
+        "tension": 4,
+        "summary": "O narrador enfrenta a criatura ao lado do cadáver de seu amigo e ouve o monstro relatar como o assassinato de Clerval e a morte de Elizabeth completaram sua vingança, mas o narrador rejeita seu remorso como hipócrita.",
+        "cast": [
+          "frankenstein",
+          "henry-clerval"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0035.17",
+        "ordinal": 28,
+        "index": 17,
+        "tension": 4,
+        "summary": "A criatura proferisce um discurso final a bordo do navio, declarando seu remorso pelos assassinatos que cometeu e sua intenção de se imolar sobre uma pira funerária no extremo mais setentrional do globo, antes de saltar da janela do camarote sobre o bloco de gelo e desaparecer na escuridão.",
+        "cast": [
+          "felix",
+          "frankenstein"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      }
+    ],
+    "threads": [],
+    "arcs": [
+      {
+        "id": "arc.frankenstein.01",
+        "start": 1,
+        "end": 28,
+        "wn": "Capítulos 1–29",
+        "reveal": {
+          "wn": [
+            1,
+            1
+          ],
+          "name": [
+            28,
+            17
+          ],
+          "peak": [
+            9,
+            3
+          ]
+        },
+        "peak": 9
+      }
+    ],
+    "curve": [
+      {
+        "ordinal": 1,
+        "tension": 2.333
+      },
+      {
+        "ordinal": 2,
+        "tension": 2.0
+      },
+      {
+        "ordinal": 3,
+        "tension": 3.333
+      },
+      {
+        "ordinal": 4,
+        "tension": 2.0
+      },
+      {
+        "ordinal": 5,
+        "tension": 2.0
+      },
+      {
+        "ordinal": 6,
+        "tension": 2.667
+      },
+      {
+        "ordinal": 7,
+        "tension": 3.0
+      },
+      {
+        "ordinal": 8,
+        "tension": 4.333
+      },
+      {
+        "ordinal": 9,
+        "tension": 2.0
+      },
+      {
+        "ordinal": 10,
+        "tension": 4.0
+      },
+      {
+        "ordinal": 11,
+        "tension": 4.333
+      },
+      {
+        "ordinal": 12,
+        "tension": 3.5
+      },
+      {
+        "ordinal": 13,
+        "tension": 3.25
+      },
+      {
+        "ordinal": 14,
+        "tension": 2.667
+      },
+      {
+        "ordinal": 15,
+        "tension": 2.0
+      },
+      {
+        "ordinal": 16,
+        "tension": 3.0
+      },
+      {
+        "ordinal": 17,
+        "tension": 3.0
+      },
+      {
+        "ordinal": 18,
+        "tension": 3.0
+      },
+      {
+        "ordinal": 19,
+        "tension": 3.667
+      },
+      {
+        "ordinal": 20,
+        "tension": 3.5
+      },
+      {
+        "ordinal": 21,
+        "tension": 2.4
+      },
+      {
+        "ordinal": 22,
+        "tension": 3.25
+      },
+      {
+        "ordinal": 23,
+        "tension": 4.0
+      },
+      {
+        "ordinal": 24,
+        "tension": 3.75
+      },
+      {
+        "ordinal": 25,
+        "tension": 3.3
+      },
+      {
+        "ordinal": 26,
+        "tension": 4.25
+      },
+      {
+        "ordinal": 27,
+        "tension": 3.706
+      }
+    ]
+  }
+}

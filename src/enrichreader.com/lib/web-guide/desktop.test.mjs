@@ -51,8 +51,11 @@ test('reader adapts navigation, panel columns and modal placement across desktop
       assert.equal(new URL(page.url()).searchParams.get('c'), '9');
       const cards = page.locator('[data-hub-known] [data-hub-row]:visible');
       const first = await cards.nth(0).boundingBox(), second = await cards.nth(1).boundingBox();
-      if (width >= 768) assert.ok(Math.abs(first.y - second.y) < 2 && second.x > first.x);
-      else assert.ok(second.y > first.y);
+      assert.ok(Math.abs(first.y - second.y) < 2 && second.x > first.x);
+      if (width >= 1024) {
+        const third = await cards.nth(2).boundingBox();
+        assert.ok(Math.abs(first.y - third.y) < 2 && third.x > second.x);
+      }
     }
     // The same server-rendered document must reflow with scripts disabled.
     const noJS = await browser.newPage({ javaScriptEnabled: false });

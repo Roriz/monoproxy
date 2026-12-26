@@ -1081,7 +1081,7 @@ button.hbar-col.is-future {
 
 @media (max-width: 46rem) {
   .bento-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1170,6 +1170,7 @@ button.hbar-col.is-future {
 }
 
 .bar-fill-ours {
+  width: 15%;
   background: var(--accent);
 }
 
@@ -1308,20 +1309,31 @@ figure.shot figcaption {
   }
 }
 
-/* 5. Cameras you can use — Aperture Hardware Cards */
+/* 5. Devices: the landing page's cards and /install/ */
+.section-lead {
+  max-width: 46rem;
+}
+
+.device-group {
+  margin-top: var(--sp-6);
+  scroll-margin-top: var(--sp-4);
+}
+
+.device-group-title {
+  font-size: var(--fs-lg);
+}
+
 .device-grid {
+  list-style: none;
+  margin: var(--sp-3) 0 0;
+  padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
   gap: var(--sp-4);
 }
 
-@media (max-width: 52rem) {
-  .device-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
 .device-card {
+  position: relative;
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--r-lg);
@@ -1340,22 +1352,183 @@ figure.shot figcaption {
 .device-icon {
   color: var(--accent);
   flex: none;
-  margin-top: 2px;
 }
 
-.device-card h3 {
-  font-size: var(--fs-md);
+.device-name {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* the whole card is the link */
+.device-name::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-lg);
+}
+
+.device-name:focus-visible {
+  outline: 0;
+}
+
+.device-name:focus-visible::after {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.device-card:hover {
+  border-color: var(--accent);
 }
 
 .device-card p {
   color: var(--text-muted);
 }
 
-.spec-pills {
+.device-foot {
   margin-top: auto;
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
   gap: var(--sp-2);
+}
+
+.device-go {
+  color: var(--accent);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.device-next {
+  margin-top: var(--sp-6);
+}
+
+.device-next h2,
+.device-next h3 {
+  font-size: var(--fs-lg);
+  margin-bottom: var(--sp-3);
+}
+
+.device-next ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: var(--sp-2);
+  max-width: 46rem;
+}
+
+.gains-title {
+  font-size: var(--fs-lg);
+  margin: var(--sp-6) 0 var(--sp-3);
+}
+
+/* One device's install page */
+.install-head {
+  max-width: 46rem;
+}
+
+.install-head h1 {
+  margin: var(--sp-3) 0;
+}
+
+.install {
+  display: grid;
+  grid-template-columns: minmax(0, 46rem) minmax(0, 16rem);
+  gap: var(--sp-7);
+  align-items: start;
+}
+
+.install-title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin: var(--sp-3) 0;
+}
+
+.install-title h1 {
+  margin: 0;
+}
+
+.install-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: var(--sp-4);
+  border-radius: var(--r-md);
+}
+
+.install .doc > p:first-of-type {
+  margin-top: var(--sp-4);
+}
+
+.install .doc ol {
+  gap: var(--sp-3);
+}
+
+.install .doc li > p {
+  margin-bottom: var(--sp-2);
+}
+
+.install .doc li::marker {
+  font-weight: 600;
+}
+
+.code-box {
+  margin: 0 0 var(--sp-3);
+}
+
+.code-box .terminal-code {
+  padding: var(--sp-4) var(--sp-4) var(--sp-2);
+}
+
+.code-box code {
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+.code-copy {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--sp-3);
+  padding: 0 var(--sp-3) var(--sp-3);
+}
+
+.install-others {
+  position: sticky;
+  top: var(--sp-5);
+  margin-top: var(--sp-3);
+  background: var(--surface);
+  border-radius: var(--r-lg);
+  padding: var(--sp-5);
+}
+
+.install-others ul {
+  list-style: none;
+  margin: var(--sp-2) 0;
+  padding: 0;
+}
+
+.install-others li > * {
+  display: block;
+  padding: var(--sp-2) 0;
+}
+
+.install-others [aria-current] {
+  font-weight: 600;
+}
+
+@media (max-width: 56rem) {
+  .install {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+  }
+  .install-others {
+    position: static;
+  }
 }
 
 /* 6. Setup — Vaultgold/Akor Dark Terminal Card */

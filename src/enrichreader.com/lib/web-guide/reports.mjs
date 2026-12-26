@@ -48,7 +48,7 @@ export function reportRecord(guide, input) {
   if (input.alert_variant != null && !alertVariants.includes(input.alert_variant)) throw new ReportError(400, 'Invalid alert');
   return {
     id: input.id.toLowerCase(), guide: guide.series, guide_state: guide.state,
-    view_query: view.toString(), page_path: path, page_type: route.type === 'home' ? position ? 'painel' : 'gate' : route.type,
+    view_query: view.toString(), page_path: path, page_type: route.type === 'home' ? position ? 'wiki' : 'gate' : route.type,
     scope: input.scope, card: input.scope === 'guia' ? null : input.card,
     entity: entity?.slug ?? null,
     fields: input.scope === 'guia' ? [] : input.scope === 'sheet' || input.card === 'ficha' ? reportFields(guide, entity, position, input.scope) : cardSnapshot(viewGuide, route, entities, position, input.card, entity, viewURL),

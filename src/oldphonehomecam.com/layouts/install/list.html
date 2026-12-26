@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="doc-back">
+  <a href="/">‹ {{ .Site.Params.siteName }}</a>
+</div>
+<div class="install-head">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</div>
+{{ partial "devices.html" (dict "h" "h2") }}
+{{ end }}

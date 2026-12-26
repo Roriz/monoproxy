@@ -45,7 +45,16 @@ const assets = new Map([
   ['/web-guide/search.mjs', ['lib/web-guide/search.mjs', 'text/javascript']],
   ['/web-guide/hub.js', ['static/web-guide/hub.js', 'text/javascript']],
   ['/web-guide/position.mjs', ['lib/web-guide/position.mjs', 'text/javascript']],
+  ['/web-guide/motion.js', ['static/web-guide/motion.js', 'text/javascript']],
+  ['/style/fonts.css', ['static/style/fonts.css', 'text/css']],
 ]);
+
+const artMime = path => {
+  if (/\.webp$/i.test(path)) return 'image/webp';
+  if (/\.png$/i.test(path)) return 'image/png';
+  if (/\.avif$/i.test(path)) return 'image/avif';
+  return 'image/jpeg';
+};
 
 
 let runtimeAccess = {};
@@ -84,7 +93,13 @@ export function createGuideServer({ guide = defaultGuide, guides = [guide], show
   for (const asset of Object.values(siteAssets)) guideAssets.set(asset.path, [`static${asset.path}`, asset.type]);
   for (const entry of showcases) for (const asset of [entry.qr, entry.phone_still].filter(Boolean)) guideAssets.set(asset.path, [`static${asset.path}`, asset.type ?? 'image/webp']);
   for (const entry of showcases) if (entry.video_url) guideAssets.set(entry.video_url.captions, [`static${entry.video_url.captions}`, 'text/vtt']);
-  for (const value of guides) for (const asset of Object.values(value.presentation.assets ?? {})) guideAssets.set(asset.path, [`static${asset.path}`, asset.type]);
+  for (const value of guides) {
+    for (const asset of Object.values(value.presentation.assets ?? {})) guideAssets.set(asset.path, [`static${asset.path}`, asset.type]);
+    const visual = value.presentation.visual ?? {};
+    for (const artPath of [visual.cover_url, visual.hero_backdrop_url, ...Object.values(value.presentation.entity_art ?? {}).map(entry => entry.url)].filter(Boolean)) {
+      guideAssets.set(artPath, [`static${artPath}`, artMime(artPath)]);
+    }
+  }
   return http.createServer(async (req, res) => {
     try {
       const url = new URL(req.url, 'http://localhost');
@@ -105,13 +120,16 @@ export function createGuideServer({ guide = defaultGuide, guides = [guide], show
         if (req.method === 'GET') await inbox.opened({ series: `showcase-${allowed.showcase.publisher.slug}`, publisher: allowed.showcase.publisher.slug, title: allowed.showcase.publisher.name }, allowed.token_hash, req, new Date(), true).catch(() => console.error('Operator inbox unavailable'));
         res.writeHead(200, headers); res.end(req.method === 'HEAD' ? undefined : html); return;
       }
-      const requestedSeries = url.pathname.match(/^\/guia\/([a-z0-9-]+)(?:\/|$)/)?.[1];
+      const requestedSeries = url.pathname.match(/^\/(?:guia|guia-assets)\/([a-z0-9-]+)(?:\/|$)/)?.[1];
       const guide = catalog.get(requestedSeries) ?? sourceGuide;
       const guidePath = guideHome(guide);
-      const inGuide = url.pathname === guidePath || url.pathname.startsWith(`${guidePath}/`);
+      const inGuide = url.pathname === guidePath || url.pathname.startsWith(`${guidePath}/`) || url.pathname.startsWith(`/guia-assets/${guide.series}/`);
       if (requestedSeries && requestedSeries !== 'sitemap' && !catalog.has(requestedSeries)) { res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' }); res.end(operatorHTML(accessError(404, publicCount), req)); return; }
       let authorization;
-      let renderedGuide = { ...guide, site: siteConfig };
+      const langParam = url.searchParams.get('lang');
+      const wantsPT = langParam === 'pt-BR' || (langParam !== 'en' && /(?:^|;\s*)er_lang=pt-BR(?:;|$)/.test(req.headers.cookie ?? ''));
+      const activeGuide = wantsPT && guide.locales?.['pt-BR'] ? guide.locales['pt-BR'] : guide;
+      let renderedGuide = { ...activeGuide, site: siteConfig, ...(guide.locales?.['pt-BR'] ? { bilingual: true } : {}) };
       if (inGuide) {
         authorization = guideAccess(guide, url, req.headers['user-agent'], accessBySeries[guide.series] ?? {});
         if (authorization.status !== 200) {
@@ -169,23 +187,24 @@ export function createGuideServer({ guide = defaultGuide, guides = [guide], show
       if (!['GET', 'HEAD'].includes(req.method)) {
         res.writeHead(405, { Allow: 'GET, HEAD' }); res.end(); return;
       }
-      const asset = guideAssets.get(url.pathname);
+      const fontFile = url.pathname.match(/^\/style\/fonts\/([a-z0-9-]+\.woff2)$/)?.[1];
+      const asset = guideAssets.get(url.pathname) ?? (fontFile ? [`static/style/fonts/${fontFile}`, 'font/woff2'] : null);
       let html;
       let type = 'text/html; charset=utf-8';
       if (asset) {
-        html = await readFile(resolve(site, asset[0])); type = asset[1].startsWith('image/') ? asset[1] : `${asset[1]}; charset=utf-8`;
+        html = await readFile(resolve(site, asset[0])); type = asset[1].startsWith('image/') || asset[1].startsWith('font/') ? asset[1] : `${asset[1]}; charset=utf-8`;
       } else if (url.pathname === '/guia/sitemap.xml') {
         type = 'application/xml; charset=utf-8';
         html = sitemapXML ??= `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${guideSitemapXML(guideSitemapPaths(guides, siteConfig))}</urlset>`;
       } else if (url.pathname === '/guia' || url.pathname === '/guia/') {
         html = shelfHTML ??= renderShelf(guides, siteConfig, siteAssets);
       } else if (inGuide) {
-        const route = guideRoute(guide, url.pathname);
+        const route = guideRoute(renderedGuide, url.pathname);
         if (route.redirect) {
           res.writeHead(301, { Location: route.redirect + url.search, 'Cache-Control': 'max-age=86400' }); res.end(); return;
         }
         if (route.legacy) {
-          res.writeHead(301, { Location: entityPath(guide, route.entity) + url.search, 'Cache-Control': 'max-age=86400' }); res.end(); return;
+          res.writeHead(301, { Location: entityPath(renderedGuide, route.entity) + url.search, 'Cache-Control': 'max-age=86400' }); res.end(); return;
         }
         html = renderGuide(renderedGuide, url);
         if (guide.state === 'private' && req.method === 'GET' && route.type === 'home' && !url.searchParams.has('l') && !url.searchParams.has('c')) await inbox.opened(renderedGuide, authorization.token_hash, req).catch(error => console.error('Operator inbox unavailable'));

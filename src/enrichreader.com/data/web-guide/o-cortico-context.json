@@ -1,0 +1,5143 @@
+{
+  "provenance": {
+    "package_sha256": "c83c959343c63db2959036353d867a86dad7a6043d0670aa75e44c1266a52a15"
+  },
+  "world": [
+    {
+      "slug": "bahia",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Bahia",
+            "definition": "Bahia é mencionada como destino fictício para o qual o senhor de Bertoleza teria sido enganado: João Romão fez passar ao antigo dono da escrava que ela havia fugido para a Bahia, quando na verdade a carta de liberdade era forjada."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "botafogo",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Botafogo",
+            "definition": "Botafogo é o bairro onde João Romão trabalhou como empregado de um vendeiro e onde se estabeleceu com sua própria taverna. É também o local onde os cortiços alastravam e onde o projeto da estalagem de João Romão estava destinado a eliminá-los."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 19,
+          "set": {
+            "definition": "Botafogo é o bairro onde João Romão se estabeleceu com sua taverna e onde os eventos do cortiço ocorrem. Toda a gente do lugar conhece a situação de João Romão com a crioula, e tanto o Miranda quanto o outro vizinho acompanham com curiosidade o desenlace."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 21,
+          "set": {
+            "definition": "Botafogo é o bairro onde João Romão trabalhou como empregado de um vendeiro e onde se estabeleceu com sua própria taverna. É também o local onde os cortiços alastravam e onde o projeto da estalagem de João Romão estava destinado a eliminá-los."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "estalagem-de",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Estalagem de",
+            "definition": "A Estalagem de São Romão é o grande cortiço construído por João Romão, composto de noventa e cinco casinhas alugadas por mês e tinas de lavar por dia. Tem frente com muro de dez palmos coroado de cacos de vidro e um portão central com lanterna de vidraças vermelhas. As moradoras do cortiço tinham preferência e não pagavam para lavar nas tinas."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "europa",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Europa",
+            "definition": "Europa é o continente de origem dos portugueses mencionados na narrativa — Miranda é descrito como português rico que já não tem pátria na Europa, e João Romão passa a receber mercadorias diretamente da Europa, como vinho de Portugal."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "juiz-de-fora",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Juiz de Fora",
+            "definition": "Juiz de Fora é a cidade onde residia o velho cego que era senhor de Bertoleza, a quitandeira vizinha de João Romão."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "peixe",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Peixe"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "portugal",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Portugal",
+            "definition": "Portugal é mencionado como origem das mercadorias que João Romão passou a receber diretamente, em vez de comprá-las a quintos nos armazéns fornecedores locais."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 14,
+          "set": {
+            "definition": "Portugal é o país de origem de onde se diz que vêm certos hábitos, como o vício de comer e ao mesmo tempo falar mal do que se come."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 16,
+          "set": {
+            "definition": "Portugal é mencionado como origem das mercadorias que João Romão passou a receber diretamente, em vez de comprá-las a quintos nos armazéns fornecedores locais."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rua-do-hospicio",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Rua do Hospício",
+            "definition": "Rua do Hospício é uma rua onde Miranda, negociante português, mantinha uma loja de fazendas por atacado antes de se mudar para o sobrado comprado à direita da venda."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "sao-romao",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "São Romão",
+            "definition": "São Romão é o nome dado ao grande cortiço que se formou a partir de três pequenas casinhas construídas pelo vendeiro, situadas nos fundos da sua bodega. O terreno foi sendo conquistado gradualmente e, com um muro e portão na frente, recebeu uma tabuleta com o nome \"Estalagem de São Romão\", onde se alugavam casinhas e tinas para lavadeiras."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 13,
+          "set": {
+            "definition": "São Romão é o nome dado ao grande cortiço que se formou a partir de três pequenas casinhas construídas pelo vendeiro, situadas nos fundos da sua bodega. O terreno foi sendo conquistado gradualmente e, com um muro e portão na frente, recebeu uma tabuleta com o nome \"Estalagem de São Romão\", onde se alugavam casinhas e tinas para lavadeiras. Seus moradores eram apelidados de \"Carapicus\", em rivalidade com os \"Cabeça-de-Gato\" da estalagem rival."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 14,
+          "set": {
+            "definition": "São Romão é o nome dado ao grande cortiço que se formou a partir de três pequenas casinhas construídas pelo vendeiro, situadas nos fundos da sua bodega. O terreno foi sendo conquistado gradualmente e, com um muro e portão na frente, recebeu uma tabuleta com o nome \"Estalagem de São Romão\", onde se alugavam casinhas e tinas para lavadeiras."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "brasil",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "Brasil",
+            "definition": "O Brasil é visto pelos personagens deste capítulo com profunda amargura. Botelho o amaldiçoa por considerá-lo útil apenas para enriquecer portugueses, enquanto o deixa na penúria. Miranda, por sua vez, já havia dito a um colega que o Brasil era uma 'cavalgadura carregada de dinheiro', mas agora reflete amargamente que nada possui em nome próprio, preso a uma terra que o aprisiona como o dote da esposa prende sua casa comercial. João Romão, a quem Miranda inveja, é apresentado como o verdadeiro homem que sabe tirar proveito do Brasil."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "costa-d-africa",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "Costa d’África",
+            "definition": "A Costa d'África é mencionada por Miranda como uma metáfora para o lugar que o prende à sua casa comercial, da qual não consegue se separar."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "minas",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "Minas",
+            "definition": "Minas é a província de origem do jovem Henrique, filho de um fazendeiro importante que era dos melhores clientes da casa comercial de Miranda. Henrique chega de Minas à corte para completar seus estudos preparatórios antes de entrar na Academia de Medicina."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "ouvidor",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "Ouvidor",
+            "definition": "A rua do Ouvidor é uma rua do Rio de Janeiro onde fica uma charutaria que Botelho frequentava diariamente, de onde observava e comentava as pessoas que passavam."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rio-de-janeiro",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "Rio de Janeiro",
+            "definition": "O Rio de Janeiro é a cidade onde se passa boa parte da ação. Botelho tem a pretensão de conhecer toda a cidade e os segredos de cada morador, passando tardes em uma charutaria da rua do Ouvidor observando e comentando quem passa."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "africa",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "África",
+            "definition": "A África é mencionada como lugar onde Botelho afirmou ter estado mais de uma vez negociando escravos por conta própria, e também como metáfora amarga na boca de Miranda, que pergunta qual teria sido a sua própria 'África' — isto é, o preço que pagou para enriquecer."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "nascente",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "display_name": "Nascente",
+            "definition": "Nascente é a direção leste, referida como orientação solar: as paredes do cortiço que davam frente ao Nascente eram novas e caiadinhas, reverberando iluminadas pelo sol do dia de dezembro."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "sao-joao-batista",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "display_name": "São João Batista",
+            "definition": "A igreja de São João Batista é o local de culto onde Pombinha frequentava a missa aos domingos, e onde os moradores do cortiço podiam vê-la com sua aparência cuidadosa e elegante."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 12,
+          "set": {
+            "definition": "A igreja de São João Batista é o local onde se realiza a cerimônia de casamento de Pombinha e Costa, marcada para o meio-dia. A madrinha vai buscá-la de carro para levá-la até lá."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 13,
+          "set": {
+            "definition": "A igreja de São João Batista é o local de culto onde Pombinha frequentava a missa aos domingos, e onde os moradores do cortiço podiam vê-la com sua aparência cuidadosa e elegante."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "sao-diogo",
+      "versions": [
+        {
+          "ordinal": 4,
+          "set": {
+            "display_name": "São Diogo",
+            "definition": "São Diogo é o local onde se encontra uma pedreira em que Jerônimo estava empregado, mas da qual desgostou e quer passar adiante."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "america",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "América",
+            "definition": "A América refere-se ao continente americano, descrito como having zonas abrasadas, em contraposição às aldeias da infância de Jerônimo em sua terra natal europeia."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "corte",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Corte",
+            "definition": "A Corte é a capital do Brasil, para onde Jerônimo se dirigiu acreditando que todo homem bem-disposto encontrava oportunidades, fugindo das condições degradantes da lavoura."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "passeio-publico",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Passeio Público",
+            "definition": "O Passeio Público é um local de lazer a que Jerônimo e Piedade iam ocasionalmente à tarde, quando vestiam suas roupas de domingo."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "8",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "8",
+            "definition": "O número 8 é a casa das Dores, situada ao lado direito da casinha da mulata Rita Baiana, onde ela se preparava para receber um amigo com uma limpeza geral."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 7,
+          "set": {
+            "definition": "O número 8 é a casa das Dores, onde se realiza um jantar animado com brindes, cantos desafinados e muita comida e bebida. A das Dores convida a Rita Baiana para provar o seu zorô e vatapá."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "jacarepagua",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Jacarepaguá",
+            "definition": "Jacarepaguá é uma localidade de onde Rita Baiana retorna após três meses de ausência, durante os quais festevou e participou do entrudo pelo carnaval. Firmo, o mulato com quem ela vivia, também é associado a esse lugar."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "macau",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Macau",
+            "definition": "Macau é a origem de um velho xale usado por Dona Isabel, indicando procedência do tecido ou do objeto."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "norte",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Norte",
+            "definition": "O Norte é a região de origem de onde Rita Baiana prepara seus quitutes culinários."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 14,
+          "set": {
+            "definition": "O Norte é a região para onde uma família embarca, e cujo serviço de roupa apertada impede que Rita Baiana demore-se nas entrevistas com seu amante."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rua-de-sao-jorge",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Rua de São Jorge",
+            "definition": "Rua de São Jorge é um logradouro onde Libânia atualmente vive, segundo o relato de que ela faz má vida ali."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "corte-2",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Côrte",
+            "definition": "A Côrte (Rio de Janeiro) é o local de nascimento de Firmo, onde ele passou de seus doze aos vinte anos militando em diversas maltas de capoeira e atuando em eleições sob o sistema de voto indireto, ganhando influência junto a chefes de partido."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "jaco",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Jaço",
+            "definition": "O jaço é uma peça de vestuário usada sobre o peito da camisa, mencionada como parte do traje do tipógrafo Porfiro, que usava uma gravata de cor saltando em jaço frouxo."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "object"
+    },
+    {
+      "slug": "paraty",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Paraty",
+            "definition": "Paraty é uma bebida alcoólica (aguardente) mencionada como a escolha de Firmo e Porfiro ao chegarem à casa da Rita Baiana, onde pediram que a servisse com a muqueca bahiana."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "object"
+    },
+    {
+      "slug": "15",
+      "versions": [
+        {
+          "ordinal": 8,
+          "set": {
+            "display_name": "15",
+            "definition": "O número 15 é uma das casas do cortiço, onde Pombinha chegou à porta durante a confusão entre Bruno e Leocádia."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 12,
+          "set": {
+            "definition": "O número 15 é a casa do cortiço onde moram Pombinha e Dona Isabel; é o lar da noiva e de onde ela parte vestida de noiva para se casar."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "9",
+      "versions": [
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "9",
+            "definition": "O número 9 é o cômodo na estalagem onde Rita Baiana recebe Firmo, seu companheiro capadócio. É também o local para onde Firmo se retira quando encontra Rita com o português num dia de ciúmes."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "carls-berg",
+      "versions": [
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "Carls Berg",
+            "definition": "Carls Berg é uma marca de cerveja que Léonie pede para ser servida em garrafas durante uma reunião social, sendo distribuída generosamente aos presentes."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "object"
+    },
+    {
+      "slug": "catete",
+      "versions": [
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "Catete",
+            "definition": "Catete é um lugar onde ficavam algumas engomadeiras camaradas de Rita; Rita primeiro alojou Leocádia na casa dessas engomadeiras."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "angola",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Angola",
+            "definition": "Angola é referida apenas como origem da camisa de riscadinho que o taverneiro usava como vestuário habitual, descrito como símbolo de sua vida miserável e avarenta."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "bordeus",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Bordéus",
+            "definition": "Bordéus é mencionado como origem de vinhos transportados em caixas para a festa do sobrado do Barão do Freixal, ao lado do Porto."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rua-do-ouvidor",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Rua do Ouvidor",
+            "definition": "A Rua do Ouvidor é mencionada como um dos lugares de lazer e sociabilidade da cidade que o taverneiro considera ter frequentado, junto com teatros, bailes e passeios, como parte do estilo de vida civilizado que julga ter desperdiçado por sua economia excessiva."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "ordem-de-santo-antonio",
+      "versions": [
+        {
+          "ordinal": 11,
+          "set": {
+            "display_name": "Ordem de Santo Antônio",
+            "definition": "A Ordem de Santo Antônio é uma instituição religiosa da qual Jerônimo era irmão. Após ser gravemente ferido na briga com Firmo, ele é transportado em carro para o hospital sob os cuidados de sua esposa Piedade e de Rita, e no dia seguinte segue para a Ordem enquanto o vendeiro e seu bando lidam com a polícia."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "cabeca-de-gato",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Cabeça-de-Gato",
+            "definition": "O Cabeça-de-Gato é um cortiço rival que surgiu na mesma rua da estalagem de João Romão, de propriedade de um conselheiro abastado mas registrado em nome de um português. Seus moradores formaram um partido próprio com bandeira amarela, em rivalidade com os \"Carapicus\" do São Romão. Firmo mudou-se para lá com o Porfiro, tornando-se chefe de malta entre os moradores."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "carapicus",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Carapicus",
+            "definition": "Carapicus é o apelido dado aos moradores da estalagem São Romão de João Romão, tirado do nome do peixe que Bertoleza vendia à porta da taverna. Formam um partido rival dos habitantes do Cabeça-de-Gato, com pavilhão vermelho, e a rivalidade entre os dois grupos leva a brigas, denúncias e agressões."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "medicina",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Medicina",
+            "definition": "Medicina é a área de estudo cursada por Henrique, filho de Miranda, que foi aprovado no seu primeiro ano e veio visitar a família de Minas."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "rua-de-sao-joao-batista",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Rua de São João Batista",
+            "definition": "Rua de São João Batista é uma rua onde se localiza o casa de uma velha que cedia a cama mediante esmolas, usada por Firmo e Rita para seus encontros discretos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rua-direita",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Rua Direita",
+            "definition": "Rua Direita é uma via frequentada por João Romão em sua nova fase de ascensão social, onde ele aparecia com chapéu alto e guarda-chuva, passeando pela praça do comércio e pelos bancos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "sao-pedro-de-alcantara",
+      "versions": [
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "São Pedro de Alcântara",
+            "definition": "São Pedro de Alcântara é um teatro onde João Romão passou a assistir aos espetáculos da tarde, como parte de sua transformação em homem de aparência refinada."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "garnise",
+      "versions": [
+        {
+          "ordinal": 14,
+          "set": {
+            "display_name": "Garnisé",
+            "definition": "Garnisé é um botequim (espelunca) perto da praia, na Rua da Passagem, identificado por um galo à tabuleta, onde Firmo costumava beber com o Porfiro e onde Jerônimo é esperado à noite por seus conspiradores."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rua-da-passagem",
+      "versions": [
+        {
+          "ordinal": 14,
+          "set": {
+            "display_name": "Rua da Passagem",
+            "definition": "A Rua da Passagem é uma rua onde se localiza um botequim com um galo à tabuleta, defronte da farmácia nova, mencionado como ponto de referência."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rua-de-sorocaba",
+      "versions": [
+        {
+          "ordinal": 14,
+          "set": {
+            "display_name": "Rua de Sorocaba",
+            "definition": "Rua de Sorocaba é uma rua pelo qual seguem Jerônimo e seus companheiros, embriagados e excitados, antes de tomarem direção à praia rumo ao Garnisé."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "praia-da-lapa",
+      "versions": [
+        {
+          "ordinal": 15,
+          "set": {
+            "display_name": "Praia da Lapa",
+            "definition": "Praia da Lapa é um local por onde os personagens descem após parar no Catete, encharcados pela chuva forte; situam-se ali debaixo de um lampião quando Jerônimo para suando apesar do aguaceiro."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "praia-da-saudade",
+      "versions": [
+        {
+          "ordinal": 15,
+          "set": {
+            "display_name": "Praia da Saudade",
+            "definition": "Praia da Saudade é um local mencionado durante uma conversa entre os personagens, indicado como ponto onde alguém se encontra."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rua-da-gloria",
+      "versions": [
+        {
+          "ordinal": 15,
+          "set": {
+            "display_name": "Rua da Glória",
+            "definition": "Rua da Glória é uma rua onde há um botequim, apontado pelo Pataca como local para tomar algo quente; liga-se à praia por escadinhas e nelas os personagens se dirigem ao estabelecimento."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "travessa-da-passagem",
+      "versions": [
+        {
+          "ordinal": 15,
+          "set": {
+            "display_name": "Travessa da Passagem",
+            "definition": "Travessa da Passagem é uma rua onde há obras de uma casa em construção; foi ali que a mulher, após fugir da estalagem, dormiu antes de encontrar emprego com um velho solteiro."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "7",
+      "versions": [
+        {
+          "ordinal": 16,
+          "set": {
+            "display_name": "7",
+            "definition": "O número 7 é uma das casas do cortiço, onde reside a Machona (Leandra), que ali sai à porta ao amanhecer para acordar a família."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "rua-bambina",
+      "versions": [
+        {
+          "ordinal": 16,
+          "set": {
+            "display_name": "Rua Bambina",
+            "definition": "A Rua Bambina é uma rua do cortiço onde Roberto Papa-Defuntos encontrou Jerônimo por volta das duas da tarde, perto de onde pararam para conversar."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "babilonia",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Babilônia",
+            "definition": "Babilônia é o nome pelo qual João Romão se refere ao cortiço e suas construções — uma 'Babilônia desmantelada' que ele planeja reerguer e expandir com novas casas e um segundo andar."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "tesouro",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Tesouro",
+            "definition": "O Tesouro é a autoridade financeira do governo que emite as cédulas monetárias e que, por meio de prazo de circulação, torna inválidas as notas antigas — fato que motiva a indignação de João Romão ao descobrir que grande parte do dinheiro escondido por Libório estava prescrita."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "amazonas",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Amazonas",
+            "definition": "Amazonas é um estado brasileiro mencionado como referência às caboclas que, segundo o narrador, se apegam irracionalmente a homens brancos de quem se escravizam — comparação usada para descrever a devoção de Bertoleza."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "cidade-nova",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Cidade Nova",
+            "definition": "Cidade Nova é um bairro onde Jerônimo passou a morar com Rita após empregarse na pedreira de São Diogo. É também o local onde Jerônimo e sua companheira se instalaram com mobiliário confortável e arranjos domésticos cuidados."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "misericordia",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Misericórdia",
+            "definition": "Hospital onde foram levados os italianos feridos; um deles morreu no local e o outro permanecia em risco de vida."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "ordem",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Ordem",
+            "definition": "Instituição religiosa da qual Bruno era irmão; ele recolheu-se a ela após os acontecimentos que o envolveram."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "avenida",
+      "versions": [
+        {
+          "ordinal": 20,
+          "set": {
+            "display_name": "AVENIDA",
+            "definition": "Avenida São Romão é o novo nome da estalagem de João Romão, substituindo a antiga denominação 'Estalagem de São Romão'. Com a prosperidade desta, a estalagem rival do Cabeça-de-Gato encontra-se definitivamente vencida e em decadência."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "hospicio-de-pedro-11",
+      "versions": [
+        {
+          "ordinal": 21,
+          "set": {
+            "display_name": "Hospício de Pedro 11",
+            "definition": "O Hospício de Pedro II é uma instituição onde João Romão cogitou internar Bertoleza, mas descarta a ideia ao encontrar solução melhor: devolvê-la ao seu senhor."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "augusta",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Augusta",
+            "definition": "Augusta (Carne-Mole) é lavadeira do cortiço, casada com Alexandre e comadre de Léonie. Após a morte da filha pequena no incêndio, continua a vida na estalagem, sempre grávida e com ar triste. Sua porta ainda é frequentada por Pombinha e Léonie."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "avenida-sao-romao",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Avenida São Romão",
+            "definition": "Avenida São Romão é a rua onde fica o cortiço/estalagem de João Romão no bairro de Botafogo. Originalmente humilde e superpovoada, passa por uma transformação: os preços sobem, antigos hóspedes italianos são substituídos por famílias mais abastadas, e o local se aristocratiza, tornando-se um lugar mais respeitado com profissionais instalados."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "sao-paulo",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "São Paulo",
+            "definition": "São Paulo é mencionada como destino para onde João da Costa foge após descobrir a traição de Pombinha, abandonando-a e rompendo o casamento."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "casa-pascoal",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Casa Pascoal",
+            "definition": "Casa Pascoal é uma confeitaria na Rua do Ouvidor, movimentada e elegante, onde se servem doces, vinhos, lanches e encomendas de banquetes, frequentada por senhoras de seda, funcionários públicos e jornalistas."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "goncalves-dias",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Gonçalves Dias",
+            "definition": "Gonçalves Dias é um ponto de bondes na Rua do Ouvidor para onde os personagens descem ao sair da confeitaria."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "largo-da-carioca",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Largo da Carioca",
+            "definition": "Largo da Carioca é uma praça do Rio de Janeiro por onde passa o bonde de São Clemente e uma vitória, situada no trajeto entre São Clemente e a casa dos personagens."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "largo-de-sao-francisco",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Largo de São Francisco",
+            "definition": "O Largo de São Francisco é um espaço público de Botafogo para onde seguem João Romão, o Barão de Miranda e as suas famílias após um passeio, sendo descrito como destino de uma caminhada lenta e de passeio."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "porto",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Porto"
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "setubal",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Setúbal",
+            "definition": "Setúbal é uma cidade de Portugal cujos vinhos — o moscatel de Setúbal — são servidos na confeitaria durante o encontro da família Miranda com João Romão."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "sao-clemente",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "São Clemente",
+            "definition": "São Clemente é um bairro do Rio de Janeiro onde fica a estação de bonde que serve como transporte diário dos personagens, e também o destino de partida mencionada por Botelho como local onde planeja eliminar Bertoleza."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    }
+  ],
+  "mentions": [
+    {
+      "ordinal": 1,
+      "counts": {
+        "joao-romao": 20,
+        "botafogo": 2,
+        "juiz-de-fora": 1,
+        "bertoleza": 9,
+        "bahia": 1,
+        "peixe": 1,
+        "sao-romao": 2,
+        "dona-estela": 6,
+        "zulmirinha": 1,
+        "miranda": 17,
+        "rua-do-hospicio": 1,
+        "europa": 2,
+        "zulmira": 1,
+        "portugal": 1,
+        "estalagem-de": 1
+      },
+      "present": [
+        "bahia",
+        "bertoleza",
+        "botafogo",
+        "dona-estela",
+        "estalagem-de",
+        "europa",
+        "joao-romao",
+        "juiz-de-fora",
+        "miranda",
+        "peixe",
+        "portugal",
+        "rua-do-hospicio",
+        "sao-romao",
+        "zulmira",
+        "zulmirinha"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "counts": {
+        "miranda": 10,
+        "rua-do-hospicio": 2,
+        "portugal": 1,
+        "africa": 2,
+        "brasil": 3,
+        "dona-estela": 18,
+        "zulmira": 4,
+        "joao-romao": 2,
+        "costa-d-africa": 1,
+        "minas": 1,
+        "henrique": 7,
+        "botafogo": 1,
+        "henriquinho": 1,
+        "valentim": 4,
+        "leonor": 1,
+        "isaura": 1,
+        "botelho": 8,
+        "mirada": 1,
+        "rio-de-janeiro": 1,
+        "dona-estella": 1,
+        "ouvidor": 1,
+        "seu-botelho": 1
+      },
+      "present": [
+        "africa",
+        "botafogo",
+        "botelho",
+        "brasil",
+        "costa-d-africa",
+        "dona-estela",
+        "dona-estella",
+        "henrique",
+        "henriquinho",
+        "isaura",
+        "joao-romao",
+        "leonor",
+        "minas",
+        "mirada",
+        "miranda",
+        "ouvidor",
+        "portugal",
+        "rio-de-janeiro",
+        "rua-do-hospicio",
+        "seu-botelho",
+        "valentim",
+        "zulmira"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "counts": {
+        "miranda": 3,
+        "isaura": 1,
+        "dunga": 1,
+        "leonor": 1,
+        "machona": 5,
+        "leandra": 2,
+        "nenen": 3,
+        "ana-das-dores": 3,
+        "agostinho": 2,
+        "alexandre": 3,
+        "leonie": 1,
+        "juju": 1,
+        "augusta-carne-mole": 4,
+        "leocadia-2": 2,
+        "bruno": 1,
+        "bruxa": 3,
+        "paula": 1,
+        "joao-romao": 4,
+        "deus-padre": 2,
+        "florinda": 1,
+        "marciana": 2,
+        "dona-isabel": 4,
+        "pombinha": 3,
+        "joao-da-costa": 3,
+        "sao-joao-batista": 1,
+        "albino": 1,
+        "leocadia": 1,
+        "francesco": 1,
+        "henrique": 1,
+        "delporto": 1,
+        "andrea": 1,
+        "pompeo": 1,
+        "nha-rita": 1,
+        "rita-baiana": 2,
+        "firmo": 3,
+        "comendador": 1,
+        "rita": 2,
+        "dona-estela": 1,
+        "zulmira": 1,
+        "nascente": 1,
+        "manuel": 1,
+        "domingos": 3,
+        "bertoleza": 1,
+        "hercules": 2,
+        "joao": 1
+      },
+      "present": [
+        "agostinho",
+        "albino",
+        "alexandre",
+        "ana-das-dores",
+        "andrea",
+        "augusta-carne-mole",
+        "bertoleza",
+        "bruno",
+        "bruxa",
+        "comendador",
+        "delporto",
+        "deus-padre",
+        "domingos",
+        "dona-estela",
+        "dona-isabel",
+        "dunga",
+        "firmo",
+        "florinda",
+        "francesco",
+        "henrique",
+        "hercules",
+        "isaura",
+        "joao",
+        "joao-da-costa",
+        "joao-romao",
+        "juju",
+        "leandra",
+        "leocadia",
+        "leocadia-2",
+        "leonie",
+        "leonor",
+        "machona",
+        "manuel",
+        "marciana",
+        "miranda",
+        "nascente",
+        "nenen",
+        "nha-rita",
+        "paula",
+        "pombinha",
+        "pompeo",
+        "rita",
+        "rita-baiana",
+        "sao-joao-batista",
+        "zulmira"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "counts": {
+        "joao-romao": 10,
+        "machucas": 2,
+        "sao-diogo": 1,
+        "cristo": 1,
+        "leocadia-2": 1,
+        "bruxa": 1,
+        "machona": 1,
+        "augusta-carne-mole": 1,
+        "marciana": 1,
+        "maricas": 1,
+        "albino": 1,
+        "dona-isabel": 1,
+        "florinda": 2,
+        "nenen": 1,
+        "ana-das-dores": 1,
+        "bruno": 1,
+        "jeronimo": 1
+      },
+      "present": [
+        "albino",
+        "ana-das-dores",
+        "augusta-carne-mole",
+        "bruno",
+        "bruxa",
+        "cristo",
+        "dona-isabel",
+        "florinda",
+        "jeronimo",
+        "joao-romao",
+        "leocadia-2",
+        "machona",
+        "machucas",
+        "marciana",
+        "maricas",
+        "nenen",
+        "sao-diogo"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "counts": {
+        "jeronimo": 11,
+        "piedade-de-jesus": 6,
+        "machona": 2,
+        "augusta-carne-mole": 2,
+        "joao-romao": 4,
+        "bruxa": 1,
+        "florinda": 1,
+        "leocadia-2": 1,
+        "marciana": 1,
+        "dona-isabel": 1,
+        "albino": 1,
+        "maricas": 1,
+        "brasil": 2,
+        "corte": 1,
+        "passeio-publico": 1,
+        "deus-padre": 1,
+        "botafogo": 1,
+        "machucas": 1,
+        "manuel": 1,
+        "alexandre": 1,
+        "domingos": 1,
+        "marianita": 1,
+        "america": 1
+      },
+      "present": [
+        "albino",
+        "alexandre",
+        "america",
+        "augusta-carne-mole",
+        "botafogo",
+        "brasil",
+        "bruxa",
+        "corte",
+        "deus-padre",
+        "domingos",
+        "dona-isabel",
+        "florinda",
+        "jeronimo",
+        "joao-romao",
+        "leocadia-2",
+        "machona",
+        "machucas",
+        "manuel",
+        "marciana",
+        "marianita",
+        "maricas",
+        "passeio-publico",
+        "piedade-de-jesus"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "counts": {
+        "machona": 1,
+        "nenen": 1,
+        "agostinho": 1,
+        "albino": 2,
+        "miranda": 1,
+        "manuel": 1,
+        "leonor": 1,
+        "isaura": 1,
+        "domingos": 1,
+        "joao-romao": 1,
+        "bertoleza": 1,
+        "rita-baiana": 6,
+        "rita": 11,
+        "jacarepagua": 3,
+        "firmo": 3,
+        "bruno": 1,
+        "augusta-carne-mole": 2,
+        "florinda": 2,
+        "ana-das-dores": 2,
+        "marciana": 1,
+        "bruxa": 1,
+        "tia-paula": 1,
+        "dona-isabel": 2,
+        "macau": 1,
+        "pombinha": 7,
+        "joao-da-costa": 1,
+        "alexandre": 1,
+        "liborio": 2,
+        "leocadinha": 1,
+        "jeronimo": 1,
+        "piedade-de-jesus": 1,
+        "jeromo": 1,
+        "norte": 1,
+        "8": 1,
+        "luis": 1,
+        "libania": 1,
+        "virgem": 1,
+        "rua-de-sao-jorge": 1,
+        "deus-padre": 1
+      },
+      "present": [
+        "8",
+        "agostinho",
+        "albino",
+        "alexandre",
+        "ana-das-dores",
+        "augusta-carne-mole",
+        "bertoleza",
+        "bruno",
+        "bruxa",
+        "deus-padre",
+        "domingos",
+        "dona-isabel",
+        "firmo",
+        "florinda",
+        "isaura",
+        "jacarepagua",
+        "jeromo",
+        "jeronimo",
+        "joao-da-costa",
+        "joao-romao",
+        "leocadia-2",
+        "leocadinha",
+        "leonor",
+        "libania",
+        "liborio",
+        "luis",
+        "macau",
+        "machona",
+        "manuel",
+        "marciana",
+        "miranda",
+        "nenen",
+        "norte",
+        "piedade-de-jesus",
+        "pombinha",
+        "rita",
+        "rita-baiana",
+        "rua-de-sao-jorge",
+        "tia-paula",
+        "virgem"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "counts": {
+        "porfiro": 10,
+        "mestre-firmo": 1,
+        "rita-baiana": 4,
+        "rio-de-janeiro": 1,
+        "rita-babiana": 1,
+        "rita": 17,
+        "corte-2": 1,
+        "rita-bahiana": 2,
+        "bahia": 1,
+        "manduca-da-praia": 1,
+        "firmo": 12,
+        "jaco": 1,
+        "typographo": 1,
+        "paraty": 1,
+        "nenem": 1,
+        "machiona": 1,
+        "agostinho": 2,
+        "albino": 10,
+        "dona-isabel": 2,
+        "pombinha": 1,
+        "florinda": 3,
+        "alexandre": 11,
+        "augusta-carne-mole": 5,
+        "marciana": 1,
+        "bruno": 6,
+        "jeronimo": 9,
+        "machona": 1,
+        "nenen": 2,
+        "8": 1,
+        "miranda": 14,
+        "francesco": 1,
+        "delporto": 1,
+        "andrea": 1,
+        "pompeo": 1,
+        "dona-estela": 3,
+        "zulmira": 2,
+        "henriquinho": 1,
+        "botelho": 1,
+        "liborio": 3,
+        "tio-liborio": 1,
+        "bruxa": 1,
+        "leocadia": 1,
+        "liborio-2": 1,
+        "henrique": 1,
+        "virgem": 1,
+        "cristo": 1,
+        "europa": 1,
+        "jeromo": 1,
+        "piedade-de-jesus": 2,
+        "joao-romao": 1,
+        "leonor": 1,
+        "isaura": 1,
+        "bertoleza": 1
+      },
+      "present": [
+        "8",
+        "agostinho",
+        "albino",
+        "alexandre",
+        "andrea",
+        "augusta-carne-mole",
+        "bahia",
+        "bertoleza",
+        "botelho",
+        "bruno",
+        "bruxa",
+        "corte-2",
+        "cristo",
+        "delporto",
+        "dona-estela",
+        "dona-isabel",
+        "europa",
+        "firmo",
+        "florinda",
+        "francesco",
+        "henrique",
+        "henriquinho",
+        "isaura",
+        "jaco",
+        "jeromo",
+        "jeronimo",
+        "joao-romao",
+        "leocadia",
+        "leonor",
+        "liborio",
+        "liborio-2",
+        "machiona",
+        "machona",
+        "manduca-da-praia",
+        "marciana",
+        "mestre-firmo",
+        "miranda",
+        "nenem",
+        "nenen",
+        "paraty",
+        "piedade-de-jesus",
+        "pombinha",
+        "pompeo",
+        "porfiro",
+        "rio-de-janeiro",
+        "rita",
+        "rita-babiana",
+        "rita-bahiana",
+        "rita-baiana",
+        "tio-liborio",
+        "typographo",
+        "virgem",
+        "zulmira"
+      ]
+    },
+    {
+      "ordinal": 8,
+      "counts": {
+        "joao-romao": 2,
+        "jeronimo": 8,
+        "jeromo": 3,
+        "santo-filho-de-maria": 1,
+        "piedade-de-jesus": 12,
+        "bruxa": 3,
+        "rita": 9,
+        "elle": 1,
+        "jeronymo": 2,
+        "augusta-carne-mole": 3,
+        "miranda": 2,
+        "henriquinho": 1,
+        "henrique": 5,
+        "bruno": 8,
+        "leacadia": 1,
+        "albino": 2,
+        "dona-isabel": 1,
+        "bahia": 1,
+        "machona": 2,
+        "ana-das-dores": 1,
+        "liborio": 1,
+        "pombinha": 1,
+        "florinda": 1,
+        "nenen": 1,
+        "mateus": 1,
+        "15": 1,
+        "agostinho": 1,
+        "marciana": 1,
+        "alexandre": 3,
+        "firmo": 1
+      },
+      "present": [
+        "15",
+        "agostinho",
+        "albino",
+        "alexandre",
+        "ana-das-dores",
+        "augusta-carne-mole",
+        "bahia",
+        "bruno",
+        "bruxa",
+        "dona-isabel",
+        "elle",
+        "firmo",
+        "florinda",
+        "henrique",
+        "henriquinho",
+        "jeromo",
+        "jeronimo",
+        "jeronymo",
+        "joao-romao",
+        "leacadia",
+        "leocadia-2",
+        "liborio",
+        "machona",
+        "marciana",
+        "mateus",
+        "miranda",
+        "nenen",
+        "piedade-de-jesus",
+        "pombinha",
+        "rita",
+        "santo-filho-de-maria",
+        "virgem"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "counts": {
+        "ritinha": 1,
+        "jeronimo": 12,
+        "brasil": 3,
+        "s-ora-piedade-de-jesus": 7,
+        "rita": 8,
+        "mestre-jeronimo": 1,
+        "9": 2,
+        "rita-baiana": 3,
+        "nha-rita": 1,
+        "catete": 1,
+        "bruxa": 3,
+        "jeromo": 1,
+        "paula": 1,
+        "firmo": 2,
+        "florinda": 5,
+        "marciana": 8,
+        "tia-marciana": 1,
+        "augusta-carne-mole": 7,
+        "ana-das-dores": 3,
+        "domingos": 10,
+        "manuel": 1,
+        "leonor": 1,
+        "joao-romao": 5,
+        "bertoleza": 1,
+        "joao": 1,
+        "dona-isabel": 4,
+        "machona": 1,
+        "alexandre": 5,
+        "leonie": 13,
+        "juju": 5,
+        "deus-padre": 1,
+        "albino": 1,
+        "nenen": 1,
+        "pombinha": 5,
+        "joao-da-costa": 1,
+        "nossa-senhora-da-anunciacao": 1,
+        "carls-berg": 1,
+        "agostinho": 1
+      },
+      "present": [
+        "9",
+        "agostinho",
+        "albino",
+        "alexandre",
+        "ana-das-dores",
+        "augusta-carne-mole",
+        "bertoleza",
+        "brasil",
+        "bruxa",
+        "carls-berg",
+        "catete",
+        "deus-padre",
+        "domingos",
+        "dona-isabel",
+        "firmo",
+        "florinda",
+        "jeromo",
+        "jeronimo",
+        "joao",
+        "joao-da-costa",
+        "joao-romao",
+        "juju",
+        "leonie",
+        "leonor",
+        "machona",
+        "manuel",
+        "marciana",
+        "mestre-jeronimo",
+        "nenen",
+        "nha-rita",
+        "nossa-senhora-da-anunciacao",
+        "paula",
+        "pombinha",
+        "rita",
+        "rita-baiana",
+        "ritinha",
+        "s-ora-piedade-de-jesus",
+        "tia-marciana"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "counts": {
+        "miranda": 10,
+        "sua-excelencia": 1,
+        "barao-do": 1,
+        "dona-estela": 3,
+        "pombinha": 3,
+        "leonor": 1,
+        "henrique": 1,
+        "isaura": 1,
+        "zulmira": 1,
+        "botelho": 1,
+        "bordeus": 1,
+        "florinda": 3,
+        "domingos": 1,
+        "marciana": 11,
+        "joao-romao": 11,
+        "bertoleza": 7,
+        "rita": 6,
+        "angola": 1,
+        "sr-barao": 1,
+        "joao": 2,
+        "manuel": 1,
+        "rua-do-ouvidor": 1,
+        "liborio": 1,
+        "machona": 3,
+        "augusta-carne-mole": 2,
+        "tia-marciana": 1,
+        "bruxa": 2,
+        "herinque": 1,
+        "porfiro": 2,
+        "leonie": 2,
+        "ana-das-dores": 4,
+        "firmo": 8,
+        "rita-baiana": 2,
+        "jeronimo": 9,
+        "nenen": 2,
+        "s-ora-piedade-de-jesus": 5,
+        "hercules": 1,
+        "bruno": 2,
+        "albino": 1,
+        "dona-isabel": 1,
+        "15": 1
+      },
+      "present": [
+        "15",
+        "albino",
+        "ana-das-dores",
+        "angola",
+        "augusta-carne-mole",
+        "barao-do",
+        "bertoleza",
+        "bordeus",
+        "botelho",
+        "bruno",
+        "bruxa",
+        "domingos",
+        "dona-estela",
+        "dona-isabel",
+        "firmo",
+        "florinda",
+        "henrique",
+        "hercules",
+        "herinque",
+        "isaura",
+        "jeronimo",
+        "joao",
+        "joao-romao",
+        "leonie",
+        "leonor",
+        "liborio",
+        "machona",
+        "manuel",
+        "marciana",
+        "miranda",
+        "nenen",
+        "pombinha",
+        "porfiro",
+        "rita",
+        "rita-baiana",
+        "rua-do-ouvidor",
+        "s-ora-piedade-de-jesus",
+        "sr-barao",
+        "sua-excelencia",
+        "tia-marciana",
+        "zulmira"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "counts": {
+        "bruxa": 1,
+        "marciana": 2,
+        "joao-romao": 3,
+        "jeronimo": 3,
+        "s-ora-piedade-de-jesus": 2,
+        "rita": 3,
+        "hercules": 1,
+        "firmo": 1,
+        "ordem-de-santo-antonio": 1,
+        "bertoleza": 1,
+        "pombinha": 13,
+        "dona-isabel": 6,
+        "leonie": 8,
+        "bebe": 1,
+        "juju": 1,
+        "florinda": 1
+      },
+      "present": [
+        "bebe",
+        "bertoleza",
+        "bruxa",
+        "dona-isabel",
+        "firmo",
+        "florinda",
+        "hercules",
+        "jeronimo",
+        "joao-romao",
+        "juju",
+        "leonie",
+        "marciana",
+        "ordem-de-santo-antonio",
+        "pombinha",
+        "rita",
+        "s-ora-piedade-de-jesus"
+      ]
+    },
+    {
+      "ordinal": 12,
+      "counts": {
+        "dona-isabel": 5,
+        "cristo": 1,
+        "nosso-senhor": 1,
+        "deus-padre": 1,
+        "joao-da-costa": 5,
+        "nenen": 2,
+        "ana-das-dores": 1,
+        "s-ora-piedade-de-jesus": 1,
+        "rita": 1,
+        "firmo": 2,
+        "jeronimo": 2,
+        "bruxa": 1,
+        "bruno": 8,
+        "bahia": 1,
+        "pombinha": 2,
+        "vosmecezinha": 1,
+        "leonie": 1,
+        "miranda": 1,
+        "domingos": 1,
+        "15": 1,
+        "sao-joao-batista": 1,
+        "machona": 1,
+        "alexandre": 1,
+        "liborio": 1
+      },
+      "present": [
+        "15",
+        "alexandre",
+        "ana-das-dores",
+        "bahia",
+        "bruno",
+        "bruxa",
+        "cristo",
+        "deus-padre",
+        "domingos",
+        "dona-isabel",
+        "firmo",
+        "jeronimo",
+        "joao-da-costa",
+        "leocadia-2",
+        "leonie",
+        "liborio",
+        "machona",
+        "miranda",
+        "nenen",
+        "nosso-senhor",
+        "pombinha",
+        "rita",
+        "s-ora-piedade-de-jesus",
+        "sao-joao-batista",
+        "vosmecezinha"
+      ]
+    },
+    {
+      "ordinal": 13,
+      "counts": {
+        "dona-isabel": 1,
+        "delporto": 1,
+        "pompeo": 1,
+        "ana-das-dores": 1,
+        "joao-romao": 10,
+        "machona": 1,
+        "cabeca-de-gato": 2,
+        "carapicus": 1,
+        "alexandre": 1,
+        "bertoleza": 4,
+        "sao-romao": 1,
+        "sao-joao-batista": 1,
+        "porfiro": 1,
+        "rua-de-sao-joao-batista": 1,
+        "rita": 1,
+        "firmo": 1,
+        "jeronimo": 1,
+        "miranda": 8,
+        "sao-pedro-de-alcantara": 1,
+        "passeio-publico": 1,
+        "rua-direita": 1,
+        "joao": 2,
+        "botelho": 7,
+        "barao": 4,
+        "sua-excelencia": 1,
+        "leonor": 2,
+        "dona-estela": 2,
+        "zulmira": 1,
+        "minas": 1,
+        "medicina": 1,
+        "henrique": 1,
+        "isaura": 1,
+        "deus-padre": 1,
+        "bruxa": 1
+      },
+      "present": [
+        "alexandre",
+        "ana-das-dores",
+        "barao",
+        "bertoleza",
+        "botelho",
+        "bruxa",
+        "cabeca-de-gato",
+        "carapicus",
+        "delporto",
+        "deus-padre",
+        "dona-estela",
+        "dona-isabel",
+        "firmo",
+        "henrique",
+        "isaura",
+        "jeronimo",
+        "joao",
+        "joao-romao",
+        "leonor",
+        "machona",
+        "medicina",
+        "minas",
+        "miranda",
+        "passeio-publico",
+        "pombinha",
+        "pompeo",
+        "porfiro",
+        "rita",
+        "rua-de-sao-joao-batista",
+        "rua-direita",
+        "sao-joao-batista",
+        "sao-pedro-de-alcantara",
+        "sao-romao",
+        "sua-excelencia",
+        "zulmira"
+      ]
+    },
+    {
+      "ordinal": 14,
+      "counts": {
+        "rua-de-sao-joao-batista": 1,
+        "firmo": 7,
+        "norte": 1,
+        "rita": 8,
+        "garnise": 5,
+        "porfiro": 1,
+        "cabeca-de-gato": 1,
+        "sao-romao": 2,
+        "jeronimo": 18,
+        "pataca": 13,
+        "rita-baiana": 2,
+        "s-ora-piedade-de-jesus": 5,
+        "seu-jeronimo": 1,
+        "portugal": 1,
+        "ze-carlos": 7,
+        "nha-rita": 1,
+        "rua-da-passagem": 1,
+        "albino": 1,
+        "joao-romao": 1,
+        "miranda": 1,
+        "zulmira": 1,
+        "augusta-carne-mole": 1,
+        "mestre-jeronimo": 1,
+        "jesus": 1,
+        "rua-de-sorocaba": 1
+      },
+      "present": [
+        "albino",
+        "augusta-carne-mole",
+        "cabeca-de-gato",
+        "firmo",
+        "garnise",
+        "jeronimo",
+        "jesus",
+        "joao-romao",
+        "mestre-jeronimo",
+        "miranda",
+        "nha-rita",
+        "norte",
+        "pataca",
+        "porfiro",
+        "portugal",
+        "rita",
+        "rita-baiana",
+        "rua-da-passagem",
+        "rua-de-sao-joao-batista",
+        "rua-de-sorocaba",
+        "s-ora-piedade-de-jesus",
+        "sao-romao",
+        "seu-jeronimo",
+        "ze-carlos",
+        "zulmira"
+      ]
+    },
+    {
+      "ordinal": 15,
+      "counts": {
+        "garnise": 1,
+        "pataca": 15,
+        "firmo": 13,
+        "florinda": 3,
+        "bento": 2,
+        "travessa-da-passagem": 1,
+        "deus-padre": 1,
+        "marciana": 1,
+        "porfiro": 1,
+        "jeronimo": 13,
+        "rita": 8,
+        "praia-da-saudade": 1,
+        "catete": 1,
+        "praia-da-lapa": 1,
+        "rua-da-gloria": 1,
+        "botafogo": 1,
+        "jeromo": 1,
+        "s-ora-piedade-de-jesus": 1
+      },
+      "present": [
+        "bento",
+        "botafogo",
+        "catete",
+        "cristo",
+        "deus-padre",
+        "firmo",
+        "florinda",
+        "garnise",
+        "jeromo",
+        "jeronimo",
+        "marciana",
+        "pataca",
+        "porfiro",
+        "praia-da-lapa",
+        "praia-da-saudade",
+        "rita",
+        "rua-da-gloria",
+        "s-ora-piedade-de-jesus",
+        "travessa-da-passagem"
+      ]
+    },
+    {
+      "ordinal": 16,
+      "counts": {
+        "s-ora-piedade-de-jesus": 19,
+        "mae-santissima": 1,
+        "cristo": 1,
+        "nosso-senhor": 1,
+        "jeronimo": 8,
+        "firmo": 6,
+        "nossa-senhora-da-anunciacao": 1,
+        "jerorimo": 1,
+        "alexandre": 2,
+        "ana-das-dores": 1,
+        "rita": 6,
+        "augusta-carne-mole": 2,
+        "jeromo": 1,
+        "7": 1,
+        "machona": 3,
+        "leandra": 3,
+        "deus-padre": 1,
+        "mestre-jeronimo": 1,
+        "9": 1,
+        "cabeca-de-gato": 2,
+        "joao-romao": 4,
+        "pepe": 1,
+        "garnise": 1,
+        "praia-da-saudade": 1,
+        "pataca": 1,
+        "ze-carlos": 1,
+        "paulo": 1,
+        "pedro": 1,
+        "roberto-papa-defuntos": 1,
+        "rua-bambina": 1,
+        "portugal": 1,
+        "brasil": 1,
+        "bertoleza": 1
+      },
+      "present": [
+        "7",
+        "9",
+        "alexandre",
+        "ana-das-dores",
+        "augusta-carne-mole",
+        "bertoleza",
+        "brasil",
+        "cabeca-de-gato",
+        "cristo",
+        "deus-padre",
+        "firmo",
+        "garnise",
+        "jeromo",
+        "jeronimo",
+        "jerorimo",
+        "joao-romao",
+        "leandra",
+        "machona",
+        "mae-santissima",
+        "mestre-jeronimo",
+        "nossa-senhora-da-anunciacao",
+        "nosso-senhor",
+        "pataca",
+        "paulo",
+        "pedro",
+        "pepe",
+        "portugal",
+        "praia-da-saudade",
+        "rita",
+        "roberto-papa-defuntos",
+        "rua-bambina",
+        "s-ora-piedade-de-jesus",
+        "virgem",
+        "ze-carlos"
+      ]
+    },
+    {
+      "ordinal": 17,
+      "counts": {
+        "agostinho": 1,
+        "sao-romao": 1,
+        "porfiro": 2,
+        "barao": 2,
+        "botelho": 1,
+        "bruxa": 2,
+        "zulmira": 1
+      },
+      "present": [
+        "agostinho",
+        "barao",
+        "botelho",
+        "bruxa",
+        "porfiro",
+        "sao-romao",
+        "zulmira"
+      ]
+    },
+    {
+      "ordinal": 18,
+      "counts": {
+        "liborio": 6,
+        "bertoleza": 3,
+        "joao-romao": 9,
+        "ana-das-dores": 1,
+        "bruxa": 1,
+        "machona": 1,
+        "s-ora-piedade-de-jesus": 1,
+        "alexandre": 1,
+        "augusta-carne-mole": 2,
+        "rita": 1,
+        "bruno": 1,
+        "leonie": 1,
+        "miranda": 3,
+        "babilonia": 1,
+        "tesouro": 1
+      },
+      "present": [
+        "alexandre",
+        "ana-das-dores",
+        "augusta-carne-mole",
+        "babilonia",
+        "bertoleza",
+        "bruno",
+        "bruxa",
+        "joao-romao",
+        "leonie",
+        "liborio",
+        "machona",
+        "miranda",
+        "rita",
+        "s-ora-piedade-de-jesus",
+        "tesouro"
+      ]
+    },
+    {
+      "ordinal": 19,
+      "counts": {
+        "cabeca-de-gato": 1,
+        "miranda": 5,
+        "ordem": 1,
+        "misericordia": 1,
+        "sao-romao": 1,
+        "bruno": 1,
+        "jeronimo": 15,
+        "joao-romao": 4,
+        "bertoleza": 4,
+        "barao": 3,
+        "botelho": 4,
+        "botafogo": 1,
+        "zulmira": 1,
+        "amazonas": 1,
+        "joao": 1,
+        "cidade-nova": 1,
+        "sao-diogo": 1,
+        "rita": 5,
+        "bahia": 1,
+        "firmo": 1,
+        "s-ora-piedade-de-jesus": 12,
+        "senhorinha": 5,
+        "deus-nosso-senhor": 1,
+        "senhor-dos-aflitos": 1
+      },
+      "present": [
+        "amazonas",
+        "bahia",
+        "barao",
+        "bertoleza",
+        "botafogo",
+        "botelho",
+        "bruno",
+        "cabeca-de-gato",
+        "cidade-nova",
+        "deus-nosso-senhor",
+        "firmo",
+        "jeronimo",
+        "joao",
+        "joao-romao",
+        "leocadia-2",
+        "miranda",
+        "misericordia",
+        "ordem",
+        "pombinha",
+        "rita",
+        "s-ora-piedade-de-jesus",
+        "sao-diogo",
+        "sao-romao",
+        "senhor-dos-aflitos",
+        "senhorinha",
+        "zulmira"
+      ]
+    },
+    {
+      "ordinal": 20,
+      "counts": {
+        "s-ora-piedade-de-jesus": 14,
+        "machona": 2,
+        "agostinho": 1,
+        "albino": 1,
+        "joao-romao": 5,
+        "pataca": 13,
+        "nenen": 1,
+        "alexandre": 1,
+        "augusta-carne-mole": 2,
+        "ze-carlos": 1,
+        "sao-romao": 2,
+        "bruno": 1,
+        "jeronimo": 2,
+        "avenida": 1,
+        "cabeca-de-gato": 1,
+        "bahia": 2,
+        "rita": 2,
+        "senhorinha": 1
+      },
+      "present": [
+        "agostinho",
+        "albino",
+        "alexandre",
+        "augusta-carne-mole",
+        "avenida",
+        "bahia",
+        "bruno",
+        "cabeca-de-gato",
+        "jeronimo",
+        "joao-romao",
+        "machona",
+        "nenen",
+        "pataca",
+        "rita",
+        "s-ora-piedade-de-jesus",
+        "sao-romao",
+        "senhorinha",
+        "ze-carlos"
+      ]
+    },
+    {
+      "ordinal": 21,
+      "counts": {
+        "joao-romao": 13,
+        "bertoleza": 11,
+        "dona-estela": 5,
+        "miranda": 7,
+        "zulmira": 1,
+        "botelho": 10,
+        "brasil": 1,
+        "europa": 1,
+        "botafogo": 1,
+        "joao": 3,
+        "machona": 2,
+        "agostinho": 3,
+        "albino": 1,
+        "nenen": 1,
+        "ana-das-dores": 1,
+        "comendador": 1,
+        "zulmirinha": 1,
+        "barao": 1,
+        "deus": 2,
+        "deus-nosso-senhor": 1,
+        "hospicio-de-pedro-11": 1,
+        "freitas-de-melo": 1
+      },
+      "present": [
+        "agostinho",
+        "albino",
+        "ana-das-dores",
+        "barao",
+        "bertoleza",
+        "botafogo",
+        "botelho",
+        "brasil",
+        "comendador",
+        "deus",
+        "deus-nosso-senhor",
+        "dona-estela",
+        "europa",
+        "freitas-de-melo",
+        "hospicio-de-pedro-11",
+        "joao",
+        "joao-romao",
+        "machona",
+        "miranda",
+        "nenen",
+        "zulmira",
+        "zulmirinha"
+      ]
+    },
+    {
+      "ordinal": 22,
+      "counts": {
+        "bertoleza": 1,
+        "joao-romao": 3,
+        "botafogo": 1,
+        "machona": 1,
+        "florinda": 1,
+        "cabeca-de-gato": 2,
+        "nenen": 1,
+        "alexandre": 1,
+        "leonie": 4,
+        "agostinho": 1,
+        "sao-romao": 2,
+        "marciana": 1,
+        "rita-baiana": 1,
+        "dona-isabel": 1,
+        "sao-paulo": 1,
+        "rio-de-janeiro": 1,
+        "catete": 1,
+        "avenida-sao-romao": 1,
+        "juju": 1,
+        "augusta": 1,
+        "jeronimo": 1,
+        "s-ora-piedade-de-jesus": 1
+      },
+      "present": [
+        "agostinho",
+        "alexandre",
+        "augusta",
+        "avenida-sao-romao",
+        "bertoleza",
+        "botafogo",
+        "cabeca-de-gato",
+        "catete",
+        "dona-isabel",
+        "florinda",
+        "jeronimo",
+        "joao-romao",
+        "juju",
+        "leonie",
+        "machona",
+        "marciana",
+        "nenen",
+        "rio-de-janeiro",
+        "rita-baiana",
+        "s-ora-piedade-de-jesus",
+        "sao-paulo",
+        "sao-romao"
+      ]
+    },
+    {
+      "ordinal": 23,
+      "counts": {
+        "joao-romao": 13,
+        "miranda": 6,
+        "rua-do-ouvidor": 2,
+        "casa-pascoal": 1,
+        "porto": 1,
+        "dona-estela": 2,
+        "barao": 2,
+        "zulmira": 3,
+        "setubal": 1,
+        "botelho": 8,
+        "largo-de-sao-francisco": 1,
+        "goncalves-dias": 1,
+        "sao-clemente": 2,
+        "rio-de-janeiro": 1,
+        "largo-da-carioca": 1,
+        "henrique": 1,
+        "bertoleza": 2
+      },
+      "present": [
+        "barao",
+        "bertoleza",
+        "botelho",
+        "casa-pascoal",
+        "dona-estela",
+        "goncalves-dias",
+        "henrique",
+        "joao-romao",
+        "largo-da-carioca",
+        "largo-de-sao-francisco",
+        "miranda",
+        "porto",
+        "rio-de-janeiro",
+        "rua-do-ouvidor",
+        "sao-clemente",
+        "setubal",
+        "zulmira"
+      ]
+    }
+  ],
+  "story": {
+    "main_pov": "joao-romao",
+    "scenes": [
+      {
+        "id": "sc.0001.01",
+        "ordinal": 1,
+        "index": 1,
+        "tension": 2,
+        "summary": "João Romão, vendedor em Botafogo, tornou-se o administrador e confidente de Bertoleza, a quitandeira escrava vizinha, e com as economias dela comprou um terreno e levantou uma casinha ao lado da venda. Depois de uma semana, apareceu com um documento de alforria e anunciou a Bertoleza que ela estava livre, encerrando a obrigação de pagar vinte mil réis mensais ao antigo senhor.",
+        "cast": [
+          "bertoleza",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0001.02",
+        "ordinal": 1,
+        "index": 2,
+        "tension": 3,
+        "summary": "João Romão e Bertoleza trabalhavam incansavelmente juntos, acumulando dinheiro com economia extrema e furtos de material das obras próximas; essas economias permitiram a construção de três casinhas que se tornaram o ponto de partida do grande cortiço de São Romão, enquanto João Romão expandia sem cessar o terreno ao fundo da sua venda e acabaria por arrematar a pedreira.",
+        "cast": [
+          "bertoleza",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0001.03",
+        "ordinal": 1,
+        "index": 3,
+        "tension": 3,
+        "summary": "Miranda, negociante português casado com Dona Estela, comprou um sobrado vizinho à venda de João Romão para afastar a esposa dos caixeiros, pois ela havia lhe sido infiel no passado. Após treze anos de casamento marcado por ódio mútuo e separação de leitos, Miranda e Estela desenvolveram uma vida sexual intensa, mas agora ela parecia disposta a reincidir na infidelidade, motivando a mudança. A casa era boa, mas o quintal era escasso, e Miranda propôs a João Romão comprar parte do terreno do fundo e do lado da venda, porém o taverneiro recusou formalmente, e Miranda insistiu.",
+        "cast": [
+          "dona-estela",
+          "joao-romao",
+          "miranda",
+          "zulmira",
+          "zulmirinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0001.04",
+        "ordinal": 1,
+        "index": 4,
+        "tension": 3,
+        "summary": "João Romão e o vizinho travam uma discussão renhida sobre a construção de um muro e a cessão de um pedaço de terreno ao fundo da casa; João Romão recusa ceder qualquer espaço, pois precisa do terreno para o seu grande projeto de construir uma estalagem em Botafogo, acumulando materiais de construção num chão que se transforma numa enorme barricada.",
+        "cast": [
+          "bertoleza",
+          "dona-estela",
+          "joao-romao",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0001.05",
+        "ordinal": 1,
+        "index": 5,
+        "tension": 3,
+        "summary": "João Romão, obcecado por acumular bens, resolveu iniciar as obras da estalagem e confidenciou a Bertoleza que ainda conseguiria tomar o quintal do vizinho inteiro. Enquanto isso, a rua ao redor povoava-se e enriquecia, e seu negócio cresceu enormemente: ampliou a venda, passou a importar mercadorias diretamente da Europa e tornou-se um bazar completo, além de explorar os trabalhadores da região emprestando dinheiro a juros altíssimos.",
+        "cast": [
+          "bertoleza",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0001.06",
+        "ordinal": 1,
+        "index": 6,
+        "tension": 3,
+        "summary": "As casinhas do cortiço eram alugadas rapidamente, e o Miranda, furioso com a proximidade das construções e o barulho dos pedreiros, mandou levantar um muro que acabou delimitando o espaço. João Romão ergueu na frente um muro alto com um portão e uma tabuleta, batizando o lugar de Estalagem de São Romão, e ali se formou uma grande lavanderia movimentada, com lavadeiras de toda a cidade e uma comunidade que crescia naquele ambiente úmido e agitado.",
+        "cast": [
+          "joao-romao",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0002.01",
+        "ordinal": 2,
+        "index": 1,
+        "tension": 3,
+        "summary": "Enquanto o cortiço de João Romão prosperava ao lado, Miranda amargurava-se com inveja e ressentimento, sentindo-se escravo do casamento com Estela e refém de uma fortuna que não lhe pertencia de verdade. Da sua amargura formou-se-lhe um novo ideal — a compra de um título de nobreza —, passando a fingir superioridade condescendente diante do vizinho e a abrir festas para dar início ao projeto.",
+        "cast": [
+          "dona-estela",
+          "joao-romao",
+          "miranda",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "miranda"
+      },
+      {
+        "id": "sc.0002.02",
+        "ordinal": 2,
+        "index": 2,
+        "tension": 2,
+        "summary": "Henrique, filho de um importante fazendeiro de Minas, chega à corte com quinze anos para estudar e é hospedado pelo comerciante Miranda, que mais tarde o leva para sua residência em Botafogo; Dona Estela passa a tratá-lo com estima quase maternal.",
+        "cast": [
+          "dona-estela",
+          "henrique",
+          "henriquinho",
+          "miranda",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0002.03",
+        "ordinal": 2,
+        "index": 3,
+        "tension": 2,
+        "summary": "Dona Estela tratava o moleque Valentim com afeição sem limites, dando-lhe liberdade, presentes e levando-o a passeios, ao ponto de isso causar ciúmes à filha Zulmira e de o pobre Miranda ter de ceder a todas as vontades do menino para evitar atritos com a esposa.",
+        "cast": [
+          "botelho",
+          "dona-estela",
+          "henrique",
+          "isaura",
+          "joao-romao",
+          "leonor",
+          "miranda",
+          "valentim",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0002.04",
+        "ordinal": 2,
+        "index": 4,
+        "tension": 3,
+        "summary": "O Botelho, um velho ex-corretor de escravos arruinado e amargurado, desabafava a sua fúria contra o movimento abolicionista durante as sobremesas na casa de Miranda, gritando imprecações contra os abolicionistas.",
+        "cast": [
+          "botelho",
+          "mirada",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0002.05",
+        "ordinal": 2,
+        "index": 5,
+        "tension": 3,
+        "summary": "Botelho, um homem ranzinza e mesquinho que passava os dias a fofocar na Rua do Ouvidor e a seguir desfiles militares, fingia-se aliado de Miranda e servia de confidente de ambos — mas ao voltar inesperadamente para casa surpreendeu Estela e Henrique num canto escondido do quintal; em vez de se escandalizar, o velho adotou uma postura condescendente e tolerante, aconselhando-os com mais discrição no futuro.",
+        "cast": [
+          "botelho",
+          "dona-estela",
+          "dona-estella",
+          "henrique",
+          "miranda",
+          "valentim"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0002.06",
+        "ordinal": 2,
+        "index": 6,
+        "tension": 3,
+        "summary": "O Botelho, pai de Estela, garante a Henrique que não o comprometerá diante de Estela e, já a distância, aconselha-o em tom paternalista sobre suas relações com mulheres, dizendo que simpatiza com o jovem e que o protegerá nos negócios com Estela; Henrique, no entanto, afasta-se com repugnância e desprezo dos carinhos excessivos do velho.",
+        "cast": [
+          "botelho",
+          "dona-estela",
+          "henrique",
+          "seu-botelho",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.01",
+        "ordinal": 3,
+        "index": 1,
+        "tension": 2,
+        "summary": "Ao amanhecer, o cortiço acordava em um burburinho crescente: moradores lavavam-se nas bicas, compravam na venda, o padeiro instalava-se no pátio com sua cesta de pão, e Isaura e Leonor apareciam nas janelas do Miranda enquanto o dia de trabalho começava.",
+        "cast": [
+          "dunga",
+          "isaura",
+          "leonor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.02",
+        "ordinal": 3,
+        "index": 2,
+        "tension": 2,
+        "summary": "Durante muito tempo, mercadores animados percorreram o cortiço vendendo carne fresca, quinquilharias, panelas de folha-de-flandres e sardinhas; o vendedor de sardinhas era cercado por gatos famintos que imploravam peixe a cada passagem.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.03",
+        "ordinal": 3,
+        "index": 3,
+        "tension": 2,
+        "summary": "As mulheres do cortiço alinham-se junto às suas bacias de lavar, cada uma com sua história: a portuguesa Leandra, a \"Machona\", de filhos turbulentos; a brasileira Augusta, casada com o policial Alexandre, de comportamento rígido quando fardado; a pequena e malvista Leocádia; e a velha Paula, a \"Bruxa\", respeitada por suas rezas e feitiços.",
+        "cast": [
+          "agostinho",
+          "alexandre",
+          "ana-das-dores",
+          "augusta-carne-mole",
+          "bruno",
+          "juju",
+          "leandra",
+          "leocadia-2",
+          "leonie",
+          "machona",
+          "nenen",
+          "paula"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.04",
+        "ordinal": 3,
+        "index": 4,
+        "tension": 2,
+        "summary": "O narrador descreve os moradores do cortiço: Marciana e sua filha Florinda, e Dona Isabel com a filha Pombinha, bonita e querida por todos, que é noiva de João da Costa mas cuja mãe se recusa a permitir o casamento antes de Pombinha ter a primeira menstruação, o que causa irritação e pena entre os demais moradores da estalagem.",
+        "cast": [
+          "bruxa",
+          "deus-padre",
+          "dona-isabel",
+          "florinda",
+          "joao-da-costa",
+          "joao-romao",
+          "marciana",
+          "pombinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.05",
+        "ordinal": 3,
+        "index": 5,
+        "tension": 2,
+        "summary": "Naquela manhã, Albino levantou-se mais languido que de costume após passar mal a noite, e a velha Isabel, ao seu lado, perguntou-lhe o que tinha; ele respondeu que sentia muita molleza no corpo e uma pontada no vazio, e os dois ficaram falando tristemente sobre molestias enquanto a fila das lavadeiras seguia seu curso.",
+        "cast": [
+          "albino",
+          "dona-isabel"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.06",
+        "ordinal": 3,
+        "index": 6,
+        "tension": 2,
+        "summary": "Enquanto as lavadeiras conversavam e novos grupos se formavam junto ao cortiço, um rapazito procurava a Nhá Rita e era enviado à venda do João Romão; a Machona ainda repreendia o filho Agostinho por não ter ido regar a horta do Comendador.",
+        "cast": [
+          "agostinho",
+          "alexandre",
+          "andrea",
+          "augusta-carne-mole",
+          "bruxa",
+          "comendador",
+          "delporto",
+          "firmo",
+          "francesco",
+          "henrique",
+          "joao-romao",
+          "leocadia",
+          "leocadia-2",
+          "machona",
+          "marciana",
+          "miranda",
+          "nha-rita",
+          "pompeo",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.07",
+        "ordinal": 3,
+        "index": 7,
+        "tension": 2,
+        "summary": "Enquanto as lavadeiras conversavam e trabalhavam em torno do cortiço, comentavam a conduta da Rita Baiana, julgando-a doida, assanhada e viciada em pagodes, e notavam que João Romão já não lhe fiava mais.",
+        "cast": [
+          "augusta-carne-mole",
+          "firmo",
+          "joao-romao",
+          "nenen",
+          "rita",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.08",
+        "ordinal": 3,
+        "index": 8,
+        "tension": 2,
+        "summary": "Num dia quente de dezembro, Dona Estela e Zulmira conversavam tranquilamente na sala de jantar do Miranda, enquanto na venda à entrada da estalagem Domingos e Manuel atendiam com dificuldade o grande movimento dos operários das fábricas que chegavam para o almoço, comprando arroz, açúcar, vinagre, vinho, fumo e sabão em meio a gritos e protestos.",
+        "cast": [
+          "domingos",
+          "dona-estela",
+          "manuel",
+          "miranda",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.09",
+        "ordinal": 3,
+        "index": 9,
+        "tension": 3,
+        "summary": "Numa cena de grande algazarra na venda de João Romão, Bertoleza servia os trabalhadores numa casa de pasto, enquanto um caixeiro novo recitava a lista de comidas e os clientes comiam, bebiam parati e discutiam em voz alta. Do lado de fora, num banco tosco junto à parede, um homem de aparência rústica e olhar humilde esperava havia já algum tempo para falar com o vendeiro.",
+        "cast": [
+          "bertoleza",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.10",
+        "ordinal": 3,
+        "index": 10,
+        "tension": 2,
+        "summary": "Hércules tenta falar com o patrão na venda, mas Domingos, o caixeiro, pede-lhe que espere porque o dono está ocupado. Como Hércules mora na cidade nova e quer almoçar antes de voltar, o vendeiro manda-o esperar e ele entra na casa de pasto, onde pede pescado com batatas e vinho verde.",
+        "cast": [
+          "domingos",
+          "hercules",
+          "joao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0004.01",
+        "ordinal": 4,
+        "index": 1,
+        "tension": 3,
+        "summary": "João Romão negocia com um cavouqueiro indicado pelo Machucas para trabalhar na sua pedreira, mas o homem exige setenta mil-réis, valor que João Romão considera impossível de pagar. Depois de breve discussão, ambos seguem juntos pelo cortiço em direção à pedreira, enquanto as lavadeiras — entre elas a Machona, Augusta, Leocádia, Bruxa, Marciana, Florinda e Dona Isabel — continuam o labor sob sol escaldante, acompanhadas dos cantos monótonos de Marciana e do trabalho penoso do Albino.",
+        "cast": [
+          "albino",
+          "augusta-carne-mole",
+          "bruxa",
+          "cristo",
+          "dona-isabel",
+          "florinda",
+          "joao-romao",
+          "leocadia-2",
+          "machona",
+          "machucas",
+          "marciana",
+          "maricas"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0004.02",
+        "ordinal": 4,
+        "index": 2,
+        "tension": 3,
+        "summary": "João Romão e o vendeiro atravessam o pátio do cortiço, onde Florinda os persegue com um regador após o vendeiro dar-lhe uma palmada, e seguem pelo capinzal até a pedreira ao meio-dia, passando por carroças, homens trabalhando e uma oficina de ferreiro onde João Romão lembra Bruno sobre o varal da lanterna do portão.",
+        "cast": [
+          "ana-das-dores",
+          "florinda",
+          "joao-romao",
+          "nenen"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0004.03",
+        "ordinal": 4,
+        "index": 3,
+        "tension": 3,
+        "summary": "João Romão e o cavouqueiro Jerônimo percorrem a pedreira, onde este critica o mau serviço e a má gestão dos trabalhadores; ao final, fecham um acordo em que Jerônimo passa a supervisionar a pedreira e se muda para o cortiço, onde João Romão lhe mostra o cômodo número 35.",
+        "cast": [
+          "bruno",
+          "jeronimo",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0005.01",
+        "ordinal": 5,
+        "index": 1,
+        "tension": 2,
+        "summary": "Jerônimo e sua mulher, Piedade de Jesus, chegam ao cortiço para ocupar a casinha alugada na véspera, carregando seus pertences entre os olhares curiosos e comentários desconfiados dos antigos moradores, como Machona, Augusta Carne-Mole, Leocádia, Florinda, Dona Isabel e Albino.",
+        "cast": [
+          "albino",
+          "augusta-carne-mole",
+          "bruxa",
+          "dona-isabel",
+          "florinda",
+          "jeronimo",
+          "joao-romao",
+          "leocadia-2",
+          "machona",
+          "marciana",
+          "maricas",
+          "piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0005.02",
+        "ordinal": 5,
+        "index": 2,
+        "tension": 2,
+        "summary": "Três horas depois de sua chegada, Jerônimo e Piedade já estavam instalados e preparavam o almoço, enquanto ele planejava terminar os preparativos até a noite para começar a trabalhar no dia seguinte.",
+        "cast": [
+          "alexandre",
+          "domingos",
+          "jeronimo",
+          "joao-romao",
+          "machucas",
+          "manuel",
+          "piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0005.03",
+        "ordinal": 5,
+        "index": 3,
+        "tension": 2,
+        "summary": "Jerônimo acordava de madrugada para trabalhar na pedreira e só voltava a casa ao anoitecer, onde jantava com a mulher, conversavam sobre a vida e sobre a filhinha Marianita que estava no colégio, e depois tocava guitarra recordando com saudade a sua terra natal.",
+        "cast": [
+          "jeronimo",
+          "marianita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0006.01",
+        "ordinal": 6,
+        "index": 1,
+        "tension": 2,
+        "summary": "Num domingo alegre de abril no cortiço, as lavadeiras, já de folga, saem com seus filhos engomados e trajes de festa, enquanto homens jogam, italianos conversam fumando, mulheres ensaboam crianças debaixo da bica e a família da Machona se arruma para um passeio, tudo em meio a algazarra, cantos e sons de instrumentos.",
+        "cast": [
+          "agostinho",
+          "machona",
+          "nenen"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0006.02",
+        "ordinal": 6,
+        "index": 2,
+        "tension": 2,
+        "summary": "No domingo, o cortiço vivia uma agitação extraordinária: trabalhadores descansavam e liam jornais, enquanto na estalagem e à entrada da venda operários bebiam e faziam festa. Leonor fugia dos apalpões dos cavouqueiros dentro da taverna, e Albino conversava com lavadeiras lá fora, atraídos pelo homem que tocava cinco instrumentos em frente à venda.",
+        "cast": [
+          "albino",
+          "domingos",
+          "isaura",
+          "leonor",
+          "manuel"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0006.03",
+        "ordinal": 6,
+        "index": 3,
+        "tension": 2,
+        "summary": "Rita Baiana retorna ao cortiço após meses de ausência em Jacarepaguá, onde estava com Firmo, e é calorosamente recebida por todos os moradores.",
+        "cast": [
+          "bertoleza",
+          "firmo",
+          "joao-romao",
+          "rita",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0006.04",
+        "ordinal": 6,
+        "index": 4,
+        "tension": 2,
+        "summary": "Rita Baiana chega à casa de Florinda, onde Leocádia, A das Dores, Florinda e Marciana a recebem com afeto e brincadeiras; Leocádia pergunta-lhe por que não se casa com Firmo, e Rita rejeita o casamento como forma de cativeiro, preferindo a liberdade de viver por conta própria.",
+        "cast": [
+          "ana-das-dores",
+          "augusta-carne-mole",
+          "bruno",
+          "bruxa",
+          "firmo",
+          "florinda",
+          "marciana",
+          "rita",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0006.05",
+        "ordinal": 6,
+        "index": 5,
+        "tension": 2,
+        "summary": "Rita Baiana retorna ao cortiço após três meses em Jacarepaguá, sendo recebida com alegria por vizinhos como Dona Isabel, Pombinha, Alexandre e o octogenário Libório, e anuncia um pagodinho de violão para a noite; enquanto isso, Pombinha passa o dia escrevendo cartas ditadas por trabalhadores e lavadeiras, acumulando no coração os segredos alheios.",
+        "cast": [
+          "albino",
+          "alexandre",
+          "ana-das-dores",
+          "augusta-carne-mole",
+          "deus-padre",
+          "dona-isabel",
+          "firmo",
+          "florinda",
+          "jeromo",
+          "jeronimo",
+          "joao-da-costa",
+          "leocadinha",
+          "libania",
+          "liborio",
+          "luis",
+          "piedade-de-jesus",
+          "pombinha",
+          "rita",
+          "rita-baiana",
+          "tia-paula",
+          "virgem"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0007.01",
+        "ordinal": 7,
+        "index": 1,
+        "tension": 2,
+        "summary": "O domingo no cortiço transcorria até que mestre Firmo, atual amante de Rita Baiana, chegou ao meio-dia e três acompanhado do amigo Porfiro, trazendo violão e cavaquinho. Firmo era um mulato esbelto e ágil, ex-capoeira e antigo militante político, cuja relação com Rita Baiana era turbulenta, marcada por ciúmes, brigas e reconciliações recorrentes.",
+        "cast": [
+          "firmo",
+          "manduca-da-praia",
+          "mestre-firmo",
+          "porfiro",
+          "rita",
+          "rita-babiana",
+          "rita-bahiana",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0007.02",
+        "ordinal": 7,
+        "index": 2,
+        "tension": 3,
+        "summary": "Num domingo animado na estalagem, os jantares de Rita Baiana e da das Dores realizam-se lado a lado com grande algazarra, música e bebida; em casa de Rita, Firmo e Porfiro divertem-se à vontade enquanto Leocádia se entrega à bebedeira e o Alexandre nota que Miranda espiava pela janela, provocando a resposta indignada de Rita.",
+        "cast": [
+          "agostinho",
+          "albino",
+          "alexandre",
+          "augusta-carne-mole",
+          "bruno",
+          "dona-isabel",
+          "firmo",
+          "florinda",
+          "jaco",
+          "jeronimo",
+          "machiona",
+          "machona",
+          "marciana",
+          "miranda",
+          "nenem",
+          "nenen",
+          "pombinha",
+          "porfiro",
+          "rita",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0007.03",
+        "ordinal": 7,
+        "index": 3,
+        "tension": 3,
+        "summary": "Bruno resmunga pelo domingo perdido e, embriagado, despindo o braço direito, jura vingança contra os que se fazem de finos, enquanto Alexandre tenta acalmá-lo oferecendo-lhe um charuto; em outra casa do cortiço, italianos mascates como Delporto, Pompeo, Francesco e Andréa cantam e bradam durante o jantar, e a estalagem inteira fervilha de operários decididos a aproveitar o dia de folga na bebedeira e algazarra.",
+        "cast": [
+          "alexandre",
+          "andrea",
+          "bruno",
+          "delporto",
+          "francesco",
+          "pompeo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0007.04",
+        "ordinal": 7,
+        "index": 4,
+        "tension": 3,
+        "summary": "Na estalagem do cortiço, Miranda aparece furioso à janela e ameaça os moradores com a polícia, mas é vaiado e arrastado para dentro por Alexandre e outros. Depois, na casa de Rita, o velho Libório junta-se aos convidados e devora a comida de forma voraz e repugnante, engasgando-se com um pedaço de carne e provocando nojo geral.",
+        "cast": [
+          "alexandre",
+          "augusta-carne-mole",
+          "botelho",
+          "dona-estela",
+          "firmo",
+          "henriquinho",
+          "liborio",
+          "miranda",
+          "porfiro",
+          "rita",
+          "tio-liborio",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0007.05",
+        "ordinal": 7,
+        "index": 5,
+        "tension": 3,
+        "summary": "Em um grupo reunido após um jantar, Albino é pressionado por Rita, Porfiro e Alexandre a confessar sobre supostas aventuras amorosas, enquanto a noite cai e os convidados se transferem para a rua. Lá fora, Alexandre revela ao grupo histórias sobre os namoros de Zulmira e Dona Estela com estudantes, gerando espanto e comentários entre todos os presentes.",
+        "cast": [
+          "albino",
+          "alexandre",
+          "augusta-carne-mole",
+          "bruno",
+          "bruxa",
+          "dona-estela",
+          "firmo",
+          "henrique",
+          "leocadia",
+          "liborio-2",
+          "miranda",
+          "nenen",
+          "porfiro",
+          "rita",
+          "rita-bahiana",
+          "virgem",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0007.06",
+        "ordinal": 7,
+        "index": 6,
+        "tension": 3,
+        "summary": "Na república do cortiço, Firmo e Augusta discutem sobre casamentos arranjados versus casamento por amor. Jerônimo toca guitarra com cantigas nostálgicas portuguesas que entristecem todos os presentes, até que Porfiro, acompanhado pelo violão de Firmo, irrompe com um chorado baiano vibrante e apaixonado, fazendo calar as toadas melancólicas dos portugueses e despertando a energia da multidão com música brasileira alucinante.",
+        "cast": [
+          "augusta-carne-mole",
+          "firmo",
+          "jeronimo",
+          "miranda",
+          "porfiro"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0007.07",
+        "ordinal": 7,
+        "index": 7,
+        "tension": 3,
+        "summary": "Jerônimo fica hipnotizado pela dança sensual de Rita Baiana ao som do chorado, enquanto Firmo e outros dançam à sua volta; a mulata representa para ele a síntese de todas as impressões que recebeu das terras brasileiras, despertando desejos que Piedade, sua esposa, tenta ignorar. Quando a festa se encerra na madrugada, Jerônimo compreende que os cabelos crespos de Rita Baiana começam a devorar-lhe o coração.",
+        "cast": [
+          "albino",
+          "alexandre",
+          "bertoleza",
+          "firmo",
+          "florinda",
+          "isaura",
+          "jeromo",
+          "jeronimo",
+          "joao-romao",
+          "leonor",
+          "miranda",
+          "piedade-de-jesus",
+          "rita",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "jeronimo"
+      },
+      {
+        "id": "sc.0008.01",
+        "ordinal": 8,
+        "index": 1,
+        "tension": 3,
+        "summary": "Jerônimo faltou ao trabalho alegando estar indisposto e mandou sua mulher procurar João Romão; ela saiu aflita, temendo que ele estivesse doente de febre amarela, e a notícia espalhou-se entre as lavadeiras.",
+        "cast": [
+          "jeromo",
+          "jeronimo",
+          "joao-romao",
+          "piedade-de-jesus",
+          "santo-filho-de-maria"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0008.02",
+        "ordinal": 8,
+        "index": 2,
+        "tension": 3,
+        "summary": "Jerônimo, doente na cama, rejeita o chá que Piedade, sua esposa, tenta preparar como remédio, irritado e áspero com ela; ao contrário, anima-se quando Rita chega e percebe o cheiro do corpo dela, enquanto Piedade se cala e se mantém à beira da cama, humilde e submissa, tentando agradar ao marido.",
+        "cast": [
+          "bruxa",
+          "jeromo",
+          "jeronimo",
+          "piedade-de-jesus",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0008.03",
+        "ordinal": 8,
+        "index": 3,
+        "tension": 3,
+        "summary": "Rita traz café com parati e um cobertor para o doente Jerônimo, preparando-lhe um suadouro, enquanto Piedade, ressentida da invasão da outra nos cuidados com o marido, fica desconfiada. Após a saída de Rita, Piedade ajuda Jerônimo a beber o café e, mais tarde, troca-lhe a roupa encharcada de suor com uma massagem vigorosa, sob a vigilância ansiosa da mulher.",
+        "cast": [
+          "elle",
+          "jeromo",
+          "jeronimo",
+          "piedade-de-jesus",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0008.04",
+        "ordinal": 8,
+        "index": 4,
+        "tension": 3,
+        "summary": "Jeronymo bebeu a cachaça que Rita lhe trouxe e sentiu os efeitos voluptuosos da embriaguez, deitando-se na cama confortável. Quando Rita voltou ao quarto, ele tentou agarrá-la e possuí-la, mas ela escapou-lhe das garras; Piedade entrou a tempo de disfarçar a situação, e Jeronymo acabou por adormecer enquanto Piedade cobria o marido e indicava a Augusta em silêncio que ele dormia.",
+        "cast": [
+          "augusta-carne-mole",
+          "jeronimo",
+          "jeronymo",
+          "piedade-de-jesus",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0008.05",
+        "ordinal": 8,
+        "index": 5,
+        "tension": 3,
+        "summary": "Henrique, o estudante, trocou um coelhinho branco por um encontro com Leocádia, a lavadeira, num terreno aos fundos da estalagem do Miranda; durante o ato, Leocádia pediu-lhe que a engravidasse para poder trabalhar como ama-de-leite, e foram surpreendidos pela aproximação de Bruno.",
+        "cast": [
+          "augusta-carne-mole",
+          "bruno",
+          "henrique",
+          "henriquinho",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0008.06",
+        "ordinal": 8,
+        "index": 6,
+        "tension": 4,
+        "summary": "O ferreiro agarrou Leocádia e bateu-lhe, mas ela enfrentou-o com uma pedra de granito e mandou-o embora; este foi narrar o episódio no cortiço e jogou pela janela tudo o que era da mulher, que, ao regressar e encontrar a porta fechada, arrombou-a e passou a destruir também os seus próprios pertences dentro de casa, enquanto os moradores do cortiço assistiam e comentavam.",
+        "cast": [
+          "agostinho",
+          "albino",
+          "ana-das-dores",
+          "augusta-carne-mole",
+          "bruno",
+          "bruxa",
+          "dona-isabel",
+          "florinda",
+          "leacadia",
+          "liborio",
+          "machona",
+          "marciana",
+          "mateus",
+          "nenen",
+          "pombinha",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0008.07",
+        "ordinal": 8,
+        "index": 7,
+        "tension": 4,
+        "summary": "Durante uma confusão generalizada em que objetos foram destruídos, Bruno tentou agredir Leocádia, mas foi desarmado pela multidão presente. Alexandre interveio como autoridade para apaziguar os ânimos, enquanto Bruno acusou a mulher de adultério e Leocádia negou tudo, declarando preferir se relacionar com um cavalo de tílburi a continuar com aquele bruto.",
+        "cast": [
+          "alexandre",
+          "bruno",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0008.08",
+        "ordinal": 8,
+        "index": 8,
+        "tension": 3,
+        "summary": "E, recolhendo seus pertences em uma trouxa, foi sair do cortiço, mas Rita a encontrou e a convenceu a esconder a trouxa em seu cômodo, mandando que a roupa fosse passada no sabão e que Firmo soubesse que ela precisava ir à rua; depois, as duas saíram juntas, sacudidas, deixando a curiosidade do cortiço inteiro suspensa.",
+        "cast": [
+          "albino",
+          "firmo",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.01",
+        "ordinal": 9,
+        "index": 1,
+        "tension": 3,
+        "summary": "Jerônimo abraça gradualmente os costumes e a alimentação brasileiros, transformando seus hábitos e sentidos, enquanto sua esposa Piedade sofre com a distância emocional e física que ele constrói entre eles, culminando em um momento de choro e reproche quando ele rejeita sua proximidade alegando o calor e a necessidade de higiene.",
+        "cast": [
+          "jeronimo",
+          "rita",
+          "ritinha",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.02",
+        "ordinal": 9,
+        "index": 2,
+        "tension": 3,
+        "summary": "Jerônimo, atraído por Rita Baiana, usa o interesse pela situação de Leocádia como pretexto para visitá-la; Rita conta que já arranjou acomodações para a amiga no Catete e num colégio, e revela a Jerônimo que Leocádia está grávida de quatro meses, levantando a suspeita de que o marido não é o pai.",
+        "cast": [
+          "jeronimo",
+          "mestre-jeronimo",
+          "nha-rita",
+          "rita",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.03",
+        "ordinal": 9,
+        "index": 3,
+        "tension": 3,
+        "summary": "Jerônimo estava completamente enfeitiçado pela mulata Rita Baiana, e Piedade recorreu à Bruxa para lhe arranjar um remédio; a cabocla confirmou nos cartas que ele tinha a cabeça virada por uma mulher trigueira e receitou-lhe banhos com água de lavagem. Firmo também suspeitava da relação entre Jerônimo e Rita, e ficou visivelmente mal-humorado ao encontrá-la a conversar com o português junto à tina.",
+        "cast": [
+          "bruxa",
+          "firmo",
+          "jeromo",
+          "jeronimo",
+          "paula",
+          "rita",
+          "rita-baiana",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.04",
+        "ordinal": 9,
+        "index": 4,
+        "tension": 3,
+        "summary": "Ao sair da casa dela de manhã, o protagonista cruza-se com o português e trocam um olhar de desafio. Rita decide advertir Jerônimo sobre os seus ciúmes, mas é interrompida por um novo escândalo entre a velha Marciana e sua filha Florinda, no número 12.",
+        "cast": [
+          "florinda",
+          "jeronimo",
+          "marciana",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.05",
+        "ordinal": 9,
+        "index": 5,
+        "tension": 4,
+        "summary": "Marciana descobre que Florinda está grávida após a consulta da Bruxa e, furiosa, começa a espancá-la diante das lavadeiras e do povo curioso reunido no número 12, exigindo que ela revele quem a encheu; Florinda escapa pela janela e é protegida pelo grupo, que instado pela mãe a falar, tenta arrancar-lhe o nome do responsável.",
+        "cast": [
+          "ana-das-dores",
+          "augusta-carne-mole",
+          "bruxa",
+          "florinda",
+          "marciana",
+          "tia-marciana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.06",
+        "ordinal": 9,
+        "index": 6,
+        "tension": 4,
+        "summary": "Marciana, ao saber que sua filha foi abordada por Domingos, o caixeiro da venda, agarrou-a pela mão e arrastou-a até à taverna, onde Domingos e Manuel serviam os fregueses em meio a um grande barulho. Cercada por uma multidão ruidosa, Marciana chegou à porta lateral da venda e berrou.",
+        "cast": [
+          "domingos",
+          "leonor",
+          "manuel",
+          "marciana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.07",
+        "ordinal": 9,
+        "index": 7,
+        "tension": 4,
+        "summary": "Bertoleza entrega a João Romão uma pequena encontrada por Domingos, e Florinda revela que o caixeiro a cortejou em segredo no capinzal; João Romão, furioso por não gostar de caixeiros envolvidos com mulheres, demite Domingos na frente de todos.",
+        "cast": [
+          "bertoleza",
+          "domingos",
+          "florinda",
+          "joao",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.08",
+        "ordinal": 9,
+        "index": 8,
+        "tension": 4,
+        "summary": "Marciana persegue Domingos dentro da casa de João Romão e exige que ele declare suas intenções; o caixeiro recusa-se a casar, provocando a fúria de Marciana, que denuncia Domingos às lavadeiras. O grupo, liderado por Machona e indignado com Dona Isabel, reúne-se em algazarra e ameaça o caixeiro, postando sentinelas nas portas para impedir sua fuga.",
+        "cast": [
+          "domingos",
+          "dona-isabel",
+          "joao-romao",
+          "machona",
+          "marciana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.09",
+        "ordinal": 9,
+        "index": 9,
+        "tension": 4,
+        "summary": "Em meio à agitação provocada pela multidão que exigia a presença de Alexandre, o vendeiro João Romão apaziguou os ânimos prometendo que o rapaz casaria ou pagaria o dote. Depois, chamou Domingos de parte e informou-o de que não receberia contas alguma, pois o seu saldo não chegava para pagar o dote, ameaçando-o de sair à rua se não ficasse em silêncio até à noite.",
+        "cast": [
+          "alexandre",
+          "domingos",
+          "joao-romao",
+          "marciana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.10",
+        "ordinal": 9,
+        "index": 10,
+        "tension": 2,
+        "summary": "À noite, a comadre Léonie visita Alexandre e Augusta trazendo a afilhada Juju, que impressiona todos com roupas extravagantes e cabelos tingidos de louro, sendo recebida com admiração e entusiasmo por todos os moradores da estalagem, enquanto o pai acompanha a cena comovido e em silêncio.",
+        "cast": [
+          "alexandre",
+          "augusta-carne-mole",
+          "deus-padre",
+          "juju",
+          "leonie"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.11",
+        "ordinal": 9,
+        "index": 11,
+        "tension": 2,
+        "summary": "Léonie visita a casa da comadre das Dores, onde é recebida com admiração pelas lavadeiras e crianças que a rodeiam; Augusta conta à visitante sobre Pombinha, filha de Dona Isabel, que estuda dança numa sociedade e conheceu ali seu noivo Costa, enquanto Léonie pergunta discretamente sobre um assunto não revelado.",
+        "cast": [
+          "albino",
+          "ana-das-dores",
+          "augusta-carne-mole",
+          "dona-isabel",
+          "joao-da-costa",
+          "juju",
+          "leonie",
+          "nenen",
+          "nossa-senhora-da-anunciacao",
+          "pombinha",
+          "rita-baiana",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.12",
+        "ordinal": 9,
+        "index": 12,
+        "tension": 2,
+        "summary": "A cocote serve cerveja às visitantes e conversa com Léonie sobre roupas e visitas futuras; mais tarde, Pombinha chega acompanhada de Dona Isabel e é recebida calorosamente pela cocote, trocando presentes e combinando um jantar para o dia seguinte.",
+        "cast": [
+          "agostinho",
+          "alexandre",
+          "augusta-carne-mole",
+          "carls-berg",
+          "dona-isabel",
+          "leonie",
+          "pombinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.13",
+        "ordinal": 9,
+        "index": 13,
+        "tension": 2,
+        "summary": "Léonie parteie-se com o amante acompanhada por lavadeiras até o portão, enquanto Rita provoca Jerônimo no pátio e ele responde com desdém e uma pancada na canela dela.",
+        "cast": [
+          "dona-isabel",
+          "jeronimo",
+          "juju",
+          "leonie",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0010.01",
+        "ordinal": 10,
+        "index": 1,
+        "tension": 3,
+        "summary": "No dia anterior à festa, a casa de Miranda preparava-se com grande alvoroço para receber amigos e cumprimentar o novo Barão do Freixal, enquanto no cortiço vizinho Leonor e Isaura sacudiam tapetes, novos criados lavavam o salão e Dona Estela dava ordens; Henrique namoriscava Pombinha pela janela e o Barão inspecionava apressadamente os arranjos. Paralelamente, na estalagem, Domingos havia desaparecido durante a noite, e Marciana, envelhecida precocemente, confrontava o vendeiro, que ironizava sobre a impossibilidade de responder por alguém que o cegara.",
+        "cast": [
+          "barao-do",
+          "botelho",
+          "domingos",
+          "dona-estela",
+          "florinda",
+          "henrique",
+          "isaura",
+          "leonor",
+          "marciana",
+          "miranda",
+          "pombinha",
+          "sua-excelencia",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0010.02",
+        "ordinal": 10,
+        "index": 2,
+        "tension": 4,
+        "summary": "Após um dia infrutífero tentando buscar justiça contra João Romão, Marciana regressa à estalagem furiosa e passa a espancar a filha Florinda com uma acha de lenha, que consegue fugir pelo pátio; ao ver a filha escapar, Marciana passa da cólera a um choro humilde de mãe que perdeu a filha.",
+        "cast": [
+          "bertoleza",
+          "florinda",
+          "joao-romao",
+          "marciana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0010.03",
+        "ordinal": 10,
+        "index": 3,
+        "tension": 4,
+        "summary": "Marciana, sem apoio de ninguém além da velha cabocla, arvorou-se terrível diante da venda, acusando um galego de ter culpa de tudo e ameaçando incendiarsela caso não lhe dessem contas de sua filha, ao que o vendeiro respondeu exigindo que despejasse o número 12 e ameaçando expulsá-la.",
+        "cast": [
+          "marciana",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0010.04",
+        "ordinal": 10,
+        "index": 4,
+        "tension": 3,
+        "summary": "O taverneiro, habitualmente calmo e metódico, encontrava-se intolerante e irritadiço naquele dia, tratando Bertoleza com dureza. A causa era a inveja amarga que sentia pelo Miranda, seu vizinho, recém-agraciado com o título de Barão, fato lido no Jornal do Comércio que o perturbara profundamente.",
+        "cast": [
+          "bertoleza",
+          "dona-estela",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0010.05",
+        "ordinal": 10,
+        "index": 5,
+        "tension": 3,
+        "summary": "Na escuridão do cortiço, ao lado da roncante Bertoleza, João Romão tem um sonho alucinado em que se imagina um Barão rico e poderoso, cercado de luxo e capitais, até que Bertoleza o acorda para ir à praia buscar peixe; nesse domingo, porém, ele pede a Manduca que envie o Manuel no lugar.",
+        "cast": [
+          "bertoleza",
+          "joao",
+          "joao-romao",
+          "manuel",
+          "sr-barao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "joao-romao"
+      },
+      {
+        "id": "sc.0010.06",
+        "ordinal": 10,
+        "index": 6,
+        "tension": 3,
+        "summary": "Ao ver a casa do Miranda festejada com bandeiras, música e fogos, João Romão sente o coração moído e duvida amargurado se estaria apto a mudar de vida e frequentar a sociedade civilizada, acabando por amaldiçoar a própria economia e convencer-se de que sua única vocação é ajuntar dinheiro.",
+        "cast": [
+          "dona-estela",
+          "joao-romao",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "joao-romao"
+      },
+      {
+        "id": "sc.0010.07",
+        "ordinal": 10,
+        "index": 7,
+        "tension": 3,
+        "summary": "O mau humor de Bertoleza e de seu João agrava-se ao longo do dia, com seu João implicando com todos à sua volta — desde o fiscal da rua, a Machona e o velho Libório, até os italianos e as crianças —, bramando furioso e ameaçando expulsar quem não limpasse a rua como ele exigia.",
+        "cast": [
+          "bertoleza",
+          "joao",
+          "liborio",
+          "machona"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "joao"
+      },
+      {
+        "id": "sc.0010.08",
+        "ordinal": 10,
+        "index": 8,
+        "tension": 4,
+        "summary": "João Romão ordena o despejo violento do número 12, mandando jogar tudo na rua enquanto Marciana, apática e enlouquecida, assiste imóvel ao desmonte de sua vida, cercada pelos destroços de suas pertences e o monólogo ininterrupto, enquanto curiosos se aglomeram e Rita tenta sem sucesso atraí-la de volta.",
+        "cast": [
+          "augusta-carne-mole",
+          "bruxa",
+          "florinda",
+          "joao-romao",
+          "marciana",
+          "rita",
+          "tia-marciana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0010.09",
+        "ordinal": 10,
+        "index": 9,
+        "tension": 4,
+        "summary": "Enquanto a festa na casa do Miranda se animava com música, dança e visitas, João Romão, irritado com o convite de Miranda e insatisfeito com o trabalho na pedreira, tratou mal os fregueses e mandou prender Marciana, que fora levada à venda por compaixão; a Bruxa foi a única impressionada com a cena, e a noite chegou com luar e samba no cortiço.",
+        "cast": [
+          "ana-das-dores",
+          "bertoleza",
+          "bruxa",
+          "firmo",
+          "herinque",
+          "jeronimo",
+          "joao-romao",
+          "leonie",
+          "marciana",
+          "miranda",
+          "pombinha",
+          "porfiro",
+          "rita",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0010.10",
+        "ordinal": 10,
+        "index": 10,
+        "tension": 5,
+        "summary": "Durante um pagode regado a cachaça e música, Jerônimo e Firmo entram em confronto após cochichos de Jerônimo para Rita Baiana; a briga escala com socos, pontapés e o uso de uma navalha por Firmo e um varapau por Jerônimo, até que o português é golpeado no ventre com a navalha e cai ensanguentado enquanto Firmo foge pelo capinzal.",
+        "cast": [
+          "albino",
+          "ana-das-dores",
+          "augusta-carne-mole",
+          "bruno",
+          "dona-isabel",
+          "firmo",
+          "hercules",
+          "jeronimo",
+          "joao-romao",
+          "leonie",
+          "machona",
+          "nenen",
+          "pombinha",
+          "rita",
+          "rita-baiana",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0010.11",
+        "ordinal": 10,
+        "index": 11,
+        "tension": 5,
+        "summary": "A multidão do cortiço, armada com pedras, garrafas e cal, ergue uma barricada para impedir a entrada da polícia, que tenta invadir o portão sob apitos estridentes; Jerônimo é carregado ferido para o quarto enquanto homens como Bruno e Porfiro combatem na defesa da estalagem.",
+        "cast": [
+          "ana-das-dores",
+          "bruno",
+          "jeronimo",
+          "machona",
+          "porfiro"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0010.12",
+        "ordinal": 10,
+        "index": 12,
+        "tension": 5,
+        "summary": "Nenen correu em direção à barricada gritando por ajuda ao perceber fogo e fumaça no número 12, o que provocou pânico geral entre os moradores do cortiço. A confusão permitiu que os policiais avançassem e invadissem o reduto, enquanto a trovoada e um grande pé-d'água desabavam sobre o local.",
+        "cast": [
+          "nenen"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.01",
+        "ordinal": 11,
+        "index": 1,
+        "tension": 4,
+        "summary": "Após a tentativa de incêndio da Bruxa no cortiço, João Romão avalia os danos causados pela polícia e pelos moradores, e lidera um grupo ruidoso ao subdelegado de polícia, onde todos, unidos pelo espírito de coletividade, se recusam a denunciar qualquer um e apenas se queixam da atuação policial.",
+        "cast": [
+          "bruxa",
+          "joao-romao",
+          "marciana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.02",
+        "ordinal": 11,
+        "index": 2,
+        "tension": 3,
+        "summary": "Após a invasão da polícia no cortiço, Jerônimo foi ferido e o médico desceu para atendê-lo; Rita cuidou incansavelmente do enfermo, enquanto Piedade chorava aflita. A mulata sentiu seu coração render-se ao gigante inofensivo, e ambos demonstraram amor silencioso. Na manhã seguinte, Jerônimo foi levado ao hospital da Ordem de Santo Antônio, e o cortiço retomou a vida cotidiana, com Bertoleza e João Romão sofrendo de mal-estar e Pombinha acordando abatida.",
+        "cast": [
+          "bertoleza",
+          "firmo",
+          "hercules",
+          "jeronimo",
+          "joao-romao",
+          "pombinha",
+          "rita",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.03",
+        "ordinal": 11,
+        "index": 3,
+        "tension": 4,
+        "summary": "Durante a visita à casa de Léonie, Pombinha adoeceu após os vexames sofridos com a cocote, que, aproveitando que Dona Isabel dormiu, a obrigou a um ato violento na alcova; a menina terminou chorando e jurou nunca mais voltar àquele lugar.",
+        "cast": [
+          "bebe",
+          "dona-isabel",
+          "leonie",
+          "pombinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.04",
+        "ordinal": 11,
+        "index": 4,
+        "tension": 4,
+        "summary": "Léonie tenta reter Pombinha, que quer sair zangada, agarrando-a e beijando-a à força até conseguir um beijo dela; depois, já vestida e pronta, leva-a até à sala de jantar para tomarem vermute com gasosa. Durante o jantar, Juju aparece e Léonie interage afetadamente com a criança.",
+        "cast": [
+          "dona-isabel",
+          "juju",
+          "leonie",
+          "pombinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.05",
+        "ordinal": 11,
+        "index": 5,
+        "tension": 2,
+        "summary": "Pombinha, preocupada e triste após as visitas, foi questionada pela mãe sobre o que sentia, mas respondeu apenas com vago aborrecimento. Noite agitada com sonhos perturbados e a notícia do defloramento de Florinda e da loucura de Marciana causaram-lhe grande abalo nos nervos, dores uterinas e indisposição que a mantiveram em casa sem ânimo para costura ou leitura.",
+        "cast": [
+          "dona-isabel",
+          "florinda",
+          "marciana",
+          "pombinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.06",
+        "ordinal": 11,
+        "index": 6,
+        "tension": 3,
+        "summary": "Constrangida dentro do número 15, a moça sai para dar uma volta por detrás do cortiço, deita-se sob as árvores e adormece, sonhando que se encontra nua entre pétalas de uma rosa gigante enquanto um sol se transforma em borboleta de fogo que paira em torno dela sem jamais pousar. Desperta sobressaltada quando Pombinha sente pela primeira vez o grito da puberdade sair-lhe das entranhas, ao meio-dia, sob um raio de sol que incide sobre o seu ventre.",
+        "cast": [
+          "pombinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "pombinha"
+      },
+      {
+        "id": "sc.0012.01",
+        "ordinal": 12,
+        "index": 1,
+        "tension": 3,
+        "summary": "Pombinha revelou à mãe, Dona Isabel, que estava menstruada pela primeira vez; a lavadeira caiu de joelhos em gratidão a Deus, abraçou a filha e espalhou a notícia pelo cortiço, enquanto João da Costa foi chamado e uma festa de celebração foi organizada com vizinhas e um chá.",
+        "cast": [
+          "ana-das-dores",
+          "cristo",
+          "deus-padre",
+          "dona-isabel",
+          "joao-da-costa",
+          "nenen",
+          "nosso-senhor"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0012.02",
+        "ordinal": 12,
+        "index": 2,
+        "tension": 2,
+        "summary": "Enquanto a tristeza se instalava na estalagem — com a partida de Jerônimo para a Ordem, o afastamento de Firmo e o sofrimento de Piedade e Bruno —, Dona Isabel e Pombinha viviam um período de felicidade, preparando o enxoval para o casamento iminente com Costa; nesse contexto, Bruno apareceu à porta de Pombinha, hesitante, para pedir-lhe que escrevesse uma carta a Leocádia, e ela aceitou atendê-lo de imediato.",
+        "cast": [
+          "bruno",
+          "bruxa",
+          "dona-isabel",
+          "firmo",
+          "jeronimo",
+          "joao-da-costa",
+          "pombinha",
+          "rita",
+          "s-ora-piedade-de-jesus",
+          "vosmecezinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0012.03",
+        "ordinal": 12,
+        "index": 3,
+        "tension": 3,
+        "summary": "Bruno, o ferreiro, ditava a Nhã Pombinha uma carta para a mulher, hesitando e acabando por chorar e pedir que ela voltasse, esquecendo tudo; Pombinha, comovida com as lágrimas dele, refletia pela primeira vez sobre a fraqueza dos homens e o poder que as mulheres exerciam sobre eles, sorrindo com a consciência da sua própria força.",
+        "cast": [
+          "bruno",
+          "leonie",
+          "pombinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0012.04",
+        "ordinal": 12,
+        "index": 4,
+        "tension": 3,
+        "summary": "Num só lance de perspicácia, a personagem mediu toda a esterqueira e seus segredos íntimos, vendo Firmo e Jerônimo disputarem uma mulher, Miranda submisso à esposa infiel, Domingos perdendo emprego por luxúria, Bruno soluçando pela mulher, e outros trabalhadores, cujos corações conhecia como as palmas das mãos por meio de sua escrivaninha, que era um pequeno confessionário.",
+        "cast": [
+          "bruno",
+          "domingos",
+          "firmo",
+          "jeronimo",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0012.05",
+        "ordinal": 12,
+        "index": 5,
+        "tension": 3,
+        "summary": "A moça, de espírito rebelde e alma enfermiça, pressentiu que nunca poderia amar o noivo, o Costa, por considerá-lo passivo, resignado e sem ideais próprios, digno apenas de adoração cega e não de amor verdadeiro. Apesar disso, aquele matrimônio era até então o seu sonho dourado, e agora, na véspera de realizá-lo, sentia repugnância em dar-se ao noivo, só não dissolvendo o ajuste por intervenção da mãe.",
+        "cast": [
+          "joao-da-costa"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0012.06",
+        "ordinal": 12,
+        "index": 6,
+        "tension": 3,
+        "summary": "Pombinha casa-se no cortiço, rodeada pela comoção dos companheiros que a veem partir rumo a uma vida melhor; entre aplausos e lágrimas, figuras como a Machona, Nenen, Alexandre, Libório e Dona Isabel despedem-se da noiva com emoções mistas de alegria, inveja e saudade.",
+        "cast": [
+          "alexandre",
+          "dona-isabel",
+          "joao-da-costa",
+          "liborio",
+          "machona",
+          "nenen"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.01",
+        "ordinal": 13,
+        "index": 1,
+        "tension": 3,
+        "summary": "O cortiço crescia com novos inquilinos e famílias, enquanto surgia um rival, o \"Cabeça-de-Gato\", gerando uma intensa rivalidade entre os moradores de \"São Romão\" (batizados de \"Carapicus\") e os do novo cortiço. Firmo mudou-se para o \"Cabeça-de-Gato\" com Porfiro, apesar da oposição de Rita, o que trouxe discórdia entre os amantes; lá, Firmo tornou-se chefe respeitado entre os carapicus.",
+        "cast": [
+          "alexandre",
+          "ana-das-dores",
+          "bertoleza",
+          "delporto",
+          "dona-isabel",
+          "firmo",
+          "jeronimo",
+          "joao-romao",
+          "machona",
+          "pompeo",
+          "porfiro",
+          "rita",
+          "sao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.02",
+        "ordinal": 13,
+        "index": 2,
+        "tension": 2,
+        "summary": "Após três meses de ascensão social, João Romão transformou-se visivelmente em vestuário, hábitos e postura, enquanto Miranda e o velho Botelho passaram a tratá-lo com consideração; nesse ínterim, Bertoleza permanecia cada vez mais escravizada e abandonada, e Botelho insinuou-lhe que uma determinada mulher lhe estava a calhar.",
+        "cast": [
+          "barao",
+          "bertoleza",
+          "botelho",
+          "joao",
+          "joao-romao",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.03",
+        "ordinal": 13,
+        "index": 3,
+        "tension": 3,
+        "summary": "Botelho e o vendeiro discutem o plano de casar o outro com a filha do Miranda, negociando valores e condições; Botelho exige vinte contos de réis enquanto o vendeiro oferece dez, e o acordo não se concretiza, apesar de retomarem a questão no dia seguinte.",
+        "cast": [
+          "barao",
+          "botelho",
+          "joao-romao",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.04",
+        "ordinal": 13,
+        "index": 4,
+        "tension": 3,
+        "summary": "João Romão aceitou o convite de Botelho para jantar na casa do Barão e, após dias de preparação ansiosa, apresentou-se no salão cheio de timidez e suores diante de Botelho, Dona Estela, Zulmira e outros convidados; ao final da noite, saiu satisfeito e esperançoso com os seus planos futuros.",
+        "cast": [
+          "barao",
+          "botelho",
+          "deus-padre",
+          "dona-estela",
+          "henrique",
+          "isaura",
+          "joao-romao",
+          "leonor",
+          "miranda",
+          "sua-excelencia",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "joao-romao"
+      },
+      {
+        "id": "sc.0013.05",
+        "ordinal": 13,
+        "index": 5,
+        "tension": 3,
+        "summary": "O vendeiro deitou-se ao lado de Bertoleza, que dormia na cama, e sentiu repulsa pela mulher. Já deitado, compreendeu subitamente que ela era um obstáculo ao seu casamento e passou a noite em claro tentando imaginar como se livraria dela, até que no dia seguinte, ao vê-la limpar peixe à porta da venda, lhe acudiu a hipótese de que ela morresse.",
+        "cast": [
+          "bertoleza",
+          "bruxa",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "joao-romao"
+      },
+      {
+        "id": "sc.0014.01",
+        "ordinal": 14,
+        "index": 1,
+        "tension": 3,
+        "summary": "Após mais de três meses, os encontros de Firmo e Rita na Rua de São João Batista tornaram-se cada vez mais frios e tensos, com ela distante e sempre apressada com desculpas de serviço, até que num domingo ela não apareceu e Firmo, furioso num quarto sombrio, vagou pelo bairro e entrou no botequim do Garnisé, onde um mulatinho lhe informou que Jerônimo tinha saído do hospital.",
+        "cast": [
+          "firmo",
+          "garnise",
+          "jeronimo",
+          "porfiro",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "firmo"
+      },
+      {
+        "id": "sc.0014.02",
+        "ordinal": 14,
+        "index": 2,
+        "tension": 4,
+        "summary": "Firmo, furioso e ciumento após saber que Jerônimo retornara ao cortiço, sai do português da espelunca decidido a vingar-se. No cortiço, Jerônimo chega convalescente e Piedade o leva para o quarto; mais tarde, Rita Baiana e o cavouqueiro trocam investidas amorosas à porta da cozinha, mas Rita foge ao ver Piedade se aproximando.",
+        "cast": [
+          "firmo",
+          "jeronimo",
+          "pataca",
+          "rita",
+          "rita-baiana",
+          "s-ora-piedade-de-jesus",
+          "seu-jeronimo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0014.03",
+        "ordinal": 14,
+        "index": 3,
+        "tension": 3,
+        "summary": "Jerônimo, Zé Carlos e o Pataca almoçam rapidamente em casa do cavouqueiro e saem para discutir num lugar reservado; na rua, combinam agir contra um homem cujo paradeiro noturno é revelado pelo Pataca como o Garnisé, um botequim na Rua da Passagem.",
+        "cast": [
+          "garnise",
+          "jeronimo",
+          "nha-rita",
+          "pataca",
+          "ze-carlos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0014.04",
+        "ordinal": 14,
+        "index": 4,
+        "tension": 3,
+        "summary": "Jerônimo e Zé Carlos conversam numa venda sobre os encontros de um homem com Rita Baiana, a mulata, e sobre o estado de embriaguez em que ele vive; Jerônimo pergunta se ela frequentava o São Romão, mas escuta distraído, alheio ao assunto.",
+        "cast": [
+          "jeronimo",
+          "rita",
+          "rita-baiana",
+          "ze-carlos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0014.05",
+        "ordinal": 14,
+        "index": 5,
+        "tension": 3,
+        "summary": "Jerônimo, Pataca e Zé Carlos planejam e preparam uma surra collectively: combinam o ataque para aquele mesmo dia, reúnem cacetes emudecidos na venda do Pepé, distribuem dinheiro para o ajuste e a celebração, brindam entre si e partem pela Rua de Sorocaba em direção à praia, onde o Pataca assume o papel de isca para atrair a vítima enquanto os outros dois aguardam emboscados.",
+        "cast": [
+          "albino",
+          "augusta-carne-mole",
+          "garnise",
+          "jeronimo",
+          "joao-romao",
+          "mestre-jeronimo",
+          "pataca",
+          "rita",
+          "s-ora-piedade-de-jesus",
+          "ze-carlos",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.01",
+        "ordinal": 15,
+        "index": 1,
+        "tension": 3,
+        "summary": "O Garnisé estava movimentado naquela noite, com cerca de doze mesinhas ocupadas por grupos de homens que bebiam, fumavam e comiam em meio a algazarra, enquanto o interior da casa, iluminado por candeeiros de querosene, exalava vozes roucas por trás de uma cortina de chita vermelha.",
+        "cast": [
+          "garnise"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.02",
+        "ordinal": 15,
+        "index": 2,
+        "tension": 3,
+        "summary": "O Pataca, fingindo-se bêbedo, encontra Florinda numa mesa e ouve-lhe o relato das suas desventuras até estar com Bento. Ao ver Firmo sair da sala de jogo muito ébrio, dirige-se até ele, os dois esbarram-se e vão juntos beber ao balcão, onde Pataca tenta initially pagar a bebida.",
+        "cast": [
+          "bento",
+          "deus-padre",
+          "firmo",
+          "florinda",
+          "jeronimo",
+          "marciana",
+          "pataca",
+          "porfiro"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.03",
+        "ordinal": 15,
+        "index": 3,
+        "tension": 3,
+        "summary": "Dois homens conversam numa estalagem sobre a ausência de Rita, causada pelo retorno de Jerônimo à estalagem; um deles ameaça partir armado para confrontar o galego, mas depois revela ter visto Rita na Praia da Saudade acompanhada de um homem desconhecido.",
+        "cast": [
+          "firmo",
+          "jeronimo",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.04",
+        "ordinal": 15,
+        "index": 4,
+        "tension": 4,
+        "summary": "Pataca conduziu Firmo pela praia deserta em direção à pedreira, mas dois vultos emergiram da escuridão e imobilizaram Firmo, permitindo que Pataca lhe retirasse a navalha.",
+        "cast": [
+          "firmo",
+          "pataca"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.05",
+        "ordinal": 15,
+        "index": 5,
+        "tension": 4,
+        "summary": "Após ser solto, o capoeira é brutalmente espancado a porretadas pelos três agressores até desabar no chão ensanguentado; eles arrastam seu corpo até a ribanceira e o lançam ao mar, depois fogem. Encharcados pela chuva forte, param no Catete para beber parati, descem pela Praia da Lapa, onde Jerônimo distribui dinheiro aos companheiros, e todos se instalam num botequim na Rua da Glória para comer e beber em silêncio.",
+        "cast": [
+          "jeronimo",
+          "pataca"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.06",
+        "ordinal": 15,
+        "index": 6,
+        "tension": 4,
+        "summary": "Após serem expulsos do café à uma da madrugada, Jerônimo, Pataca e o companheiro seguem para Botafogo; Jerônimo pede a navalha de Firmo a Pataca para guardar como lembrança. Separando-se, Jerônimo evita entrar na estalagem onde a mulher o esperava e vai até a casa da mulata Rita, que, aflita com o medo de Firmo e os pressentimentos do retorno de Jerônimo, o reconhece à porta e treme ao ver nele uma terrível expressão de crime.",
+        "cast": [
+          "firmo",
+          "jeromo",
+          "jeronimo",
+          "pataca",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.07",
+        "ordinal": 15,
+        "index": 7,
+        "tension": 4,
+        "summary": "Jerônimo, o cavouqueiro português, revela a Rita que matou Firmo e propõe fugir juntos, abandonando a mulher e deixando as economias para a família; ela aceita apaixonadamente, e os dois entregam-se a um encontro carnal intenso.",
+        "cast": [
+          "firmo",
+          "jeronimo",
+          "rita",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0016.01",
+        "ordinal": 16,
+        "index": 1,
+        "tension": 4,
+        "summary": "Piedade de Jesus espera ansiosamente pelo marido Jerônimo, que não retorna para casa durante uma noite de tempestade; ela sai à procura, reza, sofre delírios e alucinações, e acaba deitada, febril e em pranto, imaginando o pior.",
+        "cast": [
+          "alexandre",
+          "cristo",
+          "firmo",
+          "jeronimo",
+          "jerorimo",
+          "mae-santissima",
+          "nossa-senhora-da-anunciacao",
+          "nosso-senhor",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "s-ora-piedade-de-jesus"
+      },
+      {
+        "id": "sc.0016.02",
+        "ordinal": 16,
+        "index": 2,
+        "tension": 4,
+        "summary": "Piedade ouve vozes no pátio durante a madrugada e chama por Jeromo, mas as vozes se calam. Ao amanhecer, conversa com a Machona sobre a ausência do marido, que não voltou para casa na noite anterior, e Piedade chora de angústia.",
+        "cast": [
+          "augusta-carne-mole",
+          "jeromo",
+          "jeronimo",
+          "leandra",
+          "machona",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "s-ora-piedade-de-jesus"
+      },
+      {
+        "id": "sc.0016.03",
+        "ordinal": 16,
+        "index": 3,
+        "tension": 3,
+        "summary": "Piedade, triste e sucumbida, chora e lamenta-se enquanto as lavadeiras companheiras fazem comentários; Machona e Leandra tentam consolá-la, e Piedade revela que não dormiu e que viu algo como fantasmas, repetindo que está desgraçada.",
+        "cast": [
+          "leandra",
+          "machona",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0016.04",
+        "ordinal": 16,
+        "index": 4,
+        "tension": 4,
+        "summary": "Piedade, esperando em vão pelo marido Jerônimo, vagueia furiosa pelo cortiço e pela natureza tropical que a faz sentir-se estranha e infeliz, maldizendo a mulata baiana e a própria luz do sol. Ao regressar à estalagem ao entardecer, descobre que Jerônimo está vivo e foi visto com amigos, mas Machona revela-lhe o assassinato de Firmo, mergulhando-a em pavor.",
+        "cast": [
+          "alexandre",
+          "deus-padre",
+          "firmo",
+          "jeronimo",
+          "joao-romao",
+          "machona",
+          "mestre-jeronimo",
+          "pataca",
+          "pepe",
+          "s-ora-piedade-de-jesus",
+          "ze-carlos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "s-ora-piedade-de-jesus"
+      },
+      {
+        "id": "sc.0016.05",
+        "ordinal": 16,
+        "index": 5,
+        "tension": 4,
+        "summary": "Piedade, exausta e sem comer, tenta rejeitar a suspeita de que Jerônimo a tenha abandonado por outra mulher, mas os raciocínios a assaltam e ela decide confrontar a baiana, que passava satisfeita por ter acabado de jantar com Jerônimo e combinado a mudança para viver com a amante.",
+        "cast": [
+          "firmo",
+          "jeronimo",
+          "joao-romao",
+          "paulo",
+          "pedro",
+          "rita",
+          "roberto-papa-defuntos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0016.06",
+        "ordinal": 16,
+        "index": 6,
+        "tension": 5,
+        "summary": "Rita e Piedade travam uma violenta discussão no cortiço, que rapidamente escala para uma luta física a unhas e dentes; os lavradores e moradores formam roda assistindo, divididos entre brasileiros que torcem por Rita e portugueses que apoiam Piedade, até que Rita derruba a adversária e passa a socá-la vitoriosa enquanto os dois grupos se confrontam.",
+        "cast": [
+          "joao-romao",
+          "rita",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0016.07",
+        "ordinal": 16,
+        "index": 7,
+        "tension": 5,
+        "summary": "Um tumulto generalizado irrompe no cortiço de Miranda, com centenas de pessoas envolvidas numa briga caótica alimentada por rivalidade entre portugueses e brasileiros; João Romão tenta proteger o estabelecimento enquanto Bertoleza se prepara na cozinha, e a situação escala ainda mais quando os capoeiras do outro cortiço chegam vindos da direção do Cabeça-de-Gato para vingar a morte de Firmo.",
+        "cast": [
+          "bertoleza",
+          "firmo",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0017.01",
+        "ordinal": 17,
+        "index": 1,
+        "tension": 4,
+        "summary": "Os carapicus, alertados pela aproximação dos rivais, armaram-se apressadamente dentro da estalagem do São Romão, unindo-se num só partido contra os invasores. Porfiro conduzia cerca de cem cabeças-de-gato que entraram dançando e cantando como selvagens.",
+        "cast": [
+          "agostinho",
+          "porfiro"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0017.02",
+        "ordinal": 17,
+        "index": 2,
+        "tension": 5,
+        "summary": "Os carapicus e cabeças-de-gato alinharam-se em combate metódico sob o comando de Porfiro, enquanto Botelho aplaudia da janela do Barão. A luta entre os dois grupos foi interrompida por um enorme incêndio na casa número 88, que provocou terror nas duas maltas e as fez abaixar as armas diante de um clarão tremendo.",
+        "cast": [
+          "barao",
+          "botelho",
+          "porfiro"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0017.03",
+        "ordinal": 17,
+        "index": 3,
+        "tension": 5,
+        "summary": "O cortiço ardia em chamas em meio a pânico, gritos e desespero; os cabeças-de-gato fugiram sem intervir, Zulmira sofria um ataque dentro da casa do Barão, e a Bruxa apareceu à janela vitoriosa antes de ser sepultada pelo desabamento da sua própria casa incendiada. Os bombeiros chegaram rapidamente e dominaram o incêndio, sendo aplaudidos entusiasmadamente pela multidão.",
+        "cast": [
+          "barao",
+          "bruxa",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.01",
+        "ordinal": 18,
+        "index": 1,
+        "tension": 4,
+        "summary": "Após o incêndio, João Romão furtou as garrafas de dinheiro escondidas por Libório e escondeu o tesouro; no dia seguinte, Miranda congratulou-se com o seguro e os dois planejaram a reconstrução ampliada do cortiço, enquanto os moradores lamentavam suas perdas e os corpos da Bruxa e de Libório jaziam no pátio.",
+        "cast": [
+          "alexandre",
+          "ana-das-dores",
+          "augusta-carne-mole",
+          "bertoleza",
+          "bruno",
+          "bruxa",
+          "joao-romao",
+          "leonie",
+          "liborio",
+          "machona",
+          "miranda",
+          "rita",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.02",
+        "ordinal": 18,
+        "index": 2,
+        "tension": 3,
+        "summary": "João Romão, após certificar-se de que Bertoleza dormia profundamente, passou a noite contando as cédulas das garrafas de Libório e descobriu que cerca de quinze contos e quatrocentos mil-réis estavam válidos, enquanto outros oito contos e seiscentos já estavam prescritos; decepcionado com a soma total, consolou-se planejando usar o dinheiro para iniciar suas obras.",
+        "cast": [
+          "bertoleza",
+          "joao-romao",
+          "liborio"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "joao-romao"
+      },
+      {
+        "id": "sc.0019.01",
+        "ordinal": 19,
+        "index": 1,
+        "tension": 3,
+        "summary": "Durante as obras de reforma do cortiço, João Romão projeta ampliar o seu negócio e galgar a posição social, afastando-se cada vez mais de Bertoleza, a crioula que o ama e serve como escrava, enquanto o Barão e Botelho o incentivam a pedir a mão da pequena de Miranda.",
+        "cast": [
+          "barao",
+          "bertoleza",
+          "botafogo",
+          "botelho",
+          "bruno",
+          "jeronimo",
+          "joao-romao",
+          "miranda",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.02",
+        "ordinal": 19,
+        "index": 2,
+        "tension": 2,
+        "summary": "Jerônimo e Rita instalaram-se numa estalagem da Cidade Nova, onde ele abandonou gradualmente seus hábitos portugueses e se entregou por completo à vida de prazeres com a mulata, regado pelo comer baiano e pelas cantigas do norte.",
+        "cast": [
+          "firmo",
+          "jeronimo",
+          "joao",
+          "rita"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.03",
+        "ordinal": 19,
+        "index": 3,
+        "tension": 3,
+        "summary": "Piedade de Jesus, abandonada pelo marido Jerônimo, afunda dia a dia na desesperança e no desleixo, negligenciando o serviço e as economias que deixara para a filha órfã.",
+        "cast": [
+          "jeronimo",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.04",
+        "ordinal": 19,
+        "index": 4,
+        "tension": 3,
+        "summary": "Piedade foi procurar Jerônimo para falar sobre a pensão atrasada de Senhorinha no colégio; o marido, comovido ao reencontrá-la, prometeu pagar e tratá-la com brandura, mas não cumpriu a promessa. Quando Piedade e a filha voltaram à estalagem, Jerônimo estava bêbedo e obrigou-as a jantar com ele e a sua amante Rita, forçando Piedade e a baiana a trocar um aperto de mão constrangido.",
+        "cast": [
+          "deus-nosso-senhor",
+          "jeronimo",
+          "rita",
+          "s-ora-piedade-de-jesus",
+          "senhorinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.05",
+        "ordinal": 19,
+        "index": 5,
+        "tension": 4,
+        "summary": "Durante um jantar em que Jerônimo e Piedade já estavam embriagados, Piedade queixou-se amargamente da vida e da dívida do colégio de Senhorinha, o que levou a uma violenta discussão entre o casal; Jerônimo propôs tirar a menina do colégio e deixá-la consigo, mas Senhorinha preferiu ficar com a mãe.",
+        "cast": [
+          "jeronimo",
+          "s-ora-piedade-de-jesus",
+          "senhor-dos-aflitos",
+          "senhorinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.06",
+        "ordinal": 19,
+        "index": 6,
+        "tension": 4,
+        "summary": "Após a saída furiosa de Piedade e sua filha, Jerônimo, embriagado e irritado, foi consolado pela mulata, com quem se entregou aos amores. Lá fora, Piedade esperava junto ao portão da estalagem, com o rosto escondido no ombro da filha, até que as lágrimas cedessem para seguirem seu caminho.",
+        "cast": [
+          "jeronimo",
+          "rita",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0020.01",
+        "ordinal": 20,
+        "index": 1,
+        "tension": 2,
+        "summary": "Piedade chegou a casa às nove da noite, profundamente abatida e chorando; após beber aguardente, saiu ao pátio onde ouvia as risadas da das Dores e os berros da Machona com Agostinho, enquanto o cortiço se transformara radicalmente com novas construções, mais moradores e mudanças sociais.",
+        "cast": [
+          "agostinho",
+          "albino",
+          "alexandre",
+          "augusta-carne-mole",
+          "bruno",
+          "cabeca-de-gato",
+          "jeronimo",
+          "joao-romao",
+          "machona",
+          "nenen",
+          "pataca",
+          "rita",
+          "s-ora-piedade-de-jesus",
+          "ze-carlos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0020.02",
+        "ordinal": 20,
+        "index": 2,
+        "tension": 2,
+        "summary": "Num domingo de cortiço animado por grupos musicais, Piedade chega triste ao pagode das Dores, mas Pataca a anima e, após algumas rodadas de parati, ela torna-se a mais animada do grupo, conversando e rindo com Pataca, enquanto a das Dores serve cachaça sem parar.",
+        "cast": [
+          "pataca",
+          "s-ora-piedade-de-jesus"
+        ],
+        "setting": null,
+        "setting_name": "das Dores",
+        "pov": null
+      },
+      {
+        "id": "sc.0020.03",
+        "ordinal": 20,
+        "index": 3,
+        "tension": 3,
+        "summary": "Após a bebedeira de Piedade e a descompostura de João Romão, Pataca e Piedade jantaram sozinhos no pátio do cortiço; sob o efeito do álcool, Pataca assediou-a na cozinha e ambos caíram no chão. Piedade passou mal, vomitou e foi levada para a cama, enquanto a pequena acordou e Senhorinha acudiu aflita.",
+        "cast": [
+          "jeronimo",
+          "joao-romao",
+          "pataca",
+          "rita",
+          "s-ora-piedade-de-jesus",
+          "senhorinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.01",
+        "ordinal": 21,
+        "index": 1,
+        "tension": 3,
+        "summary": "João Romão, já instalado no seu quarto novo e prestes a casar-se com Zulmira, anda inquieto e impaciente por encontrar uma solução para se livrar de Bertoleza, que considera um obstáculo à sua ambição e felicidade.",
+        "cast": [
+          "bertoleza",
+          "botelho",
+          "dona-estela",
+          "joao-romao",
+          "miranda",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "joao-romao"
+      },
+      {
+        "id": "sc.0021.02",
+        "ordinal": 21,
+        "index": 2,
+        "tension": 4,
+        "summary": "João Romão, às meia-noite, vai ao fundo da casa onde Bertoleza dorme e reflete sobre como eliminá-la para não comprometer seu casamento com Dona Estela. Ao se aproximar com más intenções, Bertoleza acorda de repente e o encara; ele disfarça a visita e retorna ao quarto, angustiado por não encontrar solução para se livrar da crioula.",
+        "cast": [
+          "bertoleza",
+          "dona-estela",
+          "joao",
+          "joao-romao",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "joao-romao"
+      },
+      {
+        "id": "sc.0021.03",
+        "ordinal": 21,
+        "index": 3,
+        "tension": 4,
+        "summary": "Após a noite de insónia de João Romão, o cortiço é sacudido pela morte do filho Agostinho da Machona, que caiu de uma altura na pedreira; a família reage com desespero enquanto as mães dos outros dois rapazes apanham os filhos sobreviventes. No terraço, João Romão lamenta interiormente a morte e renova seu desejo de se livrar de Bertoleza, quando Botelho o visita para alertá-lo que a presença da crioula pode comprometer o seu casamento com Zulmirinha e Dona Estela.",
+        "cast": [
+          "agostinho",
+          "albino",
+          "ana-das-dores",
+          "barao",
+          "bertoleza",
+          "botelho",
+          "comendador",
+          "dona-estela",
+          "joao-romao",
+          "machona",
+          "miranda",
+          "nenen",
+          "zulmirinha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "joao-romao"
+      },
+      {
+        "id": "sc.0021.04",
+        "ordinal": 21,
+        "index": 4,
+        "tension": 4,
+        "summary": "Botelho aconselha João Romão a mandar embora a mulher que o ajudou no início da vida dele, sugerindo-lhe dar-lhe dinheiro e afastá-la. A conversa é interrompida por Bertoleza, que surge furiosa e revela ter escutado tudo, acusando João Romão de armar um casamento com a menina de seu Miranda.",
+        "cast": [
+          "bertoleza",
+          "botelho",
+          "joao",
+          "joao-romao",
+          "miranda"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.05",
+        "ordinal": 21,
+        "index": 5,
+        "tension": 4,
+        "summary": "A amante exige ficar ao lado de João Romão e desfrutar do que juntos conquistaram, mas ele perde a paciência e decide que ela deve sair de casa. Ao descer as escadas com Botelho, João Romão concebe a ideia de entregá-la ao seu antigo senhor, restituindo-a à escravidão.",
+        "cast": [
+          "bertoleza",
+          "botelho",
+          "deus-nosso-senhor",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.06",
+        "ordinal": 21,
+        "index": 6,
+        "tension": 3,
+        "summary": "Na praia, João Romão combina com um companheiro a devolução de uma escrava a seu dono, Freitas de Melo, oferecendo duzentos mil-réis pela tarefa; o companheiro aceita e João Romão promete fornecer os dados necessários ainda à tarde.",
+        "cast": [
+          "freitas-de-melo",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0022.01",
+        "ordinal": 22,
+        "index": 1,
+        "tension": 3,
+        "summary": "Enquanto Bertoleza vivia cada vez mais assustada e desconfiada de João Romão, o armazém do comerciante prosperava enormemente em Botafogo, tornando-o fornecedor de toda a região, e o cortiço se aristocratizava, com novos moradores, preços mais altos e mudanças no perfil dos habitantes.",
+        "cast": [
+          "agostinho",
+          "alexandre",
+          "bertoleza",
+          "florinda",
+          "joao-romao",
+          "leonie",
+          "machona",
+          "marciana",
+          "nenen",
+          "rita-baiana"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0022.02",
+        "ordinal": 22,
+        "index": 2,
+        "tension": 3,
+        "summary": "Pombinha, após ser traída pelo marido e este fugir para São Paulo, refugia-se com a mãe Dona Isabel, mas acaba sendo atraída pela prostituição ao lado de Léonie; Dona Isabel, depois de sofrer profundamente ao ver a filha se degradar na vida imoral, adoece e morre numa casa de saúde, enquanto Pombinha e Léonie dominam a vida noturna do Rio de Janeiro e a mãe ébria e abandonada de Pombinha é expulsa da estalagem, indo abrigar-se com a filha no Cabeça-de-Gato.",
+        "cast": [
+          "cabeca-de-gato",
+          "dona-isabel",
+          "jeronimo",
+          "joao-romao",
+          "juju",
+          "leonie",
+          "s-ora-piedade-de-jesus",
+          "sao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0023.01",
+        "ordinal": 23,
+        "index": 1,
+        "tension": 3,
+        "summary": "João Romão espera pela família do Miranda à porta de uma confeitaria na Rua do Ouvidor; após entrarem e tomarem algo juntos, seguem para o Largo de São Francisco, onde Botelho revela a João Romão que tudo foi combinado para que ele entregue a crioula que mantinha, e os dois descem a Rua do Ouvidor até ao ponto dos bondes de Gonçalves Dias para combinar os detalhes finais.",
+        "cast": [
+          "barao",
+          "botelho",
+          "dona-estela",
+          "joao-romao",
+          "miranda",
+          "zulmira"
+        ],
+        "setting": null,
+        "setting_name": "Rua do Ouvidor",
+        "pov": null
+      },
+      {
+        "id": "sc.0023.02",
+        "ordinal": 23,
+        "index": 2,
+        "tension": 5,
+        "summary": "João Romão e Botelho jantaram apreensivos em casa dele quando um homem, acompanhado de duas praças, chegou exigindo a entrega de Bertoleza, a quem João Romão havia falsamente dado carta de alforria. Na cozinha, Bertoleza compreendeu a traição e, antes de ser presa pelos soldados, rasgou o próprio ventre com a faca de cozinha; no mesmo instante, uma comissão de abolicionistas chegava à porta para entregar a João Romão o diploma de sócio benemérito.",
+        "cast": [
+          "bertoleza",
+          "botelho",
+          "henrique",
+          "joao-romao"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      }
+    ],
+    "threads": [],
+    "arcs": [],
+    "curve": [
+      {
+        "ordinal": 1,
+        "tension": 2.667
+      },
+      {
+        "ordinal": 2,
+        "tension": 2.1
+      },
+      {
+        "ordinal": 3,
+        "tension": 3.0
+      },
+      {
+        "ordinal": 4,
+        "tension": 2.0
+      },
+      {
+        "ordinal": 5,
+        "tension": 2.0
+      },
+      {
+        "ordinal": 6,
+        "tension": 2.857
+      },
+      {
+        "ordinal": 7,
+        "tension": 3.25
+      },
+      {
+        "ordinal": 8,
+        "tension": 3.077
+      },
+      {
+        "ordinal": 9,
+        "tension": 3.833
+      },
+      {
+        "ordinal": 10,
+        "tension": 3.333
+      },
+      {
+        "ordinal": 11,
+        "tension": 2.833
+      },
+      {
+        "ordinal": 12,
+        "tension": 2.8
+      },
+      {
+        "ordinal": 13,
+        "tension": 3.2
+      },
+      {
+        "ordinal": 14,
+        "tension": 3.571
+      },
+      {
+        "ordinal": 15,
+        "tension": 4.143
+      },
+      {
+        "ordinal": 16,
+        "tension": 4.667
+      },
+      {
+        "ordinal": 17,
+        "tension": 3.5
+      },
+      {
+        "ordinal": 18,
+        "tension": 3.167
+      },
+      {
+        "ordinal": 19,
+        "tension": 2.333
+      },
+      {
+        "ordinal": 20,
+        "tension": 3.667
+      },
+      {
+        "ordinal": 21,
+        "tension": 3.0
+      },
+      {
+        "ordinal": 22,
+        "tension": 4.0
+      }
+    ]
+  }
+}

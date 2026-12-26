@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- $p := .Site.Params -}}
-{{- $apkHref := cond (ne $p.apkUrl "") $p.apkUrl "#where-android-app" -}}
+{{- $apkHref := cond (ne $p.apkUrl "") $p.apkUrl "/install/android/" -}}
 {{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl "#help" -}}
 {{- $contact := $p.contactEmail -}}
 {{- $hasRealEmail := and (ne $contact "") (not (hasPrefix $contact "[")) -}}
@@ -144,8 +144,8 @@
     <div class="panel">
       <h3>Free, on your own computer</h3>
       <ol class="step-list">
-        <li>Paste the <a href="#setup">setup prompt</a> into your AI agent, on a Linux computer that stays on.</li>
-        <li>Open the app on an old Android phone, or the camera page on any laptop, and press Start. Approve it once.</li>
+        <li>Paste the <a href="#setup">setup prompt</a> into your AI agent, on <a href="/install/home-computer/">a Linux computer</a> that stays on.</li>
+        <li>Open the app on <a href="/install/android/">an old Android phone</a>, or the camera page on <a href="/install/laptop/">any laptop</a>, and press Start. Approve it once.</li>
         <li>Watch on any phone or computer at home: live, the day's videos and a recap of each day.</li>
       </ol>
     </div>
@@ -179,7 +179,7 @@
             <strong class="nums">0.5–0.9 GB/day</strong>
           </div>
           <div class="bar-track">
-            <span class="bar-fill bar-fill-ours" style="width: 15%"></span>
+            <span class="bar-fill bar-fill-ours"></span>
           </div>
         </div>
         <div class="bar-row">
@@ -188,7 +188,7 @@
             <span class="muted nums">5.4 GB/day</span>
           </div>
           <div class="bar-track">
-            <span class="bar-fill bar-fill-all" style="width: 100%"></span>
+            <span class="bar-fill bar-fill-all"></span>
           </div>
         </div>
       </div>
@@ -275,57 +275,57 @@
   {{- end }}
 </section>
 
-<!-- 5. Cameras you can use (Aperture-inspired hardware spec cards) -->
-<section class="section" id="cameras" aria-labelledby="cameras-title">
-  <h2 class="section-title" id="cameras-title">Cameras you can use</h2>
-  <div class="device-grid">
-    <article class="device-card">
-      <div class="device-head">
-        <svg class="device-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-          <rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
-          <circle cx="12" cy="18" r="1" fill="currentColor"/>
-          <line x1="10" y1="5" x2="14" y2="5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-        </svg>
-        <h3>An old Android phone (Android 10 and later)</h3>
-      </div>
-      <p>The app. It records with the screen off, at full quality on the charger</p>
-      <div class="spec-pills">
-        <span class="spec-pill">Android 10+</span>
-        <span class="spec-pill">Screen off</span>
-        <span class="spec-pill">On charger</span>
-      </div>
-    </article>
+<!-- 5. Every device, what it gives you, and its install page (content/install) -->
+<section class="section" id="devices" aria-labelledby="devices-title">
+  <h2 class="section-title" id="devices-title">Install it on what you have</h2>
+  <p class="section-lead">A home needs a home computer and at least one camera. Each device has its own page with the steps.</p>
+  {{ partial "devices.html" (dict "h" "h3") }}
 
-    <article class="device-card">
-      <div class="device-head">
-        <svg class="device-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-          <rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
-          <path d="M1.5 19h21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-        </svg>
-        <h3>A laptop, a PC, an iPhone</h3>
-      </div>
-      <p>A page in the browser, open while it records. A secure address, no warning to click through</p>
-      <div class="spec-pills">
-        <span class="spec-pill">Browser page</span>
-        <span class="spec-pill">Secure address</span>
-      </div>
-    </article>
-
-    <article class="device-card">
-      <div class="device-head">
-        <svg class="device-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-          <circle cx="12" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/>
-          <circle cx="12" cy="10" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
-          <path d="M8 20h8M12 16v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-        </svg>
-        <h3>A webcam on the home computer</h3>
-      </div>
-      <p>Built in</p>
-      <div class="spec-pills">
-        <span class="spec-pill">Built in</span>
-        <span class="spec-pill">USB or laptop cam</span>
-      </div>
-    </article>
+  <h3 class="gains-title" id="gains-title">What each kind of camera gives you</h3>
+  <p class="scroll-hint" aria-hidden="true">Scroll sideways to compare all columns →</p>
+  <div class="table-wrap">
+    <table class="compared-table" aria-labelledby="gains-title">
+      <thead>
+        <tr>
+          <th scope="col"><span class="sr-only">Benefit</span></th>
+          <th scope="col">Android app</th>
+          <th scope="col">Browser page</th>
+          <th scope="col">Webcam on the home computer</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">To install</th>
+          <td>The app</td>
+          <td>Nothing</td>
+          <td>Nothing more</td>
+        </tr>
+        <tr>
+          <th scope="row">With the screen off</th>
+          <td>Keeps recording</td>
+          <td>Stops: the page stays open</td>
+          <td>Keeps recording</td>
+        </tr>
+        <tr>
+          <th scope="row">When the Wi-Fi drops</th>
+          <td>Records on, up to <span class="nums">2</span> GB</td>
+          <td>Records on, up to <span class="nums">2</span> GB</td>
+          <td>Doesn't need it</td>
+        </tr>
+        <tr>
+          <th scope="row">After a restart</th>
+          <td>One tap on its notification</td>
+          <td>Open the page and press Start</td>
+          <td>Starts by itself</td>
+        </tr>
+        <tr>
+          <th scope="row">Good for</th>
+          <td>A shelf, anywhere with a charger</td>
+          <td>A laptop you leave open</td>
+          <td>The computer that's always on</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 
   <!-- Drop photos at static/images/phone-on-shelf.jpg and static/images/laptop-camera.jpg -->
@@ -388,7 +388,7 @@ cd oldphonehomecam
 
     <div class="panel setup-req">
       <p>You need a Linux computer that stays on, with <span class="nums">1</span> GB of memory (an old laptop or a mini PC), and about <span class="nums">0.5</span> to <span class="nums">0.9</span> GB of disk per camera per day. When space runs low it deletes the oldest video first.</p>
-      <p class="setup-manual">Rather do it by hand? <a href="{{ $p.repoUrl }}" rel="noopener">Clone the repo</a> and run <code>./install.sh</code>. You can read <a href="{{ $p.repoUrl }}/blob/main/AGENTS.md" rel="noopener">AGENTS.md</a> to see every step the agent follows.</p>
+      <p class="setup-manual">Rather do it by hand? <a href="/install/home-computer/#or-by-hand">Follow the steps</a>. You can read <a href="{{ $p.repoUrl }}/blob/main/AGENTS.md" rel="noopener">AGENTS.md</a> to see every step the agent follows.</p>
     </div>
   </div>
 </section>
@@ -573,19 +573,19 @@ cd oldphonehomecam
       </article>
       <article class="faq-item">
         <h4>Can I turn an old laptop into a security camera?</h4>
-        <p>Yes, two ways. Open the camera page in its browser and leave it open, or make the laptop itself the home computer and use its webcam.</p>
+        <p>Yes, two ways. <a href="/install/laptop/">Open the camera page</a> in its browser and leave it open, or make the laptop itself the home computer and <a href="/install/webcam/">use its webcam</a>.</p>
       </article>
       <article class="faq-item">
         <h4>Does it work on an iPhone?</h4>
-        <p>As a camera through the browser, with the page open and the screen on. There's no iPhone app yet. Any iPhone can watch.</p>
+        <p>To watch, yes, from iOS <span class="nums">17.1</span>. As a camera it needs iOS <span class="nums">26</span>, with the page open and the screen on, and <a href="/install/iphone/">I haven't tried one yet</a>. There's no iPhone app.</p>
       </article>
       <article class="faq-item">
         <h4>Which computer can be the home computer?</h4>
-        <p>Linux, for now. Windows and Mac come later. Or skip it with the cloud.</p>
+        <p><a href="/install/home-computer/">Linux</a>, for now. Windows comes next. Or skip it with the cloud, when it opens.</p>
       </article>
       <article class="faq-item" id="where-android-app">
         <h4>Where's the Android app?</h4>
-        <p>In a private test on Google Play. I'll link it here when it opens to everyone.</p>
+        <p>In a private test on Google Play. I'll link it here when it opens to everyone. Until then, <a href="/install/android/#until-the-app-is-out">use the phone's browser</a>.</p>
       </article>
     </div>
   </section>

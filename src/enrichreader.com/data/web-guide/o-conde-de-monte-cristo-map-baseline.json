@@ -1,0 +1,1182 @@
+{
+  "series": "o-conde-de-monte-cristo",
+  "books": [
+    {
+      "l": 1,
+      "status": "complete",
+      "end_cut": "end-book-1",
+      "items": [
+        {
+          "ordinal": 1,
+          "kind": "chapter",
+          "number": 1,
+          "part": "chapters",
+          "label": "Cap. 1",
+          "gender": "m",
+          "source_file": 1,
+          "cut_before": "before-1"
+        },
+        {
+          "ordinal": 2,
+          "kind": "chapter",
+          "number": 2,
+          "part": "chapters",
+          "label": "Cap. 2",
+          "gender": "m",
+          "source_file": 2,
+          "cut_before": "before-2"
+        },
+        {
+          "ordinal": 3,
+          "kind": "chapter",
+          "number": 3,
+          "part": "chapters",
+          "label": "Cap. 3",
+          "gender": "m",
+          "source_file": 3,
+          "cut_before": "before-3"
+        },
+        {
+          "ordinal": 4,
+          "kind": "chapter",
+          "number": 4,
+          "part": "chapters",
+          "label": "Cap. 4",
+          "gender": "m",
+          "source_file": 4,
+          "cut_before": "before-4"
+        },
+        {
+          "ordinal": 5,
+          "kind": "chapter",
+          "number": 5,
+          "part": "chapters",
+          "label": "Cap. 5",
+          "gender": "m",
+          "source_file": 5,
+          "cut_before": "before-5"
+        },
+        {
+          "ordinal": 6,
+          "kind": "chapter",
+          "number": 6,
+          "part": "chapters",
+          "label": "Cap. 6",
+          "gender": "m",
+          "source_file": 6,
+          "cut_before": "before-6"
+        },
+        {
+          "ordinal": 7,
+          "kind": "chapter",
+          "number": 7,
+          "part": "chapters",
+          "label": "Cap. 7",
+          "gender": "m",
+          "source_file": 7,
+          "cut_before": "before-7"
+        },
+        {
+          "ordinal": 8,
+          "kind": "chapter",
+          "number": 8,
+          "part": "chapters",
+          "label": "Cap. 8",
+          "gender": "m",
+          "source_file": 8,
+          "cut_before": "before-8"
+        },
+        {
+          "ordinal": 9,
+          "kind": "chapter",
+          "number": 9,
+          "part": "chapters",
+          "label": "Cap. 9",
+          "gender": "m",
+          "source_file": 9,
+          "cut_before": "before-9"
+        },
+        {
+          "ordinal": 10,
+          "kind": "chapter",
+          "number": 10,
+          "part": "chapters",
+          "label": "Cap. 10",
+          "gender": "m",
+          "source_file": 10,
+          "cut_before": "before-10"
+        },
+        {
+          "ordinal": 11,
+          "kind": "chapter",
+          "number": 11,
+          "part": "chapters",
+          "label": "Cap. 11",
+          "gender": "m",
+          "source_file": 11,
+          "cut_before": "before-11"
+        },
+        {
+          "ordinal": 12,
+          "kind": "chapter",
+          "number": 12,
+          "part": "chapters",
+          "label": "Cap. 12",
+          "gender": "m",
+          "source_file": 12,
+          "cut_before": "before-12"
+        },
+        {
+          "ordinal": 13,
+          "kind": "chapter",
+          "number": 13,
+          "part": "chapters",
+          "label": "Cap. 13",
+          "gender": "m",
+          "source_file": 13,
+          "cut_before": "before-13"
+        },
+        {
+          "ordinal": 14,
+          "kind": "chapter",
+          "number": 14,
+          "part": "chapters",
+          "label": "Cap. 14",
+          "gender": "m",
+          "source_file": 14,
+          "cut_before": "before-14"
+        },
+        {
+          "ordinal": 15,
+          "kind": "chapter",
+          "number": 15,
+          "part": "chapters",
+          "label": "Cap. 15",
+          "gender": "m",
+          "source_file": 15,
+          "cut_before": "before-15"
+        },
+        {
+          "ordinal": 16,
+          "kind": "chapter",
+          "number": 16,
+          "part": "chapters",
+          "label": "Cap. 16",
+          "gender": "m",
+          "source_file": 16,
+          "cut_before": "before-16"
+        },
+        {
+          "ordinal": 17,
+          "kind": "chapter",
+          "number": 17,
+          "part": "chapters",
+          "label": "Cap. 17",
+          "gender": "m",
+          "source_file": 17,
+          "cut_before": "before-17"
+        },
+        {
+          "ordinal": 18,
+          "kind": "chapter",
+          "number": 18,
+          "part": "chapters",
+          "label": "Cap. 18",
+          "gender": "m",
+          "source_file": 18,
+          "cut_before": "before-18"
+        },
+        {
+          "ordinal": 19,
+          "kind": "chapter",
+          "number": 19,
+          "part": "chapters",
+          "label": "Cap. 19",
+          "gender": "m",
+          "source_file": 19,
+          "cut_before": "before-19"
+        },
+        {
+          "ordinal": 20,
+          "kind": "chapter",
+          "number": 20,
+          "part": "chapters",
+          "label": "Cap. 20",
+          "gender": "m",
+          "source_file": 20,
+          "cut_before": "before-20"
+        },
+        {
+          "ordinal": 21,
+          "kind": "chapter",
+          "number": 21,
+          "part": "chapters",
+          "label": "Cap. 21",
+          "gender": "m",
+          "source_file": 21,
+          "cut_before": "before-21"
+        },
+        {
+          "ordinal": 22,
+          "kind": "chapter",
+          "number": 22,
+          "part": "chapters",
+          "label": "Cap. 22",
+          "gender": "m",
+          "source_file": 22,
+          "cut_before": "before-22"
+        },
+        {
+          "ordinal": 23,
+          "kind": "chapter",
+          "number": 23,
+          "part": "chapters",
+          "label": "Cap. 23",
+          "gender": "m",
+          "source_file": 23,
+          "cut_before": "before-23"
+        },
+        {
+          "ordinal": 24,
+          "kind": "chapter",
+          "number": 24,
+          "part": "chapters",
+          "label": "Cap. 24",
+          "gender": "m",
+          "source_file": 24,
+          "cut_before": "before-24"
+        },
+        {
+          "ordinal": 25,
+          "kind": "chapter",
+          "number": 25,
+          "part": "chapters",
+          "label": "Cap. 25",
+          "gender": "m",
+          "source_file": 25,
+          "cut_before": "before-25"
+        },
+        {
+          "ordinal": 26,
+          "kind": "chapter",
+          "number": 26,
+          "part": "chapters",
+          "label": "Cap. 26",
+          "gender": "m",
+          "source_file": 26,
+          "cut_before": "before-26"
+        },
+        {
+          "ordinal": 27,
+          "kind": "chapter",
+          "number": 27,
+          "part": "chapters",
+          "label": "Cap. 27",
+          "gender": "m",
+          "source_file": 27,
+          "cut_before": "before-27"
+        },
+        {
+          "ordinal": 28,
+          "kind": "chapter",
+          "number": 28,
+          "part": "chapters",
+          "label": "Cap. 28",
+          "gender": "m",
+          "source_file": 28,
+          "cut_before": "before-28"
+        },
+        {
+          "ordinal": 29,
+          "kind": "chapter",
+          "number": 29,
+          "part": "chapters",
+          "label": "Cap. 29",
+          "gender": "m",
+          "source_file": 29,
+          "cut_before": "before-29"
+        },
+        {
+          "ordinal": 30,
+          "kind": "chapter",
+          "number": 30,
+          "part": "chapters",
+          "label": "Cap. 30",
+          "gender": "m",
+          "source_file": 30,
+          "cut_before": "before-30"
+        },
+        {
+          "ordinal": 31,
+          "kind": "chapter",
+          "number": 31,
+          "part": "chapters",
+          "label": "Cap. 31",
+          "gender": "m",
+          "source_file": 31,
+          "cut_before": "before-31"
+        },
+        {
+          "ordinal": 32,
+          "kind": "chapter",
+          "number": 32,
+          "part": "chapters",
+          "label": "Cap. 32",
+          "gender": "m",
+          "source_file": 32,
+          "cut_before": "before-32"
+        },
+        {
+          "ordinal": 33,
+          "kind": "chapter",
+          "number": 33,
+          "part": "chapters",
+          "label": "Cap. 33",
+          "gender": "m",
+          "source_file": 33,
+          "cut_before": "before-33"
+        },
+        {
+          "ordinal": 34,
+          "kind": "chapter",
+          "number": 34,
+          "part": "chapters",
+          "label": "Cap. 34",
+          "gender": "m",
+          "source_file": 34,
+          "cut_before": "before-34"
+        },
+        {
+          "ordinal": 35,
+          "kind": "chapter",
+          "number": 35,
+          "part": "chapters",
+          "label": "Cap. 35",
+          "gender": "m",
+          "source_file": 35,
+          "cut_before": "before-35"
+        },
+        {
+          "ordinal": 36,
+          "kind": "chapter",
+          "number": 36,
+          "part": "chapters",
+          "label": "Cap. 36",
+          "gender": "m",
+          "source_file": 36,
+          "cut_before": "before-36"
+        },
+        {
+          "ordinal": 37,
+          "kind": "chapter",
+          "number": 37,
+          "part": "chapters",
+          "label": "Cap. 37",
+          "gender": "m",
+          "source_file": 37,
+          "cut_before": "before-37"
+        },
+        {
+          "ordinal": 38,
+          "kind": "chapter",
+          "number": 38,
+          "part": "chapters",
+          "label": "Cap. 38",
+          "gender": "m",
+          "source_file": 38,
+          "cut_before": "before-38"
+        },
+        {
+          "ordinal": 39,
+          "kind": "chapter",
+          "number": 39,
+          "part": "chapters",
+          "label": "Cap. 39",
+          "gender": "m",
+          "source_file": 39,
+          "cut_before": "before-39"
+        },
+        {
+          "ordinal": 40,
+          "kind": "chapter",
+          "number": 40,
+          "part": "chapters",
+          "label": "Cap. 40",
+          "gender": "m",
+          "source_file": 40,
+          "cut_before": "before-40"
+        },
+        {
+          "ordinal": 41,
+          "kind": "chapter",
+          "number": 41,
+          "part": "chapters",
+          "label": "Cap. 41",
+          "gender": "m",
+          "source_file": 41,
+          "cut_before": "before-41"
+        },
+        {
+          "ordinal": 42,
+          "kind": "chapter",
+          "number": 42,
+          "part": "chapters",
+          "label": "Cap. 42",
+          "gender": "m",
+          "source_file": 42,
+          "cut_before": "before-42"
+        },
+        {
+          "ordinal": 43,
+          "kind": "chapter",
+          "number": 43,
+          "part": "chapters",
+          "label": "Cap. 43",
+          "gender": "m",
+          "source_file": 43,
+          "cut_before": "before-43"
+        },
+        {
+          "ordinal": 44,
+          "kind": "chapter",
+          "number": 44,
+          "part": "chapters",
+          "label": "Cap. 44",
+          "gender": "m",
+          "source_file": 44,
+          "cut_before": "before-44"
+        },
+        {
+          "ordinal": 45,
+          "kind": "chapter",
+          "number": 45,
+          "part": "chapters",
+          "label": "Cap. 45",
+          "gender": "m",
+          "source_file": 45,
+          "cut_before": "before-45"
+        },
+        {
+          "ordinal": 46,
+          "kind": "chapter",
+          "number": 46,
+          "part": "chapters",
+          "label": "Cap. 46",
+          "gender": "m",
+          "source_file": 46,
+          "cut_before": "before-46"
+        },
+        {
+          "ordinal": 47,
+          "kind": "chapter",
+          "number": 47,
+          "part": "chapters",
+          "label": "Cap. 47",
+          "gender": "m",
+          "source_file": 47,
+          "cut_before": "before-47"
+        },
+        {
+          "ordinal": 48,
+          "kind": "chapter",
+          "number": 48,
+          "part": "chapters",
+          "label": "Cap. 48",
+          "gender": "m",
+          "source_file": 48,
+          "cut_before": "before-48"
+        },
+        {
+          "ordinal": 49,
+          "kind": "chapter",
+          "number": 49,
+          "part": "chapters",
+          "label": "Cap. 49",
+          "gender": "m",
+          "source_file": 49,
+          "cut_before": "before-49"
+        },
+        {
+          "ordinal": 50,
+          "kind": "chapter",
+          "number": 50,
+          "part": "chapters",
+          "label": "Cap. 50",
+          "gender": "m",
+          "source_file": 50,
+          "cut_before": "before-50"
+        },
+        {
+          "ordinal": 51,
+          "kind": "chapter",
+          "number": 51,
+          "part": "chapters",
+          "label": "Cap. 51",
+          "gender": "m",
+          "source_file": 51,
+          "cut_before": "before-51"
+        },
+        {
+          "ordinal": 52,
+          "kind": "chapter",
+          "number": 52,
+          "part": "chapters",
+          "label": "Cap. 52",
+          "gender": "m",
+          "source_file": 52,
+          "cut_before": "before-52"
+        },
+        {
+          "ordinal": 53,
+          "kind": "chapter",
+          "number": 53,
+          "part": "chapters",
+          "label": "Cap. 53",
+          "gender": "m",
+          "source_file": 53,
+          "cut_before": "before-53"
+        },
+        {
+          "ordinal": 54,
+          "kind": "chapter",
+          "number": 54,
+          "part": "chapters",
+          "label": "Cap. 54",
+          "gender": "m",
+          "source_file": 54,
+          "cut_before": "before-54"
+        },
+        {
+          "ordinal": 55,
+          "kind": "chapter",
+          "number": 55,
+          "part": "chapters",
+          "label": "Cap. 55",
+          "gender": "m",
+          "source_file": 55,
+          "cut_before": "before-55"
+        },
+        {
+          "ordinal": 56,
+          "kind": "chapter",
+          "number": 56,
+          "part": "chapters",
+          "label": "Cap. 56",
+          "gender": "m",
+          "source_file": 56,
+          "cut_before": "before-56"
+        },
+        {
+          "ordinal": 57,
+          "kind": "chapter",
+          "number": 57,
+          "part": "chapters",
+          "label": "Cap. 57",
+          "gender": "m",
+          "source_file": 57,
+          "cut_before": "before-57"
+        },
+        {
+          "ordinal": 58,
+          "kind": "chapter",
+          "number": 58,
+          "part": "chapters",
+          "label": "Cap. 58",
+          "gender": "m",
+          "source_file": 58,
+          "cut_before": "before-58"
+        },
+        {
+          "ordinal": 59,
+          "kind": "chapter",
+          "number": 59,
+          "part": "chapters",
+          "label": "Cap. 59",
+          "gender": "m",
+          "source_file": 59,
+          "cut_before": "before-59"
+        },
+        {
+          "ordinal": 60,
+          "kind": "chapter",
+          "number": 60,
+          "part": "chapters",
+          "label": "Cap. 60",
+          "gender": "m",
+          "source_file": 60,
+          "cut_before": "before-60"
+        },
+        {
+          "ordinal": 61,
+          "kind": "chapter",
+          "number": 61,
+          "part": "chapters",
+          "label": "Cap. 61",
+          "gender": "m",
+          "source_file": 61,
+          "cut_before": "before-61"
+        },
+        {
+          "ordinal": 62,
+          "kind": "chapter",
+          "number": 62,
+          "part": "chapters",
+          "label": "Cap. 62",
+          "gender": "m",
+          "source_file": 62,
+          "cut_before": "before-62"
+        },
+        {
+          "ordinal": 63,
+          "kind": "chapter",
+          "number": 63,
+          "part": "chapters",
+          "label": "Cap. 63",
+          "gender": "m",
+          "source_file": 63,
+          "cut_before": "before-63"
+        },
+        {
+          "ordinal": 64,
+          "kind": "chapter",
+          "number": 64,
+          "part": "chapters",
+          "label": "Cap. 64",
+          "gender": "m",
+          "source_file": 64,
+          "cut_before": "before-64"
+        },
+        {
+          "ordinal": 65,
+          "kind": "chapter",
+          "number": 65,
+          "part": "chapters",
+          "label": "Cap. 65",
+          "gender": "m",
+          "source_file": 65,
+          "cut_before": "before-65"
+        },
+        {
+          "ordinal": 66,
+          "kind": "chapter",
+          "number": 66,
+          "part": "chapters",
+          "label": "Cap. 66",
+          "gender": "m",
+          "source_file": 66,
+          "cut_before": "before-66"
+        },
+        {
+          "ordinal": 67,
+          "kind": "chapter",
+          "number": 67,
+          "part": "chapters",
+          "label": "Cap. 67",
+          "gender": "m",
+          "source_file": 67,
+          "cut_before": "before-67"
+        },
+        {
+          "ordinal": 68,
+          "kind": "chapter",
+          "number": 68,
+          "part": "chapters",
+          "label": "Cap. 68",
+          "gender": "m",
+          "source_file": 68,
+          "cut_before": "before-68"
+        },
+        {
+          "ordinal": 69,
+          "kind": "chapter",
+          "number": 69,
+          "part": "chapters",
+          "label": "Cap. 69",
+          "gender": "m",
+          "source_file": 69,
+          "cut_before": "before-69"
+        },
+        {
+          "ordinal": 70,
+          "kind": "chapter",
+          "number": 70,
+          "part": "chapters",
+          "label": "Cap. 70",
+          "gender": "m",
+          "source_file": 70,
+          "cut_before": "before-70"
+        },
+        {
+          "ordinal": 71,
+          "kind": "chapter",
+          "number": 71,
+          "part": "chapters",
+          "label": "Cap. 71",
+          "gender": "m",
+          "source_file": 71,
+          "cut_before": "before-71"
+        },
+        {
+          "ordinal": 72,
+          "kind": "chapter",
+          "number": 72,
+          "part": "chapters",
+          "label": "Cap. 72",
+          "gender": "m",
+          "source_file": 72,
+          "cut_before": "before-72"
+        },
+        {
+          "ordinal": 73,
+          "kind": "chapter",
+          "number": 73,
+          "part": "chapters",
+          "label": "Cap. 73",
+          "gender": "m",
+          "source_file": 73,
+          "cut_before": "before-73"
+        },
+        {
+          "ordinal": 74,
+          "kind": "chapter",
+          "number": 74,
+          "part": "chapters",
+          "label": "Cap. 74",
+          "gender": "m",
+          "source_file": 74,
+          "cut_before": "before-74"
+        },
+        {
+          "ordinal": 75,
+          "kind": "chapter",
+          "number": 75,
+          "part": "chapters",
+          "label": "Cap. 75",
+          "gender": "m",
+          "source_file": 75,
+          "cut_before": "before-75"
+        },
+        {
+          "ordinal": 76,
+          "kind": "chapter",
+          "number": 76,
+          "part": "chapters",
+          "label": "Cap. 76",
+          "gender": "m",
+          "source_file": 76,
+          "cut_before": "before-76"
+        },
+        {
+          "ordinal": 77,
+          "kind": "chapter",
+          "number": 77,
+          "part": "chapters",
+          "label": "Cap. 77",
+          "gender": "m",
+          "source_file": 77,
+          "cut_before": "before-77"
+        },
+        {
+          "ordinal": 78,
+          "kind": "chapter",
+          "number": 78,
+          "part": "chapters",
+          "label": "Cap. 78",
+          "gender": "m",
+          "source_file": 78,
+          "cut_before": "before-78"
+        },
+        {
+          "ordinal": 79,
+          "kind": "chapter",
+          "number": 79,
+          "part": "chapters",
+          "label": "Cap. 79",
+          "gender": "m",
+          "source_file": 79,
+          "cut_before": "before-79"
+        },
+        {
+          "ordinal": 80,
+          "kind": "chapter",
+          "number": 80,
+          "part": "chapters",
+          "label": "Cap. 80",
+          "gender": "m",
+          "source_file": 80,
+          "cut_before": "before-80"
+        },
+        {
+          "ordinal": 81,
+          "kind": "chapter",
+          "number": 81,
+          "part": "chapters",
+          "label": "Cap. 81",
+          "gender": "m",
+          "source_file": 81,
+          "cut_before": "before-81"
+        },
+        {
+          "ordinal": 82,
+          "kind": "chapter",
+          "number": 82,
+          "part": "chapters",
+          "label": "Cap. 82",
+          "gender": "m",
+          "source_file": 82,
+          "cut_before": "before-82"
+        },
+        {
+          "ordinal": 83,
+          "kind": "chapter",
+          "number": 83,
+          "part": "chapters",
+          "label": "Cap. 83",
+          "gender": "m",
+          "source_file": 83,
+          "cut_before": "before-83"
+        },
+        {
+          "ordinal": 84,
+          "kind": "chapter",
+          "number": 84,
+          "part": "chapters",
+          "label": "Cap. 84",
+          "gender": "m",
+          "source_file": 84,
+          "cut_before": "before-84"
+        },
+        {
+          "ordinal": 85,
+          "kind": "chapter",
+          "number": 85,
+          "part": "chapters",
+          "label": "Cap. 85",
+          "gender": "m",
+          "source_file": 85,
+          "cut_before": "before-85"
+        },
+        {
+          "ordinal": 86,
+          "kind": "chapter",
+          "number": 86,
+          "part": "chapters",
+          "label": "Cap. 86",
+          "gender": "m",
+          "source_file": 86,
+          "cut_before": "before-86"
+        },
+        {
+          "ordinal": 87,
+          "kind": "chapter",
+          "number": 87,
+          "part": "chapters",
+          "label": "Cap. 87",
+          "gender": "m",
+          "source_file": 87,
+          "cut_before": "before-87"
+        },
+        {
+          "ordinal": 88,
+          "kind": "chapter",
+          "number": 88,
+          "part": "chapters",
+          "label": "Cap. 88",
+          "gender": "m",
+          "source_file": 88,
+          "cut_before": "before-88"
+        },
+        {
+          "ordinal": 89,
+          "kind": "chapter",
+          "number": 89,
+          "part": "chapters",
+          "label": "Cap. 89",
+          "gender": "m",
+          "source_file": 89,
+          "cut_before": "before-89"
+        },
+        {
+          "ordinal": 90,
+          "kind": "chapter",
+          "number": 90,
+          "part": "chapters",
+          "label": "Cap. 90",
+          "gender": "m",
+          "source_file": 90,
+          "cut_before": "before-90"
+        },
+        {
+          "ordinal": 91,
+          "kind": "chapter",
+          "number": 91,
+          "part": "chapters",
+          "label": "Cap. 91",
+          "gender": "m",
+          "source_file": 91,
+          "cut_before": "before-91"
+        },
+        {
+          "ordinal": 92,
+          "kind": "chapter",
+          "number": 92,
+          "part": "chapters",
+          "label": "Cap. 92",
+          "gender": "m",
+          "source_file": 92,
+          "cut_before": "before-92"
+        },
+        {
+          "ordinal": 93,
+          "kind": "chapter",
+          "number": 93,
+          "part": "chapters",
+          "label": "Cap. 93",
+          "gender": "m",
+          "source_file": 93,
+          "cut_before": "before-93"
+        },
+        {
+          "ordinal": 94,
+          "kind": "chapter",
+          "number": 94,
+          "part": "chapters",
+          "label": "Cap. 94",
+          "gender": "m",
+          "source_file": 94,
+          "cut_before": "before-94"
+        },
+        {
+          "ordinal": 95,
+          "kind": "chapter",
+          "number": 95,
+          "part": "chapters",
+          "label": "Cap. 95",
+          "gender": "m",
+          "source_file": 95,
+          "cut_before": "before-95"
+        },
+        {
+          "ordinal": 96,
+          "kind": "chapter",
+          "number": 96,
+          "part": "chapters",
+          "label": "Cap. 96",
+          "gender": "m",
+          "source_file": 96,
+          "cut_before": "before-96"
+        },
+        {
+          "ordinal": 97,
+          "kind": "chapter",
+          "number": 97,
+          "part": "chapters",
+          "label": "Cap. 97",
+          "gender": "m",
+          "source_file": 97,
+          "cut_before": "before-97"
+        },
+        {
+          "ordinal": 98,
+          "kind": "chapter",
+          "number": 98,
+          "part": "chapters",
+          "label": "Cap. 98",
+          "gender": "m",
+          "source_file": 98,
+          "cut_before": "before-98"
+        },
+        {
+          "ordinal": 99,
+          "kind": "chapter",
+          "number": 99,
+          "part": "chapters",
+          "label": "Cap. 99",
+          "gender": "m",
+          "source_file": 99,
+          "cut_before": "before-99"
+        },
+        {
+          "ordinal": 100,
+          "kind": "chapter",
+          "number": 100,
+          "part": "chapters",
+          "label": "Cap. 100",
+          "gender": "m",
+          "source_file": 100,
+          "cut_before": "before-100"
+        },
+        {
+          "ordinal": 101,
+          "kind": "chapter",
+          "number": 101,
+          "part": "chapters",
+          "label": "Cap. 101",
+          "gender": "m",
+          "source_file": 101,
+          "cut_before": "before-101"
+        },
+        {
+          "ordinal": 102,
+          "kind": "chapter",
+          "number": 102,
+          "part": "chapters",
+          "label": "Cap. 102",
+          "gender": "m",
+          "source_file": 102,
+          "cut_before": "before-102"
+        },
+        {
+          "ordinal": 103,
+          "kind": "chapter",
+          "number": 103,
+          "part": "chapters",
+          "label": "Cap. 103",
+          "gender": "m",
+          "source_file": 103,
+          "cut_before": "before-103"
+        },
+        {
+          "ordinal": 104,
+          "kind": "chapter",
+          "number": 104,
+          "part": "chapters",
+          "label": "Cap. 104",
+          "gender": "m",
+          "source_file": 104,
+          "cut_before": "before-104"
+        },
+        {
+          "ordinal": 105,
+          "kind": "chapter",
+          "number": 105,
+          "part": "chapters",
+          "label": "Cap. 105",
+          "gender": "m",
+          "source_file": 105,
+          "cut_before": "before-105"
+        },
+        {
+          "ordinal": 106,
+          "kind": "chapter",
+          "number": 106,
+          "part": "chapters",
+          "label": "Cap. 106",
+          "gender": "m",
+          "source_file": 106,
+          "cut_before": "before-106"
+        },
+        {
+          "ordinal": 107,
+          "kind": "chapter",
+          "number": 107,
+          "part": "chapters",
+          "label": "Cap. 107",
+          "gender": "m",
+          "source_file": 107,
+          "cut_before": "before-107"
+        },
+        {
+          "ordinal": 108,
+          "kind": "chapter",
+          "number": 108,
+          "part": "chapters",
+          "label": "Cap. 108",
+          "gender": "m",
+          "source_file": 108,
+          "cut_before": "before-108"
+        },
+        {
+          "ordinal": 109,
+          "kind": "chapter",
+          "number": 109,
+          "part": "chapters",
+          "label": "Cap. 109",
+          "gender": "m",
+          "source_file": 109,
+          "cut_before": "before-109"
+        },
+        {
+          "ordinal": 110,
+          "kind": "chapter",
+          "number": 110,
+          "part": "chapters",
+          "label": "Cap. 110",
+          "gender": "m",
+          "source_file": 110,
+          "cut_before": "before-110"
+        },
+        {
+          "ordinal": 111,
+          "kind": "chapter",
+          "number": 111,
+          "part": "chapters",
+          "label": "Cap. 111",
+          "gender": "m",
+          "source_file": 111,
+          "cut_before": "before-111"
+        },
+        {
+          "ordinal": 112,
+          "kind": "chapter",
+          "number": 112,
+          "part": "chapters",
+          "label": "Cap. 112",
+          "gender": "m",
+          "source_file": 112,
+          "cut_before": "before-112"
+        },
+        {
+          "ordinal": 113,
+          "kind": "chapter",
+          "number": 113,
+          "part": "chapters",
+          "label": "Cap. 113",
+          "gender": "m",
+          "source_file": 113,
+          "cut_before": "before-113"
+        },
+        {
+          "ordinal": 114,
+          "kind": "chapter",
+          "number": 114,
+          "part": "chapters",
+          "label": "Cap. 114",
+          "gender": "m",
+          "source_file": 114,
+          "cut_before": "before-114"
+        },
+        {
+          "ordinal": 115,
+          "kind": "chapter",
+          "number": 115,
+          "part": "chapters",
+          "label": "Cap. 115",
+          "gender": "m",
+          "source_file": 115,
+          "cut_before": "before-115"
+        },
+        {
+          "ordinal": 116,
+          "kind": "chapter",
+          "number": 116,
+          "part": "chapters",
+          "label": "Cap. 116",
+          "gender": "m",
+          "source_file": 116,
+          "cut_before": "before-116"
+        },
+        {
+          "ordinal": 117,
+          "kind": "chapter",
+          "number": 117,
+          "part": "chapters",
+          "label": "Cap. 117",
+          "gender": "m",
+          "source_file": 117,
+          "cut_before": "before-117"
+        }
+      ]
+    }
+  ]
+}

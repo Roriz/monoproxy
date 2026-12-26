@@ -1,12 +1,16 @@
 {
   "shelf": {
-    "path": "/web-guide/assets/og-shelf-acbaec3a.jpg",
+    "path": "/web-guide/assets/og-shelf-bc1a0219.jpg",
     "type": "image/jpeg",
     "width": 1200,
     "height": 630,
-    "bytes": 23412,
-    "kind": "generic",
-    "source_guides": []
+    "bytes": 40532,
+    "kind": "covers",
+    "source_guides": [
+      "dracula",
+      "frankenstein",
+      "o-conde-de-monte-cristo"
+    ]
   },
   "authors": {
     "path": "/web-guide/assets/og-authors-4a9c8a0b.jpg",

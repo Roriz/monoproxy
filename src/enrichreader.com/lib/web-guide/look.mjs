@@ -5,6 +5,74 @@ const fonts = {
   oswald: "'Oswald', 'Arial Narrow', sans-serif",
 };
 
+export const ARCHETYPES = {
+  'literary-noir': {
+    hue: 42,
+    scheme: 'noite',
+    title_font: 'playfair',
+    body_font: "'Spectral', 'Libre Baskerville', Georgia, serif",
+    ui_font: 'Inter, system-ui, sans-serif',
+    meta_font: 'Inter, system-ui, sans-serif',
+    motion: 'dust',
+  },
+  'litrpg-arcane': {
+    hue: 248,
+    scheme: 'noite',
+    title_font: 'oswald',
+    body_font: "'Manrope', Inter, system-ui, sans-serif",
+    ui_font: "'Manrope', Inter, system-ui, sans-serif",
+    meta_font: "'JetBrains Mono', ui-monospace, SFMono-Regular, monospace",
+    motion: 'arcane',
+  },
+  'grimdark-embers': {
+    hue: 30,
+    scheme: 'noite',
+    title_font: 'cinzel',
+    body_font: "'Spectral', 'Libre Baskerville', Georgia, serif",
+    ui_font: 'Inter, system-ui, sans-serif',
+    meta_font: "'Cinzel', Georgia, serif",
+    motion: 'embers',
+  },
+  'high-fantasy-chronicle': {
+    hue: 78,
+    scheme: 'noite',
+    title_font: 'cinzel',
+    body_font: "'Spectral', 'Libre Baskerville', Georgia, serif",
+    ui_font: 'Inter, system-ui, sans-serif',
+    meta_font: "'Bona Nova', Georgia, serif",
+    motion: 'motes',
+  },
+  'romantasy-editorial': {
+    hue: 342,
+    scheme: 'noite',
+    title_font: 'cormorant',
+    body_font: "'Spectral', 'Libre Baskerville', Georgia, serif",
+    ui_font: "'Manrope', Inter, system-ui, sans-serif",
+    meta_font: "'Cormorant Garamond', Georgia, serif",
+    motion: 'shimmer',
+  },
+};
+
+export const HEX_COLOR = /^#(?:[0-9a-f]{3}|[0-9a-f]{6})$/i;
+
+function hexToOklch(hex) {
+  const digits = hex.slice(1);
+  const full = digits.length === 3 ? digits.split('').map(c => c + c).join('') : digits;
+  const toLinear = c => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+  const r = toLinear(parseInt(full.slice(0, 2), 16) / 255);
+  const g = toLinear(parseInt(full.slice(2, 4), 16) / 255);
+  const b = toLinear(parseInt(full.slice(4, 6), 16) / 255);
+  const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b);
+  const m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b);
+  const s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+  const L = 0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s;
+  const A = 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s;
+  const B = 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s;
+  const C = Math.hypot(A, B);
+  const H = C < 1e-4 ? 265 : ((Math.atan2(B, A) * 180 / Math.PI) + 360) % 360;
+  return [L, C, H];
+}
+
 // OKLCH → linear sRGB, clipped to the display gamut, for WCAG 2 contrast.
 function luminance([l, c, h]) {
   const angle = h * Math.PI / 180;
@@ -23,7 +91,20 @@ export function contrast(a, b) {
 }
 
 export function guideLook(config = {}) {
-  const { hue = 265, scheme = 'noite', title_font = 'playfair' } = config;
+  const hasArchetype = config.archetype !== undefined && config.archetype !== null;
+  if (hasArchetype && !Object.hasOwn(ARCHETYPES, config.archetype)) {
+    throw new Error('Invalid guide look');
+  }
+  const archetype = hasArchetype ? config.archetype : 'literary-noir';
+  const preset = ARCHETYPES[archetype];
+  const hasAccent = config.accent_override !== undefined && config.accent_override !== null;
+  if (hasAccent && (typeof config.accent_override !== 'string' || !HEX_COLOR.test(config.accent_override))) {
+    throw new Error('Invalid guide look');
+  }
+  const accentOklch = hasAccent ? hexToOklch(config.accent_override) : null;
+  const hue = accentOklch ? Math.round(accentOklch[2]) % 360 : config.hue !== undefined ? config.hue : hasArchetype ? preset.hue : 265;
+  const scheme = config.scheme ?? (hasArchetype ? preset.scheme : 'noite');
+  const title_font = config.title_font ?? (hasArchetype ? preset.title_font : 'playfair');
   if (!Number.isInteger(hue) || hue < 0 || hue > 359 || !['noite', 'papel'].includes(scheme) || !Object.hasOwn(fonts, title_font)) {
     throw new Error('Invalid guide look');
   }
@@ -58,8 +139,9 @@ export function guideLook(config = {}) {
   const colors = palette(hue) ?? palette(265);
   if (!colors) throw new Error('Guide palette does not meet contrast requirements');
   const css = Object.entries(colors).map(([token, [l, c, h]]) => `--color-${token}:oklch(${(l * 100).toFixed(2)}% ${c} ${h})`).join(';');
+  const glow = hasAccent ? config.accent_override : `oklch(${(colors['brand-accent'][0] * 100).toFixed(2)}% ${Math.max(colors['brand-accent'][1], .14)} ${colors['brand-accent'][2]})`;
   return {
-    scheme, colors,
-    style: `color-scheme:${dark ? 'dark' : 'light'};${css};--font-guide-title:${fonts[title_font]}`,
+    scheme, archetype, motion: preset.motion, colors,
+    style: `color-scheme:${dark ? 'dark' : 'light'};${css};--color-accent-glow:${glow};--guide-hue:${colors['brand-accent'][2]};--font-guide-title:${fonts[title_font]};--font-reading:${preset.body_font};--font-interface:${preset.ui_font};--font-meta:${preset.meta_font}`,
   };
 }

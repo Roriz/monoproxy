@@ -58,8 +58,8 @@ test('private HTTP navigation, summary switch and idempotent durable approval ne
       assert.ok(link[1].includes(`k=${live}`), link[1]);
     }
     const bot = await fetch(url, { headers: { 'User-Agent': 'GPTBot' } }); assert.equal(bot.status, 403); assert.equal(await bot.text(), '');
-    const withSummaries = await (await fetch(`${url}&l=1&c=5`)).text();
-    const without = await (await fetch(`${url}&l=1&c=5&resumos=0`)).text();
+    const withSummaries = await (await fetch(`${base}/guia/frankenstein/tempo/livro-1/cap-4?k=${live}&l=1&c=5`)).text();
+    const without = await (await fetch(`${base}/guia/frankenstein/tempo/livro-1/cap-4?k=${live}&l=1&c=5&resumos=0`)).text();
     assert.match(withSummaries, /class="scene-meta"/); assert.doesNotMatch(without, /class="scene-meta"/); assert.match(without, /Show scene summaries/);
     const endpoint = `${base}/guia/frankenstein/aprovacao?k=${live}`;
     const send = input => fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(input) });

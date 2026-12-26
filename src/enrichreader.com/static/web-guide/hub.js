@@ -25,6 +25,7 @@ export function initializeHub() {
   const knownLabel = hub.querySelector('[data-hub-known-label]');
   const status = hub.querySelector('[data-hub-status]');
   const filter = hub.querySelector('[data-hub-filters]');
+  const spotlight = hub.querySelector('[data-hub-spotlight]');
   const clear = hub.querySelector('button[data-clear-search]');
   let selected = filter?.querySelector('[aria-current]')?.dataset.filter ?? 'todos';
   const keys = new Map(rows.map(row => [row, { name: row.dataset.n, aliases: JSON.parse(row.dataset.a), description: row.dataset.d }]));
@@ -84,6 +85,14 @@ export function initializeHub() {
     grouped ? list.setAttribute('aria-labelledby', 'hub-new') : list.removeAttribute('aria-labelledby');
     list.setAttribute('aria-label', searching ? t('Results') : t('Characters and world up to your position'));
     if (filter) filter.hidden = searching;
+    if (spotlight) {
+      let visibleSpotlight = 0;
+      spotlight.querySelectorAll('[data-spotlight-card]').forEach(card => {
+        card.hidden = searching || (selected !== 'todos' && card.dataset.class !== selected);
+        if (!card.hidden) visibleSpotlight++;
+      });
+      spotlight.hidden = searching || visibleSpotlight === 0;
+    }
     clear.hidden = !searching;
     hub.querySelector('[data-hub-empty]').hidden = count !== 0;
     hub.querySelector('[data-empty-query]').textContent = query;

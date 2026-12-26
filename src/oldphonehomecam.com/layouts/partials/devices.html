@@ -1,0 +1,37 @@
+{{- /* Every device, from content/install: used by the landing page and /install/. */ -}}
+{{- $pages := (site.GetPage "/install").RegularPages -}}
+{{- $h := .h -}}
+{{- range slice
+  (dict "kind" "home" "id" "home-computer" "title" "The home computer" "lead" "Start here. It keeps the video for the whole home.")
+  (dict "kind" "camera" "id" "cameras" "title" "Cameras" "lead" "One or more, mixed as you like.")
+  (dict "kind" "watch" "id" "watch" "title" "To watch" "lead" "") }}
+<section class="device-group" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+  {{ printf `<%s class="device-group-title" id="%s-title">%s</%s>` $h .id .title $h | safeHTML }}
+  {{- with .lead }}
+  <p class="muted">{{ . }}</p>
+  {{- end }}
+  <ul class="device-grid">
+    {{- range (where $pages "Params.job" .kind).ByWeight }}
+    <li class="device-card">
+      <div class="device-head">
+        {{ partial "device-icon.html" .Params.icon }}
+        <a class="device-name" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </div>
+      <p>{{ .Params.gain }}</p>
+      <div class="device-foot">
+        {{ partial "device-status.html" .Params.status }}
+        <span class="device-go" aria-hidden="true">See the steps ›</span>
+      </div>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+<div class="panel device-next">
+  {{ printf `<%s>Coming next</%s>` $h $h | safeHTML }}
+  <ul>
+    <li><strong>Android 8 and 9, and Amazon Fire tablets.</strong> Written, and waiting for a try on real ones.</li>
+    <li><strong>Wi-Fi cameras you already own,</strong> the kind that work with RTSP or ONVIF. The home computer will record them.</li>
+    <li><strong>Windows as the home computer.</strong> Today a Windows PC can be a camera, from its browser.</li>
+  </ul>
+</div>

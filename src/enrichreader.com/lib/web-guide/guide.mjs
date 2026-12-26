@@ -4,12 +4,12 @@ import { officialGuide, approvalLine, thirdPartyBanner, demoDialog, thirdPartyFo
 import { reviewSlot, allLink, summarySwitch, privateFooter, approvalDialog } from './review.mjs';
 import { guideRoute } from './routes.mjs';
 import { classNames, entityPath, cutStory } from './context.mjs';
-import { panelView, profileView, hubView, boardView, timelineView, timelineURL, chapterView, threadView, fichaRows, the, door } from './views.mjs';
-import { pickerMap, resolvePosition, authorURL, itemAt, announcedNotice, itemLabel } from './position.mjs';
+import { wikiHomeView, profileView, hubView, boardView, timelineView, timelineURL, chapterView, threadView, fichaRows, the, door, inlineLabel } from './views.mjs';
+import { pickerMap, resolvePosition, defaultPosition, authorURL, itemAt, announcedNotice, itemLabel } from './position.mjs';
 import { guideLook } from './look.mjs';
 import { page, styles } from './page.mjs';
 
-import { escape, previewRoles, completedOrdinal, positionHref, cutEntities, positionLabel, source, currentItem, guideEntities, guideHome, guideURL } from './content.mjs';
+import { escape, previewRoles, completedOrdinal, positionHref, cutEntities, positionLabel, source, currentItem, guideEntities, guideHome, guideURL, textLangAttr } from './content.mjs';
 export { cutEntities, positionLabel } from './content.mjs';
 const sentenceSegmenter = new Intl.Segmenter('en', { granularity: 'sentence' });
 
@@ -39,11 +39,12 @@ function picker(guide, path, id = 'chapter') {
 
 function cards(guide, entities, position) {
   if (!entities.length) return `<div class="empty"><h2>O começo fica com você.</h2><p>Nada por aqui ainda: volte quando terminar ${the(guide, 1)}.</p></div>`;
+  const tl = textLangAttr(guide);
   return `<label class="search-label" for="search">Encontrar um personagem</label><input type="search" id="search" placeholder="Buscar entre os nomes que já apareceram" autocomplete="off">
     <p class="muted small" data-result-count aria-live="polite">${entities.length} personagens até sua posição.</p>
     <div class="entity-grid">${entities.map(entity => `<a class="entity-card" data-entity-card data-preview="preview-${entity.slug}" href="${positionHref(entityPath(guide, entity), position)}">
-      <h3 lang="en">${escape(entity.facts.display_name)}</h3>${source(guide, entity, 'display_name', position, true)}
-      ${entity.facts.definition ? `<p lang="en">${escape(entity.facts.definition)}</p>${source(guide, entity, 'definition', position)}` : ''}
+      <h3 ${tl}>${escape(entity.facts.display_name)}</h3>${source(guide, entity, 'display_name', position, true)}
+      ${entity.facts.definition ? `<p ${tl}>${escape(entity.facts.definition)}</p>${source(guide, entity, 'definition', position)}` : ''}
       <span class="card-action">Ver personagem <span aria-hidden="true">→</span></span></a>`).join('')}</div>
     <p hidden data-search-empty>Nenhum personagem encontrado nesta posição.</p>`;
 }
@@ -68,11 +69,12 @@ function previewTemplate(guide, entity, position) {
   const description = previewDescription(entity.facts.definition);
   const role = previewRoles.get(entity.facts.narrative_role);
   const last = completedOrdinal(guide, position);
-  return `<template id="preview-${entity.slug}"><div class="preview-content"><h2 id="preview-name" tabindex="-1" lang="en">${escape(entity.facts.display_name)}</h2>
+  const tl = textLangAttr(guide);
+  return `<template id="preview-${entity.slug}"><div class="preview-content"><h2 id="preview-name" tabindex="-1" ${tl}>${escape(entity.facts.display_name)}</h2>
     ${entity.first === last ? source(guide, entity, 'display_name', position) : ''}
     <p class="preview-subline">${escape(previewSubline(guide, entity))}</p>
     ${role ? `<p class="preview-role"><span>${role}</span> · ${source(guide, entity, 'narrative_role', position, true)}</p>` : ''}
-    ${description ? `<p class="preview-description"><span lang="en">${escape(description)}</span> · ${source(guide, entity, 'definition', position)}</p>` : ''}
+    ${description ? `<p class="preview-description"><span ${tl}>${escape(description)}</span> · ${source(guide, entity, 'definition', position)}</p>` : ''}
     </div><a class="preview-page" data-preview-page href="${positionHref(entityPath(guide, entity), position)}">Abrir página</a>${guide.state !== 'private' ? `<button class="report-trigger" data-report data-scope="sheet" data-card="sheet" data-entity="${entity.slug}" data-label="${escape(entity.facts.display_name)}">Algo errado?</button>` : ''}</template>`;
 }
 
@@ -105,19 +107,47 @@ function footer(guide, bridge = false) {
   return `${guide.state === 'public' && !appAllowed ? `<section class="app-bridge"><h2>Reading a long series? Try EnrichReader</h2><p>This guide is only on the web; the EnrichReader app has no Skin for this book. In the app you read your own book files, and stories with a matching Skin get character profiles and atmosphere inside the text. Check the app’s catalog for the stories you’re reading.</p><a class="footer-row" href="/app/?utm_source=guia&amp;utm_campaign=${encodeURIComponent(guide.series)}&amp;utm_content=app_bridge">Open EnrichReader</a></section>` : ''}<footer><section class="footer-author"><h2>De ${escape(guide.authors.join(' e '))}</h2>
     ${guide.ownership === 'public-domain' ? '<p class="small">Guia público de uma obra em domínio público.</p>' : approvalLine(guide) ? `<p class="small">${escape(approvalLine(guide))}</p>` : ''}<p class="small">${escape(guide.edition)}</p>
     ${links.map(link => `<a class="footer-row" href="${escape(authorURL(link, guide.series).href)}" data-author-kind="${link.kind}" target="_blank" rel="noopener">${escape(link.label)} <span aria-hidden="true">↗</span></a>`).join('')}</section>
-    <section class="footer-trust"><p>Cada fato mostra o capítulo de onde saiu.</p><p class="small">Perfis em inglês. A interface pode ser exibida em inglês ou português.</p><button class="report-trigger" data-report data-scope="guia" data-label="este guia">Algo errado? Avise a gente</button></section>
+    <section class="footer-trust"><p>Cada fato mostra o capítulo de onde saiu.</p><p class="small">${(guide.text_language ?? 'en').toLowerCase().startsWith('en') ? 'Perfis em inglês.' : 'Perfis em português.'} A interface pode ser exibida em inglês ou português.</p><button class="report-trigger" data-report data-scope="guia" data-label="este guia">Algo errado? Avise a gente</button></section>
     <section class="footer-share"><button class="footer-row" data-share aria-haspopup="dialog"><span aria-hidden="true">↗</span> Mandar este guia para alguém</button>
     ${appAllowed && !bridge ? `<a class="footer-row" href="/app/?utm_source=guia&amp;utm_campaign=${encodeURIComponent(guide.series)}&amp;utm_content=footer">Também no app: o guia ao lado do texto</a>` : ''}
     ${guide.state === 'public' ? '<p class="small"><a href="/reading-guides/" lang="en">About EnrichReader reading guides (English)</a> · <a href="/guia">Ver guias publicados</a></p>' : ''}<p class="maker">feito com <a href="https://enrichreader.com/">EnrichReader</a>${guide.state === 'public' && authorsAvailable(guide.site ?? {}) ? ` · <a class="authors-line" href="/autores?guia=${guide.series}" data-authors-line>Escreve livros? Quer um guia assim?</a>` : ''}</p></section></footer>`;
 }
 
-function panel(guide, entities, position) {
-  const heading = `<h1 class="sr-only">Painel · ${escape(guide.title)}</h1><h2 tabindex="-1" data-position-heading>Onde você parou</h2>`;
-  if (completedOrdinal(guide, position) === 0) return `${heading}<div class="empty"><p>Você está no começo. Ainda não há nada para lembrar, e nada para estragar.</p><p>Quando terminar ${the(guide, 1)}, aqui aparece o que você já leu.</p><button class="panel-next" type="button" aria-haspopup="dialog" data-picker-draft="2">Já terminei ${the(guide, 1)}</button></div>`;
-  const current = currentItem(guide, position);
-  const next = current && itemAt(guide, current.ordinal + 1);
-  const advance = current && (next?.l === position.l || guide.books.find(book => book.l === position.l).status === 'complete') ? `<button type="button" class="panel-next" aria-haspopup="dialog" data-picker-draft="${next?.l === position.l ? next.bookOrdinal : 'fim'}" data-picker-book-draft="${position.l}">Já terminei ${current.gender === 'f' ? 'a' : 'o'} ${escape(current.label.replace('Cap.', 'cap.'))}</button>` : '';
-  return `${heading}<p class="intro">${position.c === 'fim' ? 'O livro inteiro, agora à sua disposição.' : `Tudo o que apareceu antes de ${escape(positionLabel(guide, position))}.`}</p>${advance}<section><h2>Personagens até sua posição</h2>${cards(guide, entities, position)}</section>`;
+function inlineScopeBar(guide, position, path) {
+  const book = guide.books.find(b => b.l === position.l) ?? guide.books.find(b => b.status !== 'announced');
+  const items = (book.items ?? []).filter(item => !item.retired);
+  const hasEnd = book.status === 'complete';
+  const maxIdx = items.length - 1 + Number(hasEnd);
+  const curIdx = position.c === 'fim' ? maxIdx : Math.max(0, items.findIndex(item => String(item.ordinal) === String(position.c)));
+  const last = completedOrdinal(guide, position);
+  const scopeText = position.c === 'fim'
+    ? (guide.books.length > 1 ? `Livro ${position.l} inteiro` : 'livro inteiro')
+    : last === 0
+      ? 'começo do livro'
+      : `lido até ${itemAt(guide, last).gender === 'f' ? 'a' : 'o'} ${inlineLabel(guide, last)}`;
+  const atStart = curIdx <= 0;
+  const atEnd = curIdx >= maxIdx;
+  const finishHref = positionHref(path, { l: book.l, c: 'fim', ...(guide.linkContext ?? {}) });
+  return `<section class="wiki-scope-bar" data-scope-bar data-scope-book="${book.l}" aria-label="Controle de spoilers">
+    <div class="scope-bar-top">
+      <div class="scope-bar-status">
+        <span class="scope-lock" aria-hidden="true">🔒</span>
+        <span class="scope-prefix">Sem spoilers ·</span>
+        <strong class="scope-current" data-scope-readout>${escape(scopeText)}</strong>
+      </div>
+      <div class="scope-bar-actions">
+        <button type="button" class="scope-step" data-inline-step="-1" aria-label="Posição anterior"${atStart ? ' disabled' : ''}>−</button>
+        <button type="button" class="scope-step" data-inline-step="1" aria-label="Próxima posição"${atEnd ? ' disabled' : ''}>+</button>
+        ${hasEnd ? `<a class="scope-finish${position.c === 'fim' ? ' is-active' : ''}" href="${finishHref}" data-inline-finish${position.c === 'fim' ? ' aria-current="true"' : ''}>Livro inteiro</a>` : ''}
+        ${guide.books.length > 1 ? `<button type="button" class="scope-books" data-open-picker aria-haspopup="dialog">L${book.l} ▾</button>` : ''}
+      </div>
+    </div>
+    <div class="scope-slider-row">
+      <span class="scope-end">${escape(items[0].label)}</span>
+      <input type="range" class="scope-slider" data-inline-slider min="0" max="${maxIdx}" value="${curIdx}" step="1" aria-label="Escolher até onde você leu">
+      <span class="scope-end">${hasEnd ? 'Fim' : escape(items.at(-1).label)}</span>
+    </div>
+  </section>`;
 }
 
 export function renderGuide(guide, url) {
@@ -128,11 +158,24 @@ export function renderGuide(guide, url) {
   guide = { ...guide, linkContext: context, hideSummaries: guide.state === 'private' && url.searchParams.get('resumos') === '0' };
 
   guide.summaryControl = summarySwitch(guide, url);
-  const look = guideLook(guide.look);
+  const visual = guide.presentation?.visual ?? {};
+  const baseLook = visual.archetype ? (guide.presentation?.look ?? {}) : { ...guide.look, ...guide.presentation?.look };
+  const look = guideLook({
+    ...baseLook,
+    ...(visual.archetype ? { archetype: visual.archetype } : {}),
+    ...(visual.accent_override ? { accent_override: visual.accent_override } : {}),
+  });
+  const kQuery = context.k ? `?k=${encodeURIComponent(context.k)}` : '';
   const originalAssets = guide.presentation?.assets;
-  const assets = originalAssets && Object.fromEntries(Object.entries(originalAssets).map(([key, asset]) => [key, { ...asset, path: `${asset.path}${context.k ? `?k=${encodeURIComponent(context.k)}` : ''}` }]));
+  const assets = originalAssets && Object.fromEntries(Object.entries(originalAssets).map(([key, asset]) => [key, { ...asset, path: `${asset.path}${kQuery}` }]));
+  const coverSrc = visual.cover_url ? `${visual.cover_url}${kQuery}` : assets?.shelf?.path ?? assets?.cover?.path ?? null;
+  const backdropSrc = visual.hero_backdrop_url ? `${visual.hero_backdrop_url}${kQuery}` : null;
+  const backdropCredit = visual.hero_backdrop_credit ?? null;
   const resolved = resolvePosition(guide, url.search);
-  const position = resolved.state === 'positioned' ? { ...resolved.position, ...context } : null;
+  const explicitPosition = resolved.state === 'positioned' ? { ...resolved.position, ...context } : null;
+  const invalid = resolved.state === 'invalid' || resolved.state === 'notbuilt';
+  const isDefaultCut = !explicitPosition && !invalid;
+  const position = explicitPosition ?? (invalid ? null : { ...defaultPosition(guide), ...context });
   guide.pickerBook = guide.books.some(book => String(book.l) === url.searchParams.get('book')) ? Number(url.searchParams.get('book')) : position?.l ?? (resolved.state === 'notbuilt' ? resolved.l : null) ?? guide.books.find(book => book.status !== 'announced').l;
   guide.pickerURL = url.href;
   const route = guideRoute(guide, url.pathname);
@@ -142,7 +185,7 @@ export function renderGuide(guide, url) {
   const subject = match && entities.find(entity => entity.slug === route.entity.slug);
   const cleanPath = url.pathname.replace(/\/$/, '');
   const firstName = route.entity?.versions[0].set.display_name;
-  const sectionTitles = { mundo: 'Personagens', tempo: 'Linha do tempo' };
+  const sectionTitles = { mundo: 'Personagens', tempo: 'Capítulos' };
   const intro = route.entity && guide.presentation?.entity_intros?.[route.entity.slug];
   const approvedIntro = intro?.approved === true && guide.ownership === 'own' && guide.state !== 'private';
   const introEntries = Object.entries(guide.presentation?.entity_intros ?? {}).filter(([slug, value]) => value.approved === true && !(guide.presentation.hidden_entities ?? []).includes(slug));
@@ -156,37 +199,49 @@ export function renderGuide(guide, url) {
   const description = approvedIntro ? `${officialGuide(guide) ? 'Guia oficial. ' : ''}${escape(intro.text)}` : guide.state === 'private' ? 'Prévia feita a partir do texto do livro, só para você.' : `${guide.ownership === 'third_party' ? `Demonstração não oficial · obra de ${authorName}, ${escape(guide.presentation.publisher.name)}. ` : officialGuide(guide) ? 'Guia oficial. ' : ''}Guia de leitura sem spoiler de ${bookTitle}, de ${authorName}. Escolha sua carta ou capítulo e consulte personagens, lugares e acontecimentos só até ali.`;
   const positionedQuery = url.searchParams.has('l') || url.searchParams.has('c');
   const robots = positionedQuery || guide.state !== 'public' || route.type === 'not_found' ? 'noindex, nofollow' : route.type === 'home' || approvedIntro || route.type === 'mundo' && introEntries.length >= 3 ? 'index, follow' : 'noindex, follow';
-  const masthead = `<div class="masthead${assets?.cover ? ' masthead-with-cover' : ''}">${assets?.cover ? `<img class="masthead-cover" src="${assets.cover.path}" width="96" height="144" alt="Capa de ${bookTitle}">` : ''}<div><h1 tabindex="-1"><span class="kicker">${officialGuide(guide) ? 'Guia oficial sem spoiler' : 'Guia sem spoiler'}</span><span class="sr-only">: </span><span class="title">${bookTitle}</span></h1><p class="author">de ${authorName}${officialGuide(guide) ? ` · ${escape(approvalLine(guide))}` : ''}</p><p class="edition">${escape(guide.edition)}</p></div></div>`;
-  const invalid = resolved.state === 'invalid' || resolved.state === 'notbuilt';
-  const cleanTitles = { mundo: 'Personagens &amp; Mundo', misterios: 'Mistérios', misterio: 'Mistério', tempo: 'Linha do tempo', chapter: escape(route.item?.label ?? '') };
+  const cleanTitles = { mundo: 'Personagens &amp; Mundo', misterios: 'Mistérios', misterio: 'Mistério', tempo: 'Capítulos', chapter: escape(route.item?.label ?? '') };
   const cleanIntro = match ? `${route.entity.classification === 'location' ? 'O que é' : 'Quem é'} ${escape(firstName)}?`
-    : cleanTitles[route.type];
-  const cleanHeader = route.type === 'home' ? masthead : `<p class="kicker">${bookTitle}</p><h1 tabindex="-1">${cleanIntro}</h1><p class="intro">${route.type === 'chapter' ? 'Diga onde você está para ver este capítulo, se você já leu:' : route.type === 'misterio' ? 'Diga onde você está para ver esta pergunta, se ela já apareceu:' : 'O guia responde só até sua posição. Diga onde você está:'}</p>`;
-  const overview = guide.state === 'public' && route.type === 'home' ? `<section class="guide-overview"><h2>O que é este guia de ${bookTitle}?</h2><p>Este é um guia de leitura de ${bookTitle}, de ${authorName}, preparado pelo EnrichReader. Você consulta personagens e contexto da história até a posição que escolheu, junto do seu próprio exemplar. Não é preciso importar um livro nem instalar o app.</p><h3>Edição e ordem de leitura</h3><p>O guia segue ${escape(guide.edition)}. ${guide.books.length === 1 ? `O seletor contém ${guide.books[0].items.filter(item => !item.retired && item.kind === 'section').length} seções de abertura e ${guide.books[0].items.filter(item => !item.retired && item.kind === 'chapter').length} capítulos.` : 'Escolha o livro e a seção antes de consultar.'} Se a numeração da sua edição for diferente, confira a seção correspondente.</p><h3>Como evitar spoilers na consulta</h3><p>Escolha a carta ou capítulo que está lendo. O guia mostra as seções anteriores, que você já terminou. Ao terminar uma seção, avance para a próxima. Use “Terminei este livro” apenas depois de concluir a leitura.</p><h3>Fontes e limites</h3><p>Os dados são preparados a partir do texto com ajuda de IA e podem conter erros. Cada fato aponta o capítulo de origem; use “Algo errado?” para avisar sobre um problema. ${guide.ownership === 'public-domain' ? 'Esta é uma obra em domínio público; o guia não implica aprovação do autor.' : ''} Perfis em inglês. A interface pode ser exibida em inglês ou português. <a href="/reading-guides/" lang="en">Read the guide instructions in English.</a></p></section>` : '';
-  const how = '<section class="how"><h2>Como funciona</h2><ol><li>Você diz em que carta ou capítulo está.</li><li>O guia mostra personagens, lugares e fatos das seções anteriores, que você já terminou.</li><li>Cada fato mostra o capítulo de onde saiu.</li></ol></section>';
+    : cleanTitles[route.type] ?? bookTitle;
+  const wikiBanner = `<header class="wiki-banner" data-archetype-stage>
+    <div class="hero-backdrop" aria-hidden="true">${backdropSrc ? `<img class="hero-backdrop-img" src="${escape(backdropSrc)}" alt="">` : coverSrc ? `<div class="hero-cover-backdrop" style="--hero-cover:url('${escape(coverSrc)}')"></div>` : ''}<div class="hero-vignette"></div><canvas class="hero-atmosphere" data-atmosphere></canvas><div class="hero-mist"></div></div>
+    <div class="wiki-banner-inner">
+      <div class="wiki-banner-cover">${coverSrc ? `<div class="wiki-cover-frame"><img class="hero-cover-img masthead-cover" src="${escape(coverSrc)}" width="120" height="180" alt="Capa de ${bookTitle}"></div>` : `<div class="wiki-cover-frame hero-cover-plaque" aria-hidden="true"><span class="hero-plaque-ornament">✦</span><span class="hero-plaque-title">${bookTitle}</span></div>`}</div>
+      <div class="wiki-banner-copy">
+        <p class="hero-seal${officialGuide(guide) ? ' hero-seal-official' : ''}">${officialGuide(guide) ? '✓ Guia oficial sem spoiler' : 'Guia sem spoiler'}</p>
+        <h1 tabindex="-1" class="wiki-banner-title">${bookTitle}</h1>
+        <p class="wiki-banner-author">de ${authorName}${officialGuide(guide) ? ` · ${escape(approvalLine(guide))}` : ''}</p>
+        <p class="wiki-banner-edition">${escape(guide.edition)}</p>
+      </div>
+    </div>
+    ${backdropSrc && backdropCredit ? `<span class="art-credit wiki-banner-credit">Arte: ${escape(backdropCredit)}</span>` : ''}
+  </header>`;
+  const cleanHeader = `<p class="kicker">${bookTitle}</p><h1 tabindex="-1">${cleanIntro}</h1><p class="intro">Este link tem uma posição inválida. Escolha sua posição abaixo:</p>`;
+  const isEnglishText = (guide.text_language ?? 'en').toLowerCase().startsWith('en');
+  const book1Sections = guide.books[0].items.filter(item => !item.retired && item.kind === 'section').length;
+  const book1Chapters = guide.books[0].items.filter(item => !item.retired && item.kind === 'chapter').length;
+  const selectorCount = guide.books.length === 1 ? (book1Sections > 0 ? `O seletor contém ${book1Sections} seções de abertura e ${book1Chapters} capítulos.` : `O seletor contém ${book1Chapters} capítulos.`) : 'Escolha o livro e a seção antes de consultar.';
+  const overview = guide.state === 'public' && route.type === 'home' ? `<details class="guide-overview-box"><summary>Sobre este guia, edição e fontes</summary><section class="guide-overview"><h2>O que é este guia de ${bookTitle}?</h2><p>Este é um guia de leitura de ${bookTitle}, de ${authorName}, preparado pelo EnrichReader. Você consulta personagens e contexto da história até a posição que escolheu, junto do seu próprio exemplar. Não é preciso importar um livro nem instalar o app.</p><h3>Edição e ordem de leitura</h3><p>O guia segue ${escape(guide.edition)}. ${selectorCount} Se a numeração da sua edição for diferente, confira a seção correspondente.</p><h3>Como evitar spoilers na consulta</h3><p>Escolha a carta ou capítulo que está lendo. O guia mostra as seções anteriores, que você já terminou. Ao terminar uma seção, avance para a próxima. Use “Terminei este livro” apenas depois de concluir a leitura.</p><h3>Fontes e limites</h3><p>Os dados são preparados a partir do texto com ajuda de IA e podem conter erros. Cada fato aponta o capítulo de origem; use “Algo errado?” para avisar sobre um problema. ${guide.ownership === 'public-domain' ? 'Esta é uma obra em domínio público; o guia não implica aprovação do autor.' : ''} ${isEnglishText ? 'Perfis em inglês.' : 'Perfis em português.'} A interface pode ser exibida em inglês ou português. <a href="/reading-guides/" lang="en">Read the guide instructions in English.</a></p></section></details>` : '';
   const about = (guide.presentation?.blurb_approved === true || guide.state === 'private') && guide.presentation.blurb ? `<section class="about"><h2>Sobre o livro</h2>${assets?.about ? `<img src="${assets.about.path}" width="72" height="108" alt="Capa de ${bookTitle}">` : ''}${guide.presentation.blurb.split(/\n\n+/).map(text => `<p class="reading">${escape(text)}</p>`).join('')}<p class="small">por ${authorName}</p></section>` : '';
-  const introBlock = !position && approvedIntro ? `<section><h2>Apresentação</h2><p class="reading">${escape(intro.text)}</p><p class="small">Apresentação aprovada por ${authorName}</p>${introEntries.length > 1 ? `<p>Também no guia: ${introEntries.filter(([slug]) => slug !== route.entity.slug).map(([slug]) => {
-    const entity = guideEntities(guide).find(entity => entity.slug === slug);
-    return `<a href="${positionHref(entityPath(guide, entity))}">${escape(entity.versions[0].set.display_name)}</a>`;
-  }).join(' · ')}</p>` : ''}</section>` : !position && route.type === 'mundo' && guide.ownership === 'own' && guide.state !== 'private' && introEntries.length ? `<section><h2>Quem você vai conhecer</h2>${introEntries.map(([slug, value]) => {
-    const entity = guideEntities(guide).find(entity => entity.slug === slug);
-    return `<h3><a href="${positionHref(entityPath(guide, entity))}">${escape(entity.versions[0].set.display_name)}</a></h3><p>${escape(value.text)}</p>`;
-  }).join('')}<p class="small">Apresentações aprovadas por ${authorName}</p></section>` : '';
-  const body = route.type === 'not_found' ? `<h1 tabindex="-1">Página não encontrada.</h1>${door(guidePath, position, 'Ir para o Painel')}`
-    : !position ? `${invalid ? `<p class="alert" role="note" data-nosnippet>${resolved.state === 'notbuilt' ? escape(announcedNotice(guide.books.find(book => book.l === resolved.l))) : 'Este link tem uma posição que não existe neste guia. Escolha sua posição abaixo.'}</p>` : ''}<div class="gate-layout"><section class="gate-primary">${cleanHeader}<div class="picker-heading"><h2>Onde você está?</h2><span class="muted small" data-memory-hint hidden></span></div>${picker(guide, cleanPath)}${launchLine(guide, 'gate')}</section><section class="gate-secondary">${introBlock}${overview}${how}${about}${guide.state === 'private' && !guide.presentation.blurb ? '<section class="invitation"><h2>Sobre o livro</h2><p>aqui entra a sua sinopse</p><p class="small">Se quiser, uso o texto da contracapa.</p></section>' : ''}</section></div>`
-      : match ? profileView(guide, subject, entities, position)
-        : route.type === 'mundo' ? hubView(guide, entities, position, url)
-          : route.type === 'misterios' ? boardView(guide, position, url)
-            : route.type === 'tempo' ? timelineView(guide, entities, position, url)
-              : route.type === 'chapter' ? chapterView(guide, route.item.ordinal, entities, position)
-                : route.type === 'misterio' ? threadView(guide, cutStory(guide, position).threads.find(thread => thread.id === route.thread.id), entities, position)
-                  : guide.context ? panelView(guide, entities, position) : panel(guide, entities, position);
-  const slot = thirdPartyBanner(guide) || reviewSlot(guide, position, guide.site ?? {}, guide.approval, route);
+  const introBlock = isDefaultCut && approvedIntro ? `<section class="wiki-intro-block"><h2>Apresentação</h2><p class="reading">${escape(intro.text)}</p><p class="small">Apresentação aprovada por ${authorName}</p></section>` : '';
+  const slot = thirdPartyBanner(guide) || reviewSlot(guide, explicitPosition, guide.site ?? {}, guide.approval, route);
+  const invalidAlert = invalid ? `<p class="alert" role="note" data-nosnippet>${resolved.state === 'notbuilt' ? escape(announcedNotice(guide.books.find(book => book.l === resolved.l))) : 'Este link tem uma posição que não existe neste guia. Escolha sua posição abaixo.'}</p>` : '';
+  const isWikiHome = !invalid && route.type === 'home';
+  const scopeBar = position ? inlineScopeBar(guide, position, cleanPath) : '';
+  const body = route.type === 'not_found' ? `<h1 tabindex="-1">Página não encontrada.</h1>${door(guidePath, position, 'Voltar para a Wiki')}`
+    : invalid ? `${invalidAlert}<div class="gate-layout"><section class="gate-primary">${cleanHeader}<div class="picker-heading"><h2>Onde você está?</h2><span class="muted small" data-memory-hint hidden></span></div>${picker(guide, cleanPath)}</section></div>`
+      : isWikiHome ? `${slot ? `<div class="gate-top-slot">${slot}</div>` : ''}${wikiBanner}<div class="wiki-shell">${scopeBar}${wikiHomeView(guide, entities, position, url, { isDefaultCut })}<div class="wiki-meta-sections">${launchLine(guide, 'gate')}${about}${guide.state === 'private' && !guide.presentation.blurb ? '<section class="invitation"><h2>Sobre o livro</h2><p>aqui entra a sua sinopse</p><p class="small">Se quiser, uso o texto da contracapa.</p></section>' : ''}${overview}</div></div>`
+        : match ? `${scopeBar}${introBlock}${profileView(guide, subject, entities, position)}`
+          : route.type === 'mundo' ? `${scopeBar}${hubView(guide, entities, position, url)}`
+            : route.type === 'misterios' ? `${scopeBar}${boardView(guide, position, url)}`
+              : route.type === 'tempo' ? `${scopeBar}${timelineView(guide, entities, position, url)}`
+                : route.type === 'chapter' ? `${scopeBar}${chapterView(guide, route.item.ordinal, entities, position)}`
+                  : route.type === 'misterio' ? `${scopeBar}${threadView(guide, thread, entities, position)}`
+                    : wikiHomeView(guide, entities, position, url);
   const cleanContextPosition = Object.keys(context).length ? { ...context } : null;
   const previews = new Set([...body.matchAll(/data-preview="preview-([a-z0-9-]+)"/g)].map(match => match[1]));
   const templates = entities.filter(entity => previews.has(entity.slug)).map(entity => previewTemplate(guide, entity, position)).join('');
-  const tabs = [['painel', '', 'Painel', '⌂'], ['mundo', '/mundo', 'Personagens', '♙'], ...(guide.context?.story ? [['misterios', '/misterios', 'Mistérios', '?']] : []), ['tempo', '/tempo', 'Linha do tempo', '⋯']];
-  const nav = `<nav class="bottom-tabs" aria-label="Seções do guia">${tabs.map(([tab, path, label, icon]) => `<a href="${positionHref(guidePath + path, position ?? cleanContextPosition)}" ${tab === route.tab ? 'aria-current="page"' : ''}><span aria-hidden="true">${icon}</span><span>${label}</span></a>`).join('')}</nav>`;
+  const tabs = [['wiki', '', 'Wiki', '♙'], ...(guide.context?.story?.threads?.length ? [['misterios', '/misterios', 'Mistérios', '?']] : []), ['tempo', '/tempo', 'Capítulos', '⋯']];
+  const nav = `<nav class="bottom-tabs" aria-label="Seções do guia">${tabs.map(([tab, path, label, icon]) => `<a href="${positionHref(guidePath + path, explicitPosition ?? cleanContextPosition)}" ${tab === route.tab ? 'aria-current="page"' : ''}><span aria-hidden="true">${icon}</span><span>${label}</span></a>`).join('')}</nav>`;
   const publicMap = JSON.stringify(pickerMap(guide)).replace(/</g, '\\u003c');
   const canonical = `https://enrichreader.com${cleanPath}${context.k ? `?k=${encodeURIComponent(context.k)}` : ''}`;
   const imageHead = assets?.og ? `<meta property="og:image" content="https://enrichreader.com${assets.og.path}"><meta property="og:image:type" content="${assets.og.type}"><meta property="og:image:width" content="${assets.og.width}"><meta property="og:image:height" content="${assets.og.height}"><meta property="og:image:alt" content="Guia sem spoiler de ${bookTitle}, de ${authorName}"><meta name="twitter:image" content="https://enrichreader.com${assets.og.path}"><meta name="twitter:image:alt" content="Guia sem spoiler de ${bookTitle}, de ${authorName}">` : '';
@@ -208,8 +263,8 @@ export function renderGuide(guide, url) {
   ] } : null;
   const structured = graph ? `<script type="application/ld+json">${JSON.stringify(graph).replace(/</g, '\\u003c')}</script>` : '';
   return page({ look, head: `<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content"><meta name="referrer" content="strict-origin-when-cross-origin"><title>${title}</title><meta name="description" content="${description}"><meta name="robots" content="${robots}"><link rel="canonical" href="${escape(canonical)}"><meta property="og:title" content="${title}"><meta property="og:description" content="${description}"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="EnrichReader"><meta property="og:url" content="${escape(canonical)}"><meta name="twitter:card" content="${assets?.og ? 'summary_large_image' : 'summary'}">${imageHead}<meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${description}"><link rel="icon" href="/favicon.ico">${styles}<script type="module" src="/web-guide/guide.js"></script>${structured}`,
-    attrs: ` class="reader-page" ${route.type === 'tempo' && position ? `data-view-search="${escape(timelineURL(guide, position, url).search)}"` : ''} ${route.type === 'misterio' ? `data-misterio-state="${!position ? 'clean' : !thread ? 'absent' : thread.closed ? 'resolved' : 'open'}"` : ''} data-ownership="${guide.ownership}" ${route.entity ? `data-entity-slug="${route.entity.slug}" data-entity-class="${route.entity.classification ?? 'person'}" data-entity-state="${!position ? 'clean' : subject ? 'positioned' : 'absent'}" data-intro="${approvedIntro}"` : ''} ${position ? `data-position-l="${position.l}" data-position-c="${position.c}" data-position-label="${escape(positionLabel(guide, position))}"` : ''} data-page-type="${route.type === 'home' ? position ? 'painel' : 'gate' : route.type}" data-guide-state="${guide.state}"`, body: `<a class="skip" href="#content">Ir para o conteúdo</a><header class="topbar"><a class="brand" href="${positionHref(guidePath, position ?? cleanContextPosition)}">${assets?.thumb ? `<img class="cover-thumb" src="${assets.thumb.path}" width="24" height="36" alt="">` : `<span class="monogram" aria-hidden="true">${escape(guide.title[0])}</span>`}<span>${bookTitle}<small>de ${authorName}</small></span></a>${nav}<button class="position-pill" data-open-picker aria-haspopup="dialog">${position ? escape(positionLabel(guide, position)) : 'Onde você está?'} <span aria-hidden="true">⌄</span></button>${guide.ownership === 'third_party' ? '' : guide.state === 'private' ? allLink(guide, url, position) : '<button class="share" data-share aria-label="Compartilhar guia" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2M8.7 13.4l6.6 4.2"/></svg></button>'}</header>
-    <main id="content">${slot}<div class="alert" role="note" data-nosnippet data-position-alert hidden></div>${body}${position && completedOrdinal(guide, position) === 0 && route.type === 'home' ? about : ''}${templates}</main>
+    attrs: ` class="reader-page" ${route.type === 'tempo' && position ? `data-view-search="${escape(timelineURL(guide, position, url).search)}"` : ''} ${route.type === 'misterio' ? `data-misterio-state="${!position ? 'clean' : !thread ? 'absent' : thread.closed ? 'resolved' : 'open'}"` : ''} data-ownership="${guide.ownership}" ${route.entity ? `data-entity-slug="${route.entity.slug}" data-entity-class="${route.entity.classification ?? 'person'}" data-entity-state="${!position ? 'clean' : subject ? 'positioned' : 'absent'}" data-intro="${approvedIntro}"` : ''} ${position ? `data-position-l="${position.l}" data-position-c="${position.c}" data-position-label="${escape(positionLabel(guide, position))}"` : ''} data-default-cut="${isDefaultCut}"${guide.bilingual ? ' data-bilingual="true"' : ''} data-page-type="${route.type === 'home' ? (invalid ? 'gate' : 'wiki') : route.type}" data-guide-state="${guide.state}"`, body: `<a class="skip" href="#content">Ir para o conteúdo</a><header class="topbar"><a class="brand" href="${positionHref(guidePath, explicitPosition ?? cleanContextPosition)}">${assets?.thumb ? `<img class="cover-thumb" src="${assets.thumb.path}" width="24" height="36" alt="">` : `<span class="monogram" aria-hidden="true">${escape(guide.title[0])}</span>`}<span>${bookTitle}<small>de ${authorName}</small></span></a>${nav}<button class="position-pill" data-open-picker aria-haspopup="dialog">${position ? escape(positionLabel(guide, position)) : 'Onde você está?'} <span aria-hidden="true">⌄</span></button>${guide.ownership === 'third_party' ? '' : guide.state === 'private' ? allLink(guide, url, position) : '<button class="share" data-share aria-label="Compartilhar guia" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2M8.7 13.4l6.6 4.2"/></svg></button>'}</header>
+    <main id="content">${isWikiHome ? '' : slot}<div class="alert" role="note" data-nosnippet data-position-alert hidden></div>${body}${templates}</main>
     ${footer(guide, body.includes('data-app-bridge'))}
     <dialog data-picker-dialog aria-labelledby="picker-title"><div class="sheet-grabber" data-grabber aria-hidden="true"></div><div class="dialog-header"><h2 id="picker-title">Onde você está?</h2><button data-close aria-label="Fechar">×</button></div>${picker(guide, cleanPath, 'sheet-chapter')}</dialog>
     ${guide.state !== 'private' && guide.ownership !== 'third_party' ? `<dialog data-share-dialog aria-labelledby="share-title"><div class="dialog-header"><h2 id="share-title">Compartilhar o guia</h2><button data-close aria-label="Fechar">×</button></div><div data-share-options><p class="muted">Quem abrir escolhe a própria posição. Nada da história aparece antes disso.</p><button class="primary" data-share-clean>Compartilhar link sem spoiler</button>${position ? `<button class="share-position" data-share-position>Enviar com minha posição (${escape(positionLabel(guide, position))})</button><p class="muted small">${position.c === 'fim' ? 'Quem ainda não terminou este livro' : `Quem ainda não leu até ${currentItem(guide, position).gender === 'f' ? 'a' : 'o'} ${escape(positionLabel(guide, position).replace('Cap.', 'cap.'))}`} pode ver spoilers.</p>` : ''}</div><div data-manual hidden><label>Copie o link:<input readonly data-manual-url></label><button data-close>Pronto</button></div></dialog>` : ''}

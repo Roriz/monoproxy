@@ -281,9 +281,9 @@ test('picker drafts: ambiguous printed numbers, keyboard, held steppers and canc
   const page = await browser.newPage({ viewport: { width: 360, height: 560 }, reducedMotion: 'reduce' });
   await page.route('https://**/*', route => route.abort());
   await page.goto(`${base}/guia/frankenstein`);
+  const ctaBounds = await page.locator('[data-enter-guide]').boundingBox();
+  assert.ok(ctaBounds.y + ctaBounds.height <= 504, 'hero Enter CTA fits above the 56px bottom bar');
   const hero = page.locator('main [data-picker]');
-  const commitBounds = await hero.locator('[data-commit]').boundingBox();
-  assert.ok(commitBounds.y + commitBounds.height <= 504, 'hero commit fits above the planned 56px bottom bar');
   await hero.locator('[data-readout]').click();
   await hero.locator('[data-number]').fill('1');
   assert.equal(await hero.locator('[data-commit]').isDisabled(), true);
@@ -429,9 +429,9 @@ test('book assets and footer: mobile/desktop covers, safe social image and foote
   await page.route('https://**/*', route => route.abort());
   await page.goto(`${base}/guia/frankenstein`);
   assert.equal(await page.locator('.cover-thumb').evaluate(image => image.naturalWidth), 48);
-  assert.equal(await page.locator('.masthead-cover').isVisible(), false);
-  const commit = await page.locator('main [data-commit]').boundingBox();
-  assert.ok(commit.y + commit.height <= 504);
+  assert.equal(await page.locator('.masthead-cover').isVisible(), true);
+  const enter = await page.locator('[data-enter-guide]').boundingBox();
+  assert.ok(enter.y + enter.height <= 504);
   const socialURL = new URL(await page.locator('meta[property="og:image"]').getAttribute('content'));
   assert.equal(socialURL.origin, 'https://enrichreader.com');
   const dimensions = await page.evaluate(async path => {
@@ -455,7 +455,7 @@ test('book assets and footer: mobile/desktop covers, safe social image and foote
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto(`${base}/guia/frankenstein`);
   assert.equal(await page.locator('.masthead-cover').isVisible(), true);
-  assert.equal(await page.locator('.masthead-cover').evaluate(image => image.naturalWidth), 192);
+  assert.ok(await page.locator('.masthead-cover').evaluate(image => image.naturalWidth) >= 192);
   await page.screenshot({ path: '/tmp/frankenstein-desktop-gate.png', fullPage: true });
 }));
 

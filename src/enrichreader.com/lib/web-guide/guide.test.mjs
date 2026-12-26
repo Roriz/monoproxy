@@ -6,6 +6,7 @@ import { resolvePosition } from './position.mjs';
 import { createGuideServer } from './server.mjs';
 
 const guide = JSON.parse(await readFile(new URL('../../data/web-guide/frankenstein.json', import.meta.url)));
+const context = JSON.parse(await readFile(new URL('../../data/web-guide/frankenstein-context.json', import.meta.url)));
 const presentation = JSON.parse(await readFile(new URL('../../data/web-guide/frankenstein-presentation.json', import.meta.url)));
 const pos = c => ({ l: 1, c: String(c) });
 const page = (c, path = '') => renderGuide(guide, new URL(`https://enrichreader.com/guia/frankenstein${path}${c == null ? '' : `?l=1&c=${c}`}`));
@@ -25,13 +26,18 @@ test('ongoing and retired stops preserve URL cuts without offering unsafe picker
   assert.deepEqual(cutEntities(retired, pos(2)), cutEntities(guide, pos(2)));
 });
 
-test('clean and first-stop pages contain no story facts or cast names', () => {
-  for (const c of [null, 1]) {
-    const html = page(c);
-    assert.doesNotMatch(html, /Margaret|Walton|Victor|The Creature|dead|chapter_summary|source_file|cut_before|skin_version/);
-    assert.match(html, /Carta 1/);
-  }
+test('first-stop page contains no story facts and clean page defaults safely to the opening arc', () => {
+  const firstStop = page(1);
+  assert.doesNotMatch(firstStop, /Margaret|Walton|Victor|The Creature|dead|chapter_summary|source_file|cut_before|skin_version/);
+  assert.match(firstStop, /Carta 1/);
   assert.equal(cutEntities(guide, pos(1)).length, 0);
+
+  // Clean URL opens directly into the safe opening-arc Wiki (Letters 1-4 -> c=5) with zero later spoilers.
+  const clean = page(null);
+  assert.match(clean, /data-default-cut="true"/);
+  assert.match(clean, /class="wiki-scope-bar"/);
+  assert.match(clean, /R\. Walton/);
+  assert.doesNotMatch(clean, /Henry Clerval|The Creature|Alphonse|dead|chapter_summary|source_file|cut_before|skin_version/);
 });
 
 test('letters and numbered chapters use ordinals without counting the Introduction', () => {
@@ -121,14 +127,16 @@ test('social image metadata is safe and constant across positions and subjects',
 });
 
 test('footer keeps author links first and app promotion depends on catalog publication', () => {
-  const render = app_published => renderGuide({ ...guide, presentation: { ...presentation, app_published } }, new URL('https://enrichreader.com/guia/frankenstein'));
+  const render = (app_published, path = '') => renderGuide({ ...guide, presentation: { ...presentation, app_published } }, new URL(`https://enrichreader.com/guia/frankenstein${path}`));
   const unpublished = render(false).match(/<footer>(.*?)<\/footer>/s)[1];
   assert.match(unpublished, /De Mary Shelley/);
   assert.ok(unpublished.indexOf('Standard Ebooks') < unpublished.indexOf('Cada fato'));
   assert.match(unpublished, /Mandar este guia para alguém/);
   assert.match(unpublished, /feito com <a href="https:\/\/enrichreader.com\/">EnrichReader<\/a>/);
   assert.doesNotMatch(unpublished, /Também no app/);
-  assert.match(render(true), /Também no app: o guia ao lado do texto/);
+  assert.match(render(true), /data-app-bridge/);
+  assert.doesNotMatch(render(true).match(/<footer>(.*?)<\/footer>/s)[1], /Também no app/);
+  assert.match(render(true, '/mundo'), /Também no app: o guia ao lado do texto/);
 });
 
 test('future subjects show only a generic unavailable state', () => {
@@ -138,11 +146,11 @@ test('future subjects show only a generic unavailable state', () => {
 });
 
 test('preview templates use the current cut, local roles and sentence-bounded descriptions', () => {
-  const early = page(2);
+  const early = renderGuide({ ...guide, context }, new URL('https://enrichreader.com/guia/frankenstein/tempo/livro-1/cap-1?l=1&c=2'));
   assert.match(early, /template id="preview-r-walton"/);
   assert.match(early, /Protagonista/);
   assert.doesNotMatch(early, /preview-henry-clerval|preview-the-traveller|Antagonista/);
-  assert.doesNotMatch(page(null), /<template/);
+  assert.doesNotMatch(page(1), /<template/);
   const short = 'A short first sentence. ';
   assert.equal(previewDescription(short + 'X'.repeat(250) + '.'), short.trim());
   assert.equal(previewDescription('x'.repeat(250) + '.'), '');

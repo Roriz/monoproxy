@@ -10,17 +10,22 @@ guide.context = JSON.parse(await readFile(new URL('../../data/web-guide/frankens
 guide.presentation = JSON.parse(await readFile(new URL('../../data/web-guide/frankenstein-presentation.json', import.meta.url)));
 const render = (path, c = 5) => renderGuide(guide, new URL(`https://enrichreader.com/guia/frankenstein${path}${c == null ? '' : `?l=1&c=${c}`}`));
 const main = html => html.match(/<main[^>]*>(.*?)<\/main>/s)[1];
-test('section clean pages reveal no cast, scene, questions or searchable keys', () => {
+test('section clean pages default safely to the opening arc and first-stop reveals no cast or scenes', () => {
   for (const path of ['/mundo', '/misterios', '/misterios/54', '/tempo', '/tempo/livro-1/cap-28']) {
-    const html = render(path, null);
-    assert.doesNotMatch(html, /Henry Clerval|Walton|Margaret|The Creature|data-n=|data-preview=|female companion|Who murdered/);
-    assert.match(html, /noindex, follow/);
+    const clean = render(path, null);
+    assert.doesNotMatch(clean, /Henry Clerval|The Creature|Alphonse|female companion|Who murdered/);
+    assert.match(clean, /noindex, follow/);
+    const first = render(path, 1);
+    assert.doesNotMatch(first, /Henry Clerval|Walton|Margaret|The Creature|data-n=|data-preview=|female companion|Who murdered/);
   }
 });
-test('panel shows a bounded recap and locally ranked cast; app card is gated and replaces footer row', () => {
-  assert.equal((main(render('', 9)).match(/class="scene-meta"/g) ?? []).length, 3);
-  assert.ok((main(render('', 9)).match(/class="entity-chip"/g) ?? []).length <= 8);
-  assert.doesNotMatch(main(render('', 9)), /data-hub|total_mentions|Inspiration of a Waking Nightmare|The Creation and Pursuit/);
+test('wiki home shows directory, recent chapters strip and gated app card replacing footer row', () => {
+  const home = main(render('', 9));
+  assert.match(home, /class="wiki-banner"/);
+  assert.match(home, /class="wiki-scope-bar"/);
+  assert.match(home, /data-hub/);
+  assert.equal((home.match(/class="wiki-chapter-card"/g) ?? []).length, 4);
+  assert.doesNotMatch(home, /total_mentions|Inspiration of a Waking Nightmare|The Creation and Pursuit/);
   const published = { ...guide, presentation: { ...guide.presentation, app_published: true } };
   const html = renderGuide(published, new URL('https://enrichreader.com/guia/frankenstein?l=1&c=9'));
   assert.match(html, /Funciona com o arquivo do seu livro/);
@@ -50,8 +55,8 @@ test('all connected guide links resolve, old character URLs redirect, and report
     }
     const legacy = await fetch(`${base}/guia/frankenstein/personagens/henry-clerval?l=1&c=26`, { redirect: 'manual' });
     assert.equal(legacy.status, 301); assert.equal(legacy.headers.get('location'), '/guia/frankenstein/pessoa/henry-clerval?l=1&c=26');
-    const record = reportRecord(guide, { id: randomUUID(), page_path: '/guia/frankenstein', l: 1, c: '9', scope: 'card', card: 'recap', entity: null, reason: 'wrong' });
-    assert.equal(record.fields.length, 3); assert.ok(record.fields.every(field => Number(field.source.split(':')[1]) < 9));
+    const record = reportRecord(guide, { id: randomUUID(), page_path: '/guia/frankenstein/tempo/livro-1/cap-8', l: 1, c: '9', scope: 'card', card: 'cenas', entity: null, reason: 'wrong' });
+    assert.ok(record.fields.length >= 1); assert.ok(record.fields.every(field => Number(field.source.split(':')[1]) < 9));
     assert.throws(() => reportRecord(guide, { id: randomUUID(), page_path: '/guia/frankenstein', l: 1, c: '2', scope: 'card', card: 'curve', reason: 'wrong' }), /Unavailable/);
   } finally { server.closeAllConnections(); await new Promise(resolve => server.close(resolve)); }
 });

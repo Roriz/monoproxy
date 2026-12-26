@@ -4,6 +4,9 @@ import { cutEntities, guideEntities } from './content.mjs';
 import { cutStory, hasName } from './context.mjs';
 import { proseChips } from './views.mjs';
 import { isPublished } from './states.mjs';
+import { ARCHETYPES, HEX_COLOR } from './look.mjs';
+
+const safeArtURL = value => typeof value === 'string' && /^\/(?:guia|guia-assets)\/[a-z0-9-]+\/[a-z0-9._-]+\.(?:webp|jpe?g|png|avif)$/i.test(value) && !value.includes('..');
 
 export function validateGuideConfig(guide) {
   validateMap(guide);
@@ -40,6 +43,34 @@ export function validateGuideConfig(guide) {
   }
   for (const slug of config.hidden_entities ?? []) if (!slugs.has(slug)) throw new Error('Unknown hidden entity');
   for (const [slug, ordinal] of Object.entries(config.freeze_after ?? {})) if (!slugs.has(slug) || !Number.isSafeInteger(ordinal) || ordinal < 1) throw new Error('Invalid freeze');
+  if (config.default_position != null) {
+    const dp = config.default_position;
+    if (typeof dp !== 'object' || Array.isArray(dp) || resolvePosition(guide, new URLSearchParams({ l: String(dp.l ?? ''), c: String(dp.c ?? '') })).state !== 'positioned') {
+      throw new Error('Invalid default_position');
+    }
+  }
+  if (config.visual != null) {
+    if (typeof config.visual !== 'object' || Array.isArray(config.visual)) throw new Error('Invalid visual config');
+    const { archetype, cover_url, hero_backdrop_url, hero_backdrop_credit, accent_override } = config.visual;
+    if (archetype != null && !Object.hasOwn(ARCHETYPES, archetype)) throw new Error('Invalid visual archetype');
+    if (cover_url != null && !safeArtURL(cover_url)) throw new Error('Invalid visual cover_url');
+    if (hero_backdrop_url != null) {
+      if (!safeArtURL(hero_backdrop_url)) throw new Error('Invalid visual hero_backdrop_url');
+      if (typeof hero_backdrop_credit !== 'string' || !hero_backdrop_credit.trim() || hero_backdrop_credit.length > 100) throw new Error('Hero backdrop requires visible artist credit');
+    } else if (hero_backdrop_credit != null && (typeof hero_backdrop_credit !== 'string' || hero_backdrop_credit.length > 100)) {
+      throw new Error('Invalid hero backdrop credit');
+    }
+    if (accent_override != null && (typeof accent_override !== 'string' || !HEX_COLOR.test(accent_override))) throw new Error('Invalid visual accent_override');
+  }
+  if (config.entity_art != null) {
+    if (typeof config.entity_art !== 'object' || Array.isArray(config.entity_art)) throw new Error('Invalid entity_art config');
+    for (const [slug, art] of Object.entries(config.entity_art)) {
+      if (!slugs.has(slug)) throw new Error(`Unknown entity_art slug: ${slug}`);
+      if (!art || typeof art !== 'object' || Array.isArray(art) || !safeArtURL(art.url)) throw new Error(`Invalid entity_art URL for ${slug}`);
+      if (typeof art.credit !== 'string' || !art.credit.trim() || art.credit.length > 100) throw new Error(`Entity art requires visible credit for ${slug}`);
+      if (art.alt != null && (typeof art.alt !== 'string' || art.alt.length > 180)) throw new Error(`Invalid entity_art alt for ${slug}`);
+    }
+  }
   for (const link of config.links ?? []) {
     if (!['store', 'launch', 'site', 'social'].includes(link.kind) || !link.label || !['https:', 'http:'].includes(new URL(link.url).protocol)) throw new Error('Invalid author link');
   }

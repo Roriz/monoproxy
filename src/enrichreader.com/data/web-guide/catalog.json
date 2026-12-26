@@ -1,3 +1,6 @@
 [
-  { "series": "frankenstein", "context": true }
+  { "series": "frankenstein", "context": true, "pt_br_data": "frankenstein-pt.json", "pt_br_context": "frankenstein-pt-context.json" },
+  { "series": "o-cortico", "context": true },
+  { "series": "o-conde-de-monte-cristo", "context": true },
+  { "series": "dracula", "context": true }
 ]

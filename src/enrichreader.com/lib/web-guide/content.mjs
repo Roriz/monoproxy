@@ -2,6 +2,10 @@ import { internalURL, completedIndex, storyItems, itemAt, itemLabel } from './po
 export const guideHome = guide => `/guia/${guide.series}`;
 export const guideURL = guide => `https://enrichreader.com${guideHome(guide)}`;
 export const escape = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+export const textLangAttr = guide => {
+  const lang = guide.text_language || 'en';
+  return lang.toLowerCase().startsWith('en') ? 'lang="en"' : `lang="${escape(lang)}" data-i18n-ignore`;
+};
 const placeholders = /^(unknown|none\.?|not applicable\.?|not specified.*|não especificado.*)$/i;
 const stateFields = new Set(['display_name', 'aliases', 'status', 'location', 'occupation']);
 export const previewRoles = new Map([['protagonist', 'Protagonista'], ['antagonist', 'Antagonista']]);

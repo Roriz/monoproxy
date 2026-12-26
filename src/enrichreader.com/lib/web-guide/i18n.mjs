@@ -83,7 +83,7 @@ function translateHTML(html) {
       }
       const inProtected = protectedStack.length > 0;
       const inEnglish = englishStack.length > 0;
-      const english = /\blang=["']en["']/i.test(token);
+      const english = /\blang=["']en["']/i.test(token) || /\bdata-i18n-ignore\b/i.test(token);
       if (!inProtected && !inEnglish && !english) {
         token = token.replace(/\b(title|aria-label|data-label|placeholder|alt|content)=("[^"]*"|'[^']*')/gi, (whole, name, quoted) => {
           const quote = quoted[0];

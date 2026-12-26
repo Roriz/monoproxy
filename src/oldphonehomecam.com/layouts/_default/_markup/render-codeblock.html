@@ -1,0 +1,8 @@
+{{- /* Commands (sh) and the setup prompt (prompt), each with its Copy button. */ -}}
+<div class="terminal-card code-box">
+  <pre class="terminal-code" tabindex="0"><code>{{ .Inner }}</code></pre>
+  <div class="code-copy">
+    <span class="copy-status term-status" role="status" aria-live="polite"></span>
+    <button type="button" class="term-copy-btn" data-copy-code>{{ if eq .Type "prompt" }}Copy the setup prompt{{ else }}Copy{{ end }}</button>
+  </div>
+</div>

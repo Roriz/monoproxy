@@ -372,6 +372,17 @@
     const button = event.target.closest('[data-language-choice]');
     if (!button) return;
     const language = languageFrom(button.getAttribute('data-language-choice'));
+    if (document.body?.dataset?.bilingual === 'true' && language) {
+      try { window.localStorage.setItem('enrichreader-language', language); } catch (_) {}
+      try { document.cookie = `er_lang=${language}; Path=/; SameSite=Lax; Max-Age=31536000`; } catch (_) {}
+      if (language !== currentLanguage) {
+        event.preventDefault();
+        const url = new URL(window.location.href);
+        url.searchParams.set('lang', language);
+        window.location.assign(url.href);
+        return;
+      }
+    }
     if (pageLanguage && language && alternates[language]) {
       const saved = saveLanguage(language);
       if (language === pageLanguage) {

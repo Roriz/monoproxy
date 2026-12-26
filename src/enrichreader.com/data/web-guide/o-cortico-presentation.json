@@ -1,0 +1,136 @@
+{
+  "source": {
+    "edition": "Texto integral de 1890 · Wikisource (domínio público)",
+    "cover_sha256": "67a02245bd07c95ba672e6a9e6056aacd5bfe89057865cb6b7f8e581441d9a79",
+    "banner_sha256": "c345e81d48188275703a63fdc71959e7ad0dcbd597376a2c848891404f455537"
+  },
+  "app_published": false,
+  "links": [
+    {
+      "kind": "site",
+      "label": "Ler esta edição · Wikisource",
+      "url": "https://pt.wikisource.org/wiki/O_Corti%C3%A7o"
+    }
+  ],
+  "assets": {
+    "thumb": {
+      "path": "/guia/o-cortico/cover-thumb-13cedf23.webp",
+      "width": 48,
+      "height": 72,
+      "type": "image/webp",
+      "bytes": 950
+    },
+    "cover": {
+      "path": "/guia/o-cortico/cover-cover-424a097a.webp",
+      "width": 192,
+      "height": 288,
+      "type": "image/webp",
+      "bytes": 8606
+    },
+    "about": {
+      "path": "/guia/o-cortico/cover-about-d1b7e9a5.webp",
+      "width": 144,
+      "height": 216,
+      "type": "image/webp",
+      "bytes": 5116
+    },
+    "shelf": {
+      "path": "/guia/o-cortico/cover-shelf-a1d336eb.webp",
+      "width": 512,
+      "height": 768,
+      "type": "image/webp",
+      "bytes": 43812
+    },
+    "og": {
+      "path": "/guia/o-cortico/og-public-domain-ac56cc55.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 57822
+    }
+  },
+  "visual": {
+    "archetype": "literary-noir",
+    "hero_backdrop_url": "/guia-assets/o-cortico/banner.webp",
+    "hero_backdrop_credit": "Nicola Antonio Facchinetti (1884 · Domínio Público)",
+    "accent_override": "#c89b3c"
+  },
+  "same_as": {
+    "book": [
+      "https://pt.wikipedia.org/wiki/O_Corti%C3%A7o"
+    ],
+    "authors": {
+      "Aluísio Azevedo": [
+        "https://pt.wikipedia.org/wiki/Alu%C3%ADsio_Azevedo"
+      ]
+    }
+  },
+  "public_domain_example": true,
+  "example_basis": "Obra brasileira em domínio público (1890); sem vínculo ou aprovação do autor.",
+  "default_position": { "l": 1, "c": "4" },
+  "hidden_entities": [
+    "deus",
+    "deus-padre",
+    "deus-nosso-senhor",
+    "cristo",
+    "jesus",
+    "virgem",
+    "mae-santissima",
+    "nossa-senhora-da-anunciacao",
+    "senhor-dos-aflitos",
+    "santo-filho-de-maria",
+    "nosso-senhor",
+    "elle",
+    "vosmecezinha",
+    "sua-excelencia",
+    "barao-do",
+    "sr-barao",
+    "barao",
+    "bebe",
+    "typographo",
+    "senhorinha",
+    "zulmirinha",
+    "dona-estella",
+    "henriquinho",
+    "herinque",
+    "mirada",
+    "seu-botelho",
+    "joao",
+    "rita",
+    "nha-rita",
+    "rita-babiana",
+    "rita-bahiana",
+    "ritinha",
+    "leocadia",
+    "leacadia",
+    "leocadinha",
+    "leandra",
+    "machiona",
+    "paula",
+    "tia-paula",
+    "mestre-firmo",
+    "jeromo",
+    "jeronymo",
+    "mestre-jeronimo",
+    "seu-jeronimo",
+    "jerorimo",
+    "s-ora-piedade-de-jesus",
+    "liborio-2",
+    "tio-liborio",
+    "tia-marciana",
+    "nenem",
+    "7",
+    "8",
+    "9",
+    "15",
+    "estalagem-de",
+    "peixe",
+    "nascente",
+    "norte",
+    "medicina",
+    "corte-2",
+    "avenida",
+    "ordem",
+    "augusta"
+  ]
+}

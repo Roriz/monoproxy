@@ -1,0 +1,2483 @@
+{
+  "series": "frankenstein",
+  "title": "Frankenstein",
+  "authors": [
+    "Mary Shelley"
+  ],
+  "state": "public",
+  "ownership": "public-domain",
+  "edition": "Standard Ebooks · texto de 1831 · guia em português",
+  "text_language": "pt-BR",
+  "look": {
+    "hue": 42,
+    "scheme": "noite",
+    "title_font": "playfair",
+    "cover": null
+  },
+  "provenance": {
+    "skin_version": "1a52fecb9911e3dff582d2488d2b08e73a4dd555dd063246b9c66397c1248a95",
+    "package_sha256": "61df6d4f99e565791c35425ecc30691c451db4bfdc793ac0a39089205297b402",
+    "format": "decision-skin-v1"
+  },
+  "books": [
+    {
+      "l": 1,
+      "status": "complete",
+      "end_cut": "end-book-1",
+      "items": [
+        {
+          "ordinal": 1,
+          "kind": "section",
+          "number": 1,
+          "part": "letters",
+          "label": "Carta 1",
+          "gender": "f",
+          "source_file": 1,
+          "cut_before": "before-1"
+        },
+        {
+          "ordinal": 2,
+          "kind": "section",
+          "number": 2,
+          "part": "letters",
+          "label": "Carta 2",
+          "gender": "f",
+          "source_file": 2,
+          "cut_before": "before-2"
+        },
+        {
+          "ordinal": 3,
+          "kind": "section",
+          "number": 3,
+          "part": "letters",
+          "label": "Carta 3",
+          "gender": "f",
+          "source_file": 3,
+          "cut_before": "before-3"
+        },
+        {
+          "ordinal": 4,
+          "kind": "section",
+          "number": 4,
+          "part": "letters",
+          "label": "Carta 4",
+          "gender": "f",
+          "source_file": 4,
+          "cut_before": "before-4"
+        },
+        {
+          "ordinal": 5,
+          "kind": "chapter",
+          "number": 1,
+          "part": "chapters",
+          "label": "Cap. 1",
+          "gender": "m",
+          "source_file": 5,
+          "cut_before": "before-5"
+        },
+        {
+          "ordinal": 6,
+          "kind": "chapter",
+          "number": 2,
+          "part": "chapters",
+          "label": "Cap. 2",
+          "gender": "m",
+          "source_file": 6,
+          "cut_before": "before-6"
+        },
+        {
+          "ordinal": 7,
+          "kind": "chapter",
+          "number": 3,
+          "part": "chapters",
+          "label": "Cap. 3",
+          "gender": "m",
+          "source_file": 7,
+          "cut_before": "before-7"
+        },
+        {
+          "ordinal": 8,
+          "kind": "chapter",
+          "number": 4,
+          "part": "chapters",
+          "label": "Cap. 4",
+          "gender": "m",
+          "source_file": 8,
+          "cut_before": "before-8"
+        },
+        {
+          "ordinal": 9,
+          "kind": "chapter",
+          "number": 5,
+          "part": "chapters",
+          "label": "Cap. 5",
+          "gender": "m",
+          "source_file": 9,
+          "cut_before": "before-9"
+        },
+        {
+          "ordinal": 10,
+          "kind": "chapter",
+          "number": 6,
+          "part": "chapters",
+          "label": "Cap. 6",
+          "gender": "m",
+          "source_file": 10,
+          "cut_before": "before-10"
+        },
+        {
+          "ordinal": 11,
+          "kind": "chapter",
+          "number": 7,
+          "part": "chapters",
+          "label": "Cap. 7",
+          "gender": "m",
+          "source_file": 11,
+          "cut_before": "before-11"
+        },
+        {
+          "ordinal": 12,
+          "kind": "chapter",
+          "number": 8,
+          "part": "chapters",
+          "label": "Cap. 8",
+          "gender": "m",
+          "source_file": 12,
+          "cut_before": "before-12"
+        },
+        {
+          "ordinal": 13,
+          "kind": "chapter",
+          "number": 9,
+          "part": "chapters",
+          "label": "Cap. 9",
+          "gender": "m",
+          "source_file": 13,
+          "cut_before": "before-13"
+        },
+        {
+          "ordinal": 14,
+          "kind": "chapter",
+          "number": 10,
+          "part": "chapters",
+          "label": "Cap. 10",
+          "gender": "m",
+          "source_file": 14,
+          "cut_before": "before-14"
+        },
+        {
+          "ordinal": 15,
+          "kind": "chapter",
+          "number": 11,
+          "part": "chapters",
+          "label": "Cap. 11",
+          "gender": "m",
+          "source_file": 15,
+          "cut_before": "before-15"
+        },
+        {
+          "ordinal": 16,
+          "kind": "chapter",
+          "number": 12,
+          "part": "chapters",
+          "label": "Cap. 12",
+          "gender": "m",
+          "source_file": 16,
+          "cut_before": "before-16"
+        },
+        {
+          "ordinal": 17,
+          "kind": "chapter",
+          "number": 13,
+          "part": "chapters",
+          "label": "Cap. 13",
+          "gender": "m",
+          "source_file": 17,
+          "cut_before": "before-17"
+        },
+        {
+          "ordinal": 18,
+          "kind": "chapter",
+          "number": 14,
+          "part": "chapters",
+          "label": "Cap. 14",
+          "gender": "m",
+          "source_file": 18,
+          "cut_before": "before-18"
+        },
+        {
+          "ordinal": 19,
+          "kind": "chapter",
+          "number": 15,
+          "part": "chapters",
+          "label": "Cap. 15",
+          "gender": "m",
+          "source_file": 19,
+          "cut_before": "before-19"
+        },
+        {
+          "ordinal": 20,
+          "kind": "chapter",
+          "number": 16,
+          "part": "chapters",
+          "label": "Cap. 16",
+          "gender": "m",
+          "source_file": 20,
+          "cut_before": "before-20"
+        },
+        {
+          "ordinal": 21,
+          "kind": "chapter",
+          "number": 17,
+          "part": "chapters",
+          "label": "Cap. 17",
+          "gender": "m",
+          "source_file": 21,
+          "cut_before": "before-21"
+        },
+        {
+          "ordinal": 22,
+          "kind": "chapter",
+          "number": 18,
+          "part": "chapters",
+          "label": "Cap. 18",
+          "gender": "m",
+          "source_file": 22,
+          "cut_before": "before-22"
+        },
+        {
+          "ordinal": 23,
+          "kind": "chapter",
+          "number": 19,
+          "part": "chapters",
+          "label": "Cap. 19",
+          "gender": "m",
+          "source_file": 23,
+          "cut_before": "before-23"
+        },
+        {
+          "ordinal": 24,
+          "kind": "chapter",
+          "number": 20,
+          "part": "chapters",
+          "label": "Cap. 20",
+          "gender": "m",
+          "source_file": 24,
+          "cut_before": "before-24"
+        },
+        {
+          "ordinal": 25,
+          "kind": "chapter",
+          "number": 21,
+          "part": "chapters",
+          "label": "Cap. 21",
+          "gender": "m",
+          "source_file": 25,
+          "cut_before": "before-25"
+        },
+        {
+          "ordinal": 26,
+          "kind": "chapter",
+          "number": 22,
+          "part": "chapters",
+          "label": "Cap. 22",
+          "gender": "m",
+          "source_file": 26,
+          "cut_before": "before-26"
+        },
+        {
+          "ordinal": 27,
+          "kind": "chapter",
+          "number": 23,
+          "part": "chapters",
+          "label": "Cap. 23",
+          "gender": "m",
+          "source_file": 27,
+          "cut_before": "before-27"
+        },
+        {
+          "ordinal": 28,
+          "kind": "chapter",
+          "number": 24,
+          "part": "chapters",
+          "label": "Cap. 24",
+          "gender": "m",
+          "source_file": 28,
+          "cut_before": "before-28"
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "slug": "homer",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Homer",
+            "narrative_role": "background_character",
+            "chapter_summary": "Homero é mencionado como um dos grandes poetas cuja obra inspirou o narrador a tentar escrever poesia ele mesmo, e cujo nome ocupa um templo simbólico que ele sonhou em entrar, mas não conseguiu integrar.",
+            "definition": "Homero é um poeta antigo cujo nome está consagrado num 'templo' metafórico ao lado de Shakespeare, representando o ápice da realização poética a que o escritor um dia almejou pertencer."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ]
+    },
+    {
+      "slug": "margaret",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Margaret",
+            "narrative_role": "minor",
+            "chapter_summary": "Margaret é a destinatária da carta de Walton. Ele assegura a ela que nenhum desastre acompanhou sua partida, descreve seu entusiasmo crescente e seus preparativos na Rússia, reconhece que ela olhou para sua empreitada com pressentimentos funestos, pergunta se ele merece realizar algum grande propósito, e encerra com uma despedida sincera e gratidão por seu amor e bondade.",
+            "definition": "Margaret (Mrs. Saville) é a querida irmã de Walton na Inglaterra, a quem ele dirige suas cartas. Ela tinha olhado para a empreitada polar dele com funestas pressentimentos, e ele escreve para tranquilizá-la quanto ao seu bem-estar e expressar gratidão por seu amor e bondade."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 4,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 28,
+          "set": {
+            "chapter_summary": "Margaret é a destinatária das cartas de Walton ao longo desta seção. Walton confidencia a ela sua profunda solidão e seu desejo por um companheiro intelectual, descrevendo sua autoeducação e as maneiras pelas quais se sente iletrado apesar de seus pensamentos amplos. Ele reflete sobre a angústia que ela sofrerá se ele se perder, observando que ela tem um marido e filhos que podem lhe trazer felicidade, ao contrário dele mesmo. Ele também se dirige a ela no contexto da morte do estranho, expressando que sua tristeza é profunda demais para palavras e que segue em direção à Inglaterra na esperança de encontrar consolo lá.",
+            "definition": "Margaret (Mrs. Saville) é a irmã amada de Walton na Inglaterra, a quem ele dirige suas cartas ao longo de sua viagem polar. Ela tem um marido e filhos adoráveis, e Walton tem plena consciência de que seu desaparecimento causaria a ela anos de esperança e desespero torturantes."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "r-walton",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "R. Walton",
+            "status": "alive",
+            "narrative_role": "secondary",
+            "chapter_summary": "Walton põe sua assinatura e se identifica como o irmão afetuoso que escreve a carta, encerrando a correspondência.",
+            "definition": "O autor da carta, que se despede como um irmão afetuoso. Ele é o escritor destas epístolas à sua irmã Margaret."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "set": {
+            "age": "I am twenty-eight",
+            "display_name": "Robert Walton",
+            "aliases": [
+              "Robert Walton"
+            ],
+            "chapter_summary": "Walton assina a carta como o irmão afetuoso de sua irmã, encerrando com uma despedida carinhosa em que pede que ela se lembre dele com afeto caso nunca mais ouve dele.",
+            "definition": "Robert Walton é o narrador e autor destas cartas, o irmão mais velho que escreve à sua irmã Margaret a partir de uma cidade na Rússia, preparando-se para uma expedição às regiões polares inexploradas."
+          },
+          "remove": [],
+          "changed": [
+            "age",
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 3,
+          "set": {
+            "display_name": "R. W",
+            "aliases": [
+              "R. W",
+              "Robert Walton"
+            ],
+            "chapter_summary": "R. W. aparece apenas como assinatário de uma comunicação escrita, encerrando-a com uma despedida afetuosa.",
+            "definition": "R. W. é a pessoa que assina uma carta ou comunicação escrita com a frase de encerramento 'Most affectionately yours.'"
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 4,
+          "set": {
+            "display_name": "Walton",
+            "aliases": [
+              "Captain Walton",
+              "Robert Walton",
+              "Walton"
+            ],
+            "chapter_summary": "Walton resgata um estranho europeu à deriva em um bloco de gelo e o traz a bordo. Em 19 de agosto, o estranho conta a Walton que sofreu grandes infortúnios e pretende relatá-los como uma lição de advertência, já que Walton segue um caminho semelhante de descoberta perigosa. Walton está ansioso para ouvir a narrativa, tanto por curiosidade quanto pelo desejo de aliviar o sofrimento do estranho.",
+            "definition": "O capitão Walton, o comandante de uma embarcação em uma viagem de descoberta em direção ao polo norte. Ele é a pessoa a quem o desconhecido relata sua história de sofrimento, tendo sido persuadido pela liderança de Walton e pela busca compartilhada de conhecimento a compartilhar seu relato."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 28,
+          "set": {
+            "narrative_role": "protagonist",
+            "chapter_summary": "Walton é o ouvinte e destinatário do relato final do estranho à morte. O estranho, à beira da morte, pede que Walton jure que irá perseguir e destruir a criatura, e o adverte para não confiar na eloquência da criatura. Ele diz a Walton que esta hora, em que espera a morte, é a única feliz que desfrutou em anos, e aconselha Walton a buscar a felicidade na tranquilidade e evitar a ambição. Após falar, Walton presencia sua morte: a voz do estranho falha, ele aperta fracamente a mão de Walton, e seus olhos se fecham para sempre com um sorriso suave nos lábios.",
+            "definition": "O capitão Walton é o comandante de uma embarcação em uma viagem de descoberta em direção ao polo norte, e a pessoa a quem o desconhecido moribundo dirige suas últimas palavras. Walton é seu narrador e o destinatário de seu último pedido e de sua despedida."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "saville",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Saville",
+            "aliases": [
+              "Mrs. Saville"
+            ],
+            "narrative_role": "background_character",
+            "chapter_summary": "Saville aparece apenas como parte do nome do destinatário no cabeçalho da carta, indicando o sobrenome da destinatária na Inglaterra.",
+            "definition": "Saville é o sobrenome da Sra. Saville, a mulher inglesa à qual a carta é endereçada — identificado na saudação como o nome casado de Margaret."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "set": {
+            "narrative_role": "minor"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "shakespeare",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Shakespeare",
+            "narrative_role": "background_character",
+            "chapter_summary": "Shakespeare é invocado por Walton como um dos grandes poetas cujo nome consagrado ele esperava rivalizar. Sua reputação representa a ambição literária que Walton abandonou após experimentar o fracasso como poeta.",
+            "definition": "Um poeta célebre cujo nome, ao lado do de Homero, está consagrado em um 'templo' metafórico que Walton almejava ingressar com seus próprios versos antes de sua tentativa fracassada de poesia."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ]
+    },
+    {
+      "slug": "thomas",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Thomas",
+            "narrative_role": "background_character",
+            "chapter_summary": "Thomas é mencionado como o dono de uma biblioteca de relatos de viagens polares que o narrador estudou obsessivamente, alimentando sua paixão de infância pela exploração.",
+            "definition": "Thomas é o tio do narrador, cuja biblioteca continha volumes sobre viagens de descoberta ao Pacífico Norte que o narrador leu avidamente quando menino, apesar de uma ordem moribunda de seu próprio pai que lhe impedia de seguir a vida do mar."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 2,
+          "set": {
+            "narrative_role": "minor",
+            "chapter_summary": "Thomas é citado apenas como o tio cujos livros de viagens o narrador leu durante sua indisciplinada meninice num pântano, antes de qualquer educação formal.",
+            "definition": "Thomas é o tio do narrador, cujos livros de viagens o narrador leu avidamente durante seus primeiros catorze anos, antes de receber qualquer educação formal além disso."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "englishman",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "Englishman",
+            "status": "alive",
+            "narrative_role": "minor",
+            "chapter_summary": "Walton descreve seu tenente como dotado de coragem e espírito empreendedor admiráveis, observando que, embora seja um inglês cercado de preconceitos nacionais e profissionais e não amaciado pela cultura, conserva algumas das mais nobres qualidades da humanidade. Walton primeiro o conheceu a bordo de um baleeiro e, encontrando-o sem ocupação na cidade, o contratou para auxiliar em sua empreitada.",
+            "definition": "O inglês é o tenente de Robert Walton, um homem de coragem e espírito empreendedor notáveis, profundamente ambicioso para o avanço profissional. Walton o conheceu primeiro a bordo de um baleeiro e mais tarde o contratou para auxiliá-lo em sua expedição ao Ártico."
+          },
+          "remove": [],
+          "changed": [
+            "status"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "set": {
+            "chapter_summary": "Ele é mencionado apenas como o pretendido marido da Srta. Mansfield, recebendo visitas de congratulação pela proximidade de seu casamento.",
+            "definition": "Um inglês chamado John Melbourne, noivo de Miss Mansfield de Genebra, conforme relatado em correspondência familiar."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "beaufort",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Beaufort",
+            "status": "dead",
+            "narrative_role": "minor",
+            "chapter_summary": "Beaufort, outrora um comerciante próspero, retira-se para Lucerna com sua filha Caroline após a ruína financeira, incapaz de suportar viver na obscuridade, onde havia sido conhecido. Depois de dez meses, seu amigo o encontra na miséria; suas economias se esgotam, ele adoece gravemente, e sua filha o cuida até que ele morre em seus braços, deixando-a desamparada. Sua morte leva Caroline a se lançar sob a proteção do pai de Victor, e ela acaba se tornando a segunda esposa daquele homem.",
+            "definition": "Beaufort era um comerciante orgulhoso e íntimo amigo do pai de Victor que, depois de cair da riqueza para a pobreza, retirou-se com sua filha Caroline para Lucerna, a fim de viver sem ser conhecido. Adoeceu de tristeza e desespero e morreu, deixando Caroline órfã e indigente. Dois anos após sua morte, Caroline tornou-se a esposa do pai de Victor."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "caroline-beaufort",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Caroline Beaufort",
+            "status": "alive",
+            "aliases": [
+              "Caroline"
+            ],
+            "narrative_role": "minor",
+            "chapter_summary": "Caroline cuidou do pai com grande ternura à medida que seus recursos diminuíam, empregando vários meios para ganhar um pouco. Quando seu pai morreu no décimo mês, ela foi tomada pela dor, ajoelhando-se junto ao caixão e chorando amargamente, até que o pai do narrador entrou e a tomou sob seus cuidados, levando-a para Genebra.",
+            "definition": "Caroline Beaufort era a filha de um comerciante orgulhoso que caiu na pobreza; ela sustentou o pai enfermo com trabalho diligente até que a morte o levasse, deixando-a órfã e indigente, e, depois disso, passou sob a proteção do pai do narrador, tornando-se, por fim, sua esposa."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "status": "dead",
+            "chapter_summary": "Caroline Beaufort surge apenas postumamente: ela está morta, representada em um retrato sobre a lareira da casa do pai de Victor, que Victor contempla ao voltar para casa, seis anos após ter partido para Ingolstadt.",
+            "definition": "Caroline Beaufort era a esposa do pai de Victor, que morreu depois de cuidar de Elizabeth durante uma febre escarlatina. Ela foi retratada em um retrato pintado a pedido do pai de Victor, mostrando-a ajoelhada ao lado do próprio caixão, em trajes rústicos, com um ar de dignidade e beleza."
+          },
+          "remove": [
+            "aliases"
+          ],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "elizabeth-lavenza",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Elizabeth Lavenza",
+            "status": "alive",
+            "aliases": [
+              "Elizabeth"
+            ],
+            "narrative_role": "minor",
+            "chapter_summary": "Elizabeth é apresentada como a filha órfã de um nobre milanês que foi amamentada por pais adotivos camponeses. Sua beleza e sua natureza vivaz chamam a atenção da mãe do narrador, que providencia para que ela seja trazida para sua villa. Ela se torna a companheira adotiva do narrador e é apresentada por sua mãe como um presente para Victor. O narrador a considera sua para proteger e estimar, e ela é universalmente querida por todos que a conhecem.",
+            "definition": "Elizabeth Lavenza é a filha de um nobre milanês cujo pai se envolveu nos esforços revolucionários italianos e cujos bens foram confiscados, deixando-a órfã. Foi criada por camponeses humildes até ser adotada pela família do narrador como sua 'mais do que irmã' e companheira destinada, chamada de prima."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Elizabeth",
+            "narrative_role": "protagonist",
+            "chapter_summary": "Elizabeth é encontrada brincando no salão do narrador e é subsequently levada embora de seus guardiões rurais com a aprovação do pároco da vila. Ela se torna a amada moradora da casa, e o narrador a considera sua para proteger, amar e estimar, chamando-a de prima.",
+            "definition": "Elizabeth é a companheira adotiva e prima do narrador, descrita como sua 'mais que irmã', trazida para a família como uma bela órfã retirada de guardiões rurais. Foi apresentada pela mãe do narrador como um presente para Victor e é universalmente amada por todos que a conhecem."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name",
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "set": {
+            "aliases": [
+              "Elizabeth",
+              "Lavenza"
+            ]
+          },
+          "remove": [],
+          "changed": [
+            "aliases"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "aliases": [
+              "Elizabeth"
+            ],
+            "chapter_summary": "Elizabeth cuida da mãe de Victor durante a escarlatina sob grande risco pessoal, contraindo a doença ela mesma, mas sendo salva pela dedicação de sua mãe — embora isso leve à morte da mãe. Após a morte de sua mãe, ela esconde o próprio luto e se dedica a consolar a família. Quando Victor retorna ao lar seis anos depois, ela o saúda com afeto e expressa sua confiança de que ele provará a inocência de Justine Moritz, acreditando ser impossível que ela tenha sido condenada. Em uma carta lida por Clerval, relata-se que ela desmaiou ao ver o corpo de William e se acusou de ter assassinado sua própria criança amada porque ele usava o retrato em miniatura de sua mãe.",
+            "definition": "Elizabeth é a companheira adotiva e prima do narrador, trazida para a família Frankenstein como órfã. Ela é bela, vivaz e profundamente amada; foi salva da escarlatina pela mãe de Victor, mas culpa a si mesma pela morte que acredita ter causado, e deposita sua esperança em Victor para absolver a inocente Justine Moritz, que foi acusada de assassinar o pequeno William."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 22,
+          "set": {
+            "chapter_summary": "Elizabeth faz uma defesa comovente do caráter de Justine em seu julgamento, visita-a na prisão depois da falsa confissão e acompanha Victor para se despedir da amiga condenada. Após a execução de Justine, mergulha em profunda dor, perdendo a felicidade de antes e expressando uma fé abalada na bondade humana. Tenta consolar e redirecionar Victor, instando-o a afastar suas paixões sombrias e lembrando-o do amor da família. Seu pai propõe o casamento imediato dos dois, o que Victor aceita em princípio, embora oculte suas verdadeiras razões para querer viajar primeiro à Inglaterra. Ela organiza para que Clerval seja o companheiro de viagem de Victor e lhe deseja uma despedida entre lágrimas quando ele parte.",
+            "definition": "Elizabeth Lavenza é a prima adotada e noiva de Victor, a ele ligada desde a infância. Tendo defendido corajosamente a inocente Justine em seu julgamento, sofre agora profundamente com a execução injusta de Justine e o assassinato de William, mas continua a apoiar Victor e o insta a afastar o desespero. Ajudou a organizar a viagem de Clerval com Victor para a Inglaterra, e o pai de Victor sonha com o casamento imediato dos dois quando ele retornar."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 26,
+          "set": {
+            "aliases": [
+              "Elizabeth",
+              "Lavenza"
+            ]
+          },
+          "remove": [],
+          "changed": [
+            "aliases"
+          ]
+        },
+        {
+          "ordinal": 27,
+          "set": {
+            "status": "dead",
+            "aliases": [
+              "Elizabeth"
+            ],
+            "chapter_summary": "Elizabeth escreve uma carta a Victor confessando seu amor e perguntando se ele já ama outra, expressando que prefere vê-lo feliz a estar ligada a ele por dever. Victor recebe a carta dela e resolve seguir com o casamento. Ao retornar a Genebra, ela nota uma mudança em Victor e tenta consolá-lo durante seus acessos de desespero. No dia do casamento está melancólica com um pressentimento do mal. Durante a viagem de barco pelo lago, ela observa a beleza da paisagem e tenta manter o ânimo de ambos. Naquela noite, depois que Victor a insta a se recolher, ela é encontrada assassinada — estrangulada pela criatura, cuja marca é visível em seu pescoço. Sua morte devastou Victor e, em última análise, contribuiu para a morte do pai dele, de tristeza.",
+            "definition": "Elizabeth Lavenza é a prima adotada e noiva de Victor, a ele ligada desde a infância. Escreve a Victor perguntando se ele ama outra, expressando o desejo abnegado de que ele seja feliz, mesmo que isso signifique abrir mão da união combinada. É assassinada pela criatura na noite de suas núpcias, enforcada enquanto dormia."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "victor",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Victor",
+            "status": "alive",
+            "narrative_role": "minor",
+            "chapter_summary": "Victor recebe Elizabeth Lavenza na casa de sua família quando seus tutores rústicos concordam em entregá-la. Sua mãe a apresenta a ele como um presente prometido, e ele a toma como sua para proteger, amar e estimar, chamando-a de sua prima e considerando-a algo mais do que uma irmã.",
+            "definition": "Victor é o narrador e o filho mais velho de seus pais, nascido em Nápoles. Ele se tornou o receptor de Elizabeth Lavenza, apresentada a ele como um presente por sua mãe e considerado por ele desde a infância como algo mais do que uma irmã, destinada a ser só sua."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "chapter_summary": "Victor narra sua viagem de volta de Ingolstadt após receber cartas de Elizabeth e de seu pai anunciando a morte de William. Ele reflete sobre sua fascinação de criança pela filosofia natural, despertada por um volume de Cornelius Agrippa encontrado em Thonon aos treze anos, que seu pai descartava como lixo, mas que Victor continuou a perseguir, o que acabou levando aos seus estudos em Ingolstadt. Ele relata um episódio recente de doença violenta e delírio em Ingolstadt, durante o qual alucinou a criatura e caiu em um ataque. Ao chegar em casa, descobre que Justine foi acusada do assassinato de William com base em evidências circunstanciais, incluindo o retrato em miniatura desaparecido encontrado no bolso dela. Ele insiste na inocência de Justine, secretamente convencido de que a criatura a quem deu vida é a verdadeira assassina, pois a viu perto da cena na noite do crime. Ele resolve provar a inocência de Justine.",
+            "definition": "Victor é o narrador e o filho mais velho de seus pais, nascido em Nápoles. Ele se tornou o receptor de Elizabeth Lavenza, apresentada a ele como um presente por sua mãe e considerado por ele desde a infância como algo mais do que uma irmã, destinada a ser só sua. Ele é um estudante em Ingolstadt que deu vida a uma criatura e agora volta para casa, em Genebra, após receber notícias do assassinato de seu irmão William. Ele está convencido de que a criatura que criou é a assassina e de que Justine Moritz é inocente."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 12,
+          "set": {
+            "narrative_role": "protagonist"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 22,
+          "set": {
+            "chapter_summary": "Victor está devastado com a execução injusta de Justine e se isola em uma solidão sombria, incapaz de aceitar os conselhos de seu pai nem os apelos de Elizabeth por felicidade. Embora afirme seu amor por Elizabeth e diga ao pai que pretende casar-se com ela, ele secretamente se recusa a apressar o casamento porque está preso à promessa feita à criatura de completar primeiro uma segunda criação, temendo que misérias sobreviriam se a quebrasse.",
+            "definition": "Victor Frankenstein é o narrador, um jovem que deu vida a uma criatura que abandonou imediatamente e que agora acredita que essa criatura assassinou seu irmão William e incriminou Justine Moritz. Ele é consumido pela culpa e pelo pavor, preso à promessa de criar uma companheira para a criatura antes de se casar com sua prima Elizabeth, e viaja para a Inglaterra com Clerval para cumprir sua tarefa."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 27,
+          "set": {
+            "chapter_summary": "Victor confessa ao pai que é o assassino de vítimas inocentes e depois recebe a carta de Elizabeth questionando se ele ama outra. Ele resolve prosseguir com o casamento apesar da ameaça do demônio, aceitando uma cerimônia em dez dias. Durante a viagem com Elizabeth pelo lago, ele carrega uma pistola na expectativa de um combate com a criatura, fica cada vez mais agitado à medida que a noite cai, e tenta tranquilizar Elizabeth dizendo que aquela noite todos estarão a salvo.",
+            "definition": "Victor Frankenstein é o narrador, um jovem que deu vida a uma criatura que abandonou imediatamente e que agora acredita que essa criatura assassinou seu irmão William, incriminou Justine Moritz e matou seu amigo Clerval. Ele é consumido pela culpa e pelo pavor, preso à promessa de criar uma companheira para a criatura, e aceitou se casar com sua prima Elizabeth apesar da ameaça do demônio de estar com ele na noite de núpcias."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 28,
+          "set": {
+            "status": "dead",
+            "chapter_summary": "Victor, às portas da morte sobre o gelo, descreve como construiu remos com seu trenó para alcançar o navio de Walton, decidido a confiar-se até ao mar em vez de abandonar seu propósito. Em seu apelo final, ele suplica a Walton que jure destruir a Criatura, advertindo que a Criatura é eloquente e persuasiva e não deve ser confiada.",
+            "definition": "Victor Frankenstein é o narrador deste relato, agora morrendo a bordo do navio de Walton no Ártico. Ele perseguiu a Criatura ao redor do globo e, à beira da morte, instou Walton a completar sua vingança matando a Criatura."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "albertus-magnus",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Albertus Magnus",
+            "narrative_role": "background_character",
+            "chapter_summary": "Albertus Magnus é citado entre os autores cujas obras Victor obteve e estudou com prazer na juventude. Mais tarde, quando um visitante demonstra teorias sobre eletricidade e galvanismo, as ideias de Albertus Magnus são ofuscadas ao lado das de Agrippa e Paracelsus, contribuindo para a decisão de Victor de abandonar esses estudos por completo.",
+            "definition": "Albertus Magnus foi um autor histórico de obras sobre filosofia natural cujos escritos, ao lado dos de Agrippa e Paracelsus, formaram a base da imaginação juvenil de Victor antes de serem substituídos por descobertas científicas modernas."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "set": {
+            "narrative_role": "minor"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cornelius-agrippa",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Cornelius Agrippa",
+            "aliases": [
+              "Agrippa"
+            ],
+            "narrative_role": "background_character",
+            "chapter_summary": "As obras de Agrippa são o catalisador da obsessão inicial de Victor pela filosofia natural. Victor descobre o volume de Agrippa aos treze anos e é tomado de entusiasmo, mas seu pai descarta os livros como lixo. Mais tarde, uma demonstração de galvanismo feita por um erudito visitante lança as ideias de Agrippa na sombra, e Victor as renuncia por completo, embora a queda delas, paradoxalmente, o afaste de todos os seus estudos anteriores e o empurre para a matemática.",
+            "definition": "Cornelius Agrippa foi um autor de obras de filosofia natural, cujos escritos cativaram o jovem Victor Frankenstein aos treze anos e moldaram suas primeiras ambições intelectuais, até que suas ideias foram superadas pela ciência moderna e Victor as abandonou."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "set": {
+            "narrative_role": "minor"
+          },
+          "remove": [
+            "aliases"
+          ],
+          "changed": [
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "henry-clerval",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Henry Clerval",
+            "status": "alive",
+            "aliases": [
+              "Clerval"
+            ],
+            "narrative_role": "minor",
+            "chapter_summary": "Henry Clerval forma um laço estreito com o narrador na escola, distinguindo-se por seu amor a empreendimentos e por sua paixão em compor canções heroicas e histórias de aventuras cavaleirescas baseadas em romances.",
+            "definition": "Henry Clerval é filho de um mercador de Genebra e o melhor amigo do narrador na escola. Ele é um rapaz de talento e imaginação singulares que ama empreendimentos, adversidades e perigos, e que é muito versado em livros de cavalaria e romance."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Clerval",
+            "aliases": [
+              "Clerval",
+              "Henry"
+            ],
+            "chapter_summary": "Clerval concentra seus estudos nas relações morais das coisas, aspirando tornar-se um benfeitor galante e aventureiro da humanidade. A influência de Elizabeth suaviza sua natureza e direciona sua ambição para a beneficência.",
+            "definition": "Clerval é filho de um comerciante de Genebra e o amigo de escola mais próximo do narrador. É um menino de talento e fantasia singulares, que ama empreendimentos e privações, muito versado em livros de cavalaria e romance, e compõe canções heroicas."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "Henry Clerval",
+            "chapter_summary": "Clerval chega a Ingolstadt em uma diligência suíça e fica encantado ao encontrar o narrador à sua espera. Ele conta como persuadiu seu pai — relutante quanto ao valor dos estudos — a deixá-lo empreender a viagem. Sua presença traz ao narrador uma calma e uma alegria momentâneas, que recordam o lar. Mais tarde, quando o narrador fica selvagemente agitado e ri de forma incontrolável, Clerval fica assustado e pasmo, gritando de preocupação e perguntando o que há.",
+            "definition": "Henry Clerval é filho de um mercador de Genebra e o melhor amigo do narrador na escola. Ele é um rapaz de talento e imaginação singulares que ama empreendimentos, adversidades e perigos, e que é muito versado em livros de cavalaria e romance. Ele agora viajou para Ingolstadt depois de convencer seu pai a permitir que buscasse conhecimento além da contabilidade."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Clerval",
+            "narrative_role": "secondary",
+            "chapter_summary": "Clerval concentra seus estudos nas relações morais das coisas, aspirando tornar-se um benfeitor galante e aventureiro da humanidade. A influência de Elizabeth suaviza sua natureza e direciona sua ambição para a beneficência.",
+            "definition": "Clerval é filho de um comerciante de Genebra e o amigo de escola mais próximo do narrador. É um menino de talento e fantasia singulares, que ama empreendimentos e privações, muito versado em livros de cavalaria e romance, e compõe canções heroicas."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name",
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 22,
+          "set": {
+            "chapter_summary": "Clerval junta-se a Victor em Estrasburgo e o acompanha rio abaixo pelo Reno, encantando-se com cada paisagem de beleza natural. Antes, em Ingolstadt, cuida de Victor durante uma doença grave, envia cartas em seu nome para familiares preocupados, protege-o dos assuntos que lhe causam angústia desviando habilmente as conversas com os professores, estuda línguas orientais ao seu lado e organiza uma viagem a pé que restitui o ânimo de Victor. Quando chega a notícia da morte de William, Clerval chora e oferece consolo, e depois se despede de Victor, que parte sozinho para Genebra.",
+            "definition": "Clerval é o amado amigo e companheiro de Victor, originalmente combinado pelo pai de Victor e por Elizabeth para juntar-se a ele em Estrasburgo. É um ser de sensibilidade ardente e imaginação exuberante, que ama a natureza apaixonadamente, estuda línguas orientais em Ingolstadt, cuida de Victor durante a doença e o acompanha na viagem pelo Reno até a Inglaterra."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 24,
+          "set": {
+            "aliases": [
+              "Clerval"
+            ]
+          },
+          "remove": [],
+          "changed": [
+            "aliases"
+          ]
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Henry Clerval",
+            "status": "dead",
+            "aliases": [
+              "Clerval",
+              "Henry"
+            ],
+            "chapter_summary": "Clerval aparece apenas como um corpo sem vida depositado em um caixão. Quando o narrador é levado à sala onde o cadáver jaz para o enterro, ele vê a forma sem vida de Clerval estendida diante de si, sufoca, lança-se sobre o corpo e grita que as maquinações do monstro também tiraram a vida de Clerval. O narrador é então carregado para fora em fortes convulsões.",
+            "definition": "Henry Clerval é o melhor amigo do narrador, originalmente um rapaz de talento e imaginação singulares de Genebra que se tornou companheiro e benfeitor de Victor. Ele agora foi assassinado; seu cadáver é identificado numa pousada, e Victor o reconhece como o corpo de Henry."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 26,
+          "set": {
+            "display_name": "Clerval",
+            "chapter_summary": "Clerval acompanha Victor da Irlanda a Londres e depois em uma viagem pela Inglaterra e até a Escócia. Ele busca misturar-se com homens de gênio e dar prosseguimento ao seu plano de visitar a Índia para promover a colonização europeia. Em Perth, manda chamar Victor para que ele se junte a ele antes de seguirem juntos para o sul. Seu corpo assassinado é mais tarde encontrado e identificado na prisão, onde Victor está detido e é falsamente acusado do crime; a morte de Clerval mergulha Victor em duas semanas de febre e desespero crescente, e a dor do pai pela perda agrava ainda mais o sofrimento.",
+            "definition": "Clerval (Henry Clerval) é o amado amigo e companheiro de Victor, originalmente combinado pelo pai de Victor e por Elizabeth para juntar-se a ele. É ardente e inquisitivo, ama a natureza apaixonadamente e acompanha Victor em suas desventuras. Neste capítulo, viaja com Victor pela Inglaterra e pela Escócia, planeja uma empresa na Índia aproveitando seu conhecimento de línguas e acaba sendo revelado como assassinado — seu corpo sem vida é identificado na prisão, e Victor é falsamente acusado do crime."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 27,
+          "set": {
+            "aliases": [
+              "Clerval"
+            ]
+          },
+          "remove": [],
+          "changed": [
+            "aliases"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "isaac-newton",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Isaac Newton",
+            "aliases": [
+              "Sir Isaac Newton"
+            ],
+            "narrative_role": "background_character",
+            "chapter_summary": "Newton é invocado pelo narrador como um exemplo de um filósofo moderno cujas próprias confissões de humildade intelectual ressaltam a natureza ilimitada da verdade inexplorada. O narrador sugere que até mesmo os sucessores de Newton lhe pareciam, ainda na meninice, meros principiantes contemplando o mesmo oceano inexplorado.",
+            "definition": "Sir Isaac Newton é citado como um célebre filósofo natural que, segundo se conta, se sentia como uma criança que recolhe conchas à beira do vasto oceano da verdade, ilustrando os limites até das maiores mentes científicas."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "king-arthur",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "King Arthur",
+            "narrative_role": "background_character",
+            "chapter_summary": "O Rei Arthur é mencionado como uma das figuras cavaleirescas cujas lendas inspiraram as peças e as mascaradas de Henry Clerval, ao lado dos heróis de Roncesvalles e dos que buscaram redimir o Santo Sepulcro.",
+            "definition": "O Rei Arthur é um monarca lendário cuja corte e seus cavaleiros da Távola Redonda serviram de fonte para os contos românticos e cavaleirescos que Henry Clerval adorava encenar e sobre os quais escrevia."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "paracelsus",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "Paracelsus",
+            "narrative_role": "background_character",
+            "chapter_summary": "O narrador adquire e estuda as obras de Paracelso com avidez, encontrando nelas tesouros que inicialmente satisfazem seu anseio de penetrar os segredos da natureza, antes de acabar rejeitando esses estudos em favor da matemática.",
+            "definition": "Paracelso é um autor histórico cujas obras sobre filosofia natural e ciências ocultas foram estudadas com deleite pelo narrador durante sua juventude. Ele é listado ao lado de Cornelius Agrippa e Albertus Magnus como uma influência fundamental antes de o narrador se voltar para a matemática."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "set": {
+            "narrative_role": "minor"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "frankenstein",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Frankenstein",
+            "status": "alive",
+            "narrative_role": "secondary",
+            "chapter_summary": "Frankenstein é profundamente comovido pelas palavras de um professor sobre as realizações extraordinárias da filosofia natural moderna, que o enchem de um único propósito: pioneirizar um novo conhecimento e desvendar os segredos da criação. Ele passa uma noite sem dormir em turbulência antes de resolver retomar seus estudos, e visita M. Waldman para buscar sua orientação e obter uma lista de livros recomendados.",
+            "definition": "Frankenstein é o narrador e a figura central do relato, um jovem de dezessete anos que, após ser inspirado por uma palestra de um professor sobre o potencial ilimitado da ciência moderna, resolve dedicar-se à busca do conhecimento e à exploração dos mistérios mais profundos da natureza."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "set": {
+            "aliases": [
+              "M. Frankenstein"
+            ]
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 12,
+          "set": {
+            "aliases": [
+              "M. Frankenstein",
+              "Madame Frankenstein"
+            ],
+            "narrative_role": "protagonist"
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 14,
+          "set": {
+            "aliases": [
+              "M. Frankenstein"
+            ],
+            "chapter_summary": "A narrativa de Frankenstein entrelaça vários fios: ele recorda a morte de Justine, executada apesar da eloquência de Elizabeth e de seus próprios apelos apaixonados, e antevê mais ruína caindo sobre sua família como consequência de seus atos. Ele descreve sua recuperação sob os cuidados atenciosos de Clerval em Ingolstadt, notando como até os elogios por suas realizações científicas o atormentam, dada sua declarada antipatia pela filosofia natural. No glaciar de Montanvert ele é confrontado por sua criatura, que suplica por companhia e relata seu isolamento; Frankenstein responde com fúria e recusa-se a ouvir, amaldiçoando o momento da criação da criatura e exigindo que ela o deixe em paz.",
+            "definition": "Frankenstein é o narrador e a figura central do relato, um jovem que buscou um conhecimento perigoso e agora sofre com as consequências: ele criou um ser vivo a quem abandonou imediatamente, e por esse ato seus entes queridos — William e Justine entre eles — morreram injustamente. Ele é visitado em Ingolstadt por seu amigo Henry Clerval, e enfrenta sua criatura no glaciar de Montanvert, rejeitando todas as súplicas por companhia."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 20,
+          "set": {
+            "display_name": "M. Frankenstein",
+            "chapter_summary": "M. Frankenstein é mencionado por seu filho sequestrado, que invoca o nome e a condição de Syndic do pai em um apelo desesperado. O sequestrador revela que nutre uma profunda vingança contra Frankenstein e que o menino está sendo levado como a primeira vítima dessa vingança.",
+            "definition": "M. Frankenstein é um Syndic cujo filho pequeno está sendo sequestrado. O sequestrador o identifica como um inimigo jurado contra quem votou vingança eterna."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Frankenstein",
+            "chapter_summary": "Frankenstein parte para a Inglaterra em estado de melancolia apática, encontra Clerval em Strasbourg e desce o Reno com ele em direção a Rotterdam. Embora se acalme brevemente com a paisagem durante a época das vindimas, ele permanece por dentro atormentado, e se certifica de que seus instrumentos químicos estão embalados para o trabalho que deve concluir ao chegar.",
+            "definition": "Frankenstein (Victor) é o narrador e a figura central do relato, um jovem cientista que criou um ser vivo, o abandonou e agora sofre com as consequências: ele viaja de Strasbourg rio abaixo pelo Reno com Clerval em direção à Inglaterra, assombrado por pensamentos sombrios, mas ainda carregando seus instrumentos químicos para o trabalho que o aguarda."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 28,
+          "set": {
+            "status": "dead",
+            "chapter_summary": "Frankenstein relata sua história a Walton, corrigindo e ampliando as anotações de Walton para que o registro chegue à posteridade. Ele enfraquece progressivamente enquanto o navio fica preso no gelo. Quando a tripulação exige uma promessa de virar para o sul, ele os reúne com um apelo apaixonado à coragem e à honra. Mais tarde, morre a bordo do navio. A Criatura vem lamentar sobre seu corpo sem vida, expressando remorso e declarando sua intenção de se consumir em uma pira funerária. Walton encara a Criatura com indignação, recordando o aviso de Frankenstein sobre sua eloquência e malícia.",
+            "definition": "Victor Frankenstein é o narrador do relato central, um cientista que criou um ser vivo, abandonou-o e sofreu a perda de quase todos a quem amava enquanto a Criatura tomava sua vingança. A bordo do navio de Walton no Ártico, ele narra sua história, anima a tripulação quando eles consideram voltar, e acaba morrendo, deixando Walton frente a frente com a Criatura."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "krempe",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Krempe",
+            "status": "alive",
+            "aliases": [
+              "M. Krempe",
+              "Mr. Krempe"
+            ],
+            "narrative_role": "minor",
+            "chapter_summary": "Krempe é o primeiro professor que Frankenstein visita ao chegar em Ingolstadt. Reage com desprezo à admissão de Frankenstein de ter estudado as obras de Cornelius Agrippa e Paracelso, declarando que cada momento gasto com aqueles livros foi desperdiçado. Fornece a Frankenstein uma lista de livros de filosofia natural e menciona seu próximo curso de aulas, observando que M. Waldman fará aulas de química em dias alternados.",
+            "definition": "Krempe é professor de filosofia natural na Universidade de Ingolstadt, descrito como um homem mal-educado, baixo e robusto, de voz áspera e fisionomia repulsiva. É profundamente conhecedor de sua área, mas descarta os antigos textos alquímicos que Frankenstein havia estudado, insistindo que o jovem comece sua educação inteiramente do zero."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 8,
+          "set": {
+            "aliases": [
+              "M. Krempe",
+              "Mr. Krempe",
+              "Professor Krempe"
+            ]
+          },
+          "remove": [],
+          "changed": [
+            "aliases"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "M. Krempe",
+            "narrative_role": "antagonist",
+            "chapter_summary": "M. Krempe elogia Frankenstein em voz alta por ter superado todos os professores, comenta com ironia que o antigo crente em Cornelius Agrippa agora chefia a universidade, e então lança-se em uma autoelogio que, misericordiosamente, desvia a conversa do assunto que atormenta Victor.",
+            "definition": "M. Krempe é um professor da universidade de Ingolstadt que Frankenstein inicialmente achou repulsivo em pessoa e em maneiras, mas que depois reconheceu possuir bom senso e conhecimento real. Neste capítulo, ele faz elogios diretos e duros aos feitos científicos de Frankenstein, o que causa considerável dor ao Victor em recuperação."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name",
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "m-waldman",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "M. Waldman",
+            "status": "alive",
+            "narrative_role": "minor",
+            "chapter_summary": "M. Waldman proferiu uma aula apaixonada sobre a história e o progresso da química, elogiando a ciência moderna e os descobridores que a fizeram avançar. Acolhe Frankenstein como discípulo, aconselha-o a estudar em todas as áreas da filosofia natural, leva-o ao seu laboratório para explicar seus aparelhos e lhe fornece uma lista de livros recomendados.",
+            "definition": "M. Waldman é professor de química na Universidade de Ingolstadt, descrito como benevolente na aparência, com cerca de cinquenta anos, voz doce e postura ereta. É gentil e encorajador com Frankenstein, respeita os antigos alquimistas, e oferece-se para dividir seu laboratório e orientar a educação científica do jovem estudante."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "arabian",
+      "versions": [
+        {
+          "ordinal": 8,
+          "set": {
+            "display_name": "Arabian",
+            "narrative_role": "background_character",
+            "chapter_summary": "Frankenstein compara-se a um árabe de uma fábula que, tendo sido enterrado entre os mortos, descobriu um caminho de volta à vida por meio de um único brilho de luz, para transmitir como sua descoberta avassaladora lhe deixou apenas uma ideia vaga de como proceder.",
+            "definition": "O árabe é uma figura de um conto oriental usada por Frankenstein como símile para seu próprio estado após sua grande descoberta: enterrado entre os mortos, encontrou um caminho para a vida auxiliado apenas por uma luz fraca e aparentemente ineficaz."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 17,
+          "set": {
+            "status": "alive",
+            "narrative_role": "minor",
+            "chapter_summary": "Safie chega ao casebre e, com sua presença, dissipe a tristeza da família. Ela começa a aprender a língua dos casebreiros sob a tutela de Felix — progredindo mais lentamente do que a Criatura, que observa secretamente as mesmas lições. Ela toca violão e canta de modo a commover o velho a lágrimas de êxtase. Por meio do texto de Ruinas dos Impérios, de Volney, que Felix lê para ela, ela é introduzida a conceitos da sociedade humana — propriedade, hierarquia e governo — que a Criatura escuta e absorve. Ela chora ao lado da Criatura (invisível para ela) pela sorte dos povos indígenas do hemisfério americano.",
+            "definition": "A árabe (Safie) é uma jovem de origem turca/árabe aparente que encontrou refúgio com os casebreus — Felix, Agatha e o idoso De Lacy — e cuja presença traz alegria ao lar. Aprende lentamente a língua deles sob a instrução de Felix a partir de Ruinas dos Impérios, de Volney, toca violão e canta de forma hipnotizante, e serve ao lado da Criatura como objeto das mesmas lições."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "narrative_role",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 20,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "caesar",
+      "versions": [
+        {
+          "ordinal": 8,
+          "set": {
+            "display_name": "Caesar",
+            "narrative_role": "background_character",
+            "chapter_summary": "César é mencionado numa hipótese: o narrador sugere que, se a regra de preservar a calma e a serenidade da mente sempre tivesse sido observada, César teria poupado seu país.",
+            "definition": "César é uma figura histórica invocada pelo narrador como exemplo de um líder que não conseguiu poupar seu país porque permitiu que uma ambição se sobrepusesse à tranquilidade dos afetos domésticos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dante",
+      "versions": [
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "Dante",
+            "narrative_role": "background_character",
+            "chapter_summary": "Dante é mencionado apenas como alusão literária. O narrador afirma que a aparência da criatura concluída excede tudo o que Dante poderia ter imaginado, situando Dante fora da cena como ponto de comparação.",
+            "definition": "Dante é um poeta citado, invocado pelo narrador como referência de horror imaginativo: diz-se que a criatura criada por Victor é tão hedionda que nem Dante teria podido conceber."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "god",
+      "versions": [
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "God",
+            "narrative_role": "background_character"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "narrative_role": "minor"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 13,
+          "set": {
+            "chapter_summary": "Deus é mencionado apenas de passagem por Elizabeth, que afirma que os eventos a afetaram tanto quanto Deus sabe; o narrador não se debruça diretamente sobre o conceito, e o foco permanece em sua própria agonia e na tentativa de Elizabeth de consolá-lo.",
+            "definition": "Deus é invocado por Elizabeth em um momento de apelo emocional, reconhecendo que os eventos recentes a afetaram profundamente aos olhos de Deus, e de outro modo está ausente da narrativa como uma presença direta."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 19,
+          "set": {
+            "chapter_summary": "Deus é invocado ao longo do capítulo em contextos variados: a Criatura recorda a súplica de Adão ao seu Criador e amaldiçoa seu próprio criador por tê-la abandonado; lê sobre um Deus onipotente em Paraíso Perdido; questiona por que Deus o formou tão hediondo; Elizabeth e Justine apelam à vontade do Céu e a Deus do céu; e o velho exclama 'Grande Deus!' ao ver a Criatura. Justine submete-se à vontade do Céu, e Victor reflete que nenhuma prova circunstancial poderia convencê-lo da culpa de Justine.",
+            "definition": "Deus é invocado ao longo do capítulo por várias personagens — a Criatura, Elizabeth, Justine e o velho De Lacey — como um ser supremo a quem se dirigem orações, submissão e culpa. A Criatura também lê sobre Deus em Paraíso Perdido como um ser onipotente que guerreia contra suas criaturas."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "narrative_role": "secondary",
+            "chapter_summary": "Deus é invocado por Victor em um grito de angústia durante seu confinamento na prisão, quando ele acredita que o assassino veio zombar dele e suplica a Deus para não deixar a figura entrar.",
+            "definition": "Deus é invocado como um ser supremo a quem os apelos são dirigidos; nessas passagens Victor clama a Deus em agonia durante seu encarceramento, suplicando que a figura que se acredita ser a assassina seja mantida longe dele."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 26,
+          "set": {
+            "display_name": "Great God",
+            "aliases": [
+              "Great God"
+            ],
+            "chapter_summary": "Victor invoca 'Grande Deus!' como uma exclamação de agonia, refletindo que, se tivesse previsto a verdadeira intenção do monstro de destruir Elizabeth por meio de seu casamento, teria se exilado para sempre em vez de consentir com a união.",
+            "definition": "Grande Deus é uma exclamação usada por Victor em sua narração, invocando o testemunho divino enquanto reflete sobre as intenções infernais do demônio e sua própria cegueira ao apressar a morte de Elizabeth."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 27,
+          "set": {
+            "chapter_summary": "Victor grita 'Grande Deus!' ao descobrir o corpo assassinado de Elizabeth, expressando a profundidade de sua agonia por ver destruída a melhor esperança e a criatura mais pura da terra."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary"
+          ]
+        },
+        {
+          "ordinal": 28,
+          "set": {
+            "display_name": "God",
+            "chapter_summary": "Deus é invocado por Victor em um grito de angústia durante seu confinamento na prisão, quando ele acredita que o assassino veio zombar dele e suplica a Deus para não deixar a figura entrar.",
+            "definition": "Deus é invocado como um ser supremo a quem os apelos são dirigidos; nessas passagens Victor clama a Deus em agonia durante seu encarceramento, suplicando que a figura que se acredita ser a assassina seja mantida longe dele."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "angelica",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Angelica",
+            "narrative_role": "background_character",
+            "chapter_summary": "Angelica aparece apenas como uma referência literária de Ariosto, invocada para ilustrar como a beleza, por si só, consegue dissipar o mau humor — uma qualidade que Caroline atribui a Justine.",
+            "definition": "Angelica é uma figura do poema de Ariosto, citada como exemplo de uma beleza cuja própria aparência conseguia dissipar o mau humor. Caroline compara Justine a Angelica nesse aspecto, dizendo que um único olhar de Justine poderia dissipar o mau humor de Victor."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ariosto",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Ariosto",
+            "narrative_role": "background_character",
+            "chapter_summary": "Ariosto é invocado como referência literária: sua descrição da beleza de Angelica é usada para explicar por que a expressão franca e feliz de Justine conseguia dissipar o mau humor de Victor com um simples olhar.",
+            "definition": "Ariosto é um autor citado, mencionado por seu relato da beleza de Angelica, cujo efeito de dissipar o mau humor é usado como comparação com a capacidade de Justine de levantar o ânimo de alguém com um único olhar."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ernest",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Ernest",
+            "status": "alive",
+            "narrative_role": "background_character",
+            "chapter_summary": "Ernest é relatado em uma carta como tendo dezesseis anos, ativo e cheio de ímpeto, passando seu tempo escalando colinas e remando no lago em vez de estudar. Deseja seguir carreira militar no exterior, o que seu tio se opõe e o que a família ainda não pode permitir sem o retorno de Victor.",
+            "definition": "Ernest é o filho do escritor (família de Caroline/Sra. Frankenstein), agora com dezesseis anos, cheio de atividade e espírito. Deseja tornar-se um verdadeiro suíço e ingressar no serviço militar estrangeiro, embora seu tio desaprove a ideia e a família hesite em deixá-lo ir até que Victor retorne."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "narrative_role": "minor"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "chapter_summary": "Ernest entra na biblioteca para receber Victor, expressando uma alegria entristecida ao vê-lo e observando que seu pai parece afundar sob a infortúnio e que Elizabeth se tortura com autoacusações. Ele conta a Victor que o assassino foi descoberto e que Justine Moritz é a acusada, descrevendo como as circunstâncias e seu comportamento confuso quase impuseram uma convicção de culpa à família. Ele anuncia que Justine será julgada naquele dia.",
+            "definition": "Ernest é o filho do escritor (ligação familiar de Monsieur Frankenstein), antigamente um garoto vivaz de dezesseis anos que desejava ingressar no serviço militar estrangeiro. Está vivo, mas profundamente abalado pelo assassinato de William e pelo luto da família; recebe bem a chegada de Victor e o informa que Justine Moritz foi acusada e será julgada naquele dia."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "frenchwoman",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Frenchwoman",
+            "status": "alive",
+            "narrative_role": "background_character",
+            "chapter_summary": "Ela é mencionada nos fofocar como a futura noiva de Louis Manoir, notada por ser vivaz, bonita, muito admirada e favorita de todos, apesar de ser viúva e mais velha que seu pretendente.",
+            "definition": "Uma francesa chamada Madame Tavernier, descrita como uma viúva consideravelmente mais velha que Louis Manoir, que se diz estar prestes a casar-se com ela. Ela é admirada e popular no círculo social deles."
+          },
+          "remove": [],
+          "changed": [
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "john-melbourne",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "John Melbourne",
+            "narrative_role": "background_character",
+            "chapter_summary": "John Melbourne é nomeado em uma carta como o jovem inglês a quem Miss Mansfield está noiva, eivando o noivado deles a motivar visitas de congratulação.",
+            "definition": "John Melbourne, Esq. é um jovem inglês noivo de Miss Mansfield, uma mulher de Genebra."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justine-moritz",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Justine Moritz",
+            "status": "alive",
+            "aliases": [
+              "Justine"
+            ],
+            "narrative_role": "minor",
+            "chapter_summary": "Nestas passagens Justine é descrita por meio de cartas da família: ela entrou para a casa como serva, mas foi tratada com refinamento incomum devido às instituições republicanas de Genebra; era a grande favorita de Victor, cujo mau humor um único olhar dela podia dissipar; adorava a tia de Victor e procurava imitar seus modos e sua linguagem, tanto que mesmo agora ela frequentemente lembra o escritor da tia falecida.",
+            "definition": "Justine Moritz é uma garota que entrou na família Frankenstein aos doze anos de idade depois que sua mãe, Madame Moritz, não conseguiu suportá-la. Ela se tornou a grande favorita de Victor, recebeu uma educação superior pela tia dele, e é lembrada por seu coração franco, sua disposição alegre e sua devoção à sua protetora."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "aliases": [
+              "Justine",
+              "Moritz"
+            ]
+          },
+          "remove": [],
+          "changed": [
+            "aliases"
+          ]
+        },
+        {
+          "ordinal": 12,
+          "set": {
+            "display_name": "Justine",
+            "status": "dead",
+            "aliases": [
+              "Justine"
+            ],
+            "chapter_summary": "Justine é presa depois que um medalhão pertencente à mãe de Victor é encontrado em seu bolso após o assassinato de William. Ela é julgada, e apesar do poderoso testemunho de Elizabeth em seu favor e de sua própria defesa calma, provas circunstanciais a condenam. Pressionada por seu confessor, ela faz uma falsa confissão e é sentenciada à morte. Na prisão, ela encontra Elizabeth e Victor, revela que sua confissão foi uma mentira contada para evitar a excomunhão e o fogo do inferno, e expressa resignação ao seu destino. Ela é executada na forca no dia seguinte.",
+            "definition": "Justine Moritz é uma serva e prima de Elizabeth, levada para a família Frankenstein aos doze anos de idade e mais tarde amada por ela. Ela agora foi injustamente acusada, julgada, condenada e executada pelo assassinato de William, tendo confessado falsamente sob pressão de seu confessor."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 13,
+          "set": {
+            "display_name": "Justine Moritz",
+            "narrative_role": "secondary",
+            "chapter_summary": "Justine é discutida como a vítima recém-executada de uma injustiça judiciária. Elizabeth reflete sobre a injustiça de sua morte, insistindo que ela era inocente e que o mundo agora parece cheio de monstros sedentos de sangue. Victor escuta em agonia, sabendo que ele é a verdadeira causa de sua morte. O irmão da família expressa incredulidade de que alguém acreditaria que a amável Justine fosse capaz de tal crime, e outro interlocutor rejeita a acusação de imediato.",
+            "definition": "Justine Moritz é uma garota que entrou na família Frankenstein aos doze anos de idade e se tornou uma grande favorita, lembrada por seu coração franco e disposição alegre. Ela foi executada pelo assassinato de William após ser condenada injustamente; tanto Victor quanto Elizabeth estão certos de sua inocência, e sua morte deixou o lar em profundo luto e abalou a fé da família na justiça."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name",
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Justine",
+            "chapter_summary": "A injusta execução de Justine e as circunstâncias que a cercam são recountadas em detalhe: ela confessa falsamente sob a pressão de seu confessor, que ameaçou excomunhão e o fogo do inferno, e Elizabeth descobre sua inocência e jura prová-la. Victor reflete que o sangue de Justine, junto com o de William, sela a barreira entre ele e seus concidadãos. A casa de Bellerive torna-se uma casa de luto; Elizabeth fica profundamente abalada, perdendo sua antiga alegria. Victor fala em vingar a morte de Justine e teme que o monstro cometa novos crimes. Ele reconhece que Justine esteve entre as primeiras vítimas de suas artes malditas.",
+            "definition": "Justine Moritz é uma serva e prima de Elizabeth, levada para a família Frankenstein aos doze anos de idade e mais tarde amada por ela. Ela agora foi injustamente acusada, julgada, condenada e executada pelo assassinato de William, tendo confessado falsamente sob pressão de seu confessor. Sua morte deixou o lar Frankenstein em profundo luto e é uma fonte central da culpa e do desespero de Victor."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 28,
+          "set": {
+            "chapter_summary": "Justine é nomeada nos delírios febris de Victor como alguém que ele matou por meio da criação da Criatura. Ele diz ao pai que ela era tão inocente quanto ele e morreu por uma acusação que não merecia. Sua execução permanece como fonte da culpa e da angústia de Victor, e ele mantém silêncio sobre os crimes da Criatura em parte para evitar causar consternação a outros.",
+            "definition": "Justine Moritz é uma serva e prima de Elizabeth que foi injustamente acusada, julgada e executada pelo assassinato de William. Victor considera sua morte uma consequência direta de seus próprios atos e a nomeia entre as vítimas da Criatura."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "louis-manoir",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Louis Manoir",
+            "status": "alive",
+            "narrative_role": "background_character",
+            "chapter_summary": "Louis Manoir é descrito em uma carta como alguém que sofreu infortúnios após a partida de Clerval de Genebra, mas que desde então recuperou seu bom humor. Diz-se que está prestes a se casar com Madame Tavernier.",
+            "definition": "Louis Manoir era o companheiro de escola predileto de Victor, que sofreu vários infortúnios após a partida de Clerval de Genebra, mas desde então recuperou o ânimo. Diz-se que está prestes a se casar com Madame Tavernier, uma viúva animada muito mais velha do que ele."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "louisa-biron",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Louisa Biron",
+            "status": "alive",
+            "narrative_role": "background_character",
+            "chapter_summary": "Louisa Biron é mencionada apenas como a favorita do jovem William, que já teve uma ou duas pequenas esposas. Ela não age nessas passagens.",
+            "definition": "Louisa Biron é uma menina de cinco anos que é a favorita entre as várias 'pequenas esposas' do pequeno William em Genebra."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "m-clerval",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "M. Clerval",
+            "status": "alive",
+            "narrative_role": "minor",
+            "chapter_summary": "Clerval acompanha Victor quando ele é reapresentado aos professores da universidade. Percebe a aversão de Victor à filosofia natural e removeu todos os aparelhos e reorganizou seu apartamento de acordo com isso. Durante a visita com o Sr. Waldman, desvia habilmente a conversa das ciências, e com o Sr. Krempe mantém-se diplomático. Victor o considera com afeto e reverência ilimitados, mas mantém oculto o segredo da catástrofe em seu laboratório, mesmo de Clerval.",
+            "definition": "Henry Clerval é o melhor amigo e companheiro de Victor Frankenstein na Universidade de Ingolstadt. Originalmente fellow student de línguas orientais, ele se tornou desde então estudante de medicina e atua como cuidador devotado de Victor durante sua recuperação, protegendo-o de lembretes de seus estudos de filosofia natural."
+          },
+          "remove": [],
+          "changed": [
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "m-duvillard",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "M. Duvillard",
+            "narrative_role": "background_character",
+            "chapter_summary": "M. Duvillard é mencionado apenas de passagem nos fofocar sobre a sociedade de Genebra: casou-se com Manon, a irmã pouco atraente de Miss Mansfield, no outono anterior.",
+            "definition": "M. Duvillard é um banqueiro rico de Genebra que se casou com Manon, a irmã feia de Miss Mansfield, no outono anterior."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "m-moritz",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "M. Moritz",
+            "status": "dead",
+            "narrative_role": "background_character",
+            "chapter_summary": "M. Moritz é mencionado apenas em retrospecto: era o pai devotado de Justine durante sua infância, e sua morte precedeu a crueldade que ela sofreu da mãe. Não toma parte nos eventos presentes destas cartas.",
+            "definition": "M. Moritz era um pai viúvo de quatro filhos, dos quais Justine era a terceira. Fora sempre o progenitor predileto de Justine, mas após sua morte sua viúva a tratou muito mal, o que levou Madame Frankenstein a acolher Justine em sua casa aos doze anos de idade. Já faleceu."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "madame-moritz",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Madame Moritz",
+            "status": "dead",
+            "narrative_role": "background_character",
+            "chapter_summary": "Ela é descrita como aquela que chamou Justine de volta para casa após a partida de Victor para Ingolstadt, oscilando entre culpa e crueldade para com Justine. Sua agitação perpétua levou a um declínio, e ela morreu no início do último inverno, deixando Justine livre para retornar ao lar Frankenstein.",
+            "definition": "Madame Moritz era uma viúva e mãe de Justine Moritz. Tratou inicialmente Justine mal após a morte do marido, mas depois sentiu remorso pelas mortes de seus outros filhos, o que interpretou como julgamento divino. Morreu no inverno anterior."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "madame-tavernier",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Madame Tavernier",
+            "status": "alive",
+            "narrative_role": "background_character",
+            "chapter_summary": "Madame Tavernier é mencionada em uma carta como estando às vésperas de se casar com Louis Manoir. É descrita como uma viúva animada e bonita, muito admirada e querida em sua comunidade.",
+            "definition": "Madame Tavernier é uma viúva muito mais velha que Louis Manoir, de quem se diz que está prestes a se casar. É descrita como muito animada, bonita, muito admirada e favorita de todos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "manon",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Manon",
+            "status": "alive",
+            "narrative_role": "background_character",
+            "chapter_summary": "Manon é mencionada numa carta como tendo se casado com M. Duvillard, o rico banqueiro, no outono anterior. Ela é caracterizada de forma desdenhosa como 'feia' em contraste com sua irmã.",
+            "definition": "Manon é descrita como a 'irmã feia' de Miss Mansfield; casou-se com M. Duvillard, o banqueiro rico, no outono anterior."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "miss-mansfield",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "Miss Mansfield",
+            "narrative_role": "background_character",
+            "chapter_summary": "Miss Mansfield é relatada numa carta como tendo recebido visitas de congratulação por seu próximo casamento com John Melbourne, Esq. Ela é descrita como 'bonita'.",
+            "definition": "Miss Mansfield é uma mulher de Genebra que recebeu visitas de congratulação por seu próximo casamento com um jovem inglês, John Melbourne, Esq. Ela é irmã de Manon."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "william",
+      "versions": [
+        {
+          "ordinal": 10,
+          "set": {
+            "display_name": "William",
+            "status": "alive",
+            "narrative_role": "minor",
+            "chapter_summary": "Ele é descrito com carinho em uma carta como uma criança saudável e alegre, com covinhas, que já tinha uma pequena favorita, Louisa Biron. Ele não é ativo de outra forma nestas passagens.",
+            "definition": "William é o jovem sobrinho de Victor Frankenstein, descrito em uma carta como alto para sua idade, de olhos azuis, cílios escuros e cabelos cacheados. Ele está vivo neste ponto da narrativa."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "status": "dead",
+            "chapter_summary": "William é a criança assassinada cuja morte move os acontecimentos do capítulo. Ele foi levado a Plainpalais na noite de 7 de maio com Elizabeth, o pai de Victor e Ernest; ele foi adiante brincar com Ernest e desapareceu. Seu corpo foi encontrado às cinco da manhã, enforcado, com um valioso retrato em miniatura da mãe de Victor faltando em suas roupas. Sua morte mergulhou a família no luto, e Justine Moritz foi acusada e aguarda julgamento como sua assassina, embora Victor esteja convencido de sua inocência porque acredita ter visto a criatura que ele mesmo criou perto do local.",
+            "definition": "William é o jovem sobrinho de Victor Frankenstein, descrito como alto para sua idade, de olhos azuis, cílios escuros e cabelos cacheados. Ele foi assassinado aos aproximadamente cinco anos, enforcado com as marcas dos dedos do assassino em seu pescoço; um retrato em miniatura de sua mãe, usado na noite em que foi morto, está faltando e se acredita que tenha tentado o assassino."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 23,
+          "set": {
+            "chapter_summary": "William é invocado como uma das primeiras vítimas infelizes das artes imundas de Victor. Seu assassinato é o crime pelo qual Justine foi injustamente condenada e executada. Victor reflete que a barreira entre ele e seus semelhantes está selada com o sangue de William e Justine, e expressa o desejo de vingar a morte de William. Elizabeth fala do assassinato de William, ao lado do de Justine, observando que o assassino anda solto. Victor também recorda que Justine passou a noite do assassinato de William procurando a criança perdida.",
+            "definition": "William é o jovem sobrinho de Victor Frankenstein, descrito como alto para sua idade, de olhos azuis, cílios escuros e cabelos cacheados. Ele foi assassinado aos aproximadamente cinco anos, enforcado com as marcas dos dedos do assassino em seu pescoço; um retrato em miniatura de sua mãe, usado na noite em que foi morto, está faltando e se acredita que tenha tentado o assassino. Sua morte, junto com a execução injusta de Justine por ela, é a fonte da agonia e da culpa de Victor."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 28,
+          "set": {
+            "chapter_summary": "William é invocado repetidamente nos delírios febris e nas autoacusações de Victor como uma das vítimas da Criatura. Victor visita o cemitério onde o túmulo de William está ao lado dos de Elizabeth e de seu pai, jurando vingança aos espíritos dos mortos. Em seus momentos finais, Victor suplica a Walton que invoque o nome de William ao confrontar a Criatura.",
+            "definition": "William é o jovem sobrinho de Victor Frankenstein, assassinado pela Criatura aos aproximadamente cinco anos. Sua morte e a execução injusta de Justine por ela são centrais para a culpa de Victor, e seu túmulo em Genebra se torna o local do juramento de vingança de Victor."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "adam",
+      "versions": [
+        {
+          "ordinal": 14,
+          "set": {
+            "display_name": "Adam",
+            "narrative_role": "background_character",
+            "chapter_summary": "Adão não está presente como personagem nestas passagens; ele é apenas mencionado pela criatura como uma comparação aspiracional para o seu próprio tratamento por parte do seu criador.",
+            "definition": "Adão é invocado pela criatura como a figura que ela deveria ter sido no lugar de Frankenstein — um primeiro ser inocente — mas, em vez disso, se percebe um anjo caído, expulso da alegria sem ter cometido falta alguma e irrevogavelmente excluído de toda ventura."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 19,
+          "set": {
+            "narrative_role": "minor",
+            "chapter_summary": "A Criatura compara-se a Adão em Paraíso Perdido, observando que Adão era uma criatura perfeita sob os cuidados de Deus, enquanto ela é infeliz, indefesa e sozinha. Ela também recorda a súplica de Adão ao seu Criador, mas lamenta não ter um criador a quem recorrer e que seu próprio criador o abandonou.",
+            "definition": "Adão é uma figura bíblica de Paraíso Perdido sobre a qual a Criatura lê como se fosse uma história real. A Criatura traça paralelos entre a solidão de Adão e a sua própria, embora considere a condição de Adão muito menos miserável, já que Adão foi criado perfeito, guardado por Deus e teve o privilégio da companhia de seres superiores."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agatha",
+      "versions": [
+        {
+          "ordinal": 16,
+          "set": {
+            "display_name": "Agatha",
+            "narrative_role": "minor",
+            "chapter_summary": "Agatha é observada pela Criatura como uma jovem doce e bela, que ouve o pai com respeito, chorando às vezes, mas encontrando consolo em suas palavras. Felix faz pequenos gestos de cuidado por ela, como limpar a neve de seu caminho e trazer flores para ela. A Criatura a considera 'doce' e sonha em conquistar seu favor e seu amor. Ela é vista caminhando com o velho e Felix durante a estação mais quente.",
+            "definition": "Agatha é a irmã e companheira de Felix e a filha do velho cego do casebre. Ela é chamada de 'irmã' ou 'Agatha' e é descrita como doce, bela e propensa à tristeza, embora as exortações de seu pai levantem seu ânimo."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 17,
+          "set": {
+            "status": "alive",
+            "chapter_summary": "Agatha faz uma pergunta ao estranho encapuzado quando ele chega. Ela beija as mãos de Safie e faz gestos para indicar que Felix tinha estado triste até a vinda dela. Ela se retira cedo com Safie na primeira noite. No dia seguinte, ela recusa initially o violão quando Safie o oferece e depois toca um ar simples com sua própria voz doce, encantando o velho. A Criatura observa que a alegria tomou o lugar da tristeza em seu semblante.",
+            "definition": "Agatha é a irmã e companheira de Felix e a filha do velho cego do casebre. Ela é chamada de 'irmã' ou 'Agatha' e é descrita como doce, bela e propensa à tristeza, embora as exortações de seu pai levantem seu ânimo. Agora ela está visivelmente alegrada com a chegada de Safie e abraça calorosamente a nova hóspede."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 19,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "felix",
+      "versions": [
+        {
+          "ordinal": 16,
+          "set": {
+            "display_name": "Felix",
+            "narrative_role": "minor",
+            "chapter_summary": "Felix é observado pela Criatura durante todo o inverno e até a primavera. Realiza inúmeros atos de bondade por sua irmã — limpando a neve de seu caminho, buscando água e levando flores para ela. Trabalha para um fazendeiro vizinho e cuida do jardim, e em seu tempo livre lê em voz alta para o velho e para Agatha. Apesar de seu sofrimento evidente, mantém uma voz alegre, especialmente ao dirigir-se a seu pai. Com a chegada da primavera, torna-se mais ocupado. A Criatura o considera um ser 'excelente' e imagina apresentar-se a Felix e sua família.",
+            "definition": "Felix é um jovem que vive em um casebre com seu pai cego e sua irmã Agatha. É o filho e o irmão, conhecido pela Criatura pelos nomes 'Felix', 'irmão' e 'filho'. É descrito como profundamente triste, mas de trato alegre, e é o membro mais trabalhador da casa, trabalhando para sustentar sua família."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 17,
+          "set": {
+            "status": "alive",
+            "chapter_summary": "Felix está inicialmente dominado pela melancolia até a chegada de Safie, momento em que sua tristeza se dissipa e ele é preenchido por uma alegria extática. Ele acolhe Safie calorosamente, beija-lhe a mão e a chama de 'sua doce árabe'. Ele a conduz para dentro da cabana, onde é abraçado por seu pai. Ele ensina idiomas a Safie e lê para ela as Ruinas dos Impérios de Volney, fornecendo explicações detalhadas sobre seu conteúdo. Ele também conversa com seu pai até tarde da noite sobre Safie. A Criatura observa que a presença e a devoção de Felix a Safie trazem alegria ao lar.",
+            "definition": "Felix é um jovem que vive em um casebre com seu pai cego e sua irmã Agatha. É o filho e o irmão, conhecido pela Criatura pelos nomes 'Felix', 'irmão' e 'filho'. É descrito como profundamente triste, mas de trato alegre, e é o membro mais trabalhador da casa, trabalhando para sustentar sua família. Agora é o parceiro romântico de Safie, a jovem que chegou de uma terra distante, e serve como seu professor de língua e no estudo da história e da sociedade."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 19,
+          "set": {
+            "narrative_role": "antagonist",
+            "chapter_summary": "O passado de Felix é recounted pela Criatura: ele jurou libertar o mercador turco condenado à morte em Paris, orquestrou com sucesso a fuga e guiou os fugitivos até Legorn. apaixonou-se por Safie e ansiava por casar-se com ela. Quando a fuga foi descoberta, seus pais foram presos; Felix entregou-se às autoridades para garantir a libertação deles, mas ainda assim foram exilados e despossuídos de sua fortuna. O turco então o traiu, abandonando Safie e enviando uma mesquinha ajuda. No presente, Felix vive satisfeito com sua família em um casebre alemão, auxiliado por servos. Quando a Criatura se aproxima do casebre e se agarra ao pai cego, Felix o arranca violentamente e o golpeia com um bastão.",
+            "definition": "Felix é um jovem que vive em um casebre com seu pai cego De Lacey e sua irmã Agatha. Resgatou um mercador turco da prisão em Paris, sacrificando a fortuna de sua família e o exílio, e tornou-se o parceiro romântico da filha do mercador, Safie. É o membro mais trabalhador da casa e, ao ver a Criatura, reagiu com fúria violenta."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 28,
+          "set": {
+            "chapter_summary": "A Criatura relata que Felix, após o acesso violento da Criatura na cabana, disse ao seu anfitrião que nunca poderia voltar porque a vida de seu pai estava em perigo e sua esposa e irmã jamais se recuperariam do susto. Felix e sua companheira entraram brevemente na cabana e partiram; a Criatura nunca mais viu a família De Lacey.",
+            "definition": "Felix é um jovem que viveu em um casebre com seu pai cego De Lacey, sua irmã e Safie. Ensinou à Criatura língua e geografia antes de expulsá-lo violentamente. Depois contou ao proprietário que a família precisava fugir do casebre por causa do perigo que a Criatura representava, e a Criatura nunca mais viu a família."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "safie",
+      "versions": [
+        {
+          "ordinal": 17,
+          "set": {
+            "display_name": "Safie",
+            "status": "alive",
+            "narrative_role": "minor",
+            "chapter_summary": "Safie chega ao casebre a cavalo, velada, e é imediatamente reconhecida por Felix, cuja tristeza desaparece diante de seu surgimento. Ela é abraçada pelo velho e traz grande alegria ao lar. Ela fala uma língua que os casebreiros não compreendem, mas logo começa a aprender a deles, absorvendo cerca de vinte palavras na primeira lição. Ela toca violão e canta com uma voz tão bela que arranca lágrimas da Criatura. Ela estuda Ruinas dos Impérios, de Volney, com Felix, e juntos progredem rapidamente no idioma ao longo de dois meses. Ela é descrita como sempre alegre e feliz durante esse período.",
+            "definition": "Safie é uma jovem de beleza angelical que chega a cavalo ao casebre, falando uma língua diferente da dos casebreus. É chamada de 'minha doce árabe' por Felix e parece ser sua parceira romântica. Aprende a língua dos casebreus, toca violão e canta de forma hipnotizante, e estuda Ruinas dos Impérios, de Volney, com Felix. Chora pelo destino dos povos indígenas do hemisfério americano."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 20,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 28,
+          "set": {
+            "chapter_summary": "A história de Safie é recounted por meio das cartas de Felix: ela era filha de um mercador turco preso em Paris, e sua mãe cristã lhe ensinara a valorizar a liberdade intelectual e a independência. Apaixonou-se por Felix, que salvou seu pai, mas o turco desfez sua promessa de união deles ao saber da ruína de Felix. Quando seu pai fugiu repentinamente para Constantinopla, Safie escapou da Itália usando documentos que encontrou, viajou até a Alemanha e, após a morte de sua criada, foi guiada até o casebre dos De Lacey. Sua chegada trouxe felicidade e prosperidade ao lar. Quando testemunhou a aproximação da Criatura do casebre, saiu apavorada e não pôde cuidar de sua amiga Agatha, que desmaiou.",
+            "definition": "Safie é filha de um mercador turco e de uma mãe árabe cristã, e a amada de Felix. Criada com as lições de independência e liberdade religiosa de sua mãe, ela fugiu da Itália para reunir-se com Felix na Alemanha após saber do seu exílio. Sua presença no casebre trouxe felicidade ao lar De Lacey, mas ela fugiu horrorizada ao ver o rosto da Criatura."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "volney",
+      "versions": [
+        {
+          "ordinal": 17,
+          "set": {
+            "display_name": "Volney",
+            "narrative_role": "background_character",
+            "chapter_summary": "Volney é mencionado apenas como o autor de Ruinas dos Impérios, o livro pelo qual Felix educa Safie e, indiretamente, a Criatura. Nenhuma ação de Volney próprio é retratada.",
+            "definition": "Volney é o autor do livro Ruinas dos Impérios, que Felix usa para instruir Safie. A obra é descrita como tendo um estilo declamatório em imitação de autores orientais."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "de-lacey",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "De Lacey",
+            "status": "alive",
+            "narrative_role": "minor",
+            "chapter_summary": "De Lacey é descrito como um bom e velho senhor de família abastada que um dia viveu em Paris com conforto. Ele e sua filha Agatha foram presos depois que a fuga do mouro por Felix foi descoberta, e acabaram por ser despojados de sua fortuna e exilados. Sua cabana mais tarde se torna o destino para onde Safie viaja após a morte de sua serva.",
+            "definition": "De Lacey é um francês idoso de boa família, descendente de linhagem respeitada, cuja fortuna e família foram arruinadas quando seu filho Felix se entregou à justiça para salvar os pais da prisão, depois que Felix escapou do mercador turco. Ele vivera em Paris com conforto antes do exílio."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "muhammadan",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Muhammadan",
+            "narrative_role": "background_character",
+            "chapter_summary": "O mercador turco é preso e condenado à morte em Paris. Felix descobre uma janela gradeada em sua masmorra e oferece-se para libertá-lo. O mercador promete a Felix recompensas e a mão de sua filha Safie em casamento como gratidão.",
+            "definition": "O 'maometano' é o mercador turco, pai de Safie, que foi preso e condenado à morte em Paris sob acusações amplamente acreditadas como motivadas por sua religião e riqueza, e não por qualquer crime genuíno."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "turk",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Turk",
+            "status": "alive",
+            "narrative_role": "antagonist",
+            "chapter_summary": "O turco é apresentado primeiro como um prisioneiro condenado injustamente à morte em Paris, resgatado por Felix por meio de um plano que envolvia uma janela gradeada. Ele manipula o afeto de Felix por Safie prometendo-lhe a mão da menina, enquanto abriga em segredo planos de traí-lo. Depois que a fuga succeeds, mas a família de Felix é aprisionada e despojada de sua fortuna, o turco não demonstra gratidão, partindo para a Itália com Safie e enviando a Felix uma mesquinha quantia. Em Livorno, ordena que Safie renuncie a Felix e, ameaçado de ser descoberto, foge sozinho para Constantinopla, abandonando sua filha — que acaba usando seus papéis para encontrar Felix na Alemanha.",
+            "definition": "O turco é um rico mercador turco que havia vivido em Paris por muitos anos antes de ser sequestrado, condenado falsamente à morte e aprisionado — justamente no dia em que sua filha Safie chegou de Constantinopla para juntar-se a ele. Foi resgatado da prisão por Felix, que se apaixonou por Safie e lhe foi prometida em casamento, mas o turco detestava desde o início a ideia de sua filha se unir a um cristão e traçava em segredo um plano para enganar Felix e levar Safie embora. Depois que a família de Felix foi arruinada por causa da fuga, o turco mostrou-se desagradecido, enviou a Felix apenas uma mesquinha quantia e mais tarde ordenou que Safie abandonasse seu amado e voltasse ao seu país natal. Quando soube que sua residência em Livorno poderia ser descoberta, fugiu sozinho para Constantinopla, deixando Safie para trás, que usou o conhecimento do exílio de Felix para viajar até a Alemanha e reunir-se com ele."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "creator",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Creator",
+            "narrative_role": "background_character",
+            "chapter_summary": "O Criador é invocado como um ser divino a quem a Criatura não tem a quem recorrer. A Criatura lembra a súplica de Adão ao seu Criador, mas nota que seu próprio criador a abandonou, o que a leva a amaldiçoá-lo na amargura do coração.",
+            "definition": "O Deus onipotente da narrativa bíblica, mencionado pela criatura em conexão com a história de Adão. A criatura recorda a súplica de Adão ao seu Criador, mas lamenta não ter um criador a quem recorrer, afirmando que seu próprio Criador o abandonara e, na amargura do coração, amaldiçoou-o."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ]
+    },
+    {
+      "slug": "eve",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Eve",
+            "narrative_role": "background_character",
+            "chapter_summary": "Eve é mencionada como uma companheira hipotética que a criatura imaginou, mas nunca teve. A criatura deixou seus pensamentos vagar pelos campos do Paraíso e ousou imaginar que criaturas amáveis poderiam consolá-lo, mas nenhuma Eve veio aliviar suas tristezas ou compartilhar seus pensamentos, reforçando sua solidão.",
+            "definition": "Uma figura da narrativa bíblica da história de Adão, invocada pela criatura como uma companheira imaginária. A criatura ousa imaginar criaturas amáveis e encantadoras simpatizando com seus sentimentos, mas nenhuma Eva suavizou suas tristezas ou compartilhou seus pensamentos, deixando-o profundamente só."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ]
+    },
+    {
+      "slug": "lycurgus",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Lycurgus",
+            "narrative_role": "background_character",
+            "chapter_summary": "Licurgo é nomeado como um dos legisladores pacíficos que a Criatura admirou após ler Vidas Paralelas, de Plutarco. A Criatura sentia o maior ardor pela virtude e abominação pelo vício, e foi levada a admirar legisladores pacíficos como Numa, Sólon e Licurgo em vez de Rômulo e Teseu.",
+            "definition": "Um antigo legislador mencionado pela criatura entre os fundadores das repúblicas antigas, sobre o qual leu nas Vidas Paralelas de Plutarco. A criatura o admirava como um legislador pacífico, preferindo-o a figuras como Rômulo e Teseu."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "numa",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Numa",
+            "narrative_role": "background_character",
+            "chapter_summary": "Numa é nomeado pela Criatura entre os legisladores pacíficos que passou a admirar após ler Vidas Paralelas, de Plutarch, em preferência a fundadores mais marciais.",
+            "definition": "Numa é um antigo legislador pacífico mencionado pela Criatura como um dos que admira em sua leitura de Vidas Paralelas, de Plutarch."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "plutarch",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Plutarch",
+            "narrative_role": "background_character",
+            "chapter_summary": "Plutarch é identificado como o autor de um volume de Vidas que a criatura descobriu entre os livros na mala. A obra continha histórias dos primeiros fundadores das repúblicas antigas e teve um efeito muito diferente na criatura do que Os Sofrimentos do Jovem Werther: ensinou-lhe pensamentos elevados, ergueu-a acima de suas próprias reflexões e desenvolveu em sua mente cenas de ação novas e mais poderosas.",
+            "definition": "O autor de um volume de Vidas contendo as histórias dos primeiros fundadores das antigas repúblicas, um dos livros que a criatura encontrou na mala de couro. A obra de Plutarco ensinou à criatura pensamentos elevados e a colocou acima da esfera miserável de suas próprias reflexões, inspirando nela ardor pela virtude e abominação pelo vício."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "romulus",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Romulus",
+            "narrative_role": "background_character",
+            "chapter_summary": "Rômulo é nomeado pela Criatura como um dos fundadores de repúblicas antigas cujos métodos admira menos que os de legisladores pacíficos como Numa, Sólon e Licurgo.",
+            "definition": "Rômulo é um antigo fundador de uma república mencionado pela Criatura em Vidas Paralelas, de Plutarco, considerado menos favoravelmente que os legisladores pacíficos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "satan",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Satan",
+            "narrative_role": "background_character",
+            "chapter_summary": "A Criatura identifica-se com Satanás em Paraíso Perdido, sentindo que Satanás é o emblema mais adequado de sua condição porque, como Satanás, ela contempla com inveja amarga a felicidade dos outros. Contrasta sua solidão com a companhia de Satanás entre os companheiros demônios, observando que é solitário e abominado.",
+            "definition": "Satanás é uma figura de Paraíso Perdido com quem a Criatura se identifica, vendo nele um emblema mais adequado de sua própria condição — solitário, envidioso e detestado. A Criatura observa que Satanás ao menos tinha companheiros demônios, enquanto ela está completamente só."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "solon",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Solon",
+            "narrative_role": "background_character",
+            "chapter_summary": "Sólon é nomeado pela Criatura entre os legisladores pacíficos que passou a admirar após ler Vidas Paralelas, de Plutarco, em vez de fundadores mais belicosos como Rômulo e Teseu.",
+            "definition": "Sólon é um antigo legislador mencionado pela Criatura como um dos legisladores pacíficos que admira, aprendido em Vidas Paralelas, de Plutarco."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "theseus",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Theseus",
+            "narrative_role": "background_character",
+            "chapter_summary": "Teseu é mencionado como um dos fundadores das antigas repúblicas cuja história a criatura leu nas Vidas Paralelas de Plutarco. A criatura preferia legisladores pacíficos como Numa, Sólon e Licurgo a Rômulo e Teseu.",
+            "definition": "Uma figura antiga mencionada pela criatura entre os fundadores das repúblicas antigas, sobre a qual leu nas Vidas Paralelas de Plutarco. A criatura não o admirava em detrimento dos legisladores pacíficos Numa, Sólon e Licurgo."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "werther",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Werther",
+            "narrative_role": "background_character",
+            "chapter_summary": "Werther é discutido como uma figura literária cuja história e reflexões filosóficas afetaram profundamente a criatura. A criatura encontrou no caráter de Werther uma fonte de especulação e admiração, e, embora não compreendesse plenamente os méritos da questão relativa à morte e ao suicídio, inclinava-se às opiniões do herói e chorava por seu fim.",
+            "definition": "O herói do romance Os Sofrimentos do Jovem Werther, a quem a criatura considera um ser mais divino do que jamais havia contemplado, cujo caráter não tinha pretensão, mas penetrava fundo, e cujas digressões sobre a morte e o suicídio enchiam a criatura de admiração. A criatura inclinava-se às opiniões do herói e chorou ao saber do seu fim."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ]
+    },
+    {
+      "slug": "charles-i",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Charles I",
+            "narrative_role": "background_character",
+            "chapter_summary": "Carlos I é evocado quando o narrador e Clerval entram em Oxford, cidade que um dia foi fiel à sua causa. Sua memória, junto com a de seus companheiros, confere à cidade um interesse peculiar e evoca o espírito dos velhos tempos.",
+            "definition": "Carlos I foi um rei que, mais de um século e meio antes da visita do narrador, reuniu suas forças em Oxford, onde a cidade permaneceu fiel a ele depois de a nação ter se juntado à causa do parlamento. Ele é lembrado ao lado de companheiros como Falkland e Goring, sua rainha e seu filho."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "falkland",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Falkland",
+            "narrative_role": "background_character",
+            "chapter_summary": "Falkland é nomeado por Victor como um dos amáveis companheiros de Carlos I cuja memória confere um interesse peculiar a Oxford, a cidade onde aquele rei reuniu suas forças.",
+            "definition": "Falkland é mencionado como um dos companheiros de Carlos I, lembrado em conexão com Oxford durante a Guerra Civil Inglesa. Ele é descrito como amável."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "goring",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Goring",
+            "narrative_role": "background_character",
+            "chapter_summary": "Goring é nomeado por Victor como um dos companheiros insolentes de Charles I cuja memória contribui para o interesse peculiar que Victor sente por Oxford.",
+            "definition": "Goring é mencionado como um dos companheiros de Charles I durante a Guerra Civil Inglesa, lembrado em conexão com Oxford. Ele é caracterizado como insolente."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hampden",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "Hampden",
+            "status": "dead",
+            "narrative_role": "background_character",
+            "chapter_summary": "O narrador visita o túmulo de Hampden e o campo onde ele caiu quando estava em Oxford. A visão arranca momentaneamente o narrador de seu desespero, elevando sua alma com ideias de liberdade e abnegação, embora em breve seja arrastado de volta à própria miséria.",
+            "definition": "Hampden foi um ilustre patriota que caiu em um campo perto de Oxford, cuja tumba e o local de sua morte são ali comemorados como monumentos à liberdade e ao abnegação."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kirwin",
+      "versions": [
+        {
+          "ordinal": 24,
+          "set": {
+            "display_name": "Kirwin",
+            "aliases": [
+              "Mr. Kirwin"
+            ],
+            "narrative_role": "minor",
+            "chapter_summary": "Kirwin é identificado como um magistrado local; um membro da multidão diz ao narrador que ele deve comparecer perante Kirwin para prestar contas da morte de um cavalheiro recentemente assassinado, e ele é conduzido a isso.",
+            "definition": "Um magistrado na cidade irlandesa perante o qual o narrador é orientado a comparecer para prestar contas de si mesmo em conexão com um cavalheiro encontrado assassinado na noite anterior."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "status": "alive",
+            "chapter_summary": "Kirwin leva o narrador para ver o cadáver, providencia a melhor cela disponível, arruma um médico e uma enfermeira e o visita periodicamente, embora raramente. Fala com o narrador em francês, oferece consolo, revela que examinou os papéis do narrador e que escreveu ao pai do narrador em Genebra quase dois meses antes, e diz ao narrador que sua família está bem e que um visitante está a caminho. Mais tarde, encarrega-se de reunir testemunhas e de organizar a defesa do narrador nos tribunais de sessão, cujo júri rejeita a acusação e o narrador é libertado.",
+            "definition": "Kirwin é um magistrado da cidade irlandesa perante quem o narrador foi inicialmente levado. Desde então, demonstrou grande bondade: providenciou a hospedagem do narrador, conseguiu um médico e uma enfermeira, examinou os papéis do narrador, escreveu à família do narrador em Genebra e encarregou-se de reunir testemunhas e organizar a defesa do narrador nos tribunais de sessão."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "daniel-nugent",
+      "versions": [
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Daniel Nugent",
+            "status": "alive",
+            "aliases": [
+              "Daniel"
+            ],
+            "narrative_role": "background_character",
+            "chapter_summary": "Daniel Nugent é chamado como testemunha no julgamento de Victor. Ele jura que, pouco antes de seu companheiro cair sobre o corpo, viu um barco com um único homem a curta distância da costa, e que era o mesmo barco em que Victor acabara de desembarcar.",
+            "definition": "Daniel Nugent é um dos pescadores que, junto com o pai e o cunhado, descobriu o corpo assassinado de um jovem numa praia da Irlanda durante uma noite escura, cerca de dois meses antes de Victor despertar na prisão."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "image",
+      "versions": [
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Image",
+            "narrative_role": "background_character",
+            "chapter_summary": "Victor descreve sua determinação de voltar a Genebra para vigiar seus entes queridos e esperar emboscado a Imagem, pretendendo pôr fim à sua existência com mira infalível se ela aparecer. Seu pai teme que a viagem seja demais para o corpo destroçado de Victor, mas acaba cedendo e eles partem de navio da Irlanda.",
+            "definition": "A Imagem refere-se à criatura monstruosa que Victor criou, descrita aqui como a 'Imagem monstruosa' dotada de uma zombaria de alma mais monstruosa que a sua própria. Victor resolve esperar por ela e destruí-la se ela se aproximar de seus entes queridos."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ]
+    }
+  ]
+}

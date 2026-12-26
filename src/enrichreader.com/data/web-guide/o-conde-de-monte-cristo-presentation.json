@@ -1,0 +1,91 @@
+{
+  "source": {
+    "edition": "Texto integral de 1844 · Standard Ebooks (domínio público) · guia em português",
+    "cover_sha256": "3a6485b6a847b35ab4ae776c8b441b77f9718dbce90280a2f24ea24a9e279d14",
+    "banner_sha256": "bcec91999b1ec5b7559bd324c0f89885533f4f149d30d396fd2503165710a5bc"
+  },
+  "app_published": false,
+  "default_position": {
+    "l": 1,
+    "c": "6"
+  },
+  "hidden_entities": [
+    "m-danglars",
+    "catalan",
+    "catalane",
+    "god",
+    "venus",
+    "island",
+    "elba",
+    "cape-de-morgiou",
+    "fort-saint-nicholas",
+    "easter",
+    "provencal",
+    "south",
+    "monte-cristo-2",
+    "count-of-monte-cristo-2"
+  ],
+  "links": [
+    {
+      "kind": "site",
+      "label": "Ler esta edição · Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo/chapman-and-hall"
+    }
+  ],
+  "assets": {
+    "thumb": {
+      "path": "/guia/o-conde-de-monte-cristo/cover-thumb-bb35cf85.webp",
+      "width": 48,
+      "height": 72,
+      "type": "image/webp",
+      "bytes": 882
+    },
+    "cover": {
+      "path": "/guia/o-conde-de-monte-cristo/cover-cover-0d7b9d55.webp",
+      "width": 192,
+      "height": 288,
+      "type": "image/webp",
+      "bytes": 6882
+    },
+    "about": {
+      "path": "/guia/o-conde-de-monte-cristo/cover-about-358545e9.webp",
+      "width": 144,
+      "height": 216,
+      "type": "image/webp",
+      "bytes": 4494
+    },
+    "shelf": {
+      "path": "/guia/o-conde-de-monte-cristo/cover-shelf-06f5ccef.webp",
+      "width": 512,
+      "height": 768,
+      "type": "image/webp",
+      "bytes": 33162
+    },
+    "og": {
+      "path": "/guia/o-conde-de-monte-cristo/og-public-domain-3f3cc1db.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 63792
+    }
+  },
+  "visual": {
+    "archetype": "literary-noir",
+    "hero_backdrop_url": "/guia-assets/o-conde-de-monte-cristo/banner.webp",
+    "hero_backdrop_credit": "Claude-Joseph Vernet (1754 · Domínio Público)",
+    "accent_override": "#5a9ec9"
+  },
+  "same_as": {
+    "book": [
+      "https://pt.wikipedia.org/wiki/O_Conde_de_Monte_Cristo",
+      "https://en.wikipedia.org/wiki/The_Count_of_Monte_Cristo"
+    ],
+    "authors": {
+      "Alexandre Dumas": [
+        "https://pt.wikipedia.org/wiki/Alexandre_Dumas"
+      ]
+    }
+  },
+  "public_domain_example": true,
+  "example_basis": "Obra em domínio público (1844); guia sem spoiler traduzido para português."
+}
