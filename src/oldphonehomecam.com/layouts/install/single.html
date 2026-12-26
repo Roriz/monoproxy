@@ -8,7 +8,6 @@
       {{ partial "device-icon.html" .Params.icon }}
       <h1>{{ .Params.heading }}</h1>
     </div>
-    {{ partial "device-status.html" .Params.status }}
     {{- with .Params.image }}
     <img class="install-photo" src="/images/{{ . }}" width="1280" height="720" alt="{{ $.Params.imageAlt }}">
     {{- end }}

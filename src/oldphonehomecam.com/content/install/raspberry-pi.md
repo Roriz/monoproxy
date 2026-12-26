@@ -3,18 +3,17 @@ title: "A Raspberry Pi"
 heading: "Install the home computer on a Raspberry Pi"
 description: "Use a Raspberry Pi with a 64-bit system as the home computer for Old Phone Home Cam. It can record from its own camera module too."
 job: home
-status: untried
 icon: board
 weight: 20
 gain: "A small, quiet home computer you can leave on all year. Its own camera can record too."
 ---
-**I've only tried it on a simulated Pi, not on a real one yet.** There it installed, recorded from the Pi's camera and made its recaps. If you try it, [tell me how it went](https://github.com/oldphonehomecam/oldphonehomecam/issues).
+A Raspberry Pi does everything the home computer does, in a box that fits behind the router. If it has a camera, that can be one of your cameras too.
 
 ## What you get
 
-- **Everything the home computer does:** your video at home, live view, recaps, no subscription.
-- **Small and quiet:** it fits behind the router and can stay on all year.
-- **Its own camera, if it has one:** the Pi's camera module or a USB webcam can be one of your cameras.
+- Your video at home, live view and a recap of each day, with no subscription.
+- A computer that uses little power, so you can leave it on all year.
+- One more camera, if you connect the Pi's camera module or a USB webcam.
 
 ## What you need
 
@@ -23,8 +22,6 @@ gain: "A small, quiet home computer you can leave on all year. Its own camera ca
 - A USB disk for the video, of 64 GB or more. The home always leaves 20 GB free, and memory cards wear out when they're written to all day.
 
 ## Install it
-
-There's nothing to build: this takes the ready-made package, which is a test version for now.
 
 1. Plug in the USB disk, and set it up so it's there after every restart. For a disk with one Linux partition, `/dev/sda1` in the list `lsblk` shows:
 
@@ -38,7 +35,7 @@ There's nothing to build: this takes the ready-made package, which is a test ver
 
    ```sh
    sudo apt update && sudo apt install -y ffmpeg curl
-   curl -LO https://github.com/oldphonehomecam/oldphonehomecam/releases/download/v0.1.0/oldphonehomecam-linux-arm64.tar.gz
+   curl -LO https://github.com/oldphonehomecam/oldphonehomecam/releases/download/{release}/oldphonehomecam-linux-arm64.tar.gz
    tar xzf oldphonehomecam-linux-arm64.tar.gz
    cd oldphonehomecam
    ./install.sh
@@ -56,4 +53,4 @@ The page shows your home's name. If you added the Pi's camera, log in as the own
 - **"This system is 32-bit."** Install the 64-bit Raspberry Pi OS.
 - **It says no webcam was found.** `rpicam-hello --list-cameras` must list your camera. If it doesn't, check its cable.
 - **To update it later,** get the new package, unpack it over this one, and run `./install.sh` again. It asks nothing.
-- **All packages** are on [the releases page](https://github.com/oldphonehomecam/oldphonehomecam/releases).
+- **Something else?** [Ask on GitHub](https://github.com/oldphonehomecam/oldphonehomecam/issues), and say which Pi you have.

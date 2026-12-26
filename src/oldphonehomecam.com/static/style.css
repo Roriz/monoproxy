@@ -1385,37 +1385,11 @@ figure.shot figcaption {
   color: var(--text-muted);
 }
 
-.device-foot {
-  margin-top: auto;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sp-2);
-}
-
 .device-go {
+  margin-top: auto;
   color: var(--accent);
   font-size: var(--fs-sm);
   font-weight: 600;
-}
-
-.device-next {
-  margin-top: var(--sp-6);
-}
-
-.device-next h2,
-.device-next h3 {
-  font-size: var(--fs-lg);
-  margin-bottom: var(--sp-3);
-}
-
-.device-next ul {
-  margin: 0;
-  padding-left: 1.25rem;
-  display: grid;
-  gap: var(--sp-2);
-  max-width: 46rem;
 }
 
 .gains-title {

@@ -26,10 +26,9 @@ enableGitInfo = true
   # Launch links
   # ---------------------------------------------------------------------------
   repoUrl = 'https://github.com/oldphonehomecam/oldphonehomecam'
+  # The home computer's release that the pages download ({release} in the pages' commands)
+  release = 'v0.1.1'
   issuesUrl = 'https://github.com/oldphonehomecam/oldphonehomecam/issues'
-  # APK download URL (e.g. '/downloads/old-phone-home-cam.apk' or a GitHub release URL).
-  # Leave empty until the APK is published; links fall back to the FAQ entry on the page.
-  apkUrl = ''
   # Stripe Payment Link & Customer Portal — leave empty until ready
   stripePaymentUrl = ''
   stripePortalUrl = ''

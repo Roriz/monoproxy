@@ -1,6 +1,5 @@
 {{ define "main" }}
 {{- $p := .Site.Params -}}
-{{- $apkHref := cond (ne $p.apkUrl "") $p.apkUrl "/install/android/" -}}
 {{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl "#help" -}}
 {{- $contact := $p.contactEmail -}}
 {{- $hasRealEmail := and (ne $contact "") (not (hasPrefix $contact "[")) -}}
@@ -87,7 +86,7 @@
       <div class="hero-actions">
         <button type="button" class="hero-cta" data-copy-prompt>Copy the setup prompt</button>
         <span class="hero-links">
-          <a href="{{ $apkHref }}">Get the Android app</a>
+          <a href="/install/">See what you can use</a>
           <span class="hero-sep" aria-hidden="true">·</span>
           <a href="#cloud">Or let me run it: $5/month</a>
         </span>
@@ -115,7 +114,7 @@
 
       <div class="dock-timeline">
         <div class="hourbar-head">
-          <span class="small strong" data-stage-detail>Kitchen · Recording movement · 10 s pre-roll · screen off</span>
+          <span class="small strong" data-stage-detail>Kitchen · Recording movement · 10 s pre-roll</span>
           <span class="small dock-muted nums" data-hour-readout>14:00 · 2 videos kept</span>
         </div>
         <div class="hourbar-bars" role="group" aria-label="Movement by hour" data-hourbar></div>
@@ -145,7 +144,7 @@
       <h3>Free, on your own computer</h3>
       <ol class="step-list">
         <li>Paste the <a href="#setup">setup prompt</a> into your AI agent, on <a href="/install/home-computer/">a Linux computer</a> that stays on.</li>
-        <li>Open the app on <a href="/install/android/">an old Android phone</a>, or the camera page on <a href="/install/laptop/">any laptop</a>, and press Start. Approve it once.</li>
+        <li>Open your home's page on <a href="/install/android/">an old phone</a> or <a href="/install/laptop/">a laptop</a>, and press Start. Approve it once.</li>
         <li>Watch on any phone or computer at home: live, the day's videos and a recap of each day.</li>
       </ol>
     </div>
@@ -154,7 +153,7 @@
       <h3>With my cloud, no computer needed</h3>
       <ol class="step-list">
         <li>Subscribe: <span class="nums">$5</span> a month, the first month free.</li>
-        <li>Open the app on your old phones and press Start.</li>
+        <li>Open your home's page on your old phones and press Start.</li>
         <li>Watch from anywhere.</li>
       </ol>
     </div>
@@ -176,7 +175,7 @@
         <div class="bar-row">
           <div class="bar-label">
             <span>Movement + 10 s pre-roll</span>
-            <strong class="nums">0.5–0.9 GB/day</strong>
+            <strong class="nums">0.5 to 0.9 GB/day</strong>
           </div>
           <div class="bar-track">
             <span class="bar-fill bar-fill-ours"></span>
@@ -288,40 +287,34 @@
       <thead>
         <tr>
           <th scope="col"><span class="sr-only">Benefit</span></th>
-          <th scope="col">Android app</th>
-          <th scope="col">Browser page</th>
+          <th scope="col">A phone or laptop, in the browser</th>
           <th scope="col">Webcam on the home computer</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <th scope="row">To install</th>
-          <td>The app</td>
           <td>Nothing</td>
           <td>Nothing more</td>
         </tr>
         <tr>
           <th scope="row">With the screen off</th>
-          <td>Keeps recording</td>
-          <td>Stops: the page stays open</td>
+          <td>Stops, so leave the page open</td>
           <td>Keeps recording</td>
         </tr>
         <tr>
           <th scope="row">When the Wi-Fi drops</th>
-          <td>Records on, up to <span class="nums">2</span> GB</td>
-          <td>Records on, up to <span class="nums">2</span> GB</td>
+          <td>Keeps recording, up to <span class="nums">2</span> GB</td>
           <td>Doesn't need it</td>
         </tr>
         <tr>
           <th scope="row">After a restart</th>
-          <td>One tap on its notification</td>
           <td>Open the page and press Start</td>
           <td>Starts by itself</td>
         </tr>
         <tr>
           <th scope="row">Good for</th>
-          <td>A shelf, anywhere with a charger</td>
-          <td>A laptop you leave open</td>
+          <td>Any room with a charger</td>
           <td>The computer that's always on</td>
         </tr>
       </tbody>
@@ -333,8 +326,8 @@
   <div class="shot-pair">
     {{- if fileExists "static/images/phone-on-shelf.jpg" }}
     <figure class="shot">
-      <img src="/images/phone-on-shelf.jpg" width="1280" height="720" alt="An old Android phone on a shelf, plugged into its charger, recording with the screen off." decoding="async">
-      <figcaption>An old phone on a shelf, plugged in, recording with the screen off.</figcaption>
+      <img src="/images/phone-on-shelf.jpg" width="1280" height="720" alt="An old Android phone on a shelf, plugged into its charger." decoding="async">
+      <figcaption>An old phone on a shelf, plugged in and pointed at the room.</figcaption>
     </figure>
     {{- end }}
     {{- if fileExists "static/images/laptop-camera.jpg" }}
@@ -365,7 +358,7 @@
 
     <div class="terminal-body">
       <pre class="terminal-code" id="setup-prompt" data-pane="agent">Set up Old Phone Home Cam on this Linux computer as my home camera hub. Clone {{ $p.repoUrl }} and follow "Setting up a home" in its AGENTS.md, step by step.</pre>
-      <pre class="terminal-code" id="manual-cmd" data-pane="manual" hidden>curl -LO {{ $p.repoUrl }}/releases/download/v0.1.0/oldphonehomecam-linux-x86_64.tar.gz
+      <pre class="terminal-code" id="manual-cmd" data-pane="manual" hidden>curl -LO {{ $p.repoUrl }}/releases/download/{{ $p.release }}/oldphonehomecam-linux-x86_64.tar.gz
 tar xzf oldphonehomecam-linux-x86_64.tar.gz
 cd oldphonehomecam
 ./install.sh</pre>
@@ -492,17 +485,17 @@ cd oldphonehomecam
         </tr>
         <tr>
           <th scope="row">Watch from anywhere</th>
-          <td><span class="muted" aria-hidden="true">—</span><span class="sr-only">Not included</span></td>
+          <td><span class="muted">No</span></td>
           <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
         </tr>
         <tr>
           <th scope="row">No computer needed</th>
-          <td><span class="muted" aria-hidden="true">—</span><span class="sr-only">Not included</span></td>
+          <td><span class="muted">No</span></td>
           <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
         </tr>
         <tr>
           <th scope="row">A copy away from home</th>
-          <td><span class="muted" aria-hidden="true">—</span><span class="sr-only">Not included</span></td>
+          <td><span class="muted">No</span></td>
           <td class="col-ours"><span class="check-mark" aria-hidden="true">✓</span>, up to <span class="nums">180</span> days</td>
         </tr>
         <tr class="plan-cta-row">
@@ -569,7 +562,7 @@ cd oldphonehomecam
     <div class="faq-list">
       <article class="faq-item">
         <h4>Can I use an old phone as a security camera?</h4>
-        <p>Yes. Any Android phone from Android 10 on runs the app. Leave it on its charger, point it at the room and press Start. It records with the screen off.</p>
+        <p>Yes. <a href="/install/android/">Open your home's page on it</a> and press Start. Leave it on its charger, pointed at the room, with the page open.</p>
       </article>
       <article class="faq-item">
         <h4>Can I turn an old laptop into a security camera?</h4>
@@ -577,15 +570,15 @@ cd oldphonehomecam
       </article>
       <article class="faq-item">
         <h4>Does it work on an iPhone?</h4>
-        <p>To watch, yes, from iOS <span class="nums">17.1</span>. As a camera it needs iOS <span class="nums">26</span>, with the page open and the screen on, and <a href="/install/iphone/">I haven't tried one yet</a>. There's no iPhone app.</p>
+        <p>Yes, in Safari. You can watch from iOS <span class="nums">17.1</span>, and <a href="/install/iphone/">use it as a camera</a> from iOS <span class="nums">26</span>, with the page open and the screen on.</p>
       </article>
       <article class="faq-item">
         <h4>Which computer can be the home computer?</h4>
-        <p><a href="/install/home-computer/">Linux</a>, for now, on a PC or <a href="/install/raspberry-pi/">a Raspberry Pi</a>. Windows comes next. Or skip it with the cloud, when it opens.</p>
+        <p>One with <a href="/install/home-computer/">Linux</a>: an old laptop, a mini PC or <a href="/install/raspberry-pi/">a Raspberry Pi</a>. Your other computers can be cameras, and watch.</p>
       </article>
       <article class="faq-item" id="where-android-app">
-        <h4>Where's the Android app?</h4>
-        <p>In a private test on Google Play. I'll link it here when it opens to everyone. Until then, <a href="/install/android/#until-the-app-is-out">use the phone's browser</a>.</p>
+        <h4>Do I need an app on the phone?</h4>
+        <p>No, the phone's browser is enough. An app that also records with the screen off is coming to Google Play.</p>
       </article>
     </div>
   </section>
@@ -610,15 +603,15 @@ cd oldphonehomecam
       </article>
       <article class="faq-item">
         <h4>Does it know what moved?</h4>
-        <p>No. It finds movement, not what moved, so a TV in view records like movement. Point cameras away from screens.</p>
+        <p>Yes, if you turn it on for a camera. It marks videos with Person, Pet, Bird or Vehicle. Your home computer does the looking, so your pictures stay there. It misses some, and it still records everything that moves, a TV included, so point cameras away from screens.</p>
       </article>
       <article class="faq-item">
         <h4>Will it send me alerts?</h4>
-        <p>Not to your phone yet. The page tells you when a camera is offline or something needs attention.</p>
+        <p>No. The page tells you when a camera is offline or something needs attention.</p>
       </article>
       <article class="faq-item">
         <h4>Does it record sound?</h4>
-        <p>No. Cameras never use their microphone. You can talk through one, but you can't listen yet.</p>
+        <p>No. Cameras never use their microphone. You can talk through one, but not listen.</p>
       </article>
     </div>
   </section>
@@ -660,7 +653,7 @@ cd oldphonehomecam
       </article>
       <article class="faq-item">
         <h4>Is it really free, or do I need a subscription?</h4>
-        <p>It's free at home, with no subscription. The home computer, the Android app and the web app (watching and the camera page) are open source (AGPL-3.0) and stay free. The cloud is for watching from anywhere, a copy away from home, or not running a computer at all. That's what I earn from.</p>
+        <p>It's free at home, with no subscription. The home computer and the web app (watching and the camera page) are open source (AGPL-3.0) and stay free. The cloud is for watching from anywhere, a copy away from home, or not running a computer at all. That's what I earn from.</p>
       </article>
     </div>
   </section>
@@ -753,7 +746,7 @@ cd oldphonehomecam
         device: '· Android 11 on charger',
         clock: '14:18:04 · 1080p',
         storage: '0.3 GB today',
-        detail: 'Kitchen · Recording movement · 10 s pre-roll · screen off',
+        detail: 'Kitchen · Recording movement · 10 s pre-roll',
         hours: [0,0,0,0,0,0,0,1,2,0,0,0,1,0,2,0,-1,-1,-1,-1,-1,-1,-1,-1],
         defaultHour: 14
       },

@@ -3,7 +3,6 @@ title: "A second computer, as a spare"
 heading: "Add a spare home computer"
 description: "Add a second Linux computer to your home. It keeps a copy of all the video and takes over in about 30 seconds when the main one is off."
 job: home
-status: works
 icon: copies
 weight: 30
 gain: "Keeps a copy of everything and takes over in about 30 seconds when the main one is off."
@@ -12,9 +11,9 @@ If one computer breaks or gets unplugged, the other one carries on.
 
 ## What you get
 
-- **A second copy** of every video, picture and setting.
-- **It takes over by itself** in about 30 seconds when the main computer is off. Cameras move to it and back.
-- **Nothing to manage.** When the main one returns, it catches up first and then takes its place again.
+- A second copy of every video, picture and setting.
+- When the main computer is off, the spare takes over in about 30 seconds, and the cameras move to it.
+- When the main one is back it catches up first, then takes its place again. You don't have to do anything.
 
 ## What you need
 

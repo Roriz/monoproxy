@@ -3,7 +3,6 @@ title: "A Linux computer"
 heading: "Install the home computer on Linux"
 description: "Turn an old laptop or a mini PC with Linux into the computer that keeps your home cameras' video. With an AI coding agent, or by hand with a ready-made package."
 job: home
-status: works
 icon: computer
 weight: 10
 gain: "Keeps all your video in your house, free, and works without the internet. An old laptop is enough."
@@ -12,10 +11,10 @@ The home computer keeps the video, serves the page your family opens, and makes 
 
 ## What you get
 
-- **Your video stays in your house,** as plain files in folders by camera and by day.
-- **No subscription.** Recording, live view and recaps are free, for as many cameras as the computer and its disk can take.
-- **It works without the internet.** Recording and watching at home need only your Wi-Fi.
-- **It looks after itself.** It starts again after a restart, and deletes the oldest video first when space runs low.
+- Your video stays in your house, as plain files in folders by camera and by day.
+- Recording, live view and recaps are free, for as many cameras as the computer and its disk can take.
+- Recording and watching at home need only your Wi-Fi, so they work when the internet is down.
+- It starts again after a restart, and deletes the oldest video first when space runs low.
 
 ## What you need
 
@@ -35,11 +34,11 @@ It asks for the home's name and where to keep the video, and installs what's mis
 
 ## Or by hand
 
-This takes the ready-made package, which is a test version for now. It's for Debian 12, Ubuntu 24.04 or anything newer:
+On Debian 12, Ubuntu 24.04 or anything newer, get the ready-made package:
 
 ```sh
 sudo apt update && sudo apt install -y ffmpeg curl
-curl -LO https://github.com/oldphonehomecam/oldphonehomecam/releases/download/v0.1.0/oldphonehomecam-linux-x86_64.tar.gz
+curl -LO https://github.com/oldphonehomecam/oldphonehomecam/releases/download/{release}/oldphonehomecam-linux-x86_64.tar.gz
 tar xzf oldphonehomecam-linux-x86_64.tar.gz
 cd oldphonehomecam
 ./install.sh

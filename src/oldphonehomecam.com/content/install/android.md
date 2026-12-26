@@ -1,53 +1,45 @@
 ---
 title: "An Android phone or tablet"
 heading: "Use an old Android phone as a camera"
-description: "Install the Old Phone Home Cam app on an old Android phone. It records with the screen off and keeps recording when the Wi-Fi drops. Android 10 and later."
+description: "Turn an old Android phone into a home security camera from its browser. It records what moves and keeps recording when the Wi-Fi drops."
 job: camera
-status: test
 icon: phone
 weight: 10
-gain: "The best camera you already own: it records with the screen off, and keeps going when the Wi-Fi drops."
+gain: "The one in your drawer. Put it on a shelf, plug it in, open a page and press Start."
 image: phone-on-shelf.jpg
-imageAlt: "An old Android phone on a shelf, plugged into its charger, recording with the screen off."
+imageAlt: "An old Android phone on a shelf, plugged into its charger."
 ---
-**The app is in a private test on Google Play.** I'll link it here when it opens to everyone. Until then, [use the phone's browser](#until-the-app-is-out).
+Take the phone out of the drawer, open your home's page on it and press Start. It's a camera now.
 
-## What you get with the app
+## What you get
 
-- **It records with the screen off.** A notification stays while it records, with a button to stop it.
-- **Nothing is lost when the Wi-Fi drops.** It keeps up to 2 GB on the phone and sends it when the home is back.
-- **It finds your home by itself** on the Wi-Fi. You type only the camera's name.
-- **It tells you what's wrong:** a low battery, too much heat, or another app using the camera.
+- Full quality while something moves, with the 10 seconds before it, and a picture a minute the rest of the time.
+- If the Wi-Fi drops it keeps recording, up to 2 GB, and sends it all when it's back.
+- You can talk to your pet through the phone's speaker.
+- It tells you when something needs a hand, like a low battery or too much heat.
 
 ## What you need
 
-- A phone or tablet with **Android 10 or later**. Android 8 and 9 come with the next version.
-- Its charger. On battery it records at a lower quality.
+- An Android phone or tablet with Chrome, kept up to date.
+- Its charger. The screen stays on, and on battery it records at a lower quality.
 - [A home computer](/install/home-computer/) on the same Wi-Fi.
 
-## Install it
+## Set it up
 
-1. Install the app from Google Play and open it on your home Wi-Fi. It says "Found" and your home's name.
-2. Name the camera by where it is, like "Front door".
-3. Press **Start camera**, and choose **While using the app** when Android asks for the camera.
+1. In Chrome on the phone, open your home's address, like `http://192.168.1.10:8766/`.
+2. Choose **Use this device as a camera**, and tap **Allow while visiting the site** when Chrome asks for the camera.
+3. Name it by where it is, like "Front door", and press **Start camera**.
 4. On your home's page, log in as the owner and approve the new camera.
-5. If the app says Android may stop it to save battery, tap **Open the battery list** and choose **Don't optimize** for it.
-6. Put the phone on its side, plug it in and point it at the room.
+5. Put the phone on its side, plug it in and point it at the room. Leave the page open, in front.
 
 ## Check that it works
 
-Walk past the camera. The app says "Recording a video", and the video shows on your home's page. Turn the screen off: it keeps recording.
-
-## Until the app is out {#until-the-app-is-out}
-
-The camera page is for phones too, while it's open and the screen is on. I've checked it in Chrome on computers, not on a phone yet:
-
-1. In Chrome on the phone, open your home's address, like `http://192.168.1.10:8766/`.
-2. Choose **Use this device as a camera**, name it, press **Start camera** and allow the camera.
-3. Approve it on your home's page, and leave the phone plugged in.
+Walk past the camera. The phone says "Recording a video", and the video shows on your home's page.
 
 ## If something's wrong
 
-- **It can't find your home.** Check that the phone isn't on a guest Wi-Fi, then type the home's address in the app.
-- **The phone restarted.** Tap its notification to start the camera again. Android doesn't let a camera start by itself.
-- **The picture is sideways.** On your home's page, open the camera's settings and fix it under "Picture".
+- **The phone can't open the address.** Check that it isn't on a guest Wi-Fi or on mobile data.
+- **The camera stopped.** The page was closed or the screen was locked. Open it again and press **Start camera**.
+- **"This browser couldn't make the video."** Update Chrome from the Play Store and try again.
+
+An app that also records with the screen off is coming to Google Play.

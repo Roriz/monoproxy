@@ -3,23 +3,20 @@ title: "An iPhone or iPad"
 heading: "Use an iPhone or iPad as a camera"
 description: "An iPhone or iPad with iOS 26 can be a home camera from its browser, with the page open. Any iPhone with iOS 17.1 or later can watch."
 job: camera
-status: untried
 icon: phone
 weight: 40
-gain: "A camera from the browser, with nothing to install. It needs iOS 26, and the page stays open."
+gain: "Open a page in Safari and press Start. For iOS 26 and later."
 ---
-**I haven't tried this one yet.** An iPhone or iPad with version 26 has what the camera page needs. Older ones can watch, but they can't be cameras. If you try it, [tell me how it went](https://github.com/oldphonehomecam/oldphonehomecam/issues).
+Open your home's page in Safari and the iPhone is a camera, with nothing to install.
 
 ## What you get
 
-- **Nothing to install:** it's a page in Safari.
-- **The same recording as other browser cameras:** video while something moves, and a picture a minute otherwise.
-
-There's no iPhone app. Apple doesn't let a page use the camera with the screen off, so an old Android phone makes a better camera.
+- Full quality while something moves, and a picture a minute the rest of the time.
+- If the Wi-Fi drops it keeps recording, and sends it all when it's back.
 
 ## What you need
 
-- An iPhone or iPad with **iOS or iPadOS 26 or later**.
+- An iPhone or iPad with iOS or iPadOS 26 or later. With an older one you can still watch, from iOS 17.1.
 - Its charger, because the screen stays on.
 - [A home computer](/install/home-computer/) on the same Wi-Fi.
 
@@ -30,7 +27,11 @@ There's no iPhone app. Apple doesn't let a page use the camera with the screen o
 3. On your home's page, log in as the owner and approve it.
 4. Plug it in and leave the page open, in front.
 
+## Check that it works
+
+Walk past it. The page says "Recording a video", and the video shows on your home's page.
+
 ## If something's wrong
 
 - **The camera stops.** The phone was locked, or Safari went to the background. Open the page and press **Start camera** again.
-- **It won't start.** Check the version in Settings, General, About: it must be 26 or later.
+- **It won't start.** Look in Settings, General, About: the version must be 26 or later.

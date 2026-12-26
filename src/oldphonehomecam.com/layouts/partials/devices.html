@@ -18,20 +18,9 @@
         <a class="device-name" href="{{ .RelPermalink }}">{{ .Title }}</a>
       </div>
       <p>{{ .Params.gain }}</p>
-      <div class="device-foot">
-        {{ partial "device-status.html" .Params.status }}
-        <span class="device-go" aria-hidden="true">See the steps ›</span>
-      </div>
+      <span class="device-go" aria-hidden="true">See the steps ›</span>
     </li>
     {{- end }}
   </ul>
 </section>
 {{- end }}
-<div class="panel device-next">
-  {{ printf `<%s>Coming next</%s>` $h $h | safeHTML }}
-  <ul>
-    <li><strong>Android 8 and 9, and Amazon Fire tablets.</strong> Written, and waiting for a try on real ones.</li>
-    <li><strong>Wi-Fi cameras you already own,</strong> the kind that work with RTSP or ONVIF. The home computer will record them.</li>
-    <li><strong>Windows as the home computer.</strong> Today a Windows PC can be a camera, from its browser.</li>
-  </ul>
-</div>

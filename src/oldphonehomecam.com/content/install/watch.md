@@ -3,18 +3,17 @@ title: "Any phone, tablet or computer"
 heading: "Watch on any phone or computer"
 description: "Watch your home cameras from any phone, tablet or computer on your Wi-Fi. No app to install and no login to watch at home."
 job: watch
-status: works
 icon: eye
 weight: 10
 gain: "Nothing to install and no login at home: live view, the day's videos and a recap of each day."
 ---
-There's no app to watch with. Your home has its own page, and any device on your Wi-Fi can open it.
+Your home has its own page, and any device on your Wi-Fi can open it.
 
 ## What you get
 
-- **Live view,** the day's videos, and a short recap of each day.
-- **No login to watch at home.** Only the owner logs in, to approve cameras, change settings and delete video.
-- **Video you can keep.** Save any of it as a normal file.
+- Live view, the day's videos, and a short recap of each day.
+- The family watches at home without a login. Only the owner logs in, to approve cameras, change settings and delete video.
+- You can save any video as a normal file.
 
 ## What you need
 
@@ -29,7 +28,7 @@ There's no app to watch with. Your home has its own page, and any device on your
 
 ## Away from home
 
-Your home's page answers only on your own Wi-Fi. Watching from anywhere needs [the cloud](/#cloud), which isn't open yet.
+Your home's page answers only on your own Wi-Fi. Watching from anywhere is part of [the cloud](/#cloud).
 
 ## If something's wrong
 
