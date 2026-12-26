@@ -3,7 +3,7 @@ title: "Privacy Policy"
 description: "How Old Phone Home Cam handles data for free home names, the optional cloud plan, the website, and the apps."
 ---
 
-Last updated: {{< param "legalDate" >}}
+Last updated: {{< param "privacyDate" >}}
 
 **In short:**
 - With the free services, your video stays on your own computer. My server only gives your home a free secure address. For that it keeps a random id and a hash of a secret, never video.
@@ -64,6 +64,8 @@ The cloud plan either keeps a copy of your home, or runs your home for you (your
 - **day recaps:** a picture of the day's moments and a video of up to 45 seconds. The daily summary email has that picture in it, never the video. You can turn the email off in Settings or with the link in it. Deleting a video can't take its picture back from an email already sent.
 
 If you keep a copy of your own home, it sends my server the pictures, records and recaps even when you keep video only at home. That way you can browse your history from anywhere. Full video comes to my server only if you choose "Server" as a place to keep it. Live view, and clips kept at home, pass through my server to you and aren't stored.
+
+**Your voice,** when you talk through a camera: what you say, up to 30 seconds at a time, passes through my server to the camera, which plays it. Neither of them stores it. At home on your own computer, it doesn't reach me at all.
 
 **Your account and your home** (I decide):
 

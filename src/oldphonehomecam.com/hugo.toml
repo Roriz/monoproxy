@@ -41,6 +41,7 @@ enableGitInfo = true
   operatorName = 'Radamés Roriz (ENRICH DESENVOLVIMENTO DE SOFTWARES LTDA., CNPJ 65.786.669/0001-04)'
   country = 'Brazil'
   legalDate = 'December 24, 2026'
+  privacyDate = 'December 26, 2026'
   emailProvider = 'Resend (United States)'
   mailboxProvider = 'Google Workspace (United States)'
   backupRule = 'Rolling server backups are overwritten automatically after about a week'

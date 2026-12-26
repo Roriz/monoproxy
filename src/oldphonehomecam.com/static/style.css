@@ -332,6 +332,11 @@ a.button.secondary {
   color: var(--text);
 }
 
+button:disabled:not(.hbar-col) {
+  opacity: 0.55;
+  cursor: default;
+}
+
 @media (hover: hover) and (pointer: fine) {
   button:not(:disabled):hover,
   a.button:hover {
@@ -1663,6 +1668,16 @@ thead th.col-ours {
 }
 
 /* 9. Questions */
+.faq-group + .faq-group {
+  margin-top: var(--sp-7);
+}
+
+.faq-title {
+  font-size: var(--fs-lg);
+  color: var(--accent);
+  margin: 0 0 var(--sp-3);
+}
+
 .faq-list {
   display: grid;
   gap: var(--sp-4);
@@ -1678,25 +1693,13 @@ thead th.col-ours {
 }
 
 .faq-item {
-  padding-bottom: var(--sp-4);
-  border-bottom: 1px solid var(--border);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--border);
 }
 
-.faq-item:last-child {
-  border-bottom: 0;
-  padding-bottom: 0;
-}
-
-@media (min-width: 52rem) {
-  .faq-item:nth-last-child(2) {
-    border-bottom: 0;
-    padding-bottom: 0;
-  }
-}
-
-.faq-item h3 {
+.faq-item h4 {
   font-size: var(--fs-md);
-  margin-bottom: var(--sp-1);
+  margin: 0 0 var(--sp-1);
 }
 
 .faq-item p {
