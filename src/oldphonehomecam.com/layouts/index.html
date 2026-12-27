@@ -88,7 +88,7 @@
         <span class="hero-links">
           <a href="/install/">See what you can use</a>
           <span class="hero-sep" aria-hidden="true">·</span>
-          <a href="#cloud">Or let me run it: $5/month, coming soon</a>
+          <a href="#cloud">Or let me run it: $3/month, coming soon</a>
         </span>
         <span class="copy-status hero-status" role="status" aria-live="polite" data-copy-status></span>
         <p class="hero-hint">Paste it into Claude Code, Codex or any AI coding agent, on a Linux computer that stays on.</p>
@@ -152,7 +152,7 @@
     <div class="panel">
       <h3>With my cloud, no computer needed</h3>
       <ol class="step-list">
-        <li>Subscribe: <span class="nums">$5</span> a month, the first month free.</li>
+        <li>Subscribe: <span class="nums">$3</span> a month or <span class="nums">$29</span> a year, the first month free.</li>
         <li>Open your home's page on your old phones and press Start.</li>
         <li>Watch from anywhere.</li>
       </ol>
@@ -422,13 +422,13 @@ cd oldphonehomecam
         </tr>
         <tr>
           <th scope="row">Paid</th>
-          <td class="col-ours nums">$5/month per home, all cameras (coming soon)</td>
+          <td class="col-ours nums">$3/month or $29/year per home, all cameras (coming soon)</td>
           <td class="nums">$4.99/month one camera, $9.99 all cameras at one place</td>
           <td class="nums">$5.99/month up to 4 cameras, more with Plus</td>
         </tr>
         <tr>
           <th scope="row">Video kept in the cloud</th>
-          <td class="col-ours nums">Up to 180 days</td>
+          <td class="col-ours nums">Up to 180 days, within 100 GB</td>
           <td class="nums">Up to 180 days</td>
           <td class="nums">14 or 30 days (by plan)</td>
         </tr>
@@ -473,7 +473,7 @@ cd oldphonehomecam
     </div>
     <div class="ledger-box ledger-box-cloud">
       <div class="ledger-kicker">Cloud</div>
-      <div class="ledger-price nums">$5<span class="ledger-unit">/month per home · first month free</span></div>
+      <div class="ledger-price nums">$3<span class="ledger-unit">/month per home · or $29/year · first month free</span></div>
     </div>
   </div>
 
@@ -483,7 +483,7 @@ cd oldphonehomecam
         <tr>
           <th scope="col"><span class="sr-only">Capability</span></th>
           <th scope="col"><strong>Free</strong>, open source</th>
-          <th scope="col" class="col-ours"><strong>Cloud</strong>, <span class="nums">$5</span>/month per home</th>
+          <th scope="col" class="col-ours"><strong>Cloud</strong>, <span class="nums">$3</span>/month per home</th>
         </tr>
       </thead>
       <tbody>
@@ -515,7 +515,12 @@ cd oldphonehomecam
         <tr>
           <th scope="row">A copy away from home</th>
           <td><span class="muted">No</span></td>
-          <td class="col-ours"><span class="check-mark" aria-hidden="true">✓</span>, up to <span class="nums">180</span> days</td>
+          <td class="col-ours"><span class="check-mark" aria-hidden="true">✓</span>, <span class="nums">100</span> GB, kept up to <span class="nums">180</span> days</td>
+        </tr>
+        <tr>
+          <th scope="row">More room</th>
+          <td>As much as your disk holds</td>
+          <td class="col-ours"><span class="nums">$2</span>/month for each extra <span class="nums">100</span> GB</td>
         </tr>
         <tr class="plan-cta-row">
           <th scope="row"><span class="sr-only">Start</span></th>
@@ -553,15 +558,16 @@ cd oldphonehomecam
     </div>
 
     <div class="plan-card plan-card-cloud">
-      <h3>Cloud, <span class="nums">$5</span>/month per home</h3>
-      <p class="plan-card-price nums">$5<span class="small muted">/month · first month free</span></p>
+      <h3>Cloud, <span class="nums">$3</span>/month per home</h3>
+      <p class="plan-card-price nums">$3<span class="small muted">/month or $29/year · first month free</span></p>
       <ul class="plan-features">
         <li>Record and keep video on your computer, or with me</li>
         <li><span class="check-mark" aria-hidden="true">✓</span> Watch at home, live view, recaps</li>
         <li><span class="check-mark" aria-hidden="true">✓</span> A secure address for your home</li>
         <li><span class="check-mark" aria-hidden="true">✓</span> Watch from anywhere</li>
         <li><span class="check-mark" aria-hidden="true">✓</span> No computer needed</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> A copy away from home, up to <span class="nums">180</span> days</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> A copy away from home: <span class="nums">100</span> GB, kept up to <span class="nums">180</span> days</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> More room: <span class="nums">$2</span>/month for each extra <span class="nums">100</span> GB</li>
       </ul>
       <div class="plan-card-cta">
         {{ if ne $p.stripePaymentUrl "" }}<a class="button" href="{{ $p.stripePaymentUrl }}" rel="noopener">Start the free month</a>{{ else }}<button type="button" disabled>Coming soon</button>{{ end }}
