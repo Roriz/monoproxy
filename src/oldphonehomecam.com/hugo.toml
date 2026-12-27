@@ -32,6 +32,9 @@ enableGitInfo = true
   # Stripe Payment Link & Customer Portal — leave empty until ready
   stripePaymentUrl = ''
   stripePortalUrl = ''
+  # Google Play listing and free outside-watching link page — empty: the fake doors in content/join
+  androidAppUrl = ''
+  outsideUrl = ''
 
   # ---------------------------------------------------------------------------
   # Contact & legal parameters (used across the landing page, /privacy/, /terms/)

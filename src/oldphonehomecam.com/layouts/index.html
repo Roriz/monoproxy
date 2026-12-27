@@ -1,6 +1,10 @@
 {{ define "main" }}
 {{- $p := .Site.Params -}}
 {{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl "#help" -}}
+{{- /* Fake doors (content/join) until the real addresses exist: TODO.md in the server repo */ -}}
+{{- $signup := cond (ne $p.stripePaymentUrl "") $p.stripePaymentUrl "/join/cloud/" -}}
+{{- $android := cond (ne $p.androidAppUrl "") $p.androidAppUrl "/join/android/" -}}
+{{- $outside := cond (ne $p.outsideUrl "") $p.outsideUrl "/join/outside/" -}}
 {{- $contact := $p.contactEmail -}}
 {{- $hasRealEmail := and (ne $contact "") (not (hasPrefix $contact "[")) -}}
 
@@ -88,7 +92,7 @@
         <span class="hero-links">
           <a href="/install/">See what you can use</a>
           <span class="hero-sep" aria-hidden="true">·</span>
-          <a href="#cloud">Or let me run it: $3/month, coming soon</a>
+          <a href="#cloud">Or let me run it: $3/month</a>
         </span>
         <span class="copy-status hero-status" role="status" aria-live="polite" data-copy-status></span>
         <p class="hero-hint">Paste it into Claude Code, Codex or any AI coding agent, on a Linux computer that stays on.</p>
@@ -422,7 +426,7 @@ cd oldphonehomecam
         </tr>
         <tr>
           <th scope="row">Paid</th>
-          <td class="col-ours nums">$3/month or $29/year per home, all cameras (coming soon)</td>
+          <td class="col-ours nums">$3/month or $29/year per home, all cameras</td>
           <td class="nums">$4.99/month one camera, $9.99 all cameras at one place</td>
           <td class="nums">$5.99/month up to 4 cameras, more with Plus</td>
         </tr>
@@ -440,7 +444,7 @@ cd oldphonehomecam
         </tr>
         <tr>
           <th scope="row">Watch from outside the home</th>
-          <td class="col-ours">With the cloud</td>
+          <td class="col-ours">Live, free; recordings with the cloud</td>
           <td>Yes</td>
           <td>Yes</td>
         </tr>
@@ -504,7 +508,7 @@ cd oldphonehomecam
         </tr>
         <tr>
           <th scope="row">Watch from anywhere</th>
-          <td><span class="muted">No</span></td>
+          <td><a href="{{ $outside }}">Live, free</a></td>
           <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
         </tr>
         <tr>
@@ -532,7 +536,7 @@ cd oldphonehomecam
           </td>
           <td class="col-ours">
             <div class="plan-cta-stack">
-              {{ if ne $p.stripePaymentUrl "" }}<a class="button" href="{{ $p.stripePaymentUrl }}" rel="noopener">Start the free month</a>{{ else }}<button type="button" disabled>Coming soon</button>{{ end }}
+              <a class="button" href="{{ $signup }}">Start the free month</a>
               <span class="copy-status" aria-hidden="true"></span>
             </div>
           </td>
@@ -550,6 +554,7 @@ cd oldphonehomecam
         <li>Record and keep video on your computer</li>
         <li><span class="check-mark" aria-hidden="true">✓</span> Watch at home, live view, recaps</li>
         <li><span class="check-mark" aria-hidden="true">✓</span> A secure address for your home</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> <a href="{{ $outside }}">Watch live from anywhere</a></li>
       </ul>
       <div class="plan-card-cta">
         <button type="button" class="secondary" data-copy-prompt>Copy the setup prompt</button>
@@ -570,7 +575,7 @@ cd oldphonehomecam
         <li><span class="check-mark" aria-hidden="true">✓</span> More room: <span class="nums">$2</span>/month for each extra <span class="nums">100</span> GB</li>
       </ul>
       <div class="plan-card-cta">
-        {{ if ne $p.stripePaymentUrl "" }}<a class="button" href="{{ $p.stripePaymentUrl }}" rel="noopener">Start the free month</a>{{ else }}<button type="button" disabled>Coming soon</button>{{ end }}
+        <a class="button" href="{{ $signup }}">Start the free month</a>
       </div>
     </div>
   </div>
@@ -607,7 +612,7 @@ cd oldphonehomecam
       </article>
       <article class="faq-item" id="where-android-app">
         <h4>Do I need an app on the phone?</h4>
-        <p>No, the phone's browser is enough. An app that also records with the screen off is coming to Google Play.</p>
+        <p>No, the phone's browser is enough. To record with the screen off, <a href="{{ $android }}">get the app on Google Play</a>.</p>
       </article>
     </div>
   </section>
@@ -633,6 +638,10 @@ cd oldphonehomecam
       <article class="faq-item">
         <h4>Does it know what moved?</h4>
         <p>Yes, if you turn it on for a camera. It marks videos with Person, Pet, Bird or Vehicle. Your home computer does the looking, so your pictures stay there. It misses some, and it still records everything that moves, a TV included, so point cameras away from screens.</p>
+      </article>
+      <article class="faq-item">
+        <h4>Can I watch from outside my home?</h4>
+        <p>Yes. Live view from anywhere is free: <a href="{{ $outside }}">link your home</a>. Watching recordings from outside, and a copy away from home, come with the cloud.</p>
       </article>
       <article class="faq-item">
         <h4>Will it send me alerts?</h4>

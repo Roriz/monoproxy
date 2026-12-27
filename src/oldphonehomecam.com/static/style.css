@@ -1996,3 +1996,8 @@ thead th.col-ours {
     display: none;
   }
 }
+
+/* A fake door's one action (content/join) */
+.door-cta {
+  margin: var(--sp-5) 0;
+}

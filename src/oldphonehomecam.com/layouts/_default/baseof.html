@@ -8,6 +8,9 @@
   <title>{{ $pageTitle }}</title>
   <meta name="description" content="{{ $pageDesc }}">
   <link rel="canonical" href="{{ .Permalink }}">
+  {{- if .Params.noindex }}
+  <meta name="robots" content="noindex">
+  {{- end }}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:site_name" content="{{ .Site.Params.siteName }}">
   <meta property="og:title" content="{{ $pageTitle }}">

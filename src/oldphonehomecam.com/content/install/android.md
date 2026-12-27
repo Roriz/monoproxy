@@ -42,4 +42,4 @@ Walk past the camera. The phone says "Recording a video", and the video shows on
 - **The camera stopped.** The page was closed or the screen was locked. Open it again and press **Start camera**.
 - **"This browser couldn't make the video."** Update Chrome from the Play Store and try again.
 
-An app that also records with the screen off is coming to Google Play.
+To record with the screen off, [get the app on Google Play](/join/android/).
