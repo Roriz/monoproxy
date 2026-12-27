@@ -20,7 +20,7 @@ enableGitInfo = true
   # Search metadata (from homecam/docs/design/07-landing.md)
   siteName = 'Old Phone Home Cam'
   homeTitle = 'Old Phone Home Cam: turn old phones into free home security cameras'
-  description = 'Turn the old Android phones and laptops in your drawer into home security cameras. They keep only what moves, and your video stays at home. Free and open source, or $5 a month and I run it for you.'
+  description = 'Turn the old Android phones and laptops in your drawer into home security cameras that keep only what moves. Free and open source, no ads, and every recording stays in your house.'
 
   # ---------------------------------------------------------------------------
   # Launch links

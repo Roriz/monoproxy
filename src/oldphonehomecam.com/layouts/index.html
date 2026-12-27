@@ -80,15 +80,15 @@
         <span class="dot dot-ok" aria-hidden="true"></span>
         <span>All good · 3 cameras · Home Wi-Fi</span>
       </div>
-      <h1 id="hero-title">Your old phones are home cameras now.</h1>
-      <p class="hero-lead">Turn the old Android phones and laptops in your drawer into security cameras that keep only what moves. Free and open source, and your video stays in your house.</p>
+      <h1 id="hero-title">Your old phones are home cameras. Your recordings stay yours.</h1>
+      <p class="hero-lead">Turn the old Android phones and laptops in your drawer into security cameras that keep only what moves. Free and open source, with no ads: every recording is yours to watch, and your video stays in your house.</p>
 
       <div class="hero-actions">
         <button type="button" class="hero-cta" data-copy-prompt>Copy the setup prompt</button>
         <span class="hero-links">
           <a href="/install/">See what you can use</a>
           <span class="hero-sep" aria-hidden="true">·</span>
-          <a href="#cloud">Or let me run it: $5/month</a>
+          <a href="#cloud">Or let me run it: $5/month, coming soon</a>
         </span>
         <span class="copy-status hero-status" role="status" aria-live="polite" data-copy-status></span>
         <p class="hero-hint">Paste it into Claude Code, Codex or any AI coding agent, on a Linux computer that stays on.</p>
@@ -168,7 +168,7 @@
     <li class="bento-item bento-wide">
       <div class="bento-wide-copy">
         <strong>It keeps movement, not hours of an empty room.</strong>
-        <p>Full quality while something moves, with the <span class="nums">10</span> seconds before it, and a picture a minute otherwise. About <span class="nums">0.5</span> to <span class="nums">0.9</span> GB a day per camera, where recording all day takes <span class="nums">5.4</span> GB. Lamps, sunlight and the camera's own brightness changes don't count as movement.</p>
+        <p>Full quality while something moves, with the <span class="nums">10</span> seconds before it, and a picture a minute otherwise. About <span class="nums">0.5</span> to <span class="nums">0.9</span> GB a day per camera, where recording all day takes <span class="nums">5.4</span> GB. Lamps, sunlight and the camera's own brightness changes don't count as movement. Each day also becomes a short recap for each camera.</p>
       </div>
       <div class="bento-visual storage-compare" aria-label="Storage comparison: 0.5 to 0.9 GB a day versus 5.4 GB recording all day">
         <div class="metric-headline nums">~7× smaller</div>
@@ -195,8 +195,8 @@
 
     <!-- Card 2: Local-first topology -->
     <li class="bento-item">
-      <strong>Your video can stay home.</strong>
-      <p>On your own computer it records and you watch without the internet. Nothing leaves the house unless you choose the cloud.</p>
+      <strong>Every recording is yours to watch.</strong>
+      <p>Every camera, every video and each day's recap, free to watch at home, with no ads and no plan to buy. Nothing leaves the house unless you choose the cloud.</p>
       <div class="bento-visual flow-visual" aria-hidden="true">
         <span class="flow-node">Cameras</span>
         <span class="flow-link">Home Wi-Fi</span>
@@ -244,8 +244,8 @@
     <!-- Card 6: Never fails silently -->
     <li class="bento-item bento-wide bento-compact-row">
       <div class="bento-wide-copy">
-        <strong>A camera never fails silently.</strong>
-        <p>It's recording, or it says why not. Stopping it takes one tap.</p>
+        <strong>Recording is never hidden, and never fails silently.</strong>
+        <p>A phone or laptop shows that it's recording the whole time, and whoever is there can stop it in one tap. If a camera stops, the page says why.</p>
       </div>
       <div class="bento-visual status-demo" aria-hidden="true">
         <span class="pill-ok"><span class="dot dot-ok"></span>Recording</span>
@@ -393,7 +393,7 @@ cd oldphonehomecam
 </section>
 
 <!-- 7. Compared -->
-<!-- Reminder from 07-landing.md: re-verify Ring and Alfred plan cells before launch. -->
+<!-- Checked 2026-12-27 (oldphonehomecam docs/design/work/market). Ring's US plans page geo-redirects: recheck from a US connection. -->
 <section class="section" id="compared" aria-labelledby="compared-title">
   <h2 class="section-title" id="compared-title">Compared</h2>
   <p class="scroll-hint" aria-hidden="true">Scroll sideways to compare all columns →</p>
@@ -412,19 +412,19 @@ cd oldphonehomecam
           <th scope="row">Cameras</th>
           <td class="col-ours">The phones, laptops and Wi-Fi cameras you have</td>
           <td>Ring cameras, bought</td>
-          <td>Phones you have</td>
+          <td>Phones, tablets and computers you have, and Alfred's own cameras</td>
         </tr>
         <tr>
           <th scope="row">Free</th>
-          <td class="col-ours">Everything, on your own computer</td>
-          <td>No recording without a plan</td>
-          <td>Up to 2 cameras</td>
+          <td class="col-ours">Everything at home, every camera, with no ads</td>
+          <td>Live view, alerts and talking; no recording without a plan</td>
+          <td>Up to <span class="nums">2</span> cameras, with ads; watching recordings in the app needs a plan</td>
         </tr>
         <tr>
           <th scope="row">Paid</th>
-          <td class="col-ours nums">$5/month per home, all cameras</td>
+          <td class="col-ours nums">$5/month per home, all cameras (coming soon)</td>
           <td class="nums">$4.99/month one camera, $9.99 all cameras at one place</td>
-          <td class="nums">$35.99/year, up to 4 cameras</td>
+          <td class="nums">$5.99/month up to 4 cameras, more with Plus</td>
         </tr>
         <tr>
           <th scope="row">Video kept in the cloud</th>
@@ -434,9 +434,21 @@ cd oldphonehomecam
         </tr>
         <tr>
           <th scope="row">Where the video can live</th>
-          <td class="col-ours">Your computer, or my cloud</td>
+          <td class="col-ours">Your computer, as plain files, or my cloud</td>
           <td>Ring's cloud</td>
           <td>Alfred's cloud</td>
+        </tr>
+        <tr>
+          <th scope="row">Watch from outside the home</th>
+          <td class="col-ours">With the cloud</td>
+          <td>Yes</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <th scope="row">Alerts</th>
+          <td class="col-ours">No</td>
+          <td>Yes</td>
+          <td>Yes</td>
         </tr>
         <tr>
           <th scope="row">Open source</th>
@@ -447,6 +459,7 @@ cd oldphonehomecam
       </tbody>
     </table>
   </div>
+  <p class="plan-note">US prices, checked on ring.com and alfred.camera on <span class="nums">27</span> December <span class="nums">2026</span>.</p>
 </section>
 
 <!-- 8. Free or cloud (Cumulus ledger header + comparison) -->
@@ -633,6 +646,10 @@ cd oldphonehomecam
         <p>Cameras keep recording on their own, up to <span class="nums">2</span> GB each, and send it all when it's back.</p>
       </article>
       <article class="faq-item">
+        <h4>Is it safe to leave an old phone plugged in all the time?</h4>
+        <p>Yes, with some care. Keep it out of the sun and on a hard surface, and turn on its charge limit if it has one (often called battery protection). If its battery swells or it gets hot, unplug it and stop using it as a camera.</p>
+      </article>
+      <article class="faq-item">
         <h4>What if my home computer breaks?</h4>
         <p>Add a second one as a spare. It keeps a copy of everything and takes over in about <span class="nums">30</span> seconds.</p>
       </article>
@@ -663,7 +680,7 @@ cd oldphonehomecam
       </article>
       <article class="faq-item">
         <h4>Is it really free, or do I need a subscription?</h4>
-        <p>It's free at home, with no subscription. The home computer and the web app (watching and the camera page) are open source (AGPL-3.0) and stay free. The cloud is for watching from anywhere, a copy away from home, or not running a computer at all. That's what I earn from.</p>
+        <p>It's free at home, with no subscription, no ads, and as many cameras as your computer can handle. The home computer and the web app (watching and the camera page) are open source (AGPL-3.0) and stay free. The cloud is for watching from anywhere, a copy away from home, or not running a computer at all. That's what I earn from.</p>
       </article>
     </div>
   </section>
