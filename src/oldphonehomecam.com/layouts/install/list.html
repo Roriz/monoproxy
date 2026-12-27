@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="doc-back">
-  <a href="/">‹ {{ .Site.Params.siteName }}</a>
+  <a href="{{ .Site.Home.RelPermalink }}">{{ T "site_back" (dict "siteName" .Site.Params.siteName) }}</a>
 </div>
 <div class="install-head">
   <h1>{{ .Title }}</h1>

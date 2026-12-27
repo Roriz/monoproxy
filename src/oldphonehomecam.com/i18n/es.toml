@@ -1,0 +1,324 @@
+# Keep named template parameters (for example, {{ .repoUrl }}) and HTML tags intact.
+
+# Site identity and shared page metadata
+site_back = "‹ {{ .siteName }}"
+site_og_image_alt = "Old Phone Home Cam muestra una cocina iluminada por el sol, con un gato dormido sobre una alfombra."
+
+# Home page search metadata
+home_title = "Old Phone Home Cam: usa un celular viejo como cámara de seguridad gratis"
+home_description = "Convierte tus celulares Android viejos y tus laptops viejas en cámaras de seguridad para casa que solo guardan video cuando algo se mueve. Gratis, de código abierto y sin anuncios. Cada grabación se queda en tu casa."
+
+# Header navigation
+nav_skip = "Ir al contenido"
+nav_main = "Menú principal"
+nav_install = "Instalar"
+
+# Footer links and language menu
+footer_contact = '''Contacto ({{ if .hasRealEmail }}<a href="mailto:{{ .contact }}">{{ .contact }}</a>{{ else }}{{ .contact }}{{ end }}: solo para temas legales, de privacidad, de cuenta y de reembolsos)'''
+footer_language_menu = "Idioma"
+footer_code = "Ver el código (AGPL-3.0)"
+footer_help = "Ayuda (incidencias en GitHub)"
+footer_billing = "Facturación"
+footer_privacy = "Privacidad"
+footer_terms = "Condiciones"
+
+# Interactive camera hero
+hero_watch_alt = "La página para ver las cámaras de Old Phone Home Cam muestra tres cámaras de casa, con una abierta en vivo."
+hero_kitchen_video_label = "Cámara de la cocina en vivo. Un gato atigrado se mueve por una cocina de roble iluminada por el sol."
+hero_kitchen_alt = "Vista de la cámara de la cocina. Un gato duerme en una alfombra en una cocina de roble iluminada por el sol."
+hero_hallway_video_label = "Vista de la cámara de la entrada. Las sombras se mueven despacio en la entrada iluminada por el sol."
+hero_hallway_alt = "Vista de la cámara de la entrada. La entrada está vacía e iluminada por el sol, con un banco de roble y una puerta de vidrio."
+hero_yard_video_label = "Vista de la cámara del patio trasero. El sol ilumina la terraza de madera y la brisa mueve los árboles."
+hero_yard_alt = "Vista de la cámara del patio trasero. Se ven una terraza de madera y un jardín iluminados por el sol."
+hero_hud_clock = "14:18:04 · 1080p"
+hero_portal_yard_label = "Cambiar a la cámara del patio trasero por la puerta del patio"
+hero_portal_yard = "Patio trasero ↗"
+hero_portal_hallway_label = "Cambiar a la cámara de la cocina por la puerta interior"
+hero_portal_kitchen = "Cocina ↗"
+hero_portal_yard_kitchen_label = "Cambiar a la cámara de la cocina por la puerta del patio"
+hero_status = "Todo bien · 3 cámaras · Wi-Fi de casa"
+hero_title = "Usa tu celular viejo como cámara de seguridad. Las grabaciones son tuyas."
+hero_lead = "Convierte los celulares Android y las laptops que tienes guardados en cámaras de seguridad que solo guardan video cuando algo se mueve. Es gratis, de código abierto y sin anuncios. Puedes ver todas tus grabaciones y el video se queda en tu casa."
+hero_install = "Mira qué puedes usar"
+hero_cloud = "O déjamelo a mí por US$3 al mes"
+hero_hint = "Pega las instrucciones en Claude Code, Codex o cualquier agente de programación con IA, en una computadora con Linux que se quede encendida."
+hero_switch_label = "Cambiar de cámara"
+hero_view_kitchen = "Ver la cámara de la cocina"
+hero_view_hallway = "Ver la cámara de la entrada"
+hero_view_yard = "Ver la cámara del patio trasero"
+hero_hour_readout = "14:00 · 2 videos guardados"
+hero_movement_label = "Movimiento por hora"
+
+# Origin story
+story_title = "Por qué lo hice"
+story_body = "Durante años usé una app que convertía mi celular en cámara. Cuando volví a pagar la suscripción, habían recortado las funciones del visor del navegador que usaba, incluso en el plan de pago. Así que hice mi propia app para no volver a depender de la otra. Graba mi cocina todos los días desde diciembre de 2026 y es gratis para quien quiera usarla."
+
+# How it works
+how_title = "Cómo funciona"
+how_local_title = "Gratis, en tu propia computadora"
+how_local_setup = '''Pega las <a href="#setup">instrucciones de instalación</a> en tu agente de IA, en <a href="{{ .homeComputer }}">una computadora con Linux</a> que se quede encendida.'''
+how_local_camera = '''Abre la página de tu casa en <a href="{{ .androidInstall }}">un celular viejo</a> o <a href="{{ .laptop }}">una laptop</a> y pulsa Iniciar. Solo tienes que aprobar la cámara una vez.'''
+how_local_watch = "Desde cualquier celular o computadora en casa puedes ver las cámaras en vivo, los videos del día y un resumen de cada día."
+how_cloud_title = "Con mi nube, sin necesidad de una computadora"
+how_cloud_subscribe = '''Suscríbete por <span class="nums">US$3</span> al mes o <span class="nums">US$29</span> al año, con el primer mes gratis.'''
+how_cloud_camera = "Abre la página de tu casa en tus celulares viejos y pulsa Iniciar."
+how_cloud_watch = "Mira las cámaras desde donde estés."
+
+# Product features and examples
+diff_title = "Qué lo hace diferente"
+diff_motion_title = "Guarda lo que se mueve. Te ahorra horas de video de una habitación vacía."
+diff_motion_body = '''Graba a máxima calidad cuando algo se mueve, incluidos los <span class="nums">10</span> segundos anteriores. El resto del tiempo guarda una foto por minuto. Usa aproximadamente entre <span class="nums">0.5</span> y <span class="nums">0.9</span> GB al día por cámara, frente a los <span class="nums">5.4</span> GB que ocupa grabar todo el día. Las lámparas, la luz del sol y los ajustes de brillo de la propia cámara no cuentan como movimiento. Cada cámara también genera un resumen breve del día.'''
+diff_storage_label = "Comparación de espacio: de 0.5 a 0.9 GB al día frente a 5.4 GB al grabar todo el día"
+diff_storage_saving = "≈ 7 veces menos espacio"
+diff_motion_label = "Movimiento + 10 s previos"
+diff_motion_storage = "0.5 a 0.9 GB al día"
+diff_all_day_label = "Grabación todo el día"
+diff_all_day_storage = "5.4 GB al día"
+diff_local_title = "Puedes ver todas tus grabaciones."
+diff_local_body = "Mira todas las cámaras, los videos y el resumen de cada día gratis en casa, sin anuncios y sin pagar un plan. Nada sale de casa, salvo si eliges la nube."
+diff_wifi = "Wi-Fi de casa"
+diff_your_pc = "Tu PC"
+diff_buffer_title = "Si se corta el Wi-Fi, no se pierde nada."
+diff_buffer_body = '''Si pierde la conexión, la cámara sigue grabando hasta <span class="nums">2</span> GB. Cuando vuelve el Wi-Fi, lo envía todo.'''
+diff_buffer_pill = '''Sin Wi-Fi · <span class="nums">2 GB</span> de almacenamiento temporal'''
+diff_synced = "Sincronizado"
+diff_files_title = "Tus videos son archivos normales."
+diff_files_body = "En tu computadora, los videos están en carpetas por cámara y por día. Ábrelos desde la página donde ves las cámaras. Cópialos y haz copias de seguridad con lo que ya usas."
+diff_file_tree_label = "Ejemplo de carpetas de video"
+diff_access_title = "En casa puedes ver las cámaras sin iniciar sesión."
+diff_access_body = "Cualquiera que esté en el Wi-Fi de tu casa puede ver las cámaras. Solo el dueño puede aprobar cámaras y borrar videos."
+diff_access_watch = "Ver en vivo y ver resúmenes"
+diff_access_owner = "Dueño"
+diff_access_manage = "Aprobar y borrar"
+diff_status_title = "Siempre puedes saber si está grabando o si algo falla."
+diff_status_body = "El celular o la laptop indica todo el tiempo que está grabando. Cualquiera que esté ahí puede detener la grabación con un toque. Si una cámara se detiene, la página dice por qué."
+diff_recording = "Grabando"
+diff_stopped = "Detenida · sin espacio"
+diff_stop = "Detener cámara"
+diff_recap_alt = "Resumen del día con los momentos destacados de movimiento de una cámara."
+diff_recap_caption = "Un resumen del día."
+diff_files_alt = "Archivos de video normales organizados en carpetas por cámara y por día."
+diff_files_caption = "Archivos de video normales en carpetas por cámara y por día."
+diff_file_tree = '''
+homecam/kitchen/2026-12-15/
+  08-14-motion.mp4
+  14-02-motion.mp4
+  day-recap.mp4'''
+
+# Device groups and camera comparison
+devices_cameras_title = "Cámaras"
+devices_title = "Instálalo en los dispositivos que ya tienes"
+devices_lead = "Para cada casa necesitas la computadora de la casa y al menos una cámara. Cada dispositivo tiene su propia página con los pasos."
+devices_benefits_title = "Qué te ofrece cada tipo de cámara"
+devices_benefit = "Característica"
+devices_browser = "Celular o laptop, desde el navegador"
+devices_wifi_camera = "Cámara Wi-Fi"
+devices_webcam = "Cámara web de la computadora de la casa"
+devices_install = "Qué instalar"
+devices_nothing = "Nada"
+devices_nothing_more = "Nada más"
+devices_screen_off = "Con la pantalla apagada"
+devices_leave_open = "Deja de grabar. Mantén la página abierta."
+devices_no_screen = "No tiene pantalla"
+devices_keeps_recording = "Sigue grabando"
+devices_wifi_drops = "Si se corta el Wi-Fi"
+devices_recording_buffer = '''Sigue grabando hasta <span class="nums">2</span> GB'''
+devices_stops = "Se detiene hasta que vuelve el Wi-Fi"
+devices_no_wifi = "No necesita Wi-Fi"
+devices_restart = "Después de un reinicio"
+devices_press_start = "Abre la página y pulsa Iniciar"
+devices_auto_start = "Se inicia por sí sola"
+devices_good_for = "Dónde usarla"
+devices_room = "Cualquier habitación con un cargador"
+devices_outside = "En el exterior o en lo alto de una pared"
+devices_always_on = "La computadora que siempre está encendida"
+devices_phone_alt = "Un celular Android viejo en un estante, conectado a su cargador."
+devices_phone_caption = "Un celular viejo en un estante, enchufado y apuntando hacia la habitación."
+devices_laptop_alt = "Una laptop con la página de la cámara de Old Phone Home Cam abierta en el navegador."
+devices_laptop_caption = "Una laptop con la página de la cámara abierta."
+devices_steps = "Ver los pasos ›"
+devices_home_title = "La computadora de la casa"
+devices_home_lead = "Empieza aquí. Guarda los videos de toda la casa."
+devices_cameras_lead = "Usa una o más. Combínalas como quieras."
+devices_watch_title = "Para ver las cámaras"
+
+# Setup instructions and prompt
+setup_copy_prompt = "Copiar las instrucciones de instalación"
+setup_title = "Instálalo con tu agente de IA"
+setup_method_label = "Método de instalación"
+setup_agent = "Agente de programación con IA"
+setup_manual = "Instalación manual"
+setup_prompt = '''Configura Old Phone Home Cam en esta computadora con Linux para que gestione las cámaras de mi casa. Clona {{ .repoUrl }} y sigue paso a paso la sección "Setting up a home" de su AGENTS.md. Háblame en español neutro de Latinoamérica, que también suene natural en España.'''
+setup_steps = "Qué hace el agente"
+setup_name_and_storage = "Te pregunta qué nombre darle a la casa y dónde guardar los videos."
+setup_dependencies = "Revisa qué hay en tu computadora e instala lo que falta. Tú ejecutas el único comando que requiere la contraseña de tu computadora."
+setup_start = "Compila e inicia el programa. También deja configurado el inicio automático al reiniciar."
+setup_address = "Le da a tu casa una dirección segura, gratis."
+setup_firewall = "Si tu computadora tiene activado el firewall, te dice cómo permitir el acceso desde el Wi-Fi de tu casa."
+setup_password = "Tú eliges la contraseña del dueño en tu propia terminal. La IA nunca la ve."
+setup_phone = "Te dice qué dirección abrir en tu celular."
+setup_requirements = '''Necesitas una computadora con Linux que se quede encendida y tenga <span class="nums">1</span> GB de memoria. Puede ser una laptop vieja, una mini PC o una Raspberry Pi. Calcula entre <span class="nums">0.5</span> y <span class="nums">0.9</span> GB de espacio en disco por cámara y por día. Cuando queda poco espacio, borra primero los videos más antiguos.'''
+setup_package = '''¿Prefieres instalarlo a mano? <a href="{{ .homeComputer }}#or-by-hand">Descarga el paquete listo para instalar</a> en una PC o en <a href="{{ .raspberryPi }}">una Raspberry Pi</a>. En <a href="{{ .repoUrl }}/blob/main/AGENTS.md" rel="noopener">AGENTS.md</a> puedes ver todos los pasos que sigue el agente.'''
+
+# Competitor comparison
+compared_scroll = "Desliza hacia un lado para comparar todas las columnas →"
+compared_title = "Comparación"
+compared_feature = "Característica"
+compared_ring = "Ring"
+compared_alfred = "Alfred"
+compared_our_cameras = "Los celulares, laptops y cámaras Wi-Fi que ya tienes"
+compared_ring_cameras = "Cámaras Ring de compra"
+compared_alfred_cameras = "Tus celulares, tablets y computadoras, y las cámaras de Alfred"
+compared_free = "Gratis"
+compared_our_free = "Todo en casa, con todas tus cámaras y sin anuncios"
+compared_ring_free = "Video en vivo, alertas y opción de hablar. Para grabar necesitas un plan."
+compared_alfred_free = '''Hasta <span class="nums">2</span> cámaras, con anuncios. Para ver grabaciones en la app necesitas un plan.'''
+compared_paid = "De pago"
+compared_our_paid = "US$3 al mes o US$29 al año por casa, con todas las cámaras"
+compared_ring_paid = "US$4.99 al mes por una cámara, US$9.99 al mes por todas las cámaras de un mismo lugar"
+compared_alfred_paid = "US$5.99 al mes, hasta 4 cámaras (más con Plus)"
+compared_retention = "Cuánto se guarda en la nube"
+compared_our_retention = "Hasta 180 días, con un límite de 100 GB"
+compared_ring_retention = "Hasta 180 días"
+compared_alfred_retention = "14 o 30 días, según el plan"
+compared_storage = "Dónde puedes guardar el video"
+compared_our_storage = "En tu computadora como archivos normales o en mi nube"
+compared_ring_storage = "En la nube de Ring"
+compared_alfred_storage = "En la nube de Alfred"
+compared_remote_watch = "Ver desde fuera de casa"
+compared_our_remote_watch = "En vivo gratis. Grabaciones con la nube."
+compared_yes = "Sí"
+compared_alerts = "Alertas"
+compared_no = "No"
+compared_open_source = "Código abierto"
+compared_our_license = "Sí (AGPL-3.0)"
+compared_price_note = '''Precios de Estados Unidos, consultados en ring.com y alfred.camera el <span class="nums">27</span> de diciembre de <span class="nums">2026</span>.'''
+
+# Free and cloud plans
+cloud_title = "Gratis o en la nube"
+cloud_free = "Gratis, de código abierto"
+cloud_free_ledger = '''US$0 <span class="ledger-unit">en tu propia computadora</span>'''
+cloud_name = "Nube"
+cloud_paid_ledger = '''US$3<span class="ledger-unit"> al mes por casa · o US$29 al año · el primer mes gratis</span>'''
+cloud_capability = "Función"
+cloud_free_column = "<strong>Gratis</strong>, de código abierto"
+cloud_paid_column = '''<strong>Nube</strong>, <span class="nums">US$3</span> al mes por casa'''
+cloud_record = "Grabar y guardar videos"
+cloud_local_storage = "En tu computadora"
+cloud_paid_storage = "En tu computadora o conmigo"
+cloud_watch_at_home = "Ver en casa, en vivo y con resúmenes"
+cloud_included = "Incluido"
+cloud_secure_address = "Una dirección segura para tu casa"
+cloud_watch_anywhere = "Ver desde cualquier lugar"
+cloud_free_live = '''<a href="{{ .outside }}">En vivo, gratis</a>'''
+cloud_no_computer = "Sin necesidad de una computadora"
+cloud_offsite_copy = "Una copia fuera de casa"
+cloud_retention = ''', <span class="nums">100</span> GB que se guardan hasta <span class="nums">180</span> días'''
+cloud_extra_space = "Más espacio"
+cloud_local_space = "Lo que quepa en tu disco"
+cloud_extra_price = '''<span class="nums">US$2</span> al mes por cada <span class="nums">100</span> GB adicionales'''
+cloud_start = "Empezar"
+cloud_trial = "Activa el primer mes gratis"
+cloud_free_price = '''US$0 <span class="small muted">en tu propia computadora</span>'''
+cloud_free_record = "Graba y guarda videos en tu computadora"
+cloud_watch_live = '''<a href="{{ .outside }}">Mira en vivo desde cualquier lugar</a>'''
+cloud_paid_plan = '''Nube, <span class="nums">US$3</span> al mes por casa'''
+cloud_paid_price = '''US$3<span class="small muted"> al mes o US$29 al año · el primer mes gratis</span>'''
+cloud_paid_record = "Graba y guarda videos en tu computadora o conmigo"
+cloud_offsite_feature = '''Una copia fuera de casa con <span class="nums">100</span> GB que se guardan hasta <span class="nums">180</span> días'''
+cloud_extra_feature = '''Más espacio por <span class="nums">US$2</span> al mes por cada <span class="nums">100</span> GB adicionales'''
+cloud_currency_note = "Precios en dólares estadounidenses. En España y el resto de la zona euro cuesta 3 € al mes o 29 € al año. En los demás países, la página de pago te muestra el precio en tu moneda."
+cloud_cancellation = '''Cancela cuando quieras en el <a href="{{ .portalHref }}"{{ if .externalPortal }} rel="noopener"{{ end }}>portal de facturación</a>. Cuando termina una suscripción, la cuenta queda en modo de solo lectura durante <span class="nums">30</span> días y luego se borra. Tus videos locales quedan intactos.'''
+
+# Frequently asked questions
+faq_title = "Preguntas frecuentes"
+faq_getting_started = "Para empezar"
+faq_phone_q = "¿Puedo usar un celular viejo como cámara de seguridad?"
+faq_phone_a = '''Sí. <a href="{{ .androidInstall }}">Abre la página de tu casa en el celular</a> y pulsa Iniciar. Déjalo conectado al cargador, apuntando hacia la habitación y con la página abierta.'''
+faq_laptop_q = "¿Puedo usar una laptop vieja como cámara de seguridad?"
+faq_laptop_a = '''Sí, de dos formas. <a href="{{ .laptop }}">Abre la página de la cámara</a> en el navegador de la laptop y déjala abierta. O usa esa laptop como la computadora de la casa y <a href="{{ .webcam }}">usa su cámara web</a>.'''
+faq_wifi_camera_q = "¿Puedo usar las cámaras Wi-Fi que ya tengo?"
+faq_wifi_camera_a = '''Sí, si funcionan con RTSP u ONVIF. <a href="{{ .wifiCamera }}">Agrégalas desde la página de tu casa</a> con la contraseña de cada cámara. Un grabador permite agregar todas sus cámaras a la vez. Las cámaras Ring, Nest y otras que solo funcionan con la nube del fabricante no se pueden agregar.'''
+faq_iphone_q = "¿Funciona en un iPhone?"
+faq_iphone_a = '''Sí, en Safari. Puedes ver las cámaras desde iOS <span class="nums">17.1</span> y <a href="{{ .iphone }}">usar el iPhone como cámara</a> desde iOS <span class="nums">26</span>, con la página abierta y la pantalla encendida.'''
+faq_home_computer_q = "¿Qué equipo puedo usar como computadora de la casa?"
+faq_home_computer_a = '''Uno con <a href="{{ .homeComputer }}">Linux</a>. Puede ser una laptop vieja, una mini PC o <a href="{{ .raspberryPi }}">una Raspberry Pi</a>. Puedes usar tus otras computadoras como cámaras o para ver los videos.'''
+faq_app_q = "¿Necesito una app en el celular?"
+faq_app_a = '''No, basta con el navegador del celular. Para grabar con la pantalla apagada, <a href="{{ .android }}">descarga la app en Google Play</a>.'''
+faq_features = "Qué puedes hacer"
+faq_talk_q = "¿Puedo hablarle a mi mascota por la cámara?"
+faq_talk_a = "Sí. Mientras ves la cámara en vivo en el navegador, mantén pulsado el botón, habla y suéltalo. La cámara reproduce lo que dijiste por su altavoz. Tú eliges el volumen. Solo el dueño puede hablar y no se guarda nada de lo que dice. Desde fuera de casa necesitas la nube."
+faq_recap_q = "¿Tengo que ver horas de video para saber qué pasó?"
+faq_recap_a = "No. Cada cámara tiene un resumen breve de cada día. Con la nube, recibes por correo todas las mañanas un resumen de toda la casa con los momentos más destacados del día."
+faq_share_q = "¿Puedo guardar o compartir un video?"
+faq_share_a = "Sí, como un archivo de video normal. Lleva la fecha y los nombres de la cámara y de la casa, para que tu galería lo ubique en el día correcto. Nunca incluye tu ubicación."
+faq_multiple_homes_q = "¿Puedo usarlo en más de un lugar?"
+faq_multiple_homes_a = "Sí. Cada lugar tiene sus propias cámaras. Con la nube, las ves todas en una página, agrupadas por casa."
+faq_detection_q = "¿Reconoce qué se movió?"
+faq_detection_a = "Sí, si activas esa opción para una cámara. Marca los videos con Persona, Mascota, Ave o Vehículo. La computadora de la casa analiza las imágenes, que se quedan ahí. A veces no reconoce lo que se movió. De todas formas graba todo lo que se mueve, incluso lo que sale en un televisor, así que apunta las cámaras lejos de las pantallas."
+faq_remote_q = "¿Puedo ver las cámaras desde fuera de casa?"
+faq_remote_a = '''Sí. Ver en vivo desde cualquier lugar es gratis. Solo tienes que <a href="{{ .outside }}">vincular tu casa</a>. Con la nube puedes ver las grabaciones desde fuera y tener una copia fuera de casa.'''
+faq_alerts_q = "¿Me envía alertas?"
+faq_alerts_a = "No. La página te avisa si una cámara se desconecta o algo requiere tu atención."
+faq_audio_q = "¿Graba sonido?"
+faq_audio_a = "No. Las cámaras nunca usan el micrófono. Puedes hablar por una de ellas, pero no escuchar."
+faq_troubleshooting = "Si algo falla"
+faq_outage_q = "¿Qué pasa si se corta el Wi-Fi o se apaga la computadora de la casa?"
+faq_outage_a = '''Las cámaras siguen grabando por su cuenta, hasta <span class="nums">2</span> GB cada una, y lo envían todo cuando se restablece la conexión.'''
+faq_battery_q = "¿Es seguro dejar un celular viejo enchufado todo el tiempo?"
+faq_battery_a = "Sí, con algo de cuidado. Déjalo fuera del sol y sobre una superficie dura. Si tiene un límite de carga, actívalo. Suele llamarse protección de batería. Si la batería se hincha o el celular se calienta, desenchúfalo y deja de usarlo como cámara."
+faq_spare_q = "¿Qué pasa si falla la computadora de la casa?"
+faq_spare_a = '''Agrega una segunda computadora de respaldo. Guarda una copia de todo y toma el relevo en unos <span class="nums">30</span> segundos.'''
+faq_offline_q = "¿Funciona sin internet?"
+faq_offline_a = "Sí, si usas tu propia computadora. Para grabar y ver las cámaras en casa basta con tu Wi-Fi."
+faq_storage_q = "¿Cuánto espacio ocupa?"
+faq_storage_a = '''Aproximadamente entre <span class="nums">0.5</span> y <span class="nums">0.9</span> GB al día por cámara, porque solo guarda video cuando algo se mueve. Un disco de <span class="nums">500</span> GB guarda bastante más de un año de video de una cámara.'''
+faq_help_q = "Necesito ayuda."
+faq_help_a = '''Abre una incidencia en <a href="{{ .issuesUrl }}" rel="noopener">GitHub</a>. Para temas de facturación, usa el <a href="{{ .portalHref }}"{{ if .externalPortal }} rel="noopener"{{ end }}>portal de facturación</a> que aparece en tu recibo. Si tu problema es de privacidad, de cuenta o de reembolso y no puedes contarlo en público, escríbeme a {{ if .hasRealEmail }}<a href="mailto:{{ .contact }}">{{ .contact }}</a>{{ else }}{{ .contact }}{{ end }}.'''
+faq_privacy_price = "Privacidad y precio"
+faq_server_q = "¿Qué sabe tu servidor sobre mi casa?"
+faq_server_a = '''Sin la nube, mi servidor conoce un nombre aleatorio para darle a tu casa una dirección segura y recibe un código corto cada vez que se renueva el certificado de esa dirección. Cuando un celular consulta ese nombre, mi servidor le da la dirección de tu casa en tu Wi-Fi, que forma parte del propio nombre. Mi servidor no guarda esa dirección y nunca recibe videos ni fotos. Con la nube, recibe lo que indica <a href="/privacy/">la política de privacidad</a>.'''
+faq_visible_q = "¿Se puede grabar a alguien sin que lo sepa?"
+faq_visible_a = "No lo hice para eso. El celular muestra una notificación mientras graba, y quien lo tenga en la mano puede detener la grabación ahí mismo. Avisa a quienes están en casa dónde están las cámaras."
+faq_free_q = "¿Es una cámara de seguridad sin suscripción o tengo que pagar?"
+faq_free_a = "En casa es gratis, sin suscripción ni anuncios, y con tantas cámaras como pueda manejar tu computadora. El software de la computadora de la casa y la app web (para ver las cámaras y grabar desde el navegador) son de código abierto (AGPL-3.0) y seguirán siendo gratis. La nube sirve para ver desde cualquier lugar, guardar una copia fuera de casa o prescindir de la computadora. Es con lo que gano dinero."
+
+# Interactive demo and copy feedback. Keep placeholders such as {time} and {count}.
+js_live = "En vivo"
+js_kitchen = "Cocina"
+js_kitchen_device = "· Android 11 conectado al cargador"
+js_kitchen_storage = "0.3 GB hoy"
+js_hallway = "Entrada"
+js_yard = "Patio trasero"
+js_kitchen_detail = "Cocina · Grabando movimiento · 10 s previos"
+js_copied = "✓ Copiado."
+js_select_copy = "Selecciona y copia el texto de abajo."
+js_copy_commands = "Copiar comandos"
+js_hallway_badge = "Hoy 14:18"
+js_hallway_device = "· Navegador de una laptop vieja"
+js_hallway_clock = "1 foto/min · sin movimiento"
+js_quiet_storage = "0.2 GB hoy"
+js_hallway_detail = "Entrada · Sin movimiento · guarda 1 foto por minuto"
+js_yard_badge = "Hoy 13:45"
+js_yard_device = "· Android 10 conectado al cargador"
+js_yard_clock = "6 videos · 1080p"
+js_yard_detail = "Patio trasero · La luz del sol no cuenta · 6 videos de movimiento guardados"
+js_video_kept = "{time} · {count} video guardado"
+js_videos_kept = "{time} · {count} videos guardados"
+js_no_movement = "{time} · sin movimiento (solo fotos)"
+js_later_today = "{time}, más tarde hoy"
+js_hour_videos = "{time}, {count} videos"
+js_live_clock = "{time} · 1080p"
+
+# Install pages and code blocks
+install_help = '''¿Necesitas ayuda? <a href="{{ .issuesUrl }}" rel="noopener">Pregunta en GitHub</a>.'''
+install_selected = "Texto seleccionado. Ya puedes copiarlo."
+install_back = "‹ Todos los dispositivos"
+install_other_devices = "Otros dispositivos"
+install_copy = "Copiar"
+
+# Page not found
+notfound_title = "Página no encontrada"
+notfound_body = "Esa dirección no existe en Old Phone Home Cam. Revisa el enlace o vuelve a la página principal."
+notfound_home = "Ir a Old Phone Home Cam"
+notfound_page_title = "404 Página no encontrada"

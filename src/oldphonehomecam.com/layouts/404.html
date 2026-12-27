@@ -1,7 +1,7 @@
 {{ define "main" }}
 <section class="not-found">
-  <h1>Page not found</h1>
-  <p>That address doesn't exist on Old Phone Home Cam. Check the link, or start from the main page.</p>
-  <a class="button secondary" href="/">Go to Old Phone Home Cam</a>
+  <h1>{{ T "notfound_title" }}</h1>
+  <p>{{ T "notfound_body" }}</p>
+  <a class="button secondary" href="{{ .Site.Home.RelPermalink }}">{{ T "notfound_home" }}</a>
 </section>
 {{ end }}

@@ -2,11 +2,11 @@
 {{- $pages := (site.GetPage "/install").RegularPages -}}
 {{- $h := .h -}}
 {{- range slice
-  (dict "kind" "home" "id" "home-computer" "title" "The home computer" "lead" "Start here. It keeps the video for the whole home.")
-  (dict "kind" "camera" "id" "cameras" "title" "Cameras" "lead" "One or more, mixed as you like.")
-  (dict "kind" "watch" "id" "watch" "title" "To watch" "lead" "") }}
+  (dict "kind" "home" "id" "home-computer" "title" (T "devices_home_title") "lead" (T "devices_home_lead"))
+  (dict "kind" "camera" "id" "cameras" "title" (T "devices_cameras_title") "lead" (T "devices_cameras_lead"))
+  (dict "kind" "watch" "id" "watch" "title" (T "devices_watch_title") "lead" "") }}
 <section class="device-group" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
-  {{ printf `<%s class="device-group-title" id="%s-title">%s</%s>` $h .id .title $h | safeHTML }}
+  {{ printf `<%s class="device-group-title" id="%s-title">%s</%s>` $h .id (.title | htmlEscape) $h | safeHTML }}
   {{- with .lead }}
   <p class="muted">{{ . }}</p>
   {{- end }}
@@ -18,7 +18,7 @@
         <a class="device-name" href="{{ .RelPermalink }}">{{ .Title }}</a>
       </div>
       <p>{{ .Params.gain }}</p>
-      <span class="device-go" aria-hidden="true">See the steps ›</span>
+      <span class="device-go" aria-hidden="true">{{ T "devices_steps" }}</span>
     </li>
     {{- end }}
   </ul>

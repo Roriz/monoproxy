@@ -2,9 +2,9 @@
 {{- $p := .Site.Params -}}
 {{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl "#help" -}}
 {{- /* Fake doors (content/join) until the real addresses exist: TODO.md in the server repo */ -}}
-{{- $signup := cond (ne $p.stripePaymentUrl "") $p.stripePaymentUrl "/join/cloud/" -}}
-{{- $android := cond (ne $p.androidAppUrl "") $p.androidAppUrl "/join/android/" -}}
-{{- $outside := cond (ne $p.outsideUrl "") $p.outsideUrl "/join/outside/" -}}
+{{- $signup := cond (ne $p.stripePaymentUrl "") $p.stripePaymentUrl ("/join/cloud/" | relLangURL) -}}
+{{- $android := cond (ne $p.androidAppUrl "") $p.androidAppUrl ("/join/android/" | relLangURL) -}}
+{{- $outside := cond (ne $p.outsideUrl "") $p.outsideUrl ("/join/outside/" | relLangURL) -}}
 {{- $contact := $p.contactEmail -}}
 {{- $hasRealEmail := and (ne $contact "") (not (hasPrefix $contact "[")) -}}
 
@@ -13,22 +13,22 @@
   <!-- Background full-bleed camera layers -->
   <div class="hero-bg-stage">
     {{- if fileExists "static/images/watch-page.png" }}
-    <img class="stage-layer is-active" src="/images/watch-page.png" alt="The Old Phone Home Cam watch page showing three home cameras, with one live feed open." loading="eager">
+    <img class="stage-layer is-active" src="/images/watch-page.png" alt="{{ T "hero_watch_alt" }}" loading="eager">
     {{- else }}
     {{- if fileExists "static/videos/cam-kitchen.mp4" }}
-    <video class="stage-layer is-active" src="/videos/cam-kitchen.mp4" poster="/images/cam-kitchen.webp" width="1280" height="720" autoplay muted loop playsinline preload="auto" aria-label="Kitchen camera live feed showing a sunlit oak kitchen with a tabby cat moving around." data-stage-layer="kitchen"></video>
+    <video class="stage-layer is-active" src="/videos/cam-kitchen.mp4" poster="/images/cam-kitchen.webp" width="1280" height="720" autoplay muted loop playsinline preload="auto" aria-label="{{ T "hero_kitchen_video_label" }}" data-stage-layer="kitchen"></video>
     {{- else }}
-    <img class="stage-layer is-active" src="/images/cam-kitchen.webp" width="1280" height="720" alt="Kitchen camera view showing a sunlit oak kitchen with a sleeping cat on a rug." data-stage-layer="kitchen" loading="eager">
+    <img class="stage-layer is-active" src="/images/cam-kitchen.webp" width="1280" height="720" alt="{{ T "hero_kitchen_alt" }}" data-stage-layer="kitchen" loading="eager">
     {{- end }}
     {{- if fileExists "static/videos/cam-hallway.mp4" }}
-    <video class="stage-layer" src="/videos/cam-hallway.mp4" poster="/images/cam-hallway.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Front hallway camera feed showing sunlit shadows moving gently across the entryway." data-stage-layer="hallway"></video>
+    <video class="stage-layer" src="/videos/cam-hallway.mp4" poster="/images/cam-hallway.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="{{ T "hero_hallway_video_label" }}" data-stage-layer="hallway"></video>
     {{- else }}
-    <img class="stage-layer" src="/images/cam-hallway.webp" width="1280" height="720" alt="Front hallway camera view showing an empty sunlit entryway with an oak bench and glass front door." data-stage-layer="hallway" loading="eager">
+    <img class="stage-layer" src="/images/cam-hallway.webp" width="1280" height="720" alt="{{ T "hero_hallway_alt" }}" data-stage-layer="hallway" loading="eager">
     {{- end }}
     {{- if fileExists "static/videos/cam-yard.mp4" }}
-    <video class="stage-layer" src="/videos/cam-yard.mp4" poster="/images/cam-yard.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Back yard camera feed overlooking a sunlit wooden deck and breeze-swayed trees." data-stage-layer="yard"></video>
+    <video class="stage-layer" src="/videos/cam-yard.mp4" poster="/images/cam-yard.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="{{ T "hero_yard_video_label" }}" data-stage-layer="yard"></video>
     {{- else }}
-    <img class="stage-layer" src="/images/cam-yard.webp" width="1280" height="720" alt="Back yard camera view overlooking a sunlit wooden patio deck and garden." data-stage-layer="yard" loading="eager">
+    <img class="stage-layer" src="/images/cam-yard.webp" width="1280" height="720" alt="{{ T "hero_yard_alt" }}" data-stage-layer="yard" loading="eager">
     {{- end }}
     {{- end }}
 
@@ -42,37 +42,37 @@
     <div class="hero-telemetry">
       <span class="pic-badge">
         <span class="dot-live is-pulsing" aria-hidden="true" data-hud-live-dot></span>
-        <span data-hud-badge>Live</span>
+        <span data-hud-badge>{{ T "js_live" }}</span>
         <span aria-hidden="true">·</span>
-        <strong data-hud-room>Kitchen</strong>
-        <span class="hud-device" data-hud-device>· Android 11 on charger</span>
+        <strong data-hud-room>{{ T "js_kitchen" }}</strong>
+        <span class="hud-device" data-hud-device>{{ T "js_kitchen_device" }}</span>
       </span>
       <span class="pic-badge hud-meta nums">
-        <span data-hud-clock>14:18:04 · 1080p</span>
+        <span data-hud-clock>{{ T "hero_hud_clock" }}</span>
         <span aria-hidden="true">·</span>
-        <span data-hud-storage>0.3 GB today</span>
+        <span data-hud-storage>{{ T "js_kitchen_storage" }}</span>
       </span>
     </div>
 
     <!-- In-room spatial portals anchored to visible doors -->
     <div class="portal-layer is-active" data-portal-group="kitchen">
-      <button type="button" class="portal-pin portal-kitchen-yard" data-switch-cam="yard" aria-label="Switch to Back yard camera through the patio door">
+      <button type="button" class="portal-pin portal-kitchen-yard" data-switch-cam="yard" aria-label="{{ T "hero_portal_yard_label" }}">
         <span class="portal-dot" aria-hidden="true"></span>
-        <span>Back yard ↗</span>
+        <span>{{ T "hero_portal_yard" }}</span>
       </button>
     </div>
 
     <div class="portal-layer" data-portal-group="hallway">
-      <button type="button" class="portal-pin portal-hallway-kitchen" data-switch-cam="kitchen" aria-label="Switch to Kitchen camera through the interior doorway">
+      <button type="button" class="portal-pin portal-hallway-kitchen" data-switch-cam="kitchen" aria-label="{{ T "hero_portal_hallway_label" }}">
         <span class="portal-dot" aria-hidden="true"></span>
-        <span>Kitchen ↗</span>
+        <span>{{ T "hero_portal_kitchen" }}</span>
       </button>
     </div>
 
     <div class="portal-layer" data-portal-group="yard">
-      <button type="button" class="portal-pin portal-yard-kitchen" data-switch-cam="kitchen" aria-label="Switch to Kitchen camera through the patio door">
+      <button type="button" class="portal-pin portal-yard-kitchen" data-switch-cam="kitchen" aria-label="{{ T "hero_portal_yard_kitchen_label" }}">
         <span class="portal-dot" aria-hidden="true"></span>
-        <span>Kitchen ↗</span>
+        <span>{{ T "hero_portal_kitchen" }}</span>
       </button>
     </div>
   </div>
@@ -82,46 +82,46 @@
     <div class="hero-copy-block">
       <div class="hero-status-pill">
         <span class="dot dot-ok" aria-hidden="true"></span>
-        <span>All good · 3 cameras · Home Wi-Fi</span>
+        <span>{{ T "hero_status" }}</span>
       </div>
-      <h1 id="hero-title">Your old phones are home cameras. Your recordings stay yours.</h1>
-      <p class="hero-lead">Turn the old Android phones and laptops in your drawer into security cameras that keep only what moves. Free and open source, with no ads: every recording is yours to watch, and your video stays in your house.</p>
+      <h1 id="hero-title">{{ T "hero_title" }}</h1>
+      <p class="hero-lead">{{ T "hero_lead" }}</p>
 
       <div class="hero-actions">
-        <button type="button" class="hero-cta" data-copy-prompt>Copy the setup prompt</button>
+        <button type="button" class="hero-cta" data-copy-prompt>{{ T "setup_copy_prompt" }}</button>
         <span class="hero-links">
-          <a href="/install/">See what you can use</a>
+          <a href="{{ "/install/" | relLangURL }}">{{ T "hero_install" }}</a>
           <span class="hero-sep" aria-hidden="true">·</span>
-          <a href="#cloud">Or let me run it: $3/month</a>
+          <a href="#cloud">{{ T "hero_cloud" }}</a>
         </span>
         <span class="copy-status hero-status" role="status" aria-live="polite" data-copy-status></span>
-        <p class="hero-hint">Paste it into Claude Code, Codex or any AI coding agent, on a Linux computer that stays on.</p>
+        <p class="hero-hint">{{ T "hero_hint" }}</p>
       </div>
     </div>
 
     <!-- Bottom bar: Floating PiP Switcher + 24-hour movement strip -->
     <div class="hero-dock">
-      <div class="pip-dock" role="group" aria-label="Switch home camera">
-        <button type="button" class="pip-tile is-active" data-pip-cam="kitchen" data-switch-cam="kitchen" aria-pressed="true" aria-label="View Kitchen camera">
+      <div class="pip-dock" role="group" aria-label="{{ T "hero_switch_label" }}">
+        <button type="button" class="pip-tile is-active" data-pip-cam="kitchen" data-switch-cam="kitchen" aria-pressed="true" aria-label="{{ T "hero_view_kitchen" }}">
           <img src="/images/cam-kitchen.webp" width="1280" height="720" alt="" loading="eager">
-          <span class="pip-label"><span class="dot-live is-pulsing" aria-hidden="true"></span>Kitchen</span>
+          <span class="pip-label"><span class="dot-live is-pulsing" aria-hidden="true"></span>{{ T "js_kitchen" }}</span>
         </button>
-        <button type="button" class="pip-tile" data-pip-cam="hallway" data-switch-cam="hallway" aria-pressed="false" aria-label="View Front hallway camera">
+        <button type="button" class="pip-tile" data-pip-cam="hallway" data-switch-cam="hallway" aria-pressed="false" aria-label="{{ T "hero_view_hallway" }}">
           <img src="/images/cam-hallway.webp" width="1280" height="720" alt="" loading="eager">
-          <span class="pip-label">Front hallway</span>
+          <span class="pip-label">{{ T "js_hallway" }}</span>
         </button>
-        <button type="button" class="pip-tile" data-pip-cam="yard" data-switch-cam="yard" aria-pressed="false" aria-label="View Back yard camera">
+        <button type="button" class="pip-tile" data-pip-cam="yard" data-switch-cam="yard" aria-pressed="false" aria-label="{{ T "hero_view_yard" }}">
           <img src="/images/cam-yard.webp" width="1280" height="720" alt="" loading="eager">
-          <span class="pip-label">Back yard</span>
+          <span class="pip-label">{{ T "js_yard" }}</span>
         </button>
       </div>
 
       <div class="dock-timeline">
         <div class="hourbar-head">
-          <span class="small strong" data-stage-detail>Kitchen · Recording movement · 10 s pre-roll</span>
-          <span class="small dock-muted nums" data-hour-readout>14:00 · 2 videos kept</span>
+          <span class="small strong" data-stage-detail>{{ T "js_kitchen_detail" }}</span>
+          <span class="small dock-muted nums" data-hour-readout>{{ T "hero_hour_readout" }}</span>
         </div>
-        <div class="hourbar-bars" role="group" aria-label="Movement by hour" data-hourbar></div>
+        <div class="hourbar-bars" role="group" aria-label="{{ T "hero_movement_label" }}" data-hourbar></div>
         <div class="hourbar-labels nums" aria-hidden="true">
           <span>00</span><span>06</span><span>12</span><span>18</span><span>24</span>
         </div>
@@ -134,31 +134,31 @@
 
 <!-- 2. Why I built it -->
 <section class="section" id="story" aria-labelledby="story-title">
-  <h2 class="section-title" id="story-title">Why I built it</h2>
+  <h2 class="section-title" id="story-title">{{ T "story_title" }}</h2>
   <div class="story-panel">
-    <p>I used a phone camera app for years. When I paid for its subscription again, the browser viewer I relied on had been cut back, even on the paid plan. So I built my own, to never need them again. It has recorded my kitchen every day since December 2026, and it's free for anyone who wants it.</p>
+    <p>{{ T "story_body" }}</p>
   </div>
 </section>
 
 <!-- 3. How it works -->
 <section class="section" id="how-it-works" aria-labelledby="how-title">
-  <h2 class="section-title" id="how-title">How it works</h2>
+  <h2 class="section-title" id="how-title">{{ T "how_title" }}</h2>
   <div class="paths">
     <div class="panel">
-      <h3>Free, on your own computer</h3>
+      <h3>{{ T "how_local_title" }}</h3>
       <ol class="step-list">
-        <li>Paste the <a href="#setup">setup prompt</a> into your AI agent, on <a href="/install/home-computer/">a Linux computer</a> that stays on.</li>
-        <li>Open your home's page on <a href="/install/android/">an old phone</a> or <a href="/install/laptop/">a laptop</a>, and press Start. Approve it once.</li>
-        <li>Watch on any phone or computer at home: live, the day's videos and a recap of each day.</li>
+        <li>{{ T "how_local_setup" (dict "homeComputer" ("/install/home-computer/" | relLangURL | htmlEscape)) | safeHTML }}</li>
+        <li>{{ T "how_local_camera" (dict "androidInstall" ("/install/android/" | relLangURL | htmlEscape) "laptop" ("/install/laptop/" | relLangURL | htmlEscape)) | safeHTML }}</li>
+        <li>{{ T "how_local_watch" }}</li>
       </ol>
     </div>
 
     <div class="panel">
-      <h3>With my cloud, no computer needed</h3>
+      <h3>{{ T "how_cloud_title" }}</h3>
       <ol class="step-list">
-        <li>Subscribe: <span class="nums">$3</span> a month or <span class="nums">$29</span> a year, the first month free.</li>
-        <li>Open your home's page on your old phones and press Start.</li>
-        <li>Watch from anywhere.</li>
+        <li>{{ T "how_cloud_subscribe" | safeHTML }}</li>
+        <li>{{ T "how_cloud_camera" }}</li>
+        <li>{{ T "how_cloud_watch" }}</li>
       </ol>
     </div>
   </div>
@@ -166,20 +166,20 @@
 
 <!-- 4. Why it's different (Visual Proof Bento Grid) -->
 <section class="section" id="why-different" aria-labelledby="diff-title">
-  <h2 class="section-title" id="diff-title">Why it's different</h2>
+  <h2 class="section-title" id="diff-title">{{ T "diff_title" }}</h2>
   <ul class="bento-grid">
     <!-- Lead 2-column Bento card: storage bar comparison -->
     <li class="bento-item bento-wide">
       <div class="bento-wide-copy">
-        <strong>It keeps movement, not hours of an empty room.</strong>
-        <p>Full quality while something moves, with the <span class="nums">10</span> seconds before it, and a picture a minute otherwise. About <span class="nums">0.5</span> to <span class="nums">0.9</span> GB a day per camera, where recording all day takes <span class="nums">5.4</span> GB. Lamps, sunlight and the camera's own brightness changes don't count as movement. Each day also becomes a short recap for each camera.</p>
+        <strong>{{ T "diff_motion_title" }}</strong>
+        <p>{{ T "diff_motion_body" | safeHTML }}</p>
       </div>
-      <div class="bento-visual storage-compare" aria-label="Storage comparison: 0.5 to 0.9 GB a day versus 5.4 GB recording all day">
-        <div class="metric-headline nums">~7× smaller</div>
+      <div class="bento-visual storage-compare" aria-label="{{ T "diff_storage_label" }}">
+        <div class="metric-headline nums">{{ T "diff_storage_saving" }}</div>
         <div class="bar-row">
           <div class="bar-label">
-            <span>Movement + 10 s pre-roll</span>
-            <strong class="nums">0.5 to 0.9 GB/day</strong>
+            <span>{{ T "diff_motion_label" }}</span>
+            <strong class="nums">{{ T "diff_motion_storage" }}</strong>
           </div>
           <div class="bar-track">
             <span class="bar-fill bar-fill-ours"></span>
@@ -187,8 +187,8 @@
         </div>
         <div class="bar-row">
           <div class="bar-label">
-            <span class="muted">Recording all day</span>
-            <span class="muted nums">5.4 GB/day</span>
+            <span class="muted">{{ T "diff_all_day_label" }}</span>
+            <span class="muted nums">{{ T "diff_all_day_storage" }}</span>
           </div>
           <div class="bar-track">
             <span class="bar-fill bar-fill-all"></span>
@@ -199,48 +199,45 @@
 
     <!-- Card 2: Local-first topology -->
     <li class="bento-item">
-      <strong>Every recording is yours to watch.</strong>
-      <p>Every camera, every video and each day's recap, free to watch at home, with no ads and no plan to buy. Nothing leaves the house unless you choose the cloud.</p>
+      <strong>{{ T "diff_local_title" }}</strong>
+      <p>{{ T "diff_local_body" }}</p>
       <div class="bento-visual flow-visual" aria-hidden="true">
-        <span class="flow-node">Cameras</span>
-        <span class="flow-link">Home Wi-Fi</span>
-        <span class="flow-node flow-node-home">Your PC</span>
+        <span class="flow-node">{{ T "devices_cameras_title" }}</span>
+        <span class="flow-link">{{ T "diff_wifi" }}</span>
+        <span class="flow-node flow-node-home">{{ T "diff_your_pc" }}</span>
       </div>
     </li>
 
     <!-- Card 3: Wi-Fi resilience -->
     <li class="bento-item">
-      <strong>Nothing is lost when the Wi-Fi drops.</strong>
-      <p>A camera keeps recording while it's cut off, up to <span class="nums">2</span> GB, and sends it all when it's back.</p>
+      <strong>{{ T "diff_buffer_title" }}</strong>
+      <p>{{ T "diff_buffer_body" | safeHTML }}</p>
       <div class="bento-visual buffer-visual" aria-hidden="true">
-        <span class="pill-warn"><span class="dot dot-warn"></span>Wi-Fi off · <span class="nums">2 GB</span> buffer</span>
+        <span class="pill-warn"><span class="dot dot-warn"></span>{{ T "diff_buffer_pill" | safeHTML }}</span>
         <span class="muted">→</span>
-        <span class="pill-ok"><span class="dot dot-ok"></span>Synced</span>
+        <span class="pill-ok"><span class="dot dot-ok"></span>{{ T "diff_synced" }}</span>
       </div>
     </li>
 
     <!-- Card 4: Plain files tree -->
     <li class="bento-item">
-      <strong>Your video is plain files.</strong>
-      <p>Folders by camera and by day, on your computer, open from the watch page. Copy them and back them up with what you already use.</p>
-      <pre class="bento-visual file-tree" aria-label="Example video folder layout">homecam/kitchen/2026-12-15/
-  08-14-motion.mp4
-  14-02-motion.mp4
-  day-recap.mp4</pre>
+      <strong>{{ T "diff_files_title" }}</strong>
+      <p>{{ T "diff_files_body" }}</p>
+      <pre class="bento-visual file-tree" aria-label="{{ T "diff_file_tree_label" }}">{{ T "diff_file_tree" }}</pre>
     </li>
 
     <!-- Card 5: No logins at home -->
     <li class="bento-item">
-      <strong>No logins to watch at home.</strong>
-      <p>Anyone on your home Wi-Fi can watch. Only the owner approves cameras and deletes video.</p>
+      <strong>{{ T "diff_access_title" }}</strong>
+      <p>{{ T "diff_access_body" }}</p>
       <div class="bento-visual access-visual" aria-hidden="true">
         <div class="access-row">
-          <span>Home Wi-Fi</span>
-          <span class="spec-pill">Watch live &amp; recaps</span>
+          <span>{{ T "diff_wifi" }}</span>
+          <span class="spec-pill">{{ T "diff_access_watch" }}</span>
         </div>
         <div class="access-row">
-          <span>Owner</span>
-          <span class="spec-pill">Approve &amp; delete</span>
+          <span>{{ T "diff_access_owner" }}</span>
+          <span class="spec-pill">{{ T "diff_access_manage" }}</span>
         </div>
       </div>
     </li>
@@ -248,13 +245,13 @@
     <!-- Card 6: Never fails silently -->
     <li class="bento-item bento-wide bento-compact-row">
       <div class="bento-wide-copy">
-        <strong>Recording is never hidden, and never fails silently.</strong>
-        <p>A phone or laptop shows that it's recording the whole time, and whoever is there can stop it in one tap. If a camera stops, the page says why.</p>
+        <strong>{{ T "diff_status_title" }}</strong>
+        <p>{{ T "diff_status_body" }}</p>
       </div>
       <div class="bento-visual status-demo" aria-hidden="true">
-        <span class="pill-ok"><span class="dot dot-ok"></span>Recording</span>
-        <span class="pill-danger"><span class="dot dot-danger"></span>Stopped · storage full</span>
-        <span class="chip-stop">Stop camera</span>
+        <span class="pill-ok"><span class="dot dot-ok"></span>{{ T "diff_recording" }}</span>
+        <span class="pill-danger"><span class="dot dot-danger"></span>{{ T "diff_stopped" }}</span>
+        <span class="chip-stop">{{ T "diff_stop" }}</span>
       </div>
     </li>
   </ul>
@@ -264,14 +261,14 @@
   <div class="shot-pair">
     {{- if fileExists "static/images/day-recap.png" }}
     <figure class="shot">
-      <img src="/images/day-recap.png" alt="A day's recap showing movement highlights from one camera." loading="lazy">
-      <figcaption>A day's recap.</figcaption>
+      <img src="/images/day-recap.png" alt="{{ T "diff_recap_alt" }}" loading="lazy">
+      <figcaption>{{ T "diff_recap_caption" }}</figcaption>
     </figure>
     {{- end }}
     {{- if fileExists "static/images/video-folder.png" }}
     <figure class="shot">
-      <img src="/images/video-folder.png" alt="Plain video files organized in folders by camera and by day." loading="lazy">
-      <figcaption>Plain video files in folders by camera and by day.</figcaption>
+      <img src="/images/video-folder.png" alt="{{ T "diff_files_alt" }}" loading="lazy">
+      <figcaption>{{ T "diff_files_caption" }}</figcaption>
     </figure>
     {{- end }}
   </div>
@@ -280,52 +277,52 @@
 
 <!-- 5. Every device, what it gives you, and its install page (content/install) -->
 <section class="section" id="devices" aria-labelledby="devices-title">
-  <h2 class="section-title" id="devices-title">Install it on what you have</h2>
-  <p class="section-lead">A home needs a home computer and at least one camera. Each device has its own page with the steps.</p>
+  <h2 class="section-title" id="devices-title">{{ T "devices_title" }}</h2>
+  <p class="section-lead">{{ T "devices_lead" }}</p>
   {{ partial "devices.html" (dict "h" "h3") }}
 
-  <h3 class="gains-title" id="gains-title">What each kind of camera gives you</h3>
-  <p class="scroll-hint" aria-hidden="true">Scroll sideways to compare all columns →</p>
+  <h3 class="gains-title" id="gains-title">{{ T "devices_benefits_title" }}</h3>
+  <p class="scroll-hint" aria-hidden="true">{{ T "compared_scroll" }}</p>
   <div class="table-wrap">
     <table class="compared-table" aria-labelledby="gains-title">
       <thead>
         <tr>
-          <th scope="col"><span class="sr-only">Benefit</span></th>
-          <th scope="col">A phone or laptop, in the browser</th>
-          <th scope="col">A Wi-Fi camera</th>
-          <th scope="col">Webcam on the home computer</th>
+          <th scope="col"><span class="sr-only">{{ T "devices_benefit" }}</span></th>
+          <th scope="col">{{ T "devices_browser" }}</th>
+          <th scope="col">{{ T "devices_wifi_camera" }}</th>
+          <th scope="col">{{ T "devices_webcam" }}</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <th scope="row">To install</th>
-          <td>Nothing</td>
-          <td>Nothing</td>
-          <td>Nothing more</td>
+          <th scope="row">{{ T "devices_install" }}</th>
+          <td>{{ T "devices_nothing" }}</td>
+          <td>{{ T "devices_nothing" }}</td>
+          <td>{{ T "devices_nothing_more" }}</td>
         </tr>
         <tr>
-          <th scope="row">With the screen off</th>
-          <td>Stops, so leave the page open</td>
-          <td>It has no screen</td>
-          <td>Keeps recording</td>
+          <th scope="row">{{ T "devices_screen_off" }}</th>
+          <td>{{ T "devices_leave_open" }}</td>
+          <td>{{ T "devices_no_screen" }}</td>
+          <td>{{ T "devices_keeps_recording" }}</td>
         </tr>
         <tr>
-          <th scope="row">When the Wi-Fi drops</th>
-          <td>Keeps recording, up to <span class="nums">2</span> GB</td>
-          <td>Stops until it's back</td>
-          <td>Doesn't need it</td>
+          <th scope="row">{{ T "devices_wifi_drops" }}</th>
+          <td>{{ T "devices_recording_buffer" | safeHTML }}</td>
+          <td>{{ T "devices_stops" }}</td>
+          <td>{{ T "devices_no_wifi" }}</td>
         </tr>
         <tr>
-          <th scope="row">After a restart</th>
-          <td>Open the page and press Start</td>
-          <td>Starts by itself</td>
-          <td>Starts by itself</td>
+          <th scope="row">{{ T "devices_restart" }}</th>
+          <td>{{ T "devices_press_start" }}</td>
+          <td>{{ T "devices_auto_start" }}</td>
+          <td>{{ T "devices_auto_start" }}</td>
         </tr>
         <tr>
-          <th scope="row">Good for</th>
-          <td>Any room with a charger</td>
-          <td>Outside, or up on a wall</td>
-          <td>The computer that's always on</td>
+          <th scope="row">{{ T "devices_good_for" }}</th>
+          <td>{{ T "devices_room" }}</td>
+          <td>{{ T "devices_outside" }}</td>
+          <td>{{ T "devices_always_on" }}</td>
         </tr>
       </tbody>
     </table>
@@ -336,14 +333,14 @@
   <div class="shot-pair">
     {{- if fileExists "static/images/phone-on-shelf.jpg" }}
     <figure class="shot">
-      <img src="/images/phone-on-shelf.jpg" width="1280" height="720" alt="An old Android phone on a shelf, plugged into its charger." decoding="async">
-      <figcaption>An old phone on a shelf, plugged in and pointed at the room.</figcaption>
+      <img src="/images/phone-on-shelf.jpg" width="1280" height="720" alt="{{ T "devices_phone_alt" }}" decoding="async">
+      <figcaption>{{ T "devices_phone_caption" }}</figcaption>
     </figure>
     {{- end }}
     {{- if fileExists "static/images/laptop-camera.jpg" }}
     <figure class="shot">
-      <img src="/images/laptop-camera.jpg" width="1280" height="720" alt="A laptop with the Old Phone Home Cam camera page open in the browser." decoding="async">
-      <figcaption>A laptop with the camera page open.</figcaption>
+      <img src="/images/laptop-camera.jpg" width="1280" height="720" alt="{{ T "devices_laptop_alt" }}" decoding="async">
+      <figcaption>{{ T "devices_laptop_caption" }}</figcaption>
     </figure>
     {{- end }}
   </div>
@@ -352,22 +349,22 @@
 
 <!-- 6. Set it up with your AI agent (Vaultgold/Akor dark terminal card) -->
 <section class="section" id="setup" aria-labelledby="setup-title">
-  <h2 class="section-title" id="setup-title">Set it up with your AI agent</h2>
+  <h2 class="section-title" id="setup-title">{{ T "setup_title" }}</h2>
 
   <div class="terminal-card" data-setup-tabs>
     <div class="terminal-bar">
-      <div class="terminal-tabs" role="tablist" aria-label="Setup method">
-        <button type="button" class="term-tab is-active" role="tab" aria-selected="true" data-tab="agent">AI coding agent</button>
-        <button type="button" class="term-tab" role="tab" aria-selected="false" data-tab="manual">Manual install</button>
+      <div class="terminal-tabs" role="tablist" aria-label="{{ T "setup_method_label" }}">
+        <button type="button" class="term-tab is-active" role="tab" aria-selected="true" data-tab="agent">{{ T "setup_agent" }}</button>
+        <button type="button" class="term-tab" role="tab" aria-selected="false" data-tab="manual">{{ T "setup_manual" }}</button>
       </div>
       <div class="terminal-copy-wrap">
         <span class="copy-status term-status" role="status" aria-live="polite" data-copy-status></span>
-        <button type="button" class="term-copy-btn" data-copy-active>Copy the setup prompt</button>
+        <button type="button" class="term-copy-btn" data-copy-active>{{ T "setup_copy_prompt" }}</button>
       </div>
     </div>
 
     <div class="terminal-body">
-      <pre class="terminal-code" id="setup-prompt" data-pane="agent">Set up Old Phone Home Cam on this Linux computer as my home camera hub. Clone {{ $p.repoUrl }} and follow "Setting up a home" in its AGENTS.md, step by step.</pre>
+      <pre class="terminal-code" id="setup-prompt" data-pane="agent">{{ T "setup_prompt" (dict "repoUrl" $p.repoUrl) }}</pre>
       <pre class="terminal-code" id="manual-cmd" data-pane="manual" hidden>curl -LO {{ $p.repoUrl }}/releases/download/{{ $p.release }}/oldphonehomecam-linux-x86_64.tar.gz
 tar xzf oldphonehomecam-linux-x86_64.tar.gz
 cd oldphonehomecam
@@ -377,21 +374,21 @@ cd oldphonehomecam
 
   <div class="setup-grid">
     <div class="setup-col">
-      <p class="strong">What it does:</p>
+      <p class="strong">{{ T "setup_steps" }}</p>
       <ul>
-        <li>asks you what to call the home and where to keep the video;</li>
-        <li>checks what the computer has and installs what's missing (you run the one command that needs your computer's password);</li>
-        <li>builds and starts it, and starts it again after a restart;</li>
-        <li>gives your home a secure address, free;</li>
-        <li>tells you how to open the way in for your home Wi-Fi, if the computer's firewall is on;</li>
-        <li>leaves the owner password to you, in your own terminal: the AI never sees it;</li>
-        <li>tells you the address to open on your phone.</li>
+        <li>{{ T "setup_name_and_storage" }}</li>
+        <li>{{ T "setup_dependencies" }}</li>
+        <li>{{ T "setup_start" }}</li>
+        <li>{{ T "setup_address" }}</li>
+        <li>{{ T "setup_firewall" }}</li>
+        <li>{{ T "setup_password" }}</li>
+        <li>{{ T "setup_phone" }}</li>
       </ul>
     </div>
 
     <div class="panel setup-req">
-      <p>You need a Linux computer that stays on, with <span class="nums">1</span> GB of memory (an old laptop, a mini PC or a Raspberry Pi), and about <span class="nums">0.5</span> to <span class="nums">0.9</span> GB of disk per camera per day. When space runs low it deletes the oldest video first.</p>
-      <p class="setup-manual">Rather do it by hand? <a href="/install/home-computer/#or-by-hand">Get the ready-made package</a>, for a PC or <a href="/install/raspberry-pi/">a Raspberry Pi</a>. You can read <a href="{{ $p.repoUrl }}/blob/main/AGENTS.md" rel="noopener">AGENTS.md</a> to see every step the agent follows.</p>
+      <p>{{ T "setup_requirements" | safeHTML }}</p>
+      <p class="setup-manual">{{ T "setup_package" (dict "homeComputer" ("/install/home-computer/" | relLangURL | htmlEscape) "raspberryPi" ("/install/raspberry-pi/" | relLangURL | htmlEscape) "repoUrl" ($p.repoUrl | htmlEscape)) | safeHTML }}</p>
     </div>
   </div>
 </section>
@@ -399,85 +396,85 @@ cd oldphonehomecam
 <!-- 7. Compared -->
 <!-- Checked 2026-12-27 (oldphonehomecam docs/design/work/market). Ring's US plans page geo-redirects: recheck from a US connection. -->
 <section class="section" id="compared" aria-labelledby="compared-title">
-  <h2 class="section-title" id="compared-title">Compared</h2>
-  <p class="scroll-hint" aria-hidden="true">Scroll sideways to compare all columns →</p>
+  <h2 class="section-title" id="compared-title">{{ T "compared_title" }}</h2>
+  <p class="scroll-hint" aria-hidden="true">{{ T "compared_scroll" }}</p>
   <div class="table-wrap">
     <table class="compared-table">
       <thead>
         <tr>
-          <th scope="col"><span class="sr-only">Feature</span></th>
-          <th scope="col" class="col-ours">Old Phone Home Cam</th>
-          <th scope="col">Ring</th>
-          <th scope="col">Alfred</th>
+          <th scope="col"><span class="sr-only">{{ T "compared_feature" }}</span></th>
+          <th scope="col" class="col-ours">{{ $p.siteName }}</th>
+          <th scope="col">{{ T "compared_ring" }}</th>
+          <th scope="col">{{ T "compared_alfred" }}</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <th scope="row">Cameras</th>
-          <td class="col-ours">The phones, laptops and Wi-Fi cameras you have</td>
-          <td>Ring cameras, bought</td>
-          <td>Phones, tablets and computers you have, and Alfred's own cameras</td>
+          <th scope="row">{{ T "devices_cameras_title" }}</th>
+          <td class="col-ours">{{ T "compared_our_cameras" }}</td>
+          <td>{{ T "compared_ring_cameras" }}</td>
+          <td>{{ T "compared_alfred_cameras" }}</td>
         </tr>
         <tr>
-          <th scope="row">Free</th>
-          <td class="col-ours">Everything at home, every camera, with no ads</td>
-          <td>Live view, alerts and talking; no recording without a plan</td>
-          <td>Up to <span class="nums">2</span> cameras, with ads; watching recordings in the app needs a plan</td>
+          <th scope="row">{{ T "compared_free" }}</th>
+          <td class="col-ours">{{ T "compared_our_free" }}</td>
+          <td>{{ T "compared_ring_free" }}</td>
+          <td>{{ T "compared_alfred_free" | safeHTML }}</td>
         </tr>
         <tr>
-          <th scope="row">Paid</th>
-          <td class="col-ours nums">$3/month or $29/year per home, all cameras</td>
-          <td class="nums">$4.99/month one camera, $9.99 all cameras at one place</td>
-          <td class="nums">$5.99/month up to 4 cameras, more with Plus</td>
+          <th scope="row">{{ T "compared_paid" }}</th>
+          <td class="col-ours nums">{{ T "compared_our_paid" }}</td>
+          <td class="nums">{{ T "compared_ring_paid" }}</td>
+          <td class="nums">{{ T "compared_alfred_paid" }}</td>
         </tr>
         <tr>
-          <th scope="row">Video kept in the cloud</th>
-          <td class="col-ours nums">Up to 180 days, within 100 GB</td>
-          <td class="nums">Up to 180 days</td>
-          <td class="nums">14 or 30 days (by plan)</td>
+          <th scope="row">{{ T "compared_retention" }}</th>
+          <td class="col-ours nums">{{ T "compared_our_retention" }}</td>
+          <td class="nums">{{ T "compared_ring_retention" }}</td>
+          <td class="nums">{{ T "compared_alfred_retention" }}</td>
         </tr>
         <tr>
-          <th scope="row">Where the video can live</th>
-          <td class="col-ours">Your computer, as plain files, or my cloud</td>
-          <td>Ring's cloud</td>
-          <td>Alfred's cloud</td>
+          <th scope="row">{{ T "compared_storage" }}</th>
+          <td class="col-ours">{{ T "compared_our_storage" }}</td>
+          <td>{{ T "compared_ring_storage" }}</td>
+          <td>{{ T "compared_alfred_storage" }}</td>
         </tr>
         <tr>
-          <th scope="row">Watch from outside the home</th>
-          <td class="col-ours">Live, free; recordings with the cloud</td>
-          <td>Yes</td>
-          <td>Yes</td>
+          <th scope="row">{{ T "compared_remote_watch" }}</th>
+          <td class="col-ours">{{ T "compared_our_remote_watch" }}</td>
+          <td>{{ T "compared_yes" }}</td>
+          <td>{{ T "compared_yes" }}</td>
         </tr>
         <tr>
-          <th scope="row">Alerts</th>
-          <td class="col-ours">No</td>
-          <td>Yes</td>
-          <td>Yes</td>
+          <th scope="row">{{ T "compared_alerts" }}</th>
+          <td class="col-ours">{{ T "compared_no" }}</td>
+          <td>{{ T "compared_yes" }}</td>
+          <td>{{ T "compared_yes" }}</td>
         </tr>
         <tr>
-          <th scope="row">Open source</th>
-          <td class="col-ours">Yes (AGPL-3.0)</td>
-          <td>No</td>
-          <td>No</td>
+          <th scope="row">{{ T "compared_open_source" }}</th>
+          <td class="col-ours">{{ T "compared_our_license" }}</td>
+          <td>{{ T "compared_no" }}</td>
+          <td>{{ T "compared_no" }}</td>
         </tr>
       </tbody>
     </table>
   </div>
-  <p class="plan-note">US prices, checked on ring.com and alfred.camera on <span class="nums">27</span> December <span class="nums">2026</span>.</p>
+  <p class="plan-note">{{ T "compared_price_note" | safeHTML }}</p>
 </section>
 
 <!-- 8. Free or cloud (Cumulus ledger header + comparison) -->
 <section class="section" id="cloud" aria-labelledby="cloud-title">
-  <h2 class="section-title" id="cloud-title">Free or cloud</h2>
+  <h2 class="section-title" id="cloud-title">{{ T "cloud_title" }}</h2>
 
   <div class="ledger-summary">
     <div class="ledger-box">
-      <div class="ledger-kicker">Free, open source</div>
-      <div class="ledger-price nums">$0 <span class="ledger-unit">on your own computer</span></div>
+      <div class="ledger-kicker">{{ T "cloud_free" }}</div>
+      <div class="ledger-price nums">{{ T "cloud_free_ledger" | safeHTML }}</div>
     </div>
     <div class="ledger-box ledger-box-cloud">
-      <div class="ledger-kicker">Cloud</div>
-      <div class="ledger-price nums">$3<span class="ledger-unit">/month per home · or $29/year · first month free</span></div>
+      <div class="ledger-kicker">{{ T "cloud_name" }}</div>
+      <div class="ledger-price nums">{{ T "cloud_paid_ledger" | safeHTML }}</div>
     </div>
   </div>
 
@@ -485,58 +482,58 @@ cd oldphonehomecam
     <table>
       <thead>
         <tr>
-          <th scope="col"><span class="sr-only">Capability</span></th>
-          <th scope="col"><strong>Free</strong>, open source</th>
-          <th scope="col" class="col-ours"><strong>Cloud</strong>, <span class="nums">$3</span>/month per home</th>
+          <th scope="col"><span class="sr-only">{{ T "cloud_capability" }}</span></th>
+          <th scope="col">{{ T "cloud_free_column" | safeHTML }}</th>
+          <th scope="col" class="col-ours">{{ T "cloud_paid_column" | safeHTML }}</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <th scope="row">Record and keep video</th>
-          <td>On your computer</td>
-          <td class="col-ours">On your computer, or with me</td>
+          <th scope="row">{{ T "cloud_record" }}</th>
+          <td>{{ T "cloud_local_storage" }}</td>
+          <td class="col-ours">{{ T "cloud_paid_storage" }}</td>
         </tr>
         <tr>
-          <th scope="row">Watch at home, live view, recaps</th>
-          <td><span class="check-mark" aria-label="Included">✓</span></td>
-          <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
+          <th scope="row">{{ T "cloud_watch_at_home" }}</th>
+          <td><span class="check-mark" aria-label="{{ T "cloud_included" }}">✓</span></td>
+          <td class="col-ours"><span class="check-mark" aria-label="{{ T "cloud_included" }}">✓</span></td>
         </tr>
         <tr>
-          <th scope="row">A secure address for your home</th>
-          <td><span class="check-mark" aria-label="Included">✓</span></td>
-          <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
+          <th scope="row">{{ T "cloud_secure_address" }}</th>
+          <td><span class="check-mark" aria-label="{{ T "cloud_included" }}">✓</span></td>
+          <td class="col-ours"><span class="check-mark" aria-label="{{ T "cloud_included" }}">✓</span></td>
         </tr>
         <tr>
-          <th scope="row">Watch from anywhere</th>
-          <td><a href="{{ $outside }}">Live, free</a></td>
-          <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
+          <th scope="row">{{ T "cloud_watch_anywhere" }}</th>
+          <td>{{ T "cloud_free_live" (dict "outside" ($outside | htmlEscape)) | safeHTML }}</td>
+          <td class="col-ours"><span class="check-mark" aria-label="{{ T "cloud_included" }}">✓</span></td>
         </tr>
         <tr>
-          <th scope="row">No computer needed</th>
-          <td><span class="muted">No</span></td>
-          <td class="col-ours"><span class="check-mark" aria-label="Included">✓</span></td>
+          <th scope="row">{{ T "cloud_no_computer" }}</th>
+          <td><span class="muted">{{ T "compared_no" }}</span></td>
+          <td class="col-ours"><span class="check-mark" aria-label="{{ T "cloud_included" }}">✓</span></td>
         </tr>
         <tr>
-          <th scope="row">A copy away from home</th>
-          <td><span class="muted">No</span></td>
-          <td class="col-ours"><span class="check-mark" aria-hidden="true">✓</span>, <span class="nums">100</span> GB, kept up to <span class="nums">180</span> days</td>
+          <th scope="row">{{ T "cloud_offsite_copy" }}</th>
+          <td><span class="muted">{{ T "compared_no" }}</span></td>
+          <td class="col-ours"><span class="check-mark" aria-hidden="true">✓</span>{{ T "cloud_retention" | safeHTML }}</td>
         </tr>
         <tr>
-          <th scope="row">More room</th>
-          <td>As much as your disk holds</td>
-          <td class="col-ours"><span class="nums">$2</span>/month for each extra <span class="nums">100</span> GB</td>
+          <th scope="row">{{ T "cloud_extra_space" }}</th>
+          <td>{{ T "cloud_local_space" }}</td>
+          <td class="col-ours">{{ T "cloud_extra_price" | safeHTML }}</td>
         </tr>
         <tr class="plan-cta-row">
-          <th scope="row"><span class="sr-only">Start</span></th>
+          <th scope="row"><span class="sr-only">{{ T "cloud_start" }}</span></th>
           <td>
             <div class="plan-cta-stack">
-              <button type="button" class="secondary" data-copy-prompt>Copy the setup prompt</button>
+              <button type="button" class="secondary" data-copy-prompt>{{ T "setup_copy_prompt" }}</button>
               <span class="copy-status" role="status" aria-live="polite" data-copy-status></span>
             </div>
           </td>
           <td class="col-ours">
             <div class="plan-cta-stack">
-              <a class="button" href="{{ $signup }}">Start the free month</a>
+              <a class="button" href="{{ $signup }}">{{ T "cloud_trial" }}</a>
               <span class="copy-status" aria-hidden="true"></span>
             </div>
           </td>
@@ -548,154 +545,155 @@ cd oldphonehomecam
   <!-- Mobile stacked plan cards -->
   <div class="cloud-cards">
     <div class="plan-card">
-      <h3>Free, open source</h3>
-      <p class="plan-card-price nums">$0 <span class="small muted">on your own computer</span></p>
+      <h3>{{ T "cloud_free" }}</h3>
+      <p class="plan-card-price nums">{{ T "cloud_free_price" | safeHTML }}</p>
       <ul class="plan-features">
-        <li>Record and keep video on your computer</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> Watch at home, live view, recaps</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> A secure address for your home</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> <a href="{{ $outside }}">Watch live from anywhere</a></li>
+        <li>{{ T "cloud_free_record" }}</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> {{ T "cloud_watch_at_home" }}</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> {{ T "cloud_secure_address" }}</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> {{ T "cloud_watch_live" (dict "outside" ($outside | htmlEscape)) | safeHTML }}</li>
       </ul>
       <div class="plan-card-cta">
-        <button type="button" class="secondary" data-copy-prompt>Copy the setup prompt</button>
+        <button type="button" class="secondary" data-copy-prompt>{{ T "setup_copy_prompt" }}</button>
         <span class="copy-status" role="status" aria-live="polite" data-copy-status></span>
       </div>
     </div>
 
     <div class="plan-card plan-card-cloud">
-      <h3>Cloud, <span class="nums">$3</span>/month per home</h3>
-      <p class="plan-card-price nums">$3<span class="small muted">/month or $29/year · first month free</span></p>
+      <h3>{{ T "cloud_paid_plan" | safeHTML }}</h3>
+      <p class="plan-card-price nums">{{ T "cloud_paid_price" | safeHTML }}</p>
       <ul class="plan-features">
-        <li>Record and keep video on your computer, or with me</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> Watch at home, live view, recaps</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> A secure address for your home</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> Watch from anywhere</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> No computer needed</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> A copy away from home: <span class="nums">100</span> GB, kept up to <span class="nums">180</span> days</li>
-        <li><span class="check-mark" aria-hidden="true">✓</span> More room: <span class="nums">$2</span>/month for each extra <span class="nums">100</span> GB</li>
+        <li>{{ T "cloud_paid_record" }}</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> {{ T "cloud_watch_at_home" }}</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> {{ T "cloud_secure_address" }}</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> {{ T "cloud_watch_anywhere" }}</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> {{ T "cloud_no_computer" }}</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> {{ T "cloud_offsite_feature" | safeHTML }}</li>
+        <li><span class="check-mark" aria-hidden="true">✓</span> {{ T "cloud_extra_feature" | safeHTML }}</li>
       </ul>
       <div class="plan-card-cta">
-        <a class="button" href="{{ $signup }}">Start the free month</a>
+        <a class="button" href="{{ $signup }}">{{ T "cloud_trial" }}</a>
       </div>
     </div>
   </div>
 
-  <p class="plan-note">Cancel any time in the <a href="{{ $portalHref }}"{{ if ne $p.stripePortalUrl "" }} rel="noopener"{{ end }}>billing portal</a>. When a subscription ends, its account is read-only for <span class="nums">30</span> days, then deleted. Video on your own computer is never touched.</p>
+  <p class="plan-note">{{ T "cloud_currency_note" }}</p>
+  <p class="plan-note">{{ T "cloud_cancellation" (dict "portalHref" ($portalHref | htmlEscape) "externalPortal" (ne $p.stripePortalUrl "")) | safeHTML }}</p>
 </section>
 
 <!-- 9. Questions -->
 <section class="section" id="questions" aria-labelledby="questions-title">
-  <h2 class="section-title" id="questions-title">Questions</h2>
+  <h2 class="section-title" id="questions-title">{{ T "faq_title" }}</h2>
 
   <section class="faq-group" aria-labelledby="faq-1">
-    <h3 class="faq-title" id="faq-1">Getting started</h3>
+    <h3 class="faq-title" id="faq-1">{{ T "faq_getting_started" }}</h3>
     <div class="faq-list">
       <article class="faq-item">
-        <h4>Can I use an old phone as a security camera?</h4>
-        <p>Yes. <a href="/install/android/">Open your home's page on it</a> and press Start. Leave it on its charger, pointed at the room, with the page open.</p>
+        <h4>{{ T "faq_phone_q" }}</h4>
+        <p>{{ T "faq_phone_a" (dict "androidInstall" ("/install/android/" | relLangURL | htmlEscape)) | safeHTML }}</p>
       </article>
       <article class="faq-item">
-        <h4>Can I turn an old laptop into a security camera?</h4>
-        <p>Yes, two ways. <a href="/install/laptop/">Open the camera page</a> in its browser and leave it open, or make the laptop itself the home computer and <a href="/install/webcam/">use its webcam</a>.</p>
+        <h4>{{ T "faq_laptop_q" }}</h4>
+        <p>{{ T "faq_laptop_a" (dict "laptop" ("/install/laptop/" | relLangURL | htmlEscape) "webcam" ("/install/webcam/" | relLangURL | htmlEscape)) | safeHTML }}</p>
       </article>
       <article class="faq-item">
-        <h4>Can I use the Wi-Fi cameras I already have?</h4>
-        <p>Yes, if they work with RTSP or ONVIF. <a href="/install/wifi-camera/">Add them on your home's page</a> with their own password. A recorder brings all its cameras at once. Ring, Nest and others that work only through their maker's cloud can't be added.</p>
+        <h4>{{ T "faq_wifi_camera_q" }}</h4>
+        <p>{{ T "faq_wifi_camera_a" (dict "wifiCamera" ("/install/wifi-camera/" | relLangURL | htmlEscape)) | safeHTML }}</p>
       </article>
       <article class="faq-item">
-        <h4>Does it work on an iPhone?</h4>
-        <p>Yes, in Safari. You can watch from iOS <span class="nums">17.1</span>, and <a href="/install/iphone/">use it as a camera</a> from iOS <span class="nums">26</span>, with the page open and the screen on.</p>
+        <h4>{{ T "faq_iphone_q" }}</h4>
+        <p>{{ T "faq_iphone_a" (dict "iphone" ("/install/iphone/" | relLangURL | htmlEscape)) | safeHTML }}</p>
       </article>
       <article class="faq-item">
-        <h4>Which computer can be the home computer?</h4>
-        <p>One with <a href="/install/home-computer/">Linux</a>: an old laptop, a mini PC or <a href="/install/raspberry-pi/">a Raspberry Pi</a>. Your other computers can be cameras, and watch.</p>
+        <h4>{{ T "faq_home_computer_q" }}</h4>
+        <p>{{ T "faq_home_computer_a" (dict "homeComputer" ("/install/home-computer/" | relLangURL | htmlEscape) "raspberryPi" ("/install/raspberry-pi/" | relLangURL | htmlEscape)) | safeHTML }}</p>
       </article>
       <article class="faq-item" id="where-android-app">
-        <h4>Do I need an app on the phone?</h4>
-        <p>No, the phone's browser is enough. To record with the screen off, <a href="{{ $android }}">get the app on Google Play</a>.</p>
+        <h4>{{ T "faq_app_q" }}</h4>
+        <p>{{ T "faq_app_a" (dict "android" ($android | htmlEscape)) | safeHTML }}</p>
       </article>
     </div>
   </section>
   <section class="faq-group" aria-labelledby="faq-2">
-    <h3 class="faq-title" id="faq-2">What it can do</h3>
+    <h3 class="faq-title" id="faq-2">{{ T "faq_features" }}</h3>
     <div class="faq-list">
       <article class="faq-item">
-        <h4>Can I talk to my pet through the camera?</h4>
-        <p>Yes. While you watch live in your browser, hold the button, speak and let go: the camera plays it on its speaker. You choose how loud. Only the owner can talk, and nothing you say is kept. From outside your home, it needs the cloud.</p>
+        <h4>{{ T "faq_talk_q" }}</h4>
+        <p>{{ T "faq_talk_a" }}</p>
       </article>
       <article class="faq-item">
-        <h4>Do I have to watch hours of video to know what happened?</h4>
-        <p>No. Each day becomes a short recap for each camera. With the cloud, you get one for the whole home, with the day's best moments, by email every morning.</p>
+        <h4>{{ T "faq_recap_q" }}</h4>
+        <p>{{ T "faq_recap_a" }}</p>
       </article>
       <article class="faq-item">
-        <h4>Can I save or share a video?</h4>
-        <p>Yes, as a normal video file. It carries the date, the camera and the home's name, so your gallery can put it on the right day. It never includes your location.</p>
+        <h4>{{ T "faq_share_q" }}</h4>
+        <p>{{ T "faq_share_a" }}</p>
       </article>
       <article class="faq-item">
-        <h4>Can I use it in more than one place?</h4>
-        <p>Yes. Each place has its own cameras. With the cloud, they're all on one page, grouped by home.</p>
+        <h4>{{ T "faq_multiple_homes_q" }}</h4>
+        <p>{{ T "faq_multiple_homes_a" }}</p>
       </article>
       <article class="faq-item">
-        <h4>Does it know what moved?</h4>
-        <p>Yes, if you turn it on for a camera. It marks videos with Person, Pet, Bird or Vehicle. Your home computer does the looking, so your pictures stay there. It misses some, and it still records everything that moves, a TV included, so point cameras away from screens.</p>
+        <h4>{{ T "faq_detection_q" }}</h4>
+        <p>{{ T "faq_detection_a" }}</p>
       </article>
       <article class="faq-item">
-        <h4>Can I watch from outside my home?</h4>
-        <p>Yes. Live view from anywhere is free: <a href="{{ $outside }}">link your home</a>. Watching recordings from outside, and a copy away from home, come with the cloud.</p>
+        <h4>{{ T "faq_remote_q" }}</h4>
+        <p>{{ T "faq_remote_a" (dict "outside" ($outside | htmlEscape)) | safeHTML }}</p>
       </article>
       <article class="faq-item">
-        <h4>Will it send me alerts?</h4>
-        <p>No. The page tells you when a camera is offline or something needs attention.</p>
+        <h4>{{ T "faq_alerts_q" }}</h4>
+        <p>{{ T "faq_alerts_a" }}</p>
       </article>
       <article class="faq-item">
-        <h4>Does it record sound?</h4>
-        <p>No. Cameras never use their microphone. You can talk through one, but not listen.</p>
+        <h4>{{ T "faq_audio_q" }}</h4>
+        <p>{{ T "faq_audio_a" }}</p>
       </article>
     </div>
   </section>
   <section class="faq-group" aria-labelledby="faq-3">
-    <h3 class="faq-title" id="faq-3">When things go wrong</h3>
+    <h3 class="faq-title" id="faq-3">{{ T "faq_troubleshooting" }}</h3>
     <div class="faq-list">
       <article class="faq-item">
-        <h4>What if the Wi-Fi or the home computer goes off?</h4>
-        <p>Cameras keep recording on their own, up to <span class="nums">2</span> GB each, and send it all when it's back.</p>
+        <h4>{{ T "faq_outage_q" }}</h4>
+        <p>{{ T "faq_outage_a" | safeHTML }}</p>
       </article>
       <article class="faq-item">
-        <h4>Is it safe to leave an old phone plugged in all the time?</h4>
-        <p>Yes, with some care. Keep it out of the sun and on a hard surface, and turn on its charge limit if it has one (often called battery protection). If its battery swells or it gets hot, unplug it and stop using it as a camera.</p>
+        <h4>{{ T "faq_battery_q" }}</h4>
+        <p>{{ T "faq_battery_a" }}</p>
       </article>
       <article class="faq-item">
-        <h4>What if my home computer breaks?</h4>
-        <p>Add a second one as a spare. It keeps a copy of everything and takes over in about <span class="nums">30</span> seconds.</p>
+        <h4>{{ T "faq_spare_q" }}</h4>
+        <p>{{ T "faq_spare_a" | safeHTML }}</p>
       </article>
       <article class="faq-item">
-        <h4>Does it work without the internet?</h4>
-        <p>On your own computer, yes: recording and watching at home need only your Wi-Fi.</p>
+        <h4>{{ T "faq_offline_q" }}</h4>
+        <p>{{ T "faq_offline_a" }}</p>
       </article>
       <article class="faq-item">
-        <h4>How much storage does it use?</h4>
-        <p>About <span class="nums">0.5</span> to <span class="nums">0.9</span> GB a day per camera, because it keeps video only while something moves. A <span class="nums">500</span> GB disk holds well over a year of one camera.</p>
+        <h4>{{ T "faq_storage_q" }}</h4>
+        <p>{{ T "faq_storage_a" | safeHTML }}</p>
       </article>
       <article class="faq-item" id="help">
-        <h4>I need help.</h4>
-        <p>Open an issue on <a href="{{ $p.issuesUrl }}" rel="noopener">GitHub</a>. For billing, use the <a href="{{ $portalHref }}"{{ if ne $p.stripePortalUrl "" }} rel="noopener"{{ end }}>billing portal</a> linked in your receipt. For privacy, account or refund problems that can't be public, write to {{ if $hasRealEmail }}<a href="mailto:{{ $contact }}">{{ $contact }}</a>{{ else }}{{ $contact }}{{ end }}.</p>
+        <h4>{{ T "faq_help_q" }}</h4>
+        <p>{{ T "faq_help_a" (dict "issuesUrl" ($p.issuesUrl | htmlEscape) "portalHref" ($portalHref | htmlEscape) "hasRealEmail" $hasRealEmail "contact" ($contact | htmlEscape) "externalPortal" (ne $p.stripePortalUrl "")) | safeHTML }}</p>
       </article>
     </div>
   </section>
   <section class="faq-group" aria-labelledby="faq-4">
-    <h3 class="faq-title" id="faq-4">Privacy and price</h3>
+    <h3 class="faq-title" id="faq-4">{{ T "faq_privacy_price" }}</h3>
     <div class="faq-list">
       <article class="faq-item">
-        <h4>What does your server know about my home?</h4>
-        <p>Without the cloud: a random name for your home, so it gets a secure address, and a short code each time that address's certificate renews. When a phone looks the name up, my server answers with your home's address on your Wi-Fi, which is part of the name itself; it doesn't keep it. Never video, never pictures. With the cloud: what <a href="/privacy/">the privacy policy</a> lists.</p>
+        <h4>{{ T "faq_server_q" }}</h4>
+        <p>{{ T "faq_server_a" | safeHTML }}</p>
       </article>
       <article class="faq-item">
-        <h4>Can someone be recorded without knowing?</h4>
-        <p>It isn't made for that. A phone shows a notification the whole time it records, and whoever holds it can stop it there. Tell the people at home where the cameras are.</p>
+        <h4>{{ T "faq_visible_q" }}</h4>
+        <p>{{ T "faq_visible_a" }}</p>
       </article>
       <article class="faq-item">
-        <h4>Is it really free, or do I need a subscription?</h4>
-        <p>It's free at home, with no subscription, no ads, and as many cameras as your computer can handle. The home computer and the web app (watching and the camera page) are open source (AGPL-3.0) and stay free. The cloud is for watching from anywhere, a copy away from home, or not running a computer at all. That's what I earn from.</p>
+        <h4>{{ T "faq_free_q" }}</h4>
+        <p>{{ T "faq_free_a" }}</p>
       </article>
     </div>
   </section>
@@ -704,6 +702,36 @@ cd oldphonehomecam
 
 <script>
 (function () {
+  var L = {{ dict
+    "copyPrompt" (T "setup_copy_prompt")
+    "copied" (T "js_copied")
+    "selectCopy" (T "js_select_copy")
+    "copyCommands" (T "js_copy_commands")
+    "kitchenName" (T "js_kitchen")
+    "kitchenBadge" (T "js_live")
+    "kitchenDevice" (T "js_kitchen_device")
+    "kitchenClock" (T "hero_hud_clock")
+    "kitchenStorage" (T "js_kitchen_storage")
+    "kitchenDetail" (T "js_kitchen_detail")
+    "hallwayName" (T "js_hallway")
+    "hallwayBadge" (T "js_hallway_badge")
+    "hallwayDevice" (T "js_hallway_device")
+    "hallwayClock" (T "js_hallway_clock")
+    "hallwayStorage" (T "js_quiet_storage")
+    "hallwayDetail" (T "js_hallway_detail")
+    "yardName" (T "js_yard")
+    "yardBadge" (T "js_yard_badge")
+    "yardDevice" (T "js_yard_device")
+    "yardClock" (T "js_yard_clock")
+    "yardStorage" (T "js_quiet_storage")
+    "yardDetail" (T "js_yard_detail")
+    "videoKept" (T "js_video_kept")
+    "videosKept" (T "js_videos_kept")
+    "noMovement" (T "js_no_movement")
+    "laterToday" (T "js_later_today")
+    "hourVideos" (T "js_hour_videos")
+    "liveClock" (T "js_live_clock")
+    | jsonify | safeJS }};
   var promptEl = document.getElementById('setup-prompt');
   var manualEl = document.getElementById('manual-cmd');
   var promptText = promptEl ? promptEl.textContent.trim() : '';
@@ -734,12 +762,12 @@ cd oldphonehomecam
   function copyText(btn, text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(function () {
-        showStatus(btn, '✓ Copied.');
+        showStatus(btn, L.copied);
       }, function () {
-        showStatus(btn, copyFallback(text) ? '✓ Copied.' : 'Select and copy the text below.');
+        showStatus(btn, copyFallback(text) ? L.copied : L.selectCopy);
       });
     } else {
-      showStatus(btn, copyFallback(text) ? '✓ Copied.' : 'Select and copy the text below.');
+      showStatus(btn, copyFallback(text) ? L.copied : L.selectCopy);
     }
   }
 
@@ -765,7 +793,7 @@ cd oldphonehomecam
         promptEl.hidden = activeTab !== 'agent';
         manualEl.hidden = activeTab !== 'manual';
         if (termCopyBtn) {
-          termCopyBtn.textContent = activeTab === 'agent' ? 'Copy the setup prompt' : 'Copy commands';
+          termCopyBtn.textContent = activeTab === 'agent' ? L.copyPrompt : L.copyCommands;
         }
       });
     });
@@ -782,35 +810,35 @@ cd oldphonehomecam
   if (demo) {
     var cams = {
       kitchen: {
-        name: 'Kitchen',
+        name: L.kitchenName,
         live: true,
-        badge: 'Live',
-        device: '· Android 11 on charger',
-        clock: '14:18:04 · 1080p',
-        storage: '0.3 GB today',
-        detail: 'Kitchen · Recording movement · 10 s pre-roll',
+        badge: L.kitchenBadge,
+        device: L.kitchenDevice,
+        clock: L.kitchenClock,
+        storage: L.kitchenStorage,
+        detail: L.kitchenDetail,
         hours: [0,0,0,0,0,0,0,1,2,0,0,0,1,0,2,0,-1,-1,-1,-1,-1,-1,-1,-1],
         defaultHour: 14
       },
       hallway: {
-        name: 'Front hallway',
+        name: L.hallwayName,
         live: false,
-        badge: 'Today 14:18',
-        device: '· Old laptop browser',
-        clock: '1 pic/min · quiet',
-        storage: '0.2 GB today',
-        detail: 'Front hallway · Quiet room · keeping 1 picture a minute',
+        badge: L.hallwayBadge,
+        device: L.hallwayDevice,
+        clock: L.hallwayClock,
+        storage: L.hallwayStorage,
+        detail: L.hallwayDetail,
         hours: [0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,-1,-1,-1,-1,-1,-1,-1,-1],
         defaultHour: 8
       },
       yard: {
-        name: 'Back yard',
+        name: L.yardName,
         live: false,
-        badge: 'Today 13:45',
-        device: '· Android 10 on charger',
-        clock: '6 videos · 1080p',
-        storage: '0.2 GB today',
-        detail: 'Back yard · Sunlight ignored · 6 movement clips saved',
+        badge: L.yardBadge,
+        device: L.yardDevice,
+        clock: L.yardClock,
+        storage: L.yardStorage,
+        detail: L.yardDetail,
         hours: [0,0,0,0,0,0,1,0,0,2,1,0,0,2,0,0,-1,-1,-1,-1,-1,-1,-1,-1],
         defaultHour: 13
       }
@@ -829,13 +857,14 @@ cd oldphonehomecam
 
     function pad2(n) { return n < 10 ? '0' + n : '' + n; }
 
+    function formatTime(pattern, time, count) {
+      return pattern.replace('{time}', time).replace('{count}', count);
+    }
+
     function setHourReadout(hour, count) {
       if (!readoutEl) return;
-      if (count > 0) {
-        readoutEl.textContent = pad2(hour) + ':00 · ' + count + (count === 1 ? ' video' : ' videos') + ' kept';
-      } else {
-        readoutEl.textContent = pad2(hour) + ':00 · no movement (pictures only)';
-      }
+      var pattern = count === 0 ? L.noMovement : (count === 1 ? L.videoKept : L.videosKept);
+      readoutEl.textContent = formatTime(pattern, pad2(hour) + ':00', count);
     }
 
     function renderHours(cam) {
@@ -846,7 +875,7 @@ cd oldphonehomecam
         var col = document.createElement('button');
         col.type = 'button';
         col.className = 'hbar-col' + (h === cam.defaultHour ? ' is-selected' : '');
-        col.setAttribute('aria-label', pad2(h) + ':00, ' + (count < 0 ? 'later today' : count + ' videos'));
+        col.setAttribute('aria-label', formatTime(count < 0 ? L.laterToday : L.hourVideos, pad2(h) + ':00', count));
         if (count < 0) {
           col.disabled = true;
           col.classList.add('is-future');
@@ -883,7 +912,7 @@ cd oldphonehomecam
       if (hudBadge) hudBadge.textContent = cam.badge;
       if (hudRoom) hudRoom.textContent = cam.name;
       if (hudDevice) hudDevice.textContent = cam.device;
-      if (hudClock) hudClock.textContent = cam.live ? ('14:' + pad2(min) + ':' + pad2(sec) + ' · 1080p') : cam.clock;
+      if (hudClock) hudClock.textContent = cam.live ? (L.liveClock.replace('{time}', '14:' + pad2(min) + ':' + pad2(sec))) : cam.clock;
       if (hudStorage) hudStorage.textContent = cam.storage;
       if (stageDetail) stageDetail.textContent = cam.detail;
 
@@ -924,7 +953,7 @@ cd oldphonehomecam
         sec += 1;
         if (sec >= 60) { sec = 0; min = (min + 1) % 60; }
         if (activeId === 'kitchen' && hudClock) {
-          hudClock.textContent = '14:' + pad2(min) + ':' + pad2(sec) + ' · 1080p';
+          hudClock.textContent = L.liveClock.replace('{time}', '14:' + pad2(min) + ':' + pad2(sec));
         }
       }, 1000);
     }

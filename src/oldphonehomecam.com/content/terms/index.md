@@ -7,7 +7,7 @@ Last updated: {{< param "legalDate" >}}
 
 **In short:**
 - The software is free and open source under the AGPL-3.0. These terms cover only my services: home names, the cloud plan, and the website.
-- The cloud plan costs $3 a month or $29 a year per home, and the first month is free. Cancel any time in the billing portal.
+- The cloud plan costs $3 a month or $29 a year per home (R$ 15 or R$ 149 in Brazil, 3 € or 29 € in the euro area; elsewhere, the US dollar price in your own currency, as the payment page shows it), and the first month is free. Cancel any time in the billing portal.
 - You decide where your cameras point. Follow the law and respect the people you film.
 - This is not an alarm or emergency service. Don't rely on it for anyone's safety.
 
@@ -42,19 +42,19 @@ My server answers name lookups for `home.oldphonehomecam.com`, so each home's pa
 
 ### What you get
 
-For **$3 a month or $29 a year per home, including any tax I have to charge**:
+For **$3 a month or $29 a year per home, including any tax I have to charge** (in Brazil R$ 15 or R$ 149, in the euro area 3 € or 29 €; anywhere else, the payment page shows the US dollar price in your currency, and that is the amount charged):
 - I run your home for you (your cameras send straight to my server, no computer at home), or I keep a copy of your own home;
 - you watch from anywhere;
 - I keep everything your home stores with me (video, pictures and records) **for up to 180 days, within 100 GB**; day recaps, 30 days. Older footage is deleted automatically. When the limit is reached, the oldest footage goes first.
-- more room, if you want it: **$2 a month or $19 a year for each extra 100 GB**, on the same subscription.
+- more room, if you want it: **$2 a month or $19 a year for each extra 100 GB** (R$ 10 or R$ 99 in Brazil, 2 € or 19 € in the euro area), on the same subscription.
 
 ### Paying
 
 - You pay by card through **Stripe**. I never see your card number.
 - **The first month is free, once.** It starts when you sign up. It isn't free again for an email, a card or a home that already had a free month. If I can tell before you pay (your email), the payment page asks for the first payment from the start. If I can tell only after you sign up (your card, or the home you link), your free month ends then, Stripe charges the first payment, and I email you.
-- Stripe asks for your card at sign-up. **Unless you cancel, Stripe charges $3 when the free month ends, then every month on the same day (or $29, then every year), until you cancel.**
+- Stripe asks for your card at sign-up. **Unless you cancel, Stripe charges $3 (or your local price above) when the free month ends, then every month on the same day (or $29, then every year), until you cancel.**
 - The payment page and Stripe's confirmation email show the price, the date of the first charge, and how to cancel. I'll email you about 7 days before your free month ends.
-- Your bank may add its own fees for paying in US dollars.
+- If you pay in US dollars, your bank may add its own fees. If the payment page shows your own currency, that price already includes the conversion.
 - One subscription covers one home.
 
 ### Your account

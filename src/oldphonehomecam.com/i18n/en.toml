@@ -1,0 +1,324 @@
+# Keep named template parameters (for example, {{ .repoUrl }}) and HTML tags intact.
+
+# Site identity and shared page metadata
+site_back = "‹ {{ .siteName }}"
+site_og_image_alt = "Old Phone Home Cam showing a sunlit home kitchen with a sleeping cat on a rug."
+
+# Home page search metadata
+home_title = "Old Phone Home Cam: turn old phones into free home security cameras"
+home_description = "Turn the old Android phones and laptops in your drawer into home security cameras that keep only what moves. Free and open source, no ads, and every recording stays in your house."
+
+# Header navigation
+nav_skip = "Skip to content"
+nav_main = "Main"
+nav_install = "Install"
+
+# Footer links and language menu
+footer_contact = '''Contact ({{ if .hasRealEmail }}<a href="mailto:{{ .contact }}">{{ .contact }}</a>{{ else }}{{ .contact }}{{ end }}: privacy, account, refund and legal matters only)'''
+footer_language_menu = "Language"
+footer_code = "Read the code (AGPL-3.0)"
+footer_help = "Help (GitHub issues)"
+footer_billing = "Billing"
+footer_privacy = "Privacy"
+footer_terms = "Terms"
+
+# Interactive camera hero
+hero_watch_alt = "The Old Phone Home Cam watch page showing three home cameras, with one live feed open."
+hero_kitchen_video_label = "Kitchen camera live feed showing a sunlit oak kitchen with a tabby cat moving around."
+hero_kitchen_alt = "Kitchen camera view showing a sunlit oak kitchen with a sleeping cat on a rug."
+hero_hallway_video_label = "Front hallway camera feed showing sunlit shadows moving gently across the entryway."
+hero_hallway_alt = "Front hallway camera view showing an empty sunlit entryway with an oak bench and glass front door."
+hero_yard_video_label = "Back yard camera feed overlooking a sunlit wooden deck and breeze-swayed trees."
+hero_yard_alt = "Back yard camera view overlooking a sunlit wooden patio deck and garden."
+hero_hud_clock = "14:18:04 · 1080p"
+hero_portal_yard_label = "Switch to Back yard camera through the patio door"
+hero_portal_yard = "Back yard ↗"
+hero_portal_hallway_label = "Switch to Kitchen camera through the interior doorway"
+hero_portal_kitchen = "Kitchen ↗"
+hero_portal_yard_kitchen_label = "Switch to Kitchen camera through the patio door"
+hero_status = "All good · 3 cameras · Home Wi-Fi"
+hero_title = "Your old phones are home cameras. Your recordings stay yours."
+hero_lead = "Turn the old Android phones and laptops in your drawer into security cameras that keep only what moves. Free and open source, with no ads: every recording is yours to watch, and your video stays in your house."
+hero_install = "See what you can use"
+hero_cloud = "Or let me run it: $3/month"
+hero_hint = "Paste it into Claude Code, Codex or any AI coding agent, on a Linux computer that stays on."
+hero_switch_label = "Switch home camera"
+hero_view_kitchen = "View Kitchen camera"
+hero_view_hallway = "View Front hallway camera"
+hero_view_yard = "View Back yard camera"
+hero_hour_readout = "14:00 · 2 videos kept"
+hero_movement_label = "Movement by hour"
+
+# Origin story
+story_title = "Why I built it"
+story_body = "I used a phone camera app for years. When I paid for its subscription again, the browser viewer I relied on had been cut back, even on the paid plan. So I built my own, to never need them again. It has recorded my kitchen every day since December 2026, and it's free for anyone who wants it."
+
+# How it works
+how_title = "How it works"
+how_local_title = "Free, on your own computer"
+how_local_setup = '''Paste the <a href="#setup">setup prompt</a> into your AI agent, on <a href="{{ .homeComputer }}">a Linux computer</a> that stays on.'''
+how_local_camera = '''Open your home's page on <a href="{{ .androidInstall }}">an old phone</a> or <a href="{{ .laptop }}">a laptop</a>, and press Start. Approve it once.'''
+how_local_watch = "Watch on any phone or computer at home: live, the day's videos and a recap of each day."
+how_cloud_title = "With my cloud, no computer needed"
+how_cloud_subscribe = '''Subscribe: <span class="nums">$3</span> a month or <span class="nums">$29</span> a year, the first month free.'''
+how_cloud_camera = "Open your home's page on your old phones and press Start."
+how_cloud_watch = "Watch from anywhere."
+
+# Product features and examples
+diff_title = "Why it's different"
+diff_motion_title = "It keeps movement, not hours of an empty room."
+diff_motion_body = '''Full quality while something moves, with the <span class="nums">10</span> seconds before it, and a picture a minute otherwise. About <span class="nums">0.5</span> to <span class="nums">0.9</span> GB a day per camera, where recording all day takes <span class="nums">5.4</span> GB. Lamps, sunlight and the camera's own brightness changes don't count as movement. Each day also becomes a short recap for each camera.'''
+diff_storage_label = "Storage comparison: 0.5 to 0.9 GB a day versus 5.4 GB recording all day"
+diff_storage_saving = "~7× smaller"
+diff_motion_label = "Movement + 10 s pre-roll"
+diff_motion_storage = "0.5 to 0.9 GB/day"
+diff_all_day_label = "Recording all day"
+diff_all_day_storage = "5.4 GB/day"
+diff_local_title = "Every recording is yours to watch."
+diff_local_body = "Every camera, every video and each day's recap, free to watch at home, with no ads and no plan to buy. Nothing leaves the house unless you choose the cloud."
+diff_wifi = "Home Wi-Fi"
+diff_your_pc = "Your PC"
+diff_buffer_title = "Nothing is lost when the Wi-Fi drops."
+diff_buffer_body = '''A camera keeps recording while it's cut off, up to <span class="nums">2</span> GB, and sends it all when it's back.'''
+diff_buffer_pill = '''Wi-Fi off · <span class="nums">2 GB</span> buffer'''
+diff_synced = "Synced"
+diff_files_title = "Your video is plain files."
+diff_files_body = "Folders by camera and by day, on your computer, open from the watch page. Copy them and back them up with what you already use."
+diff_file_tree_label = "Example video folder layout"
+diff_access_title = "No logins to watch at home."
+diff_access_body = "Anyone on your home Wi-Fi can watch. Only the owner approves cameras and deletes video."
+diff_access_watch = "Watch live & recaps"
+diff_access_owner = "Owner"
+diff_access_manage = "Approve & delete"
+diff_status_title = "Recording is never hidden, and never fails silently."
+diff_status_body = "A phone or laptop shows that it's recording the whole time, and whoever is there can stop it in one tap. If a camera stops, the page says why."
+diff_recording = "Recording"
+diff_stopped = "Stopped · storage full"
+diff_stop = "Stop camera"
+diff_recap_alt = "A day's recap showing movement highlights from one camera."
+diff_recap_caption = "A day's recap."
+diff_files_alt = "Plain video files organized in folders by camera and by day."
+diff_files_caption = "Plain video files in folders by camera and by day."
+diff_file_tree = '''
+homecam/kitchen/2026-12-15/
+  08-14-motion.mp4
+  14-02-motion.mp4
+  day-recap.mp4'''
+
+# Device groups and camera comparison
+devices_cameras_title = "Cameras"
+devices_title = "Install it on what you have"
+devices_lead = "A home needs a home computer and at least one camera. Each device has its own page with the steps."
+devices_benefits_title = "What each kind of camera gives you"
+devices_benefit = "Benefit"
+devices_browser = "A phone or laptop, in the browser"
+devices_wifi_camera = "A Wi-Fi camera"
+devices_webcam = "Webcam on the home computer"
+devices_install = "To install"
+devices_nothing = "Nothing"
+devices_nothing_more = "Nothing more"
+devices_screen_off = "With the screen off"
+devices_leave_open = "Stops, so leave the page open"
+devices_no_screen = "It has no screen"
+devices_keeps_recording = "Keeps recording"
+devices_wifi_drops = "When the Wi-Fi drops"
+devices_recording_buffer = '''Keeps recording, up to <span class="nums">2</span> GB'''
+devices_stops = "Stops until it's back"
+devices_no_wifi = "Doesn't need it"
+devices_restart = "After a restart"
+devices_press_start = "Open the page and press Start"
+devices_auto_start = "Starts by itself"
+devices_good_for = "Good for"
+devices_room = "Any room with a charger"
+devices_outside = "Outside, or up on a wall"
+devices_always_on = "The computer that's always on"
+devices_phone_alt = "An old Android phone on a shelf, plugged into its charger."
+devices_phone_caption = "An old phone on a shelf, plugged in and pointed at the room."
+devices_laptop_alt = "A laptop with the Old Phone Home Cam camera page open in the browser."
+devices_laptop_caption = "A laptop with the camera page open."
+devices_steps = "See the steps ›"
+devices_home_title = "The home computer"
+devices_home_lead = "Start here. It keeps the video for the whole home."
+devices_cameras_lead = "One or more, mixed as you like."
+devices_watch_title = "To watch"
+
+# Setup instructions and prompt
+setup_copy_prompt = "Copy the setup prompt"
+setup_title = "Set it up with your AI agent"
+setup_method_label = "Setup method"
+setup_agent = "AI coding agent"
+setup_manual = "Manual install"
+setup_prompt = '''Set up Old Phone Home Cam on this Linux computer as my home camera hub. Clone {{ .repoUrl }} and follow "Setting up a home" in its AGENTS.md, step by step.'''
+setup_steps = "What it does:"
+setup_name_and_storage = "asks you what to call the home and where to keep the video;"
+setup_dependencies = "checks what the computer has and installs what's missing (you run the one command that needs your computer's password);"
+setup_start = "builds and starts it, and starts it again after a restart;"
+setup_address = "gives your home a secure address, free;"
+setup_firewall = "tells you how to open the way in for your home Wi-Fi, if the computer's firewall is on;"
+setup_password = "leaves the owner password to you, in your own terminal: the AI never sees it;"
+setup_phone = "tells you the address to open on your phone."
+setup_requirements = '''You need a Linux computer that stays on, with <span class="nums">1</span> GB of memory (an old laptop, a mini PC or a Raspberry Pi), and about <span class="nums">0.5</span> to <span class="nums">0.9</span> GB of disk per camera per day. When space runs low it deletes the oldest video first.'''
+setup_package = '''Rather do it by hand? <a href="{{ .homeComputer }}#or-by-hand">Get the ready-made package</a>, for a PC or <a href="{{ .raspberryPi }}">a Raspberry Pi</a>. You can read <a href="{{ .repoUrl }}/blob/main/AGENTS.md" rel="noopener">AGENTS.md</a> to see every step the agent follows.'''
+
+# Competitor comparison
+compared_scroll = "Scroll sideways to compare all columns →"
+compared_title = "Compared"
+compared_feature = "Feature"
+compared_ring = "Ring"
+compared_alfred = "Alfred"
+compared_our_cameras = "The phones, laptops and Wi-Fi cameras you have"
+compared_ring_cameras = "Ring cameras, bought"
+compared_alfred_cameras = "Phones, tablets and computers you have, and Alfred's own cameras"
+compared_free = "Free"
+compared_our_free = "Everything at home, every camera, with no ads"
+compared_ring_free = "Live view, alerts and talking; no recording without a plan"
+compared_alfred_free = '''Up to <span class="nums">2</span> cameras, with ads; watching recordings in the app needs a plan'''
+compared_paid = "Paid"
+compared_our_paid = "$3/month or $29/year per home, all cameras"
+compared_ring_paid = "$4.99/month one camera, $9.99 all cameras at one place"
+compared_alfred_paid = "$5.99/month up to 4 cameras, more with Plus"
+compared_retention = "Video kept in the cloud"
+compared_our_retention = "Up to 180 days, within 100 GB"
+compared_ring_retention = "Up to 180 days"
+compared_alfred_retention = "14 or 30 days (by plan)"
+compared_storage = "Where the video can live"
+compared_our_storage = "Your computer, as plain files, or my cloud"
+compared_ring_storage = "Ring's cloud"
+compared_alfred_storage = "Alfred's cloud"
+compared_remote_watch = "Watch from outside the home"
+compared_our_remote_watch = "Live, free; recordings with the cloud"
+compared_yes = "Yes"
+compared_alerts = "Alerts"
+compared_no = "No"
+compared_open_source = "Open source"
+compared_our_license = "Yes (AGPL-3.0)"
+compared_price_note = '''US prices, checked on ring.com and alfred.camera on <span class="nums">27</span> December <span class="nums">2026</span>.'''
+
+# Free and cloud plans
+cloud_title = "Free or cloud"
+cloud_free = "Free, open source"
+cloud_free_ledger = '''$0 <span class="ledger-unit">on your own computer</span>'''
+cloud_name = "Cloud"
+cloud_paid_ledger = '''$3<span class="ledger-unit">/month per home · or $29/year · first month free</span>'''
+cloud_capability = "Capability"
+cloud_free_column = "<strong>Free</strong>, open source"
+cloud_paid_column = '''<strong>Cloud</strong>, <span class="nums">$3</span>/month per home'''
+cloud_record = "Record and keep video"
+cloud_local_storage = "On your computer"
+cloud_paid_storage = "On your computer, or with me"
+cloud_watch_at_home = "Watch at home, live view, recaps"
+cloud_included = "Included"
+cloud_secure_address = "A secure address for your home"
+cloud_watch_anywhere = "Watch from anywhere"
+cloud_free_live = '''<a href="{{ .outside }}">Live, free</a>'''
+cloud_no_computer = "No computer needed"
+cloud_offsite_copy = "A copy away from home"
+cloud_retention = ''', <span class="nums">100</span> GB, kept up to <span class="nums">180</span> days'''
+cloud_extra_space = "More room"
+cloud_local_space = "As much as your disk holds"
+cloud_extra_price = '''<span class="nums">$2</span>/month for each extra <span class="nums">100</span> GB'''
+cloud_start = "Start"
+cloud_trial = "Start the free month"
+cloud_free_price = '''$0 <span class="small muted">on your own computer</span>'''
+cloud_free_record = "Record and keep video on your computer"
+cloud_watch_live = '''<a href="{{ .outside }}">Watch live from anywhere</a>'''
+cloud_paid_plan = '''Cloud, <span class="nums">$3</span>/month per home'''
+cloud_paid_price = '''$3<span class="small muted">/month or $29/year · first month free</span>'''
+cloud_paid_record = "Record and keep video on your computer, or with me"
+cloud_offsite_feature = '''A copy away from home: <span class="nums">100</span> GB, kept up to <span class="nums">180</span> days'''
+cloud_extra_feature = '''More room: <span class="nums">$2</span>/month for each extra <span class="nums">100</span> GB'''
+cloud_currency_note = "Prices in US dollars. In Brazil it’s R$ 15 a month or R$ 149 a year, and in the euro area 3 € or 29 €. Anywhere else, the payment page shows the price in your own currency."
+cloud_cancellation = '''Cancel any time in the <a href="{{ .portalHref }}"{{ if .externalPortal }} rel="noopener"{{ end }}>billing portal</a>. When a subscription ends, its account is read-only for <span class="nums">30</span> days, then deleted. Video on your own computer is never touched.'''
+
+# Frequently asked questions
+faq_title = "Questions"
+faq_getting_started = "Getting started"
+faq_phone_q = "Can I use an old phone as a security camera?"
+faq_phone_a = '''Yes. <a href="{{ .androidInstall }}">Open your home's page on it</a> and press Start. Leave it on its charger, pointed at the room, with the page open.'''
+faq_laptop_q = "Can I turn an old laptop into a security camera?"
+faq_laptop_a = '''Yes, two ways. <a href="{{ .laptop }}">Open the camera page</a> in its browser and leave it open, or make the laptop itself the home computer and <a href="{{ .webcam }}">use its webcam</a>.'''
+faq_wifi_camera_q = "Can I use the Wi-Fi cameras I already have?"
+faq_wifi_camera_a = '''Yes, if they work with RTSP or ONVIF. <a href="{{ .wifiCamera }}">Add them on your home's page</a> with their own password. A recorder brings all its cameras at once. Ring, Nest and others that work only through their maker's cloud can't be added.'''
+faq_iphone_q = "Does it work on an iPhone?"
+faq_iphone_a = '''Yes, in Safari. You can watch from iOS <span class="nums">17.1</span>, and <a href="{{ .iphone }}">use it as a camera</a> from iOS <span class="nums">26</span>, with the page open and the screen on.'''
+faq_home_computer_q = "Which computer can be the home computer?"
+faq_home_computer_a = '''One with <a href="{{ .homeComputer }}">Linux</a>: an old laptop, a mini PC or <a href="{{ .raspberryPi }}">a Raspberry Pi</a>. Your other computers can be cameras, and watch.'''
+faq_app_q = "Do I need an app on the phone?"
+faq_app_a = '''No, the phone's browser is enough. To record with the screen off, <a href="{{ .android }}">get the app on Google Play</a>.'''
+faq_features = "What it can do"
+faq_talk_q = "Can I talk to my pet through the camera?"
+faq_talk_a = "Yes. While you watch live in your browser, hold the button, speak and let go: the camera plays it on its speaker. You choose how loud. Only the owner can talk, and nothing you say is kept. From outside your home, it needs the cloud."
+faq_recap_q = "Do I have to watch hours of video to know what happened?"
+faq_recap_a = "No. Each day becomes a short recap for each camera. With the cloud, you get one for the whole home, with the day's best moments, by email every morning."
+faq_share_q = "Can I save or share a video?"
+faq_share_a = "Yes, as a normal video file. It carries the date, the camera and the home's name, so your gallery can put it on the right day. It never includes your location."
+faq_multiple_homes_q = "Can I use it in more than one place?"
+faq_multiple_homes_a = "Yes. Each place has its own cameras. With the cloud, they're all on one page, grouped by home."
+faq_detection_q = "Does it know what moved?"
+faq_detection_a = "Yes, if you turn it on for a camera. It marks videos with Person, Pet, Bird or Vehicle. Your home computer does the looking, so your pictures stay there. It misses some, and it still records everything that moves, a TV included, so point cameras away from screens."
+faq_remote_q = "Can I watch from outside my home?"
+faq_remote_a = '''Yes. Live view from anywhere is free: <a href="{{ .outside }}">link your home</a>. Watching recordings from outside, and a copy away from home, come with the cloud.'''
+faq_alerts_q = "Will it send me alerts?"
+faq_alerts_a = "No. The page tells you when a camera is offline or something needs attention."
+faq_audio_q = "Does it record sound?"
+faq_audio_a = "No. Cameras never use their microphone. You can talk through one, but not listen."
+faq_troubleshooting = "When things go wrong"
+faq_outage_q = "What if the Wi-Fi or the home computer goes off?"
+faq_outage_a = '''Cameras keep recording on their own, up to <span class="nums">2</span> GB each, and send it all when it's back.'''
+faq_battery_q = "Is it safe to leave an old phone plugged in all the time?"
+faq_battery_a = "Yes, with some care. Keep it out of the sun and on a hard surface, and turn on its charge limit if it has one (often called battery protection). If its battery swells or it gets hot, unplug it and stop using it as a camera."
+faq_spare_q = "What if my home computer breaks?"
+faq_spare_a = '''Add a second one as a spare. It keeps a copy of everything and takes over in about <span class="nums">30</span> seconds.'''
+faq_offline_q = "Does it work without the internet?"
+faq_offline_a = "On your own computer, yes: recording and watching at home need only your Wi-Fi."
+faq_storage_q = "How much storage does it use?"
+faq_storage_a = '''About <span class="nums">0.5</span> to <span class="nums">0.9</span> GB a day per camera, because it keeps video only while something moves. A <span class="nums">500</span> GB disk holds well over a year of one camera.'''
+faq_help_q = "I need help."
+faq_help_a = '''Open an issue on <a href="{{ .issuesUrl }}" rel="noopener">GitHub</a>. For billing, use the <a href="{{ .portalHref }}"{{ if .externalPortal }} rel="noopener"{{ end }}>billing portal</a> linked in your receipt. For privacy, account or refund problems that can't be public, write to {{ if .hasRealEmail }}<a href="mailto:{{ .contact }}">{{ .contact }}</a>{{ else }}{{ .contact }}{{ end }}.'''
+faq_privacy_price = "Privacy and price"
+faq_server_q = "What does your server know about my home?"
+faq_server_a = '''Without the cloud: a random name for your home, so it gets a secure address, and a short code each time that address's certificate renews. When a phone looks the name up, my server answers with your home's address on your Wi-Fi, which is part of the name itself; it doesn't keep it. Never video, never pictures. With the cloud: what <a href="/privacy/">the privacy policy</a> lists.'''
+faq_visible_q = "Can someone be recorded without knowing?"
+faq_visible_a = "It isn't made for that. A phone shows a notification the whole time it records, and whoever holds it can stop it there. Tell the people at home where the cameras are."
+faq_free_q = "Is it really free, or do I need a subscription?"
+faq_free_a = "It's free at home, with no subscription, no ads, and as many cameras as your computer can handle. The home computer and the web app (watching and the camera page) are open source (AGPL-3.0) and stay free. The cloud is for watching from anywhere, a copy away from home, or not running a computer at all. That's what I earn from."
+
+# Interactive demo and copy feedback. Keep placeholders such as {time} and {count}.
+js_live = "Live"
+js_kitchen = "Kitchen"
+js_kitchen_device = "· Android 11 on charger"
+js_kitchen_storage = "0.3 GB today"
+js_hallway = "Front hallway"
+js_yard = "Back yard"
+js_kitchen_detail = "Kitchen · Recording movement · 10 s pre-roll"
+js_copied = "✓ Copied."
+js_select_copy = "Select and copy the text below."
+js_copy_commands = "Copy commands"
+js_hallway_badge = "Today 14:18"
+js_hallway_device = "· Old laptop browser"
+js_hallway_clock = "1 pic/min · quiet"
+js_quiet_storage = "0.2 GB today"
+js_hallway_detail = "Front hallway · Quiet room · keeping 1 picture a minute"
+js_yard_badge = "Today 13:45"
+js_yard_device = "· Android 10 on charger"
+js_yard_clock = "6 videos · 1080p"
+js_yard_detail = "Back yard · Sunlight ignored · 6 movement clips saved"
+js_video_kept = "{time} · {count} video kept"
+js_videos_kept = "{time} · {count} videos kept"
+js_no_movement = "{time} · no movement (pictures only)"
+js_later_today = "{time}, later today"
+js_hour_videos = "{time}, {count} videos"
+js_live_clock = "{time} · 1080p"
+
+# Install pages and code blocks
+install_help = '''Stuck? <a href="{{ .issuesUrl }}" rel="noopener">Ask on GitHub</a>.'''
+install_selected = "Selected. Copy it now."
+install_back = "‹ All devices"
+install_other_devices = "Other devices"
+install_copy = "Copy"
+
+# Page not found
+notfound_title = "Page not found"
+notfound_body = "That address doesn't exist on Old Phone Home Cam. Check the link, or start from the main page."
+notfound_home = "Go to Old Phone Home Cam"
+notfound_page_title = "404 Page not found"

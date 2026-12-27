@@ -1,5 +1,6 @@
 baseURL = 'https://oldphonehomecam.com/'
-languageCode = 'en'
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
 title = 'Old Phone Home Cam'
 
 # Publish compiled files directly to the Caddy-served directory
@@ -16,11 +17,64 @@ enableGitInfo = true
 [markup.goldmark.renderer]
   unsafe = false
 
+[languages.en]
+  languageCode = 'en'
+  languageName = 'English'
+  weight = 1
+
+[languages.es]
+  languageCode = 'es'
+  languageName = 'Español'
+  weight = 2
+
+[languages.pt]
+  languageCode = 'pt-BR'
+  languageName = 'Português'
+  weight = 3
+
+[languages.de]
+  languageCode = 'de'
+  languageName = 'Deutsch'
+  weight = 4
+
+[languages.fr]
+  languageCode = 'fr'
+  languageName = 'Français'
+  weight = 5
+
+# Mount the English install and join content as a fallback in each language.
+# Language-suffixed content takes precedence when added.
+[[module.mounts]]
+  source = 'content'
+  target = 'content'
+  lang = 'en'
+
+[[module.mounts]]
+  source = 'content'
+  target = 'content'
+  lang = 'es'
+  includeFiles = ['install/**', 'join/**']
+
+[[module.mounts]]
+  source = 'content'
+  target = 'content'
+  lang = 'pt'
+  includeFiles = ['install/**', 'join/**']
+
+[[module.mounts]]
+  source = 'content'
+  target = 'content'
+  lang = 'de'
+  includeFiles = ['install/**', 'join/**']
+
+[[module.mounts]]
+  source = 'content'
+  target = 'content'
+  lang = 'fr'
+  includeFiles = ['install/**', 'join/**']
+
 [params]
-  # Search metadata (from homecam/docs/design/07-landing.md)
   siteName = 'Old Phone Home Cam'
-  homeTitle = 'Old Phone Home Cam: turn old phones into free home security cameras'
-  description = 'Turn the old Android phones and laptops in your drawer into home security cameras that keep only what moves. Free and open source, no ads, and every recording stays in your house.'
 
   # ---------------------------------------------------------------------------
   # Launch links

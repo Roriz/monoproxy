@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="doc-back">
-  <a href="/install/">‹ All devices</a>
+  <a href="{{ .CurrentSection.RelPermalink }}">{{ T "install_back" }}</a>
 </div>
 <div class="install">
   <article class="doc">
@@ -14,7 +14,7 @@
     {{ .Content }}
   </article>
   <nav class="install-others" aria-labelledby="others-title">
-    <h2 id="others-title">Other devices</h2>
+    <h2 id="others-title">{{ T "install_other_devices" }}</h2>
     <ul>
       {{- $here := . }}
       {{- range slice "home" "camera" "watch" }}
@@ -23,28 +23,31 @@
       {{- end }}
       {{- end }}
     </ul>
-    <p class="small muted">Stuck? <a href="{{ .Site.Params.issuesUrl }}" rel="noopener">Ask on GitHub</a>.</p>
+    <p class="small muted">{{ T "install_help" (dict "issuesUrl" (.Site.Params.issuesUrl | htmlEscape)) | safeHTML }}</p>
   </nav>
 </div>
 <script>
-document.querySelectorAll('[data-copy-code]').forEach(function (btn) {
-  var box = btn.closest('.code-box');
-  var code = box.querySelector('code');
-  var status = box.querySelector('[role=status]');
-  function say(msg) {
-    status.textContent = msg;
-    clearTimeout(status._t);
-    status._t = setTimeout(function () { status.textContent = ''; }, 4000);
-  }
-  // without the clipboard, the text is left selected to copy by hand
-  function select() {
-    getSelection().selectAllChildren(code);
-    say('Selected. Copy it now.');
-  }
-  btn.addEventListener('click', function () {
-    if (!navigator.clipboard) return select();
-    navigator.clipboard.writeText(code.textContent.trim()).then(function () { say('✓ Copied.'); }, select);
+(function () {
+  var L = {{ dict "selected" (T "install_selected") "copied" (T "js_copied") | jsonify | safeJS }};
+  document.querySelectorAll('[data-copy-code]').forEach(function (btn) {
+    var box = btn.closest('.code-box');
+    var code = box.querySelector('code');
+    var status = box.querySelector('[role=status]');
+    function say(msg) {
+      status.textContent = msg;
+      clearTimeout(status._t);
+      status._t = setTimeout(function () { status.textContent = ''; }, 4000);
+    }
+    // without the clipboard, the text is left selected to copy by hand
+    function select() {
+      getSelection().selectAllChildren(code);
+      say(L.selected);
+    }
+    btn.addEventListener('click', function () {
+      if (!navigator.clipboard) return select();
+      navigator.clipboard.writeText(code.textContent.trim()).then(function () { say(L.copied); }, select);
+    });
   });
-});
+})();
 </script>
 {{ end }}

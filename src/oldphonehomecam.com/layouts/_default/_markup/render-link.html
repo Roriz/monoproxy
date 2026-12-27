@@ -1,0 +1,6 @@
+{{- $href := .Destination -}}
+{{- if or (eq $href "/") (hasPrefix $href "/#") (hasPrefix $href "/install/") (hasPrefix $href "/join/") -}}
+  {{- $href = relLangURL $href -}}
+{{- end -}}
+<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- "" -}}

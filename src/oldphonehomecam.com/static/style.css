@@ -2001,3 +2001,14 @@ thead th.col-ours {
 .door-cta {
   margin: var(--sp-5) 0;
 }
+
+/* Footer language links */
+.footer-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--sp-3);
+}
+
+.footer-languages a[aria-current] {
+  font-weight: 700;
+}

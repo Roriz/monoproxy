@@ -1,18 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ .Language.LanguageCode }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {{- $pageTitle := cond .IsHome .Site.Params.homeTitle (printf "%s · %s" (.Params.heading | default .Title) .Site.Params.siteName) }}
-  {{- $pageDesc := .Description | default .Site.Params.description }}
+  {{- $siteName := .Site.Params.siteName }}
+  {{- $pageTitle := cond .IsHome (T "home_title") (printf "%s · %s" (.Params.heading | default .Title) $siteName) }}
+  {{- if eq .Kind "404" }}
+    {{- $pageTitle = printf "%s · %s" (T "notfound_page_title") $siteName }}
+  {{- end }}
+  {{- $pageDesc := .Description | default (T "home_description") }}
   <title>{{ $pageTitle }}</title>
   <meta name="description" content="{{ $pageDesc }}">
   <link rel="canonical" href="{{ .Permalink }}">
+  {{- /* this page in each language that has it, by language code */}}
+  {{- $byLang := dict }}
+  {{- range .AllTranslations }}
+  <link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">
+    {{- $byLang = merge $byLang (dict .Language.Lang .) }}
+  {{- end }}
+  <link rel="alternate" hreflang="x-default" href="{{ (index $byLang "en" | default (index .Site.Sites 0).Home).Permalink }}">
   {{- if .Params.noindex }}
   <meta name="robots" content="noindex">
   {{- end }}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <meta property="og:site_name" content="{{ .Site.Params.siteName }}">
+  {{- $locales := dict "en" "en_US" "es" "es_ES" "pt" "pt_BR" "de" "de_DE" "fr" "fr_FR" }}
+  <meta property="og:locale" content="{{ index $locales .Language.Lang }}">
+  <meta property="og:site_name" content="{{ $siteName }}">
   <meta property="og:title" content="{{ $pageTitle }}">
   <meta property="og:description" content="{{ $pageDesc }}">
   <meta property="og:type" content="{{ cond .IsHome "website" "article" }}">
@@ -20,7 +33,7 @@
   <meta property="og:image" content="{{ "images/og-image.jpg" | absURL }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Old Phone Home Cam showing a sunlit home kitchen with a sleeping cat on a rug.">
+  <meta property="og:image:alt" content="{{ T "site_og_image_alt" }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ $pageTitle }}">
   <meta name="twitter:description" content="{{ $pageDesc }}">
@@ -29,23 +42,23 @@
   <link rel="stylesheet" href="/style.css?v={{ $cssHash }}">
 </head>
 <body class="{{ if .IsHome }}is-home{{ else }}is-doc{{ end }}">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">{{ T "nav_skip" }}</a>
 
   <header class="topbar">
     <div class="topbar-row">
-      <a class="brand" href="/">
+      <a class="brand" href="{{ .Site.Home.RelPermalink }}">
         <svg class="brand-icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
           <rect x="1.5" y="1.5" width="17" height="17" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
           <circle cx="10" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
           <circle cx="10" cy="10" r="1.5" fill="currentColor"/>
         </svg>
-        <span>{{ .Site.Params.siteName }}</span>
+        <span>{{ $siteName }}</span>
       </a>
-      <nav class="nav" aria-label="Main">
-        <a href="/#how-it-works">How it works</a>
-        <a href="/install/">Install</a>
-        <a href="/#cloud">Cloud</a>
-        <a href="/#questions">Questions</a>
+      <nav class="nav" aria-label="{{ T "nav_main" }}">
+        <a href="{{ .Site.Home.RelPermalink }}#how-it-works">{{ T "how_title" }}</a>
+        <a href="{{ "/install/" | relLangURL }}">{{ T "nav_install" }}</a>
+        <a href="{{ .Site.Home.RelPermalink }}#cloud">{{ T "cloud_name" }}</a>
+        <a href="{{ .Site.Home.RelPermalink }}#questions">{{ T "faq_title" }}</a>
       </nav>
     </div>
   </header>
@@ -56,25 +69,33 @@
 
   <footer class="site-footer">
     {{- $p := .Site.Params }}
-    {{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl "/#help" }}
+    {{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl (printf "%s#help" .Site.Home.RelPermalink) }}
     {{- $contact := $p.contactEmail }}
     {{- $hasRealEmail := and (ne $contact "") (not (hasPrefix $contact "[")) }}
     <div class="footer-row">
-      <span>{{ $p.siteName }}</span>
+      <span>{{ $siteName }}</span>
       <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="{{ $p.repoUrl }}" rel="noopener">Read the code (AGPL-3.0)</a>
+      <a href="{{ $p.repoUrl }}" rel="noopener">{{ T "footer_code" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="/install/">Install</a>
+      <a href="{{ "/install/" | relLangURL }}">{{ T "nav_install" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="{{ $p.issuesUrl }}" rel="noopener">Help (GitHub issues)</a>
+      <a href="{{ $p.issuesUrl }}" rel="noopener">{{ T "footer_help" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="{{ $portalHref }}"{{ if ne $p.stripePortalUrl "" }} rel="noopener"{{ end }}>Billing</a>
+      <a href="{{ $portalHref }}"{{ if ne $p.stripePortalUrl "" }} rel="noopener"{{ end }}>{{ T "footer_billing" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="/privacy/">Privacy</a>
+      <a href="/privacy/">{{ T "footer_privacy" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="/terms/">Terms</a>
+      <a href="/terms/">{{ T "footer_terms" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
-      <span>Contact ({{ if $hasRealEmail }}<a href="mailto:{{ $contact }}">{{ $contact }}</a>{{ else }}{{ $contact }}{{ end }}: privacy, account, refund and legal matters only)</span>
+      <span>{{ T "footer_contact" (dict "hasRealEmail" $hasRealEmail "contact" ($contact | htmlEscape)) | safeHTML }}</span>
+      <nav class="footer-languages" aria-label="{{ T "footer_language_menu" }}">
+        {{- $current := .Language.Lang }}
+        {{- range .Site.Sites }}
+          {{- $language := .Language }}
+          {{- $target := index $byLang $language.Lang | default .Home }}
+        <a href="{{ $target.RelPermalink }}" lang="{{ $language.LanguageCode }}" hreflang="{{ $language.LanguageCode }}"{{ if eq $language.Lang $current }} aria-current="true"{{ end }}>{{ $language.LanguageName }}</a>
+        {{- end }}
+      </nav>
     </div>
   </footer>
 </body>

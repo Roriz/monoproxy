@@ -3,6 +3,6 @@
   <pre class="terminal-code" tabindex="0"><code>{{ replace .Inner "{release}" site.Params.release }}</code></pre>
   <div class="code-copy">
     <span class="copy-status term-status" role="status" aria-live="polite"></span>
-    <button type="button" class="term-copy-btn" data-copy-code>{{ if eq .Type "prompt" }}Copy the setup prompt{{ else }}Copy{{ end }}</button>
+    <button type="button" class="term-copy-btn" data-copy-code>{{ if eq .Type "prompt" }}{{ T "setup_copy_prompt" }}{{ else }}{{ T "install_copy" }}{{ end }}</button>
   </div>
 </div>
