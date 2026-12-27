@@ -116,6 +116,10 @@ enableGitInfo = true
   androidAppUrl = ''
   outsideUrl = ''
 
+  # Visit counting with Umami on our own server (privacy policy, section 6; oldphonehomecam_server/stats).
+  # Caddy serves its counter at /stats/. Empty: the site loads no counting script at all.
+  umamiWebsiteId = '5eac29d3-1859-4293-bcd4-ec5cc4f27860'
+
   # ---------------------------------------------------------------------------
   # Contact & legal parameters (used across the landing page, /privacy/, /terms/)
   # ---------------------------------------------------------------------------
@@ -123,7 +127,7 @@ enableGitInfo = true
   operatorName = 'Radamés Roriz (ENRICH DESENVOLVIMENTO DE SOFTWARES LTDA., CNPJ 65.786.669/0001-04)'
   country = 'Brazil'
   legalDate = 2026-12-27   # shown in each language's date format ({{< date "legalDate" >}})
-  privacyDate = 2026-12-26
+  privacyDate = 2026-12-27
   emailProvider = 'Resend (United States)'
   mailboxProvider = 'Google Workspace (United States)'
   backupRule = 'Rolling server backups are overwritten automatically after about a week'

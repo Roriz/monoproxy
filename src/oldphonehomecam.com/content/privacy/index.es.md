@@ -90,7 +90,7 @@ Stripe cobra en su propia página. Nunca veo ni guardo el número de tu tarjeta.
 
 ## 6. El sitio web, la app y el soporte
 
-**El sitio web** no instala cookies ni usa herramientas de análisis, anuncios o rastreadores. El servidor web no guarda registros de acceso.
+**El sitio web** no instala cookies ni usa anuncios o rastreadores. El servidor web no guarda registros de acceso. Cuenta las visitas con Umami, que funciona en mi propio servidor, así que ninguna empresa de análisis las recibe. De cada página registra la dirección y el título, la página de la que vienes, tu navegador, sistema, tipo de dispositivo, tamaño de pantalla e idioma, y el país, la región y la ciudad deducidos de tu dirección de internet. Tu dirección no se guarda: se mezcla con tu navegador en un código de visitante que cambia cada mes. Si tu navegador envía Global Privacy Control o Do Not Track, no se cuenta nada.
 
 **La app web del plan en la nube** instala una cookie, `hc_session`, para mantener tu sesión abierta durante 30 días. Para abrirse más rápido, también deja en el almacenamiento del navegador de tu dispositivo lo último que viste: el correo y el plan de tu cuenta, los nombres y ajustes de tus casas y cámaras, y las listas de videos y resúmenes. No guarda fotos ni videos. Al cerrar sesión se borran esos datos, y al abrir la app se borra lo que tenga más de 7 días.
 
@@ -114,6 +114,7 @@ Stripe cobra en su propia página. Nunca veo ni guardo el número de tu tarjeta.
 | Nombres de casa, el plan en la nube y almacenamiento de tus grabaciones | Contrato |
 | Pagos y registros fiscales | Contrato y obligación legal |
 | Límites, registros y medidas contra abusos | Interés legítimo en que el servicio funcione y sea seguro |
+| Contar las visitas al sitio web | Interés legítimo en saber cuántas personas lo visitan y qué leen. Para oponerte, activa Global Privacy Control o Do Not Track |
 | Ofrecer el primer mes gratis una sola vez | Interés legítimo en evitar abusos de la oferta |
 | Responderte | Interés legítimo o contrato |
 
@@ -123,7 +124,7 @@ No tienes que darme nada. Sin correo electrónico ni pago, no puedo gestionar un
 
 | Quién | Para qué |
 |---|---|
-| Mi proveedor de alojamiento en la nube (UE) | El servidor: todo lo indicado en las secciones 3 y 4 |
+| Mi proveedor de alojamiento en la nube (UE) | El servidor: todo lo indicado en las secciones 3 y 4, y el conteo de visitas |
 | Stripe (Estados Unidos) | Pagos |
 | GitHub (Estados Unidos) | Código y soporte público |
 | {{< param "emailProvider" >}} | Enviar correos de la cuenta: tus datos de inicio de sesión, avisos sobre tu cuenta y el resumen diario con su imagen |
@@ -147,6 +148,7 @@ Los datos que salen de la UE, el Reino Unido o Brasil están cubiertos por las g
 | Registros de quién tuvo el primer mes gratis | 3 años desde ese mes gratis, aunque se borre la cuenta |
 | Tu cuenta en la nube después de que termina tu suscripción | Queda en modo de solo lectura durante 30 días y luego se borra definitivamente. Mientras está en modo de solo lectura, no se borra nada por antigüedad |
 | Registros del servidor | 14 días |
+| Conteo de visitas al sitio web | Mientras el sitio exista. Pasado el mes en que se hicieron, nadie, ni siquiera yo, puede vincularlas a un visitante |
 | Copias de seguridad | {{< param "backupRule" >}} |
 | Registros de pagos y fiscales | {{< param "taxYears" >}} años, como exige la legislación fiscal |
 | Correos que intercambiamos | 2 años desde el último |

@@ -136,7 +136,8 @@ www.oldphonehomecam.com {
 oldphonehomecam.com {
 	root * {$MONOPROXY_ROOT:/apps/monoproxy}/public/oldphonehomecam.com
 
-	# No cookies, no analytics, no external scripts or fonts (docs/legal/privacy.md §6).
+	# No cookies, no external scripts or fonts; visits counted by our own Umami (the site's privacy
+	# policy, section 6).
 	header {
 		Strict-Transport-Security "max-age=31536000; includeSubDomains"
 		X-Content-Type-Options "nosniff"
@@ -158,6 +159,14 @@ oldphonehomecam.com {
 		path *.html
 	}
 	header @html Cache-Control "no-cache"
+
+	# Visit counting: Umami (oldphonehomecam_server/stats) on 127.0.0.1:3004. Only its counter, from
+	# the site's own address, so the CSP stays 'self'; its dashboard isn't public.
+	@stats path /stats/script.js /stats/api/send
+	handle @stats {
+		uri strip_prefix /stats
+		reverse_proxy 127.0.0.1:3004
+	}
 
 	handle {
 		try_files {path} {path}/

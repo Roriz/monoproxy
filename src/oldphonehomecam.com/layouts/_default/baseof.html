@@ -40,6 +40,24 @@
   <meta name="twitter:image" content="{{ "images/og-image.jpg" | absURL }}">
   {{- $cssHash := substr (readFile "static/style.css" | md5) 0 8 }}
   <link rel="stylesheet" href="/style.css?v={{ $cssHash }}">
+  {{- /* Visit counting with Umami on our own server, from this site's address (Caddy: /stats/):
+         no cookies, no IP kept. Nothing loads when the browser sends Global Privacy Control or
+         Do Not Track (privacy policy, section 6). Counts only on the real domain, not in previews. */}}
+  {{- with site.Params.umamiWebsiteId }}
+  <script>
+    if (!(navigator.globalPrivacyControl === true || navigator.doNotTrack === '1' || window.doNotTrack === '1')) {
+      var umami = document.createElement('script');
+      umami.defer = true;
+      umami.src = '/stats/script.js';
+      umami.setAttribute('data-website-id', '{{ . }}');
+      umami.setAttribute('data-host-url', location.origin + '/stats');
+      umami.setAttribute('data-domains', 'oldphonehomecam.com');
+      umami.setAttribute('data-do-not-track', 'true');
+      umami.setAttribute('data-exclude-hash', 'true');
+      document.head.appendChild(umami);
+    }
+  </script>
+  {{- end }}
 </head>
 <body class="{{ if .IsHome }}is-home{{ else }}is-doc{{ end }}">
   <a class="skip-link" href="#main">{{ T "nav_skip" }}</a>
