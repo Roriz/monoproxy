@@ -1,0 +1,1802 @@
+{
+  "series": "ethos",
+  "title": "ETHOS",
+  "authors": [
+    "Vitor Custódio"
+  ],
+  "state": "private",
+  "ownership": "own",
+  "edition": "Quatim · 26 capítulos publicados (Prólogo ao Cap. 23 + 2 Extras)",
+  "text_language": "pt-BR",
+  "look": {
+    "hue": 42,
+    "scheme": "noite",
+    "title_font": "playfair",
+    "cover": null
+  },
+  "provenance": {
+    "skin_version": "d5dd36ed0cf2c9379ac4694ab9a93626a286b62d534c33b8029e544a160d5fbd",
+    "package_sha256": "fb0b5333b451e6c310069149fb27ca4fbe8c83d8bbcf6a1a690c7435b0806f58",
+    "format": "decision-skin-v1"
+  },
+  "books": [
+    {
+      "l": 1,
+      "status": "complete",
+      "end_cut": "end-book-1",
+      "items": [
+        {
+          "ordinal": 1,
+          "kind": "prologue",
+          "part": "chapters",
+          "label": "Prólogo",
+          "gender": "m",
+          "source_file": 1,
+          "cut_before": "before-1"
+        },
+        {
+          "ordinal": 2,
+          "kind": "chapter",
+          "number": 1,
+          "part": "chapters",
+          "label": "Cap. 1",
+          "gender": "m",
+          "source_file": 2,
+          "cut_before": "before-2"
+        },
+        {
+          "ordinal": 3,
+          "kind": "chapter",
+          "number": 2,
+          "part": "chapters",
+          "label": "Cap. 2",
+          "gender": "m",
+          "source_file": 3,
+          "cut_before": "before-3"
+        },
+        {
+          "ordinal": 4,
+          "kind": "chapter",
+          "number": 3,
+          "part": "chapters",
+          "label": "Cap. 3",
+          "gender": "m",
+          "source_file": 4,
+          "cut_before": "before-4"
+        },
+        {
+          "ordinal": 5,
+          "kind": "chapter",
+          "number": 4,
+          "part": "chapters",
+          "label": "Cap. 4",
+          "gender": "m",
+          "source_file": 5,
+          "cut_before": "before-5"
+        },
+        {
+          "ordinal": 6,
+          "kind": "chapter",
+          "number": 5,
+          "part": "chapters",
+          "label": "Cap. 5",
+          "gender": "m",
+          "source_file": 6,
+          "cut_before": "before-6"
+        },
+        {
+          "ordinal": 7,
+          "kind": "chapter",
+          "number": 6,
+          "part": "chapters",
+          "label": "Cap. 6",
+          "gender": "m",
+          "source_file": 7,
+          "cut_before": "before-7"
+        },
+        {
+          "ordinal": 8,
+          "kind": "chapter",
+          "number": 7,
+          "part": "chapters",
+          "label": "Cap. 7",
+          "gender": "m",
+          "source_file": 8,
+          "cut_before": "before-8"
+        },
+        {
+          "ordinal": 9,
+          "kind": "chapter",
+          "number": 8,
+          "part": "chapters",
+          "label": "Cap. 8",
+          "gender": "m",
+          "source_file": 9,
+          "cut_before": "before-9"
+        },
+        {
+          "ordinal": 10,
+          "kind": "chapter",
+          "number": 9,
+          "part": "chapters",
+          "label": "Cap. 9",
+          "gender": "m",
+          "source_file": 10,
+          "cut_before": "before-10"
+        },
+        {
+          "ordinal": 11,
+          "kind": "chapter",
+          "number": 10,
+          "part": "chapters",
+          "label": "Cap. 10",
+          "gender": "m",
+          "source_file": 11,
+          "cut_before": "before-11"
+        },
+        {
+          "ordinal": 12,
+          "kind": "interlude",
+          "part": "chapters",
+          "label": "Extra 1",
+          "gender": "m",
+          "source_file": 12,
+          "cut_before": "before-12"
+        },
+        {
+          "ordinal": 13,
+          "kind": "chapter",
+          "number": 11,
+          "part": "chapters",
+          "label": "Cap. 11",
+          "gender": "m",
+          "source_file": 13,
+          "cut_before": "before-13"
+        },
+        {
+          "ordinal": 14,
+          "kind": "chapter",
+          "number": 12,
+          "part": "chapters",
+          "label": "Cap. 12",
+          "gender": "m",
+          "source_file": 14,
+          "cut_before": "before-14"
+        },
+        {
+          "ordinal": 15,
+          "kind": "chapter",
+          "number": 13,
+          "part": "chapters",
+          "label": "Cap. 13",
+          "gender": "m",
+          "source_file": 15,
+          "cut_before": "before-15"
+        },
+        {
+          "ordinal": 16,
+          "kind": "chapter",
+          "number": 14,
+          "part": "chapters",
+          "label": "Cap. 14",
+          "gender": "m",
+          "source_file": 16,
+          "cut_before": "before-16"
+        },
+        {
+          "ordinal": 17,
+          "kind": "chapter",
+          "number": 15,
+          "part": "chapters",
+          "label": "Cap. 15",
+          "gender": "m",
+          "source_file": 17,
+          "cut_before": "before-17"
+        },
+        {
+          "ordinal": 18,
+          "kind": "interlude",
+          "part": "chapters",
+          "label": "Extra 2",
+          "gender": "m",
+          "source_file": 18,
+          "cut_before": "before-18"
+        },
+        {
+          "ordinal": 19,
+          "kind": "chapter",
+          "number": 16,
+          "part": "chapters",
+          "label": "Cap. 16",
+          "gender": "m",
+          "source_file": 19,
+          "cut_before": "before-19"
+        },
+        {
+          "ordinal": 20,
+          "kind": "chapter",
+          "number": 17,
+          "part": "chapters",
+          "label": "Cap. 17",
+          "gender": "m",
+          "source_file": 20,
+          "cut_before": "before-20"
+        },
+        {
+          "ordinal": 21,
+          "kind": "chapter",
+          "number": 18,
+          "part": "chapters",
+          "label": "Cap. 18",
+          "gender": "m",
+          "source_file": 21,
+          "cut_before": "before-21"
+        },
+        {
+          "ordinal": 22,
+          "kind": "chapter",
+          "number": 19,
+          "part": "chapters",
+          "label": "Cap. 19",
+          "gender": "m",
+          "source_file": 22,
+          "cut_before": "before-22"
+        },
+        {
+          "ordinal": 23,
+          "kind": "chapter",
+          "number": 20,
+          "part": "chapters",
+          "label": "Cap. 20",
+          "gender": "m",
+          "source_file": 23,
+          "cut_before": "before-23"
+        },
+        {
+          "ordinal": 24,
+          "kind": "chapter",
+          "number": 21,
+          "part": "chapters",
+          "label": "Cap. 21",
+          "gender": "m",
+          "source_file": 24,
+          "cut_before": "before-24"
+        },
+        {
+          "ordinal": 25,
+          "kind": "chapter",
+          "number": 22,
+          "part": "chapters",
+          "label": "Cap. 22",
+          "gender": "m",
+          "source_file": 25,
+          "cut_before": "before-25"
+        },
+        {
+          "ordinal": 26,
+          "kind": "chapter",
+          "number": 23,
+          "part": "chapters",
+          "label": "Cap. 23",
+          "gender": "m",
+          "source_file": 26,
+          "cut_before": "before-26"
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "slug": "orc",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "Orc",
+            "narrative_role": "antagonist"
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 8,
+          "set": {
+            "status": "dead",
+            "definition": "Um Orc que surge como ameaça durante um confronto; supostamente deveria estar extinto. Equipado com uma clava, ele avança contra o grupo e trava combate com Durak, que o derrota com um martelo.",
+            "chapter_summary": "O Orc avança em direção ao grupo e colide seu martelo com a clava de Durak, sendo empurrado para trás pelo impacto. Após ser atingido por um grito de Ethos, cai de joelhos. Durak aproveita para cravar o martelo em seu peito, arremessando-o contra árvores e partindo troncos."
+          },
+          "remove": [],
+          "changed": [
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rainha-orc",
+      "versions": [
+        {
+          "ordinal": 1,
+          "set": {
+            "display_name": "rainha Orc",
+            "narrative_role": "background_character",
+            "definition": "Figura mencionada como \"rainha Orc\", indicada como ausente do local onde o grupo se encontra.",
+            "chapter_summary": "A rainha Orc é mencionada apenas como ausente — alguém que não está presente no local onde o grupo chegou, uma clareira junto a um penhasco."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "emetiel",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "display_name": "Emetiel",
+            "narrative_role": "minor",
+            "definition": "Emetiel é o segundo filho de Ophélia, ainda no útero durante este capítulo. Ethos mal pode esperar pelo seu nascimento.",
+            "chapter_summary": "O bebê Emetiel cresce na barriga de Ophélia ao longo dos meses. Ethos conta os dias e mal pode esperar pelo seu nascimento, cuja proximidade aumenta a ansiedade de todos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ethi",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "status": "alive",
+            "display_name": "Ethi",
+            "narrative_role": "minor",
+            "definition": "Ethi, chamado de \"Ethi\", é um garoto que visita a família de Ophélia e Tharion. Ele interage com o bebê ainda na barriga da mãe e, ao final, conhece a recém-nascida Íris, tornando-se oficialmente irmão mais velho.",
+            "chapter_summary": "Ethi é apresentado à família de Ophélia e Tharion. Ele conversa com a mãe e o irmão ainda no útero, provocando o primeiro chute do bebê. Ao saber que se tornará irmão mais velho, ele se aproxima e toca pela primeira vez a mão da recém-nascida, Íris, observando-a em silêncio."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 8,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "definition": "Ethi (Ethos) é um garoto de quinze anos, filho de Árnion e Ophélia e irmão mais velho de Íris. Após a morte do pai, treina com o avô Tharion e lida com luto, raiva e medo de não ser suficiente, enquanto tenta manter a família unida.",
+            "chapter_summary": "Ethi acompanha o pai Árnion e o amigo Durak até o vilarejo, onde recebe boas notícias e é elogiado pela mãe. Depois parte para treinar na floresta com o pai, que reforça a importância de seguir a formação ensinada. Em outra ocasião, reage violentamente à morte do pai, machucando a si mesmo, e chora desesperado perguntando o que fazer com a raiva. É consolado por Ophélia e Íris. Nos dias seguintes, treina intensamente e recusa o convite de Íris para brincar, explodindo com ela ao lembrar que o pai não está mais ali. Eventualmente cai de joelhos na lama."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ethos",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "status": "alive",
+            "display_name": "Ethos",
+            "narrative_role": "protagonist",
+            "definition": "Ethos é o filho de Ophélia e neto de Tharion. Ele está prestes a se tornar irmão mais velho com o nascimento do segundo filho de Ophélia, e acompanha cada etapa da gestação com empolgação, cuidando da mãe e conversando com o bebê no útero.",
+            "chapter_summary": "Ethos acompanha a gravidez de Ophélia com ansiedade e entusiasmo. Ele conversa diariamente com o irmão no útero, ajuda nas tarefas para aliviar a mãe e passa horas deitado sobre a barriga dela. No dia do nascimento, espera tenso com seu avô Tharion na sala. Quando ouve o choro do bebê, corre ao quarto e anuncia que é uma menina. Ele conhece a recém-nascida Íris, sorri e a dá as boas-vindas à família."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 6,
+          "set": {
+            "status": "alive",
+            "display_name": "Ethos",
+            "aliases": [
+              "Ethos Emetiel",
+              "Emetiel"
+            ],
+            "definition": "Ethos Emetiel é um garoto que está passando por uma avaliação mágica conduzida por Hélion, e que responde quando seu nome é chamado.",
+            "chapter_summary": "Ethos é chamado por nome completo por Hélion durante a avaliação e responde presente, indicando que está participando ativamente do teste."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "set": {
+            "definition": "Ethos é o filho de Árnion e neto de Tharion. Nesta batalha, ele está no campo de luta, gravemente ferido e incapaz de se mover, enquanto observa Árnion combater uma criatura poderosa.",
+            "chapter_summary": "Ethos é derrubado por um golpe brutal e fica incapacitado no chão, sofrendo dor intensa e com a visão escurecendo. Ele presencia Árnion sendo repelido e sangrando ao seu lado. Quando Árnion lhe diz para cuidar das meninas, Ethos tenta responder mas não consegue. Ele vê o fogo de seu pai crescer até se tornar uma silhueta branca na escuridão. Após um clarão devastador que ilumina tudo, Ethos protege o rosto, e quando a luz enfraquece ele pisca lentamente, tentando erguer o corpo e chamando pelo pai."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 17,
+          "set": {
+            "definition": "Ethos é o filho de Árnion e neto de Tharion. Nesta batalha, ele enfrenta Aurélion, que declara ter destruído seu 'mundo perfeito'. Ethos é atingido por um ataque que o derruba, mas sobrevive. Após se recuperar, ele e Durak buscam um castelo para recuperar suas armas e suprimentos, ajudando durante os dias seguintes até partir.",
+            "chapter_summary": "Ethos é confrontado por Aurélion, que afirma que Ethos estragou seu mundo perfeito. Ethos tenta segurar a mão de Durak sem sucesso. Um brilho índigo surge na testa de Ethos e um apito atravessa sua cabeça enquanto ele afunda. Aurélion é arremessado para longe e Ethos cai de joelhos, tossindo. Durak corre até ele e pergunta como está; Ethos responde que está vivo. Ethos desperta mais tarde com a cabeça dolorida e como uma névoa. Depois da calma, ele e Durak procuram um castelo para recuperar o martelo, as espadas e comida. Diante do castelo, Ethos reage à situação e questiona o que fazer depois que os suprimentos acabarem. Ele e Durak ajudam durante aqueles dias até chegar a hora de seguir viagem."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 22,
+          "set": {
+            "definition": "Ethos é o filho de Árnion e neto de Tharion, protagonista da história. Nesta fase, ele está acompanhando Durak em uma guilda, onde interage com Kael — um garoto conhecido localmente — e descobre que Kael tem capacidade para rank C mas precisa ter quatorze anos. Ethos demonstra interesse em saber mais sobre a força de Kael e se envolve em uma tensão com ele.",
+            "chapter_summary": "Ethos observa Kael sair da guilda e troca olhares silenciosos com ele. Em seguida, conversa com Chelly sobre Kael, perguntando se ele é forte. Ao descobrir que Kael já tinha capacidade para rank C mas precisava esperar completar quatorze anos, Ethos reage com choque. Ele se interpõe ao falar com Kael, gerando atrito — Kael o chama de 'moleque' e pergunta se quer arrumar problema. Ethos também declara que será o aventureiro mais jovem da cidade a chegar ao rank C, surpreendendo Durak."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ophelia",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "status": "alive",
+            "display_name": "Ophélia",
+            "narrative_role": "minor",
+            "definition": "Ophélia é a esposa de Árnion, mãe de Ethos e expectante do segundo filho, uma menina chamada Íris. Ela é carinhosa e serena, guiando Ethos durante a gestação e acolhendo a interação dele com o bebê.",
+            "chapter_summary": "Ophélia é a mãe de Ethos e está grávida do segundo filho. Ela acolhe Ethi e o permite conversar com o bebê na barriga, sorrindo ao ver o primeiro chute. Durante a gestação, demonstra serenidade e alegria, respondendo às perguntas do filho sobre o nascimento. No dia seguinte ao parto, ela segura a recém-nascida Íris, ainda cansada mas sorridente, e apresenta a bebê ao filho."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 6,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "definition": "Ophélia é a esposa de Árnion, mãe de Ethos e de Íris. É carinhosa e protetora com os filhos, mas após a morte do marido enfrenta a dor da perda, chorando sozinha e buscando conforto nas palavras ausentes de Árnion enquanto tenta manter a família forte.",
+            "chapter_summary": "Ophélia prepara o café da manhã e chama os filhos. Após a morte de Árnion, é vista chorando sozinha, segurando-se na porta e chamando por Arni, dizendo que ele sempre sabia o que dizer. Aconselha Ethos com a frase do pai, 'um passo de cada vez', e cura seus machucados com um brilho cinza. Abraça Ethos e Íris enquanto a família chora junta. Nos dias seguintes, ora esquece o chá sobre a mesa, ora o bebe antes que esfrie, sinalizando seu luto contínuo. Por fim, ouve baixinho que Ethos não vai para a academia."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 20,
+          "set": {
+            "definition": "Ophélia é a esposa de Árnion, mãe de Ethos e de Íris. É carinhosa e protetora com os filhos; após a morte do marido enfrenta a dor da perda. Demonstrou habilidade ao presentear Ethos com uma capa encantada com runas de proteção e resistência.",
+            "chapter_summary": "Ophélia presenteia Ethos com uma capa negra com runas de proteção contra frio e tecido resistente. Após ele elogiá-la, ela ajusta a capa cuidadosamente em silêncio. Na despedida, ela unsuccessfully tenta falar, abraça Ethos com força e chora. É consolada por Durak e Tharion antes que Ethos parta."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tharion",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "status": "alive",
+            "display_name": "Tharion",
+            "narrative_role": "minor",
+            "definition": "Tharion é o avô de Ethos, um homem de cabelos brancos e cicatrizes pelo rosto e corpo, vestígios de uma vida que raramente comenta. Mora a poucos minutos de distância e ajuda Árnion nos trabalhos da fazenda desde que Ethos consegue se lembrar.",
+            "chapter_summary": "Tharion espera tenso ao lado de Ethos na sala, batendo o pé em ritmo constante. Ao ouvir o choro do recém-nascido, ergue a cabeça junto com Ethos, celebra a notícia de que é uma menina, ergue o garoto no ar com um sorriso raro e o anuncia como irmão mais velho."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "definition": "Tharion é o avô de Ethos, um homem marcado por cicatrizes e uma vida difícil que raramente comenta. Já perdeu um filho — Árnion — e orienta o neto com franqueza e afeto, encorajando-o a seguir em frente sem carregar o peso do mundo inteiro.",
+            "chapter_summary": "Tharion treina Ethos, provocando-o para que mostre do que é capaz. Quando Ethos se declara fraco e perdido, Tharion revela que já perdeu um filho — o pai de Ethos — e se abaixa para ouvi-lo. Abraça o neto, ambas choram, e ele admite que aprendeu a lutar mas que o medo não desaparece. Encoraja Ethos a conhecer o mundo, ficar mais forte no caminho e aproveitar a juventude, repetindo 'um passo de cada vez'."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "arnion",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "status": "alive",
+            "display_name": "Árnion",
+            "narrative_role": "minor",
+            "definition": "Árnion é pai de Ethos e marido de Ophélia, um fazendeiro que vive em uma região afastada nas montanhas. Tharion o ajuda nos trabalhos da fazenda.",
+            "chapter_summary": "Árnion interage carinhosamente com o filho Ethos durante a gravidez de Ophélia: acalma-o quando ele fica desconfiado, encoraja-o a falar com o bebê na barriga da mãe, tranquiliza-o quando Ophélia chora de emoção ao sentir o primeiro chute do filho, e sempre o acompanha com um pano quando ele derruba água. À noite, vence o cansaço e corre para anunciar a todos que nasceu uma menina, banhado em lágrimas e suor mas com um enorme sorriso. Pede a Ethos que ajude a cuidar da bebê."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 6,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "set": {
+            "definition": "Árnion é pai de Ethos e marido de Ophélia, um fazendeiro da região montanhosa. Nesta batalha, ele enfrenta a Rainha em combate corpo a corpo com espadas, sofrendo ferimentos graves mas lutando desesperadamente.",
+            "chapter_summary": "Árnion trava um combate feroz contra a criatura. Ele desvia da clava, mas recebe um chute no estômago que o arremessa violentamente, sangrando. Mesmo assim, levanta-se e continua lutando: cruza as espadas para bloquear o golpe da Rainha, consegue rasgar seu abdômen com uma das lâminas, mas recua ao ver o sorriso da criatura, percebendo possivelmente uma armadilha. Sua força brutal o obriga a correr e desviar repetidamente; ele cuspe sangue, range os dentes e aproveita aberturas para avançar por baixo dos braços expostos da criatura. A cada golpe recebido, ele luta para permanecer consciente — 'preciso ficar acordado' — apoiando-se no chão e nas espadas. Eventualmente, ele se vira e corre enquanto chamas se espalham por seu corpo. Ao alcançar suas espadas, lança-se contra a criatura numa investida final, e o mundo vira luz."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 20,
+          "set": {
+            "definition": "Árnion é pai de Ethos e marido de Ophélia, um fazendeiro da região montanhosa que já enfrentou a Rainha em combate corpo a corpo, sofrendo ferimentos graves. Nesta passagem, alguém reflete que certo aspecto de uma pessoa foi herdado diretamente de Ophélia.",
+            "chapter_summary": "Alguém suspira e comenta que Árnion definitivamente puxou esse lado de Ophélia, reconhecendo semelhança entre os dois."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "definition": "Árnion é pai de Ethos e marido de Ophélia, um fazendeiro da região montanhosa que já enfrentou a Rainha em combate corpo a corpo. Nesta passagem, é lembrado como um oponente formidável em combate, capaz de desviar de golpes antes mesmo de serem completados.",
+            "chapter_summary": "Árnion é lembrado em um contexto de combate: alguém recorda as incontáveis vezes em que Árnion desviava dos golpes do narrador antes mesmo que ele terminasse de executá-los, sugerindo reflexões sobre estratégia de luta."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "iris",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "status": "alive",
+            "display_name": "Íris",
+            "narrative_role": "minor",
+            "definition": "Íris é a filha recém-nascida de Árnion e Ophélia, irmã mais nova de Ethos. Seu nome significa 'nosso tesouro'.",
+            "chapter_summary": "Íris é segurada por alguém que a trata como a coisa mais preciosa do mundo. Ethos lhe dá as boas-vindas à família."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "definition": "Íris é a filha recém-nascida de Árnion e Ophélia, irmã mais nova de Ethos. Ainda muito pequena, demonstra inocência e apego ao irmão, mas também sente a ausência do pai de forma confusa.",
+            "chapter_summary": "Íris desce as escadas com os cabelos em pé para o café da manhã e puxa a manga de Ethos. Chora agarrada à saia de Ophélia. Pede ao irmão que brinque com ela, insistindo que ele virou chato desde que voltou e mencionando o pai. Quando Ethos explode gritando que o pai não está mais ali, ela fica em silêncio e depois chora abraçada à mãe. Mais tarde volta a correr pela casa e Ethos volta a sorrir de vez em quando."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 14,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "deus-do-medo",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "display_name": "Deus do Medo",
+            "narrative_role": "antagonist",
+            "aliases": [
+              "Deus"
+            ],
+            "definition": "O Deus do Medo é uma divindade que se fortalecia com os sentimentos humanos e podia intervir no mundo por meio da influência. Ele se alimentava do terror e dos sentimentos mais sombrios das pessoas, e seu poder era limitado enquanto o mundo permanecesse em paz.",
+            "chapter_summary": "O Deus do Medo é descrito como uma divindade que se fortalecia com os sentimentos humanos e intervinha no mundo por meio da influência, enquanto os humanos rezavam e os deuses protegiam. Íris expressa ódio por ele."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Deus",
+            "aliases": [
+              "Deus",
+              "do Medo"
+            ],
+            "definition": "O Deus do Medo é uma divindade que se alimentava do terror e dos sentimentos sombrios das pessoas. Seu poder cresceu com o medo que dominou os oito reinos, levando os Sete Deuses a unir-se e criar os Sete Heróis. Após ser selado no submundo, jurou um dia escapar e recuperar seu poder.",
+            "chapter_summary": "O Deus do Medo é descrito como aquele que se alimentava do terror e dos sentimentos mais sombrios, cujo poder era limitado enquanto o mundo permanecesse em paz. Íris demonstra aversão a ele, e a narrativa relembra que ele foi o catalisador da guerra original que levou à criação dos Sete Heróis."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 17,
+          "set": {
+            "display_name": "Verdadeiro Deus",
+            "aliases": [
+              "Verdadeiro Deus"
+            ],
+            "definition": "O Verdadeiro Deus é uma divindade mencionada por Aurélion, que se apresenta como seu enviado. A entidade não aparece diretamente, apenas é invocada retoricamente por Aurélion.",
+            "chapter_summary": "Aurélion se apresenta como 'o enviado do Verdadeiro Deus' durante uma comunicação com Ethos, rindo satisfeito ao fazê-lo."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 19,
+          "set": {
+            "display_name": "Deus do Medo",
+            "definition": "O Deus do Medo é uma divindade que se fortalecia com os sentimentos humanos e podia intervir no mundo por meio da influência. Ele se alimentava do terror e dos sentimentos mais sombrios das pessoas, e seu poder era limitado enquanto o mundo permanecesse em paz. Nesta passagem, é mencionado como uma entidade que surgiu muito antes de qualquer concernimento sobre o lugar atual, mas que não o desejava.",
+            "chapter_summary": "O Deus do Medo é mencionado em conversa como uma entidade que não desejava o lugar em questão; Durak afirma que ele apareceu muito depois de a humanidade já estar se autodestruindo."
+          },
+          "remove": [
+            "aliases"
+          ],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 21,
+          "set": {
+            "display_name": "Medo",
+            "aliases": [
+              "Medo"
+            ],
+            "definition": "O Deus do Medo é uma divindade associada a uma guerra em que outros deuses perderam seus nomes, conforme mencionado por Durak em conversa com Ethos.",
+            "chapter_summary": "O Deus do Medo é mencionado como oponente numa guerra passada, em que outros deuses perderam seus nomes. Não aparece diretamente na cena."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "math",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "display_name": "Math",
+            "narrative_role": "background_character",
+            "definition": "Math é uma criança que perdeu o pai após a partida dele, seguida de uma briga. Ele convive com Ethos e Árnion, que parecem ser figuras cuidadoras em sua vida.",
+            "chapter_summary": "Math não aparece diretamente na cena; ele é mencionado por Ethos como alguém cujo pai se foi depois de uma briga, servindo de paralelo para a preocupação de Ethos com a possível saída de Árnion."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 4,
+          "set": {
+            "status": "alive",
+            "narrative_role": "minor",
+            "definition": "Math é uma criança que perdeu o pai após a partida dele, seguida de uma briga. Ele convive com Ethos e Árnion, que parecem ser figuras cuidadoras em sua vida. Três anos antes, era companheiro de Ethos nas explorações próximas à casa de Leo.",
+            "chapter_summary": "Três anos antes, Math esconde-se atrás de uma árvore com Ethos observando a casa de Leo. Ele está apavorado, insiste que é um fantasma e quer ir embora. Quando Ethos entra na casa por conta própria, Math fica assustado e o chama de maluco, reiterando que aquilo era um fantasma."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "narrative_role",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rosnando",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "display_name": "Rosnando",
+            "narrative_role": "minor",
+            "definition": "Rosnando é uma personagem que avança em direção a alguém de forma hostil, proferindo uma ameaça antes de sofrer um impacto sonoro.",
+            "chapter_summary": "Rosnando avança novamente em direção a alguém após uma troca de palavras hostil, mas sofre um impacto que produz um som forte."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "velhote",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "display_name": "Velhote",
+            "narrative_role": "minor",
+            "definition": "Velhote é um personagem alvo de hostilidade por parte de Ethos, que o chama de 'Velhote' e o ataca em um confronto final.",
+            "chapter_summary": "Ethos declara vitória sobre Velhote e lança um ataque final contra ele, impulsionado por um vento giratório ao redor de seu corpo."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leo",
+      "versions": [
+        {
+          "ordinal": 4,
+          "set": {
+            "status": "alive",
+            "display_name": "Leo",
+            "narrative_role": "minor",
+            "aliases": [
+              "Senhor Leo"
+            ],
+            "definition": "Leo é um homem que vive afastado e é chamado carinhosamente de \"senhor velho bruxo\" pelas crianças da região, embora insista que não é bruxo nem velho. Ele empresta livros e engenhocas a Ethos, que o visita com frequência, e possui uma casa peculiar com teto que lembra um céu estrelado.",
+            "chapter_summary": "Em flashback, Leo recebe Ethos em sua casa; o garoto pede para aprender a ser cientista, Leo recusa e o manda ir embora, mas sorri ao vê-lo partir. No presente, Ethos aparece no corredor com uma bolsa cheia de livros e engenhocas emprestadas, pronto para devolvê-los."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 12,
+          "set": {
+            "aliases": [
+              "Professor Leo",
+              "Senhor Leo"
+            ],
+            "definition": "Leo é um homem que vive afastado e é chamado carinhosamente de \"senhor velho bruxo\" pelas crianças da região, embora insista que não é bruxo nem velho. Ele empresta livros e engenhocas a Ethos (a quem chama de Fedelho), que o visita com frequência, e possui uma casa peculiar com teto que lembra um céu estrelado. Nesta passagem, Leo atua como mentor de Ethos, explicando-lhe sua teoria sobre o \"emaranhamento mágico\" — a possível conexão entre partículas e magículas em dimensões separadas mas interligadas.",
+            "chapter_summary": "Leo conduz Ethos por uma demonstração com um martelo e um espelho, explicando sua hipótese do \"emaranhamento mágico\": a ideia de que partículas e magículas são simétricas e conectadas, quase como reflexos em um espelho. Ele compara o movimento das magículas ao reflexo de um braço levantado num espelho e liga isso ao modo como Ethos sente o ar antes de usar magia de vento. Admite que nunca conseguiu provar a teoria, mas especula que partículas e magículas podem existir em dimensões diferentes, separadas porém interligadas. Ao perceber que os olhos de Ethos voltaram a brilhar — sinal de que o garoto faria mais perguntas —, Leo encerra a conversa, fecha a porta e fica sozinho na oficina olhando para o espelho e a máquina incompleta sobre a bancada."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 19,
+          "set": {
+            "definition": "Leo é um homem que vive afastado e é chamado carinhosamente de \"senhor velho bruxo\" pelas crianças da região, embora insista que não é bruxo nem velho. Ele empresta livros e engenhocas a Ethos (a quem chama de Fedelho), que o visita com frequência, e possui uma casa peculiar com teto que lembra um céu estrelado. Nesta passagem, Leo atua como mentor de Ethos, explicando-lhe sua teoria sobre o \"emaranhamento mágico\" — a possível conexão entre partículas e magículas em dimensões separadas mas interligadas. Ethos sente sua falta e usa o que aprendeu com ele, incluindo uma bússola que Leo lhe deu.",
+            "chapter_summary": "Ethos sente saudade de Leo e se pergunta por onde ele anda. As coisas que Leo lhe ensinou estão sendo muito úteis. Leo lhe deu uma estranha bússola, que Ethos usa para tentar se orientar, embora ele próprio admita que nem com a bússola sabe para onde estão indo."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 21,
+          "set": {
+            "display_name": "professor Leo",
+            "definition": "Professor Leo é um professor que emprestava livros sobre voo de aves a Ethos e lhe deu um item misterioso que Ethos acredita ter algum significado. Está atualmente desaparecido ou ausente, e Ethos sente sua falta. Durak o considera um doido.",
+            "chapter_summary": "Ethos menciona que o professor Leo lhe deu um item que deve ter algum significado. Durak reage de forma dismissiva, chamando Leo de doido."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Leo",
+            "aliases": [
+              "Senhor Leo"
+            ],
+            "definition": "Leo é um homem que vive afastado, chamado carinhosamente de \"senhor velho bruxo\" pelas crianças da região, embora insista que não é bruxo nem velho. Ele é um dos mentores de Ethos, que estudou com ele, e nesta passagem é mencionado como parte da formação de Ethos ao lado do pai, da mãe e de Durak.",
+            "chapter_summary": "Leo é mencionado por Durak como um dos mentores de Ethos: o garoto estudou com o \"velhote Leo\" antes de começar a viajar com Durak."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "matho",
+      "versions": [
+        {
+          "ordinal": 4,
+          "set": {
+            "status": "alive",
+            "display_name": "Matho",
+            "narrative_role": "background_character",
+            "definition": "Matho é uma criança medrosa que tem medo do homem da casa misteriosa, chegando a afirmar que há fantasmas.",
+            "chapter_summary": "Ao ver o homem da casa, Matho quase sobe numa árvore de medo e exclama que tinha avisado sobre fantasmas."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "senhor-velho-bruxo",
+      "versions": [
+        {
+          "ordinal": 4,
+          "set": {
+            "display_name": "Senhor Velho Bruxo",
+            "narrative_role": "minor",
+            "definition": "Senhor Velho Bruxo é como Ethos chama um homem que mora na casa misteriosa; trata-se possivelmente de Leo, que reconhece Ethos ao abrir a porta.",
+            "chapter_summary": "Ethos bate à porta chamando-o de Senhor Velho Bruxo; o homem abre e, ao reconhecer Ethos, franze a testa."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fedelho",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "display_name": "Fedelho",
+            "narrative_role": "minor",
+            "definition": "Apelido carinhoso usado por Leo para se referir a Ethos, um garoto que recebe um cordão com pedra de Leo e foge antes de começar a passar mal.",
+            "chapter_summary": "Leo entrega a Fedelho (Ethos) um cordão com uma pequena pedra e pede que ele o use. Fedelho ignora o aviso de perigo na área, sai correndo e logo se esconde atrás de uma árvore vomitando. Sua visão começa a turvar e as pálpebras pesam, sugerindo que o cordão pode estar causando algum efeito adverso."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 12,
+          "set": {
+            "status": "alive",
+            "definition": "Fedelho é o apelido carinhoso que Leo usa para se referir a Ethos, um garoto curioso que recebe dele cordões com pedras e visitas frequentes à sua oficina.",
+            "chapter_summary": "Ethos, chamado de Fedelho por Leo, está debruçado sobre a bancada cercado de parafusos, chaves e pequenas peças metálicas. Leo lhe pede que tenha cuidado para não se machucar e pergunta o que ele vê no espelho; Fedelho responde simplesmente que vê \"a gente\"."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 17,
+          "set": {
+            "definition": "Fedelho insolente é como Aurélion se refere a alguém que recusou a palavra do seu salvador. Pelo contexto dos blocos disponíveis, trata-se de um insulto dirigido a quem se recusa a aceitar a mensagem divina que Aurélion apresenta.",
+            "chapter_summary": "O sorriso desaparece e a voz rugira chamando alguém de 'fedelho insolente', questionando como ousa recusar a palavra do seu salvador. Uma veia pulsa em sua testa, indicando irritação."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "helion",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "status": "alive",
+            "display_name": "Hélion",
+            "narrative_role": "minor",
+            "aliases": [
+              "Professor Hélion"
+            ],
+            "definition": "Hélion é um velho professor que já foi mestre de Ophélia e do pai de Ethos. Ele realiza testes de avaliação em Ethos, analisando seus resultados elementais e seu núcleo mágico por meio de um livro especial, e ao final recomenda a entrada de Ethos na Academia.",
+            "chapter_summary": "Hélion reconhece Ethos pelo sobrenome Emetiel e comenta sobre a esgrima da família. Ele conduz uma série de testes em Ethos usando um livro mágico que absorve energia do garoto e exibe símbolos coloridos. Avalia os resultados elementais de Ethos (ar predominante a sessenta por cento), nota que ele tem um elemento predominante mas nada extraordinário, ri ao constatar que Ethos é filho de sua mãe, e conclui que não precisa se preocupar com a esgrima do garoto. Por fim, recomenda a entrada de Ethos na Academia e informa que uma carta com instruções chegará em breve. Ophélia revela que Hélion foi professor dela e do pai de Ethos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "senhor-leo",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "display_name": "senhor Léo",
+            "narrative_role": "background_character",
+            "definition": "Senhor Léo é uma pessoa que contou a Ophélia sobre o desejo de Ethos de entrar na Academia, servindo como referência para a motivação do garoto.",
+            "chapter_summary": "Ophélia menciona que o senhor Léo contou a ela sobre o quanto Ethos quer entrar na Academia, usando essa informação para encorajar o filho."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "arni",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Arni",
+            "narrative_role": "minor",
+            "definition": "Arni é o apelido carinhoso de Árnion, usado por Durak em tom de brincadeira durante a conversa entre os dois.",
+            "chapter_summary": "Durak chama Árnion de otário e de Arni durante a troca de provocações entre eles. Depois, Árnion se vira para Ethos e remexe em uma grande bolsa no chão."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "set": {
+            "definition": "Arni é o apelido carinhoso de Árnion, usado por Ophélia em seus momentos de dor após a morte do marido, recorrendo à memória dele como fonte de sabedoria e consolo.",
+            "chapter_summary": "Arni é invocado por Ophélia em voz alta durante seu colapso emocional: ela o chama dizendo que ele sempre sabia o que dizer nessas horas, enquanto leva as mãos ao rosto chorando. Sua ausência é sentida como um vazio que nenhum outro consegue preencher."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "carion",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "status": "alive",
+            "display_name": "Cárion",
+            "narrative_role": "minor",
+            "definition": "Cárion é um lanceiro vindo do continente imperial, ao norte, apresentado por Árnion como alguém meio chato, porém muito confiável.",
+            "chapter_summary": "Cárion permanece imóvel, apoiado na lança, ouvindo a conversa entre Árnion e Durak. Ao ser apresentado a Ethos, ouve uma saudação formal e apenas assentiu em resposta, mantendo sua postura reservada."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 18,
+          "set": {
+            "narrative_role": "secondary",
+            "definition": "Cárion é um lanceiro vindo do continente imperial, ao norte, apresentado por Árnion como alguém meio chato, porém muito confiável. Nesta capítulo, demonstra ser um combatente habilidoso e tático, capaz de manobrar um Orc-rei e conduzi-lo para uma emboscada coordenada com Durak e Árnion.",
+            "chapter_summary": "Cárion mantém um Orc-rei sob controle, impedindo-o de retornar ao campo de batalha e manobrando a criatura em alta velocidade até Árnion e Durak. Grita a ordem para atacar e lança sua lança contra o inimigo. Após a batalha, recolhe a lança e sacode folhas de sua capa, mantendo sua expressão séria de costume. Mais tarde, é atingido por um ataque súbito que o arremessa vários metros no chão, onde cai imóvel enquanto Durak desaparece entre as árvores."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "durak",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "status": "alive",
+            "display_name": "Durak",
+            "narrative_role": "minor",
+            "definition": "Durak é um anão vindo do reino de Dvergar, ao sul, reconhecido como o melhor ferreiro que existe. Ele é próximo de Árnion, que o apresenta a Ethos, e entregou ao garoto duas espadas encomendadas por seu pai.",
+            "chapter_summary": "Durak cumprimenta Ethos, ri de sua formalidade e lembra que já o carregou no colo quando era pequeno. Troca provocações com Árnion sobre tamanho e mulheres. Apresenta a Ethos duas espadas encomendadas pelo pai do garoto e o elogia como sortudo. Depois avisa que, se Ethos seguir os passos do pai, vai morrer virgem."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 13,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 14,
+          "set": {
+            "display_name": "Sr. Durak",
+            "aliases": [
+              "Sr. Durak"
+            ],
+            "definition": "Sr. Durak é o anão ferreiro de Dvergar que acompanha Ethos em sua jornada como mentor e guia. Ele ensina defesa do estilo terra, revela segredos sobre a técnica de fogo do avô de Ethos, e recusa informar seu rank de aventureiro.",
+            "chapter_summary": "Sr. Durak leva Ethos pela primeira vez para voar em um Wyvern, onde o garoto come insetos com o vento. Na cidade seguinte, compra frutas para Ethos e ri quando ele experimenta uma fruta azeda. Organiza a viagem de carroça com aventureiros para escolta de suprimentos, e durante as paradas ensina defesa do estilo terra a Ethos. Revela que o avô de Ethos criou sua técnica de fogo adaptando a técnica de fortalecimento da terra dos Dvergar, e aceita ensinar a defesa de terra ao garoto, embora o treino seja pesado e difícil. Ethos nota que Durak sai à noite para bordéis e que ele é respeitado pelos outros aventureiros."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 17,
+          "set": {
+            "display_name": "Durak",
+            "definition": "Durak é um anão vindo do reino de Dvergar, ao sul, reconhecido como o melhor ferreiro que existe. Ele é próximo de Árnion, que o apresenta a Ethos, e entregou ao garoto duas espadas encomendadas por seu pai. Agora parte com Ethos em uma jornada, agindo como seu mentor e guia.",
+            "chapter_summary": "Durak prepara a partida com Ethos, orientando-o a não esquecer nada e a descer as montanhas antes do fim do dia. Ele ri das brincadeiras do grupo, recebe um abraço inesperado de Tharion antes de Ethos partir, e atravessa o portão ao lado do garoto. Na estrada, Ethos sente uma estranha emoção ao olhar para trás, mas Durak apenas segue em frente. Em carta posterior, Ethos relata que Durak é popular na aldeia — mulheres ficaram chateadas com sua partida — e que o levou para ver Wyverns, explicando a diferença entre dragões e wyverns. Durak também lidou com bandidos de forma séria, prendendo-os e entregando-os às autoridades."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 18,
+          "set": {
+            "display_name": "Sr. Durak",
+            "definition": "Sr. Durak é o anão ferreiro de Dvergar que acompanha Ethos em sua jornada como mentor e guia. Ele ensina defesa do estilo terra, revela segredos sobre a técnica de fogo do avô de Ethos, e recusa informar seu rank de aventureiro.",
+            "chapter_summary": "Sr. Durak leva Ethos pela primeira vez para voar em um Wyvern, onde o garoto come insetos com o vento. Na cidade seguinte, compra frutas para Ethos e ri quando ele experimenta uma fruta azeda. Organiza a viagem de carroça com aventureiros para escolta de suprimentos, e durante as paradas ensina defesa do estilo terra a Ethos. Revela que o avô de Ethos criou sua técnica de fogo adaptando a técnica de fortalecimento da terra dos Dvergar, e aceita ensinar a defesa de terra ao garoto, embora o treino seja pesado e difícil. Ethos nota que Durak sai à noite para bordéis e que ele é respeitado pelos outros aventureiros."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 20,
+          "set": {
+            "display_name": "Herói Durak",
+            "aliases": [
+              "Herói Durak",
+              "Sr. Durak"
+            ],
+            "definition": "Durak, chamado de 'o Digno', é um dos Sete Heróis reconhecido pelos Arenitas com reverência.",
+            "chapter_summary": "Ethos reage com surpresa ao ouvir a título formal de 'Herói Durak, o Digno' proferido por um Arenita."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 22,
+          "set": {
+            "display_name": "Durak",
+            "aliases": [
+              "Sr. Durak"
+            ],
+            "definition": "Durak é um anão vindo do reino de Dvergar, reconhecido como o melhor ferreiro que existe. Ele é próximo de Árnion e age como mentor e guia de Ethos. Nesta fase, ele usa um brasão de ouro em forma de estrela de sete pontas para recomendar Ethos ao rank C junto à guilda.",
+            "chapter_summary": "Durak reage com surpresa e orgulho ao ouvir a declaração de Ethos sobre se tornar o aventureiro mais jovem ao rank C. Ele então negocia com Chelly na guilda: reconhece que carimbos não bastam, mas propõe usar sua recomendação formal para o teste de rank C. Quando Chelly indica que seria necessária a recomendação de alguém de rank A ou superior, Durak revela discretamente um brasão dourado em forma de estrela de sete pontas, o que basta para Chelly preparar a autorização imediatamente. Após resolver a questão, ele parte com Ethos pelas ruas da Cidade Portuária."
+          },
+          "remove": [],
+          "changed": [
+            "aliases",
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pirralho",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "Pirralho",
+            "narrative_role": "minor",
+            "definition": "Pirralho é como Durak se refere a Ethos, indicando que são companheiros próximos em uma jornada; Ethos parece ser mais jovem e ter um pai cuja trajetória influencia Durak.",
+            "chapter_summary": "Durak chama Ethos de \"pirralho\" e o adverte que, se seguir o caminho do pai dele, morrerá virgem. Ethos reage envergonhado, abaixando a cabeça, ficando com as orelhas vermelhas e apertando o passo."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 15,
+          "set": {
+            "chapter_summary": "Ao sair do local onde estavam Doran e Durak, recebe ordem de Durak para ficar atento e depois para pegar suas coisas e deixar a cidade imediatamente. Ethos assente em silêncio, levando a mão ao cabo da espada."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary"
+          ]
+        },
+        {
+          "ordinal": 20,
+          "set": {
+            "status": "alive",
+            "definition": "Pirralho é como Durak se refere carinhosamente a Ethos. Ethos é mais jovem, porta espadas, e os dois parecem compartilhar uma jornada com dinâmica de mentor e aprendiz repleta de provocações mútuas.",
+            "chapter_summary": "Durak e Ethos trocam provocações durante a noite; Ethos desvia de uma ferroada e os dois interagem com familiaridade. Ethos tenta descer uma duna e Durak o detém com seriedade, mão no martelo, depois o conduz pela escuridão. Na manhã seguinte, Durak o acorda avisando que inimigos se aproximam; Ethos o acorda com um soco, reclamando que Durak estava bêbado, e entra sozinho em um local."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 21,
+          "set": {
+            "narrative_role": "secondary"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "definition": "Pirralho é como Durak se refere carinhosamente a Ethos. Ethos é mais jovem, porta espadas, e os dois compartilham uma jornada com dinâmica de mentor e aprendiz repleta de provocações mútuas. Ethos é Rank C e tem passado familiar marcado pela ausência dos pais, sobre os quais Durak frequentemente fala.",
+            "chapter_summary": "Ethos (o Pirralho) está irritado com Durak, que tenta prepará-lo com uma surpresa. Ethos reage com silêncio e desdém, virando o rosto para o outro lado. Ele reclama que Durak só fala do passado dos pais dele. Mais tarde, Durak o acorda para comer. Ethos questiona Durak sobre ir à guilda, e Durak responde que se tivesse todas as respostas não precisaria ir. Durak menciona que Kael é forte, e Ethos rebate que já ouviu isso antes."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "professor",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "display_name": "professor",
+            "narrative_role": "minor",
+            "definition": "O professor Leo é um mestre que ensinou truques a Ethos, que se considera mais forte graças ao treino recebido.",
+            "chapter_summary": "Ethos menciona que aprendeu truques com o professor Leo e que se sente mais forte após todo o treino."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ]
+    },
+    {
+      "slug": "senhor-carion",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "status": "alive",
+            "display_name": "senhor Cárion",
+            "narrative_role": "minor",
+            "definition": "Senhor Cárion é o mesmo Cárion, o lanceiro do continente imperial, tratado com formalidade por Ethos.",
+            "chapter_summary": "Ethos se dirige a senhor Cárion com uma saudação formal, expressando prazer em conhecê-lo. Cárion responde apenas com um aceno de cabeça."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "senhor-durak",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "status": "alive",
+            "display_name": "senhor Durak",
+            "narrative_role": "minor",
+            "definition": "Senhor Durak é o mesmo Durak, o ferreiro de Dvergar, tratado com formalidade por Ethos.",
+            "chapter_summary": "Ethos agradece a senhor Durak pelas espadas, chamando-as de incríveis. Durak apenas assentiu, satisfeito com o reconhecimento."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "orc-caido",
+      "versions": [
+        {
+          "ordinal": 8,
+          "set": {
+            "display_name": "Orc caído",
+            "narrative_role": "minor",
+            "definition": "O mesmo Orc já derrotado, que jaz no chão após o confronto e ainda tenta se levantar.",
+            "chapter_summary": "Mesmo caído, o Orc tenta se levantar, mas a presença dos três combatentes é descrita como suficiente para não haver o que temer. Árnion dispara em sua direção enquanto a criatura luta para se erguer."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "orc-restante",
+      "versions": [
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "Orc restante",
+            "narrative_role": "background_character",
+            "definition": "O Orc restante é um orc sobrevivente que olha para o corpo do companheiro morto e depois para os dois homens à sua frente, com os olhos vermelhos se intensificando.",
+            "chapter_summary": "O Orc restante sorri após a morte do companheiro, olha para o corpo caído e depois para os dois homens diante dele. O vermelho de seus olhos se intensifica."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "orc-rei",
+      "versions": [
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "Orc-rei",
+            "narrative_role": "antagonist",
+            "definition": "O Orc-rei é um orc que persegue Cárion, Árnion e Durak, chegando em seu encalço já sangrando.",
+            "chapter_summary": "O último Orc-rei aparece em seu encalço enquanto Cárion passa por Árnion e Durak em alta velocidade, já sangrando."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rainha",
+      "versions": [
+        {
+          "ordinal": 9,
+          "set": {
+            "display_name": "Rainha",
+            "narrative_role": "antagonist",
+            "definition": "A Rainha é uma criatura poderosa que empunha uma clava gigantesca e enfrenta Árnion em combate direto. Ela age com superioridade avassaladora, sorrindo como se estivesse brincando com seu oponente.",
+            "chapter_summary": "A Rainha enfrenta Árnion diretamente: ergue a clava e golpeia de cima para baixo, que ele bloqueia cruzando as espadas. Após ser atingida por uma das espadas que rasga seu abdômen — deixando um rastro queimado por fogo branco — ela rugiu e saltou para trás, mas logo voltou a sorrir, o que faz Árnion perceber que pode ser uma armadilha. Em outro momento, ela deixa de sorrir diante de uma silhueta branca avançando pela escuridão."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "wyvern",
+      "versions": [
+        {
+          "ordinal": 14,
+          "set": {
+            "display_name": "Wyvern",
+            "narrative_role": "background_character",
+            "definition": "Um Wyvern é uma criatura alada cujas asas se originam dos braços dianteiros, diferindo dos dragões, que são maiores e possuem um par de asas separado dos braços. Ethos observou um Wyvern voando contra o vento e o descreveu como surreal.",
+            "chapter_summary": "Ethos descreve com entusiasmo a experiência de ver um Wyvern voando contra o vento pela primeira vez, comparando-a com o que leu nos livros do professor Leo e afirmando que ver é completamente diferente."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aurelion",
+      "versions": [
+        {
+          "ordinal": 15,
+          "set": {
+            "display_name": "Aurélion",
+            "narrative_role": "background_character",
+            "definition": "Aurélion é chamado de \"O Iluminado\" por alguém que se dirige a Durak, sugerindo ser uma figura reverenciada ou liderada.",
+            "chapter_summary": "É mencionado como \"O Iluminado Aurélion\" em um diálogo dirigido a Durak, enquanto este avança com o punho apertado e mantém um sorriso."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        },
+        {
+          "ordinal": 16,
+          "set": {
+            "status": "alive",
+            "narrative_role": "antagonist",
+            "definition": "Aurélion, antes conhecido apenas como \"O Iluminado\", é revelado como um oponente formidável e implacável. Ele enfrenta Ethos em combate físico e mágico com velocidade sobre-humana e força avassaladora, mantendo um sorriso constante e uma postura de superioridade. Ele também é responsável por ter ferido Doran.",
+            "chapter_summary": "Aurélion enfrenta Ethos em uma escadaria, dominando o combate com velocidade e força superiores. Ele desvia dos ataques do garoto com facilidade, bloqueia suas lâminas com o cajado com uma só mão e o arremessa contra uma estátua. Quando Ethos lança uma pedra acelerada por magia, Aurélion é atingido no rosto pela primeira vez, o que o faz demonstrar uma expressão de dor e choque. Após o confronto, ele desce a escadaria enquanto Ethos, abalado, acredita ter atingido Doran — mas Aurélion revela que Ethos errou o alvo."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "narrative_role",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 23,
+          "set": {
+            "definition": "Aurélion, antes conhecido como \"O Iluminado\", é um oponente formidável e implacável que enfrenta Ethos em combate físico e mágico. Ele demonstra velocidade sobre-humana e força avassaladora, mas ao ser confrontado por uma figura mascarada que profere a palavra \"Absoluta\", obedece compulsivamente e demonstrou medo pela primeira vez desde que chegaram à cidade.",
+            "chapter_summary": "Aurélion agride Ethos, agarra-o pelo pescoço e atribui a culpa a ele, declarando que quebrar a mente de um velho anão será fácil. Um brilho índigo surge na testa de Ethos e Aurélion é lançado vários metros para o lado. Em seguida, uma figura mascarada profere a palavra \"Absoluta\" e Aurélion obedece, paralisado e pela primeira vez com medo. A figura observou Durak e questiona quem ele é e o que quer com Aurélion. Após o confronto, Aurélion desaparece — Ethos pergunta como a pessoa de máscara fez isso — e a cidade ainda precisará se recuperar dos estragos que ele causou."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "doran",
+      "versions": [
+        {
+          "ordinal": 15,
+          "set": {
+            "status": "alive",
+            "display_name": "Doran",
+            "narrative_role": "minor",
+            "definition": "Doran é um homem que dedicou boa parte da vida a uma padaria, agora em ruínas. Ele aparenta estar em estado mental grave, com olhos vazios, fome ignorada e submissão a uma crença num líder que o fez acreditar estar \"livre\".",
+            "chapter_summary": "Encontra-se na antiga padaria, em estado deplorável — magro, sem comer, com os olhos vazios e uma lágrima no canto. Responde de forma desconexa às perguntas de Durak, mencionando que comer é \"para pecadores\" e que seu líder lhes ensinou o caminho da verdade. Balança a cabeça quando Durak fala mal desse líder, e sorri dizendo que agora são livres. Durak sai sem mais interação, deixando Doran sorrindo."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 16,
+          "set": {
+            "definition": "Doran é um homem que aparentava estar em estado mental grave, antes associado a uma padaria em ruínas e submisso a um líder. Neste capítulo, ele é encontrado caído e imóvel, ferido por Aurélion, e sua ausência é confirmada por Durak, que afirma não tê-lo visto desde a loja.",
+            "chapter_summary": "Ethos acredita ter atingido Doran com o projétil de pedra, vendo um corpo caído e reconhecendo a voz fraca de Doran. No entanto, Aurélion revela que Ethos errou o alvo. Doran é encontrado imóvel e sem vida na escadaria, tendo sido ferido por Aurélion. Posteriormente, Durak confirma que não havia sinal de Doran desde a loja, e que não havia sangue em suas mãos — apenas Aurélion estava presente."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        },
+        {
+          "ordinal": 17,
+          "set": {
+            "definition": "Doran é um homem que dedicou boa parte da vida a uma padaria, agora em ruínas. Ele aparenta estar em estado mental grave, com olhos vazios, fome ignorada e submissão a uma crença num líder que o fez acreditar estar \"livre\".",
+            "chapter_summary": "Encontra-se na antiga padaria, em estado deplorável — magro, sem comer, com os olhos vazios e uma lágrima no canto. Responde de forma desconexa às perguntas de Durak, mencionando que comer é \"para pecadores\" e que seu líder lhes ensinou o caminho da verdade. Balança a cabeça quando Durak fala mal desse líder, e sorri dizendo que agora são livres. Durak sai sem mais interação, deixando Doran sorrindo."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "iluminado",
+      "versions": [
+        {
+          "ordinal": 15,
+          "set": {
+            "display_name": "Iluminado",
+            "narrative_role": "background_character",
+            "definition": "O Iluminado é um título associado a Aurélion, tratado como um salvador e rei por quem fala com Durak. Durak olha para Ethos ao mencionar esse nome.",
+            "chapter_summary": "É invocado como \"nosso salvador\" e \"rei\" durante uma conversa com Durak; Durak lança um olhar rápido para Ethos ao ouvir o título, sugerindo tensão ou sigilo em torno dessa referência."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digno",
+      "versions": [
+        {
+          "ordinal": 16,
+          "set": {
+            "display_name": "Digno",
+            "narrative_role": "minor",
+            "definition": "Digno é um título ou epíteto associado a Durak, usado por Aurélion ao se referir a ele como \"Durak, o Digno\".",
+            "chapter_summary": "Aurélion se dirige a Durak como \"o Digno\", enquanto Ethos olha para Durak em silêncio."
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 20,
+          "set": {
+            "status": "alive",
+            "definition": "Digno é um título ou epíteto associado a Durak, usado por Aurélion ao se referir a ele como \"Durak, o Digno\". Nesta passagem, o próprio Durak reage com ironia ao ouvir o epitheto.",
+            "chapter_summary": "Aurélion cumprimenta Durak chamando-o de \"o Digno\", elogiando-o por surpreender. Durak para brevemente e responde com um simples \"É…\", antes de Aurélion entrar."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "heroi",
+      "versions": [
+        {
+          "ordinal": 16,
+          "set": {
+            "display_name": "Herói",
+            "narrative_role": "minor",
+            "definition": "Herói é um título ou referência usada por Aurélion para se dirigir a Durak, mencionando-o como \"o grande Herói do Martelo\" e \"herói Durak\".",
+            "chapter_summary": "Aurélion desce a escadaria enquanto se dirige a Durak com ironia, chamando-o de \"o grande Herói do Martelo\" e dizendo que ele deveria se envergonhar, sempre com um sorriso crescente ao encarar Durak."
+          },
+          "remove": [],
+          "changed": []
+        }
+      ]
+    },
+    {
+      "slug": "o-digno",
+      "versions": [
+        {
+          "ordinal": 20,
+          "set": {
+            "status": "alive",
+            "display_name": "o Digno",
+            "narrative_role": "background_character",
+            "definition": "'O Digno' é o epitheto honorífico atribuído ao Herói Durak pelos Arenitas.",
+            "chapter_summary": "O epitheto 'o Digno' é proferido como saudação reverente ao Herói Durak, surpreendendo Ethos."
+          },
+          "remove": [],
+          "changed": [
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "varro",
+      "versions": [
+        {
+          "ordinal": 20,
+          "set": {
+            "status": "alive",
+            "display_name": "Varro",
+            "narrative_role": "minor",
+            "definition": "Varro é o chefe de uma aldeia Arenita que vive no Grande Mar de Areia. Possui conhecimento em moldar areia derretida e guia Ethos por sua aldeia e oficina, explicando processos de forja.",
+            "chapter_summary": "Varro conduz Ethos pela aldeia e apresenta a fornalha onde derretem areia, explicando o processo de forja e as técnicas do povo Arenita. Anuncia uma celebração em homenagem aos convidados e menciona que sua irmã foi chamada de 'santa' na presença de Ethos."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ciclope",
+      "versions": [
+        {
+          "ordinal": 21,
+          "set": {
+            "display_name": "Ciclope",
+            "narrative_role": "minor",
+            "definition": "O Ciclope é uma criatura colossal que habita o deserto, capaz de deixar marcas enormes no terreno com seus passos. Segundo Durak, ele nunca atacou ninguém e ninguém parece disposto a atacá-lo.",
+            "chapter_summary": "O Ciclope é revelado por Durak como uma criatura colossal avistada no horizonte. Ele pousa no deserto com seus dois pés, causando uma explosão no terreno. Durak observa que ele nunca atacou ninguém e que ninguém teria coragem de atacá-lo primeiro. Ethos reflete sobre a criatura, notando que o peso da perna e a distância que estava do chão implicam algo sobre a passagem do tempo para o Ciclope."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "chelly",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "status": "alive",
+            "display_name": "Chelly",
+            "narrative_role": "minor",
+            "definition": "Chelly é uma funcionária da guilda que lida com autorizações e documentos de aventureiros. Ela conhece Kael bem, sabe que seu pai era aventureiro e morreu em missão, e o descreve como quase sempre um babaca. Ela também confirma as regras para recomendação ao rank C.",
+            "chapter_summary": "Chelly preenche documentos enquanto lida com a tensão entre Ethos e Kael. Ela intervém para encerrar o conflito, entregando a autorização de Kael e mandando-o embora. Depois explica a Ethos que Kael é forte para a idade e respeitado por todos na guilda. Mais tarde, ela negocia com Durak sobre a recomendação para rank C, confirmando que seria necessário alguém de rank A ou superior, mas aceita o brasão dourado de Durak como suficiente e prepara a autorização. Em seguida, caminha pela Cidade Portuária tentando ser discreta, responde às perguntas de Ethos sobre Kael — revelando que o pai dele era aventureiro que morreu em missão — e ri ao dizer que Kael continua sendo um babaca."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kael",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "status": "alive",
+            "display_name": "Kael",
+            "narrative_role": "minor",
+            "definition": "Kael é um garoto jovem, conhecido na guilda local, descrito como temperamental e impulsivo. Ele tem capacidade para rank C há algum tempo, mas precisava esperar até completar quatorze anos. Todos na guilda o respeitam, e ele parece muito à vontade no local.",
+            "chapter_summary": "Kael sai da guilda após trocar um olhar silencioso com Ethos. Depois retorna e interfere quando Ethos fala com Chelly, chamando-o de 'moleque' e dizendo que não está falando com ele. Ele avança ameaçadoramente, perguntando se Ethos quer arrumar problema. Chelly intervém, entregando sua autorização e mandando-o embora. Kael desiste com um 'Tsc' e deixa a guilda. Chelly depois comenta que ele é forte para a idade e que todos ali o respeitam."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 23,
+          "set": {
+            "narrative_role": "antagonist"
+          },
+          "remove": [],
+          "changed": [
+            "narrative_role"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mestre-valerius",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "display_name": "mestre Valerius",
+            "narrative_role": "minor",
+            "definition": "Mestre Valerius é o título pelo qual Valerius, o mestre da Guilda, é reconhecido. Os candidatos ao exame de Rank C comentam surpresos que ele irá avaliar pessoalmente pela primeira vez em anos.",
+            "chapter_summary": "Dois homens próximos cochicham sobre a presença de Valerius, expressando surpresa e admiração por o mestre da Guilda avaliar os candidatos pessoalmente neste ano."
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "valerius",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "status": "alive",
+            "display_name": "Valerius",
+            "narrative_role": "minor",
+            "definition": "Valerius é o mestre da Guilda, um homem idoso cuja tranquilidade impressiona os candidatos ao exame de Rank C. Ele pessoalmente avalia os candidatos, supervisiona o teste, intervém quando necessário e declara aprovados os que completam o desafio.",
+            "chapter_summary": "Valerius conduz o exame de Rank C, explicando as regras: cada candidato enfrentará cinco monstros e precisa derrotar três. Sua serenidade acalma os candidatos, e ele garante que intervendrá se a situação sair do controle, com equipe médica preparada. Organiza a entrada dos candidatos pela ordem de registro e supervisiona os testes individualmente, declarando aprovações. Quando Ethos entra na arena, Valerius confirma que está tudo pronto e ergue a mão para iniciar. Ao final, seus joelhos cedem após a tensão."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "display_name": "Sr. Valerius",
+            "aliases": [
+              "Sr. Valerius"
+            ],
+            "definition": "Sr. Valerius é o mestre de uma Guilda e atua como avaliador de Ethos em um teste ou avaliação.",
+            "chapter_summary": "Valerius se apresenta a Ethos como mestre da Guilda e anuncia que será seu avaliador naquele dia. Ethos responde de forma educada, tentando manter a voz firme."
+          },
+          "remove": [],
+          "changed": [
+            "chapter_summary",
+            "definition",
+            "display_name"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dvergar-2",
+      "versions": [
+        {
+          "ordinal": 24,
+          "set": {
+            "status": "alive",
+            "display_name": "Dvergar",
+            "narrative_role": "minor",
+            "definition": "Dvergar é a raça ou o povo ao qual Durak pertence, sendo este um indivíduo que reage com entusiasmo e orientação a Ethos.",
+            "chapter_summary": "Durak, um Dvergar, reage com atônito à situação de Ethos. Ele abre um sorriso enorme, ri e elogia Ethos por ter mandado muito mal. Após alguns instantes pensando, ele orienta Ethos a começar pelo que conseguir fazer."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hobgoblin",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "status": "alive",
+            "display_name": "Hobgoblin",
+            "narrative_role": "antagonist",
+            "definition": "Uma criatura de quase dois metros de altura, com pele laranja-escura, dentes grandes demais para caber na boca e armada com uma enorme espada. É identificada como um Hobgoblin, uma raça que Pathon reconhece como perigosa.",
+            "chapter_summary": "O Hobgoblin emerge de uma caverna carregando uma enorme espada, e sua aparência assusta Pathon, que o reconhece como um Hobgoblin."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "narrative_role",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pathon",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "status": "alive",
+            "display_name": "Pathon",
+            "narrative_role": "minor",
+            "definition": "Um garoto aventureiro que viaja com Ethos, empunhando dois machados conectados por uma corrente. É confiante e imprudente, gabando-se de saber lidar com goblins, mas acaba caindo em armadilhas. Sua risada escandalosa lembra Ethos de Durak.",
+            "chapter_summary": "Pathon guia Ethos por uma estrada, gabando-se de saber lidar com goblins e identificar armadilhas, mas logo cai em uma armadilha que os leva a uma clareira cheia de goblins. Durante a batalha, transforma o combate em uma competição de abates com Ethos, demonstrando habilidade surpreendente com seus machados de corrente. Quando o céu escurece e um Ninho do Abismo se revela, seu sorriso desaparece e ele reconhece o perigo."
+          },
+          "remove": [],
+          "changed": [
+            "display_name",
+            "status"
+          ]
+        }
+      ]
+    }
+  ]
+}

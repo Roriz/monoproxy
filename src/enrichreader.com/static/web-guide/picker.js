@@ -5,7 +5,7 @@ const states = new WeakMap();
 let held = null;
 const heldClicks = new WeakSet();
 const numberOf = item => item.number ?? item.label.match(/\d+/)?.[0] ?? item.label;
-const label = item => item ? t(item.kind === 'section' ? 'Letter {number}' : 'Chapter {number}', { number: numberOf(item) }) : '';
+const label = item => !item ? '' : ['prologue', 'interlude', 'epilogue'].includes(item.kind) ? item.label : t(item.kind === 'section' ? 'Letter {number}' : 'Chapter {number}', { number: numberOf(item) });
 const finishedLabel = book => t('You finished Book {book}', { book });
 
 function render(form, announce = false) {

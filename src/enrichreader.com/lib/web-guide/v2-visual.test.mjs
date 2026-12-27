@@ -333,3 +333,59 @@ test('Drácula (grimdark-embers, PT-BR) and bilingual Frankenstein PT-BR enforce
     await new Promise(resolve => server.close(resolve));
   }
 });
+
+test('ETHOS (private U8 preview, litrpg-arcane) stays unlisted, token-gated, and enforces Durak spoiler cuts', async () => {
+  const guides = await loadCatalog();
+  const ethos = guides.find(g => g.series === 'ethos');
+  assert.ok(ethos, 'ethos should be registered in catalog.json');
+  assert.equal(ethos.state, 'private');
+  assert.equal(ethos.ownership, 'own');
+  assert.equal(ethos.presentation.visual.archetype, 'litrpg-arcane');
+  assert.equal(ethos.books[0].items[0].label, 'Prólogo');
+  assert.equal(ethos.books[0].items[1].label, 'Cap. 1');
+
+  const token = 'e'.repeat(32);
+  const server = createGuideServer({ guide: ethos, guides, access: { live_hashes: [tokenHash(token)] } });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  try {
+    // 1. Strictly excluded from public shelf and sitemap.
+    const shelf = await (await fetch(`${base}/guia`)).text();
+    assert.doesNotMatch(shelf, /ETHOS|Vitor Custódio|\/guia\/ethos/);
+    const sitemap = await (await fetch(`${base}/guia/sitemap.xml`)).text();
+    assert.doesNotMatch(sitemap, /\/guia\/ethos/);
+
+    // 2. Unauthenticated requests return 404 with zero disclosure.
+    const unauth = await fetch(`${base}/guia/ethos`);
+    assert.equal(unauth.status, 404);
+    assert.doesNotMatch(await unauth.text(), /ETHOS|Vitor Custódio|Durak/);
+
+    // 3. Authenticated preview renders litrpg-arcane, U8 tour card, and preserves ?k= on links & cover.
+    const auth = await fetch(`${base}/guia/ethos?k=${token}&lang=pt-BR`);
+    assert.equal(auth.status, 200);
+    assert.match(auth.headers.get('x-robots-tag') ?? '', /noindex/);
+    const html = await auth.text();
+    assert.match(html, /data-archetype="litrpg-arcane"/);
+    assert.match(html, /Li ETHOS na Quatim/);
+    assert.match(html, /Preview for Vitor Custódio/);
+    assert.match(html, /Ethos/);
+    assert.match(html, /Leo/);
+    assert.doesNotMatch(html, /Durak|Aurélion|Kael|Valerius/);
+    for (const link of html.matchAll(/href="(\/guia\/ethos[^"#]*)"/g)) {
+      assert.ok(link[1].includes(`k=${token}`), `Missing ?k= on ${link[1]}`);
+    }
+
+    // 4. Durak spoiler cut: blacksmith before Cap. 17 (ord 20), Seven Heroes reveal only after.
+    const durakEarly = await (await fetch(`${base}/guia/ethos/pessoa/durak?k=${token}&l=1&c=10&lang=pt-BR`)).text();
+    assert.match(durakEarly, /Dvergar/);
+    assert.match(durakEarly, /ferreiro/);
+    assert.doesNotMatch(durakEarly, /um dos Sete Heróis|o Digno|Herói Durak/);
+
+    const durakAfterReveal = await (await fetch(`${base}/guia/ethos/pessoa/durak?k=${token}&l=1&c=21&lang=pt-BR`)).text();
+    assert.match(durakAfterReveal, /Herói Durak/);
+    assert.match(durakAfterReveal, /um dos Sete Heróis/);
+  } finally {
+    server.closeAllConnections();
+    await new Promise(resolve => server.close(resolve));
+  }
+});

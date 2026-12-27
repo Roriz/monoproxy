@@ -1,0 +1,108 @@
+{
+  "source": {
+    "edition": "Quatim · 26 capítulos publicados (Prólogo ao Cap. 23 + 2 Extras)",
+    "cover_sha256": "b6d5644a0faf17c30e930b1ba6683e88f6b4eda046a2a1ae01f44aa5bbd94863"
+  },
+  "app_published": false,
+  "approval_open": false,
+  "fundador": true,
+  "preview_intro": "Li ETHOS na Quatim e montei isto a partir dos capítulos publicados.",
+  "blurb": "Há muito tempo, o mundo foi salvo pelos Sete Heróis, guerreiros escolhidos pelos próprios deuses para enfrentar o temido Deus do Medo e seu exército de monstros. Ao menos, é assim que a história é contada.\n\nAlguns anos depois, Ethos leva uma vida simples com sua família, longe das grandes cidades e das antigas lendas. Tudo muda quando ele conhece um professor excêntrico — e começa a perceber contradições em tudo o que aprendeu sobre magia, sobre o mundo e sobre os Sete Heróis.",
+  "blurb_approved": false,
+  "default_position": {
+    "l": 1,
+    "c": "6"
+  },
+  "links": [
+    {
+      "kind": "site",
+      "label": "Ler ETHOS na Quatim",
+      "url": "https://quatim.com.br/work/ethos"
+    }
+  ],
+  "assets": {
+    "thumb": {
+      "path": "/guia/ethos/cover-thumb-68f1c073.webp",
+      "width": 48,
+      "height": 72,
+      "type": "image/webp",
+      "bytes": 2310
+    },
+    "cover": {
+      "path": "/guia/ethos/cover-cover-9d2978ce.webp",
+      "width": 192,
+      "height": 288,
+      "type": "image/webp",
+      "bytes": 23252
+    },
+    "about": {
+      "path": "/guia/ethos/cover-about-ad121c55.webp",
+      "width": 144,
+      "height": 216,
+      "type": "image/webp",
+      "bytes": 14934
+    },
+    "shelf": {
+      "path": "/guia/ethos/cover-shelf-f402ec08.webp",
+      "width": 512,
+      "height": 768,
+      "type": "image/webp",
+      "bytes": 94648
+    },
+    "og": {
+      "path": "/guia/ethos/og-private-cdd18453.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 88717
+    }
+  },
+  "visual": {
+    "archetype": "litrpg-arcane",
+    "accent_override": "#2da8e8"
+  },
+  "hidden_entities": [
+    "ethi",
+    "emetiel",
+    "fedelho",
+    "pirralho",
+    "rosnando",
+    "velhote",
+    "matho",
+    "senhor-velho-bruxo",
+    "senhor-leo",
+    "professor",
+    "arni",
+    "senhor-carion",
+    "senhor-durak",
+    "orc-caido",
+    "orc-restante",
+    "iluminado",
+    "digno",
+    "heroi",
+    "o-digno",
+    "mestre-valerius",
+    "dvergar-2",
+    "sete",
+    "portuaria",
+    "cidade-portuaria",
+    "ferroviaria",
+    "continente",
+    "imperial",
+    "c",
+    "rank",
+    "dunas",
+    "cogumelos"
+  ],
+  "tour": {
+    "entity": "ethos",
+    "start": {
+      "l": 1,
+      "c": "6"
+    },
+    "forward": {
+      "l": 1,
+      "c": "10"
+    }
+  }
+}

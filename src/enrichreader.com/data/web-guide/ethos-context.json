@@ -1,0 +1,2906 @@
+{
+  "provenance": {
+    "package_sha256": "fb0b5333b451e6c310069149fb27ca4fbe8c83d8bbcf6a1a690c7435b0806f58"
+  },
+  "world": [
+    {
+      "slug": "amor",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "definition": "O Amor é o último e mais precioso presente da Luz, concedido para fortalecer e restaurar as Virtudes corrompidas. A Escuridão respondeu criando o Ódio como reflexo distorcido do Amor, dando início ao conflito eterno entre Amor e Ódio.",
+            "display_name": "Amor"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "bem",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "definition": "O Bem é um dos polos do eterno conflito cósmico, oposto ao Mal, associado à Luz.",
+            "display_name": "Bem"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "cores",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "definition": "As Cores foram um presente da Luz à Humanidade após sua criação pela Vida. Delas brotaram as Virtudes, e a Escuridão depois corrompeu tudo para criar os sete Pecados.",
+            "display_name": "Cores"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "mal",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "definition": "O Mal é um dos polos do eterno conflito cósmico, oposto ao Bem, estabelecido pela Escuridão ao lado do Ódio.",
+            "display_name": "Mal"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "pecados",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "definition": "As Cores corrompidas pela Escuridão, que deram origem a sete Pecados — opostos das sete Virtudes criadas pela Luz.",
+            "display_name": "Pecados"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "tempo",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "definition": "O Tempo surgiu junto com o Espaço a partir da Luz e da Escuridão, sendo parte da criação primordial do mundo.",
+            "display_name": "Tempo"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "virtudes",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "definition": "As Virtudes brotaram das Cores, presentes concedidos pela Luz à Humanidade. A Escuridão, com inveja, corrompeu as Virtudes e criou os Pecados — sete Cores, sete Virtudes, sete Pecados.",
+            "display_name": "Virtudes"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "odio",
+      "versions": [
+        {
+          "ordinal": 2,
+          "set": {
+            "definition": "O Ódio foi moldado pela Escuridão como reflexo distorcido do Amor, criado em resposta ao dom da Luz. Ele representa o polo oposto do Amor no eterno conflito entre Luz e Escuridão, Bem e Mal, Amor e Ódio.",
+            "display_name": "Ódio"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "armas-sagradas",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "definition": "As Sete Armas Sagradas foram o último presente dos deuses à humanidade, criados com o que restava de seu poder. Cada arma foi entregue a um dos Sete Heróis, que as usaram para invadir o Reino das Trevas e selar o Deus do Medo.",
+            "display_name": "Armas Sagradas"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "object"
+    },
+    {
+      "slug": "reino-das-trevas",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "definition": "O Reino das Trevas é o domínio do Deus do Medo, corrompido por sua influência até se tornar uma terra de trevas. Foi invadido pelos Sete Heróis e, após uma batalha sangrenta, o Deus do Medo e seu reino foram selados no submundo.",
+            "display_name": "Reino das Trevas"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "sete-deuses",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "definition": "Os Sete Deuses são divindades que, temendo a perda do equilíbrio diante do crescimento do Deus do Medo, uniram-se para escolher os Sete Heróis e restaurar a paz. Para selar o Deus do Medo, sacrificaram seus próprios nomes e perderam para sempre sua influência sobre o mundo.",
+            "display_name": "Sete Deuses"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "sete-herois",
+      "versions": [
+        {
+          "ordinal": 3,
+          "set": {
+            "definition": "Os Sete Heróis foram sete humanos escolhidos dos sete reinos pelos Sete Deuses com a missão de trazer paz e esperança ao mundo. Armados com as Sete Armas Sagradas, invadiram o Reino das Trevas e, após uma longa e sangrenta batalha, selaram o Deus do Medo e seu reino no submundo, conquistando a paz para a humanidade.",
+            "display_name": "Sete Heróis"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "magia",
+      "versions": [
+        {
+          "ordinal": 4,
+          "set": {
+            "definition": "Magia é uma energia de natureza diferente da eletricidade, segundo explicação dada por um homem desconhecido a Ethos; a máquina (gerador) produz eletricidade, não magia.",
+            "display_name": "magia"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "influencia-do-mal",
+      "versions": [
+        {
+          "ordinal": 5,
+          "set": {
+            "definition": "Uma força ou efeito sobrenatural que transforma monstros em sua forma atual e cujos efeitos Leo está tentando reverter.",
+            "display_name": "Influência do Mal"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "anil",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "definition": "Anil é uma cor rara no sistema elemental, comparada ao violeta em termos de raridade. O violeta, por sua vez, representa o eu sei e é o elemento espiritual.",
+            "display_name": "anil"
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "fogo",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "definition": "Fogo é um dos elementos listados nos resultados analisados por Hélion, representando quatro por cento do total.",
+            "display_name": "Fogo"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "potencial",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "definition": "Potencial é uma característica ou atributo que, segundo o pai de Ethos, não serve de muita coisa quando acompanhado de um núcleo ruim.",
+            "display_name": "Potencial"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "terra",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "definition": "Terra é um dos elementos medidos na avaliação de Ethos, no qual ele obteve vinte por cento de afinidade.",
+            "display_name": "Terra"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "agua",
+      "versions": [
+        {
+          "ordinal": 6,
+          "set": {
+            "definition": "Água é um dos elementos medidos na avaliação de Ethos, no qual ele obteve treze por cento de afinidade.",
+            "display_name": "Água"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "dvergar",
+      "versions": [
+        {
+          "ordinal": 7,
+          "set": {
+            "definition": "Dvergar é o reino ao sul de onde vem Durak, descrito por Árnion como lar do melhor ferreiro que existe.",
+            "display_name": "Dvergar"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "escuridao",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "definition": "A Escuridão é mencionada como uma das magias primordiais, ao lado de Luz, Espaço e Tempo, existentes além das sete magias convencionais.",
+            "display_name": "Escuridão"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "orcs",
+      "versions": [
+        {
+          "ordinal": 18,
+          "set": {
+            "definition": "Os Orcs são uma raça hostil cujos ataques deixam marcas profundas; Durak carrega um grande martelo e Ethos confessa ainda ter pesadelos com aqueles Orcs.",
+            "display_name": "Orcs"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "dunas",
+      "versions": [
+        {
+          "ordinal": 19,
+          "set": {
+            "definition": "As dunas são uma paisagem desértica de areia, mencionada como o cenário por onde Ethos e Durak estão se deslocando.",
+            "display_name": "Dunas"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "arenitas",
+      "versions": [
+        {
+          "ordinal": 20,
+          "set": {
+            "definition": "Os Arenitas são um povo que vive no Grande Mar de Areia, liderado por Varro. Conhecem Durak e o tratam com reverência. Possuem técnicas próprias para moldar areia derretida e utilizam tábuas longas para deslizar sobre as dunas. Ofereceram a Ethos pranchas como presente para sua jornada.",
+            "display_name": "Arenitas"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "grande-mar-de-areia",
+      "versions": [
+        {
+          "ordinal": 20,
+          "set": {
+            "definition": "O Grande Mar de Areia é uma vasta extensão desértica onde vive o povo Arenita, liderado por Varro.",
+            "display_name": "Grande Mar de Areia"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "sete",
+      "versions": [
+        {
+          "ordinal": 20,
+          "set": {
+            "definition": "Os Sete são os Sete Heróis, figuras de prestígio cujas aparições em uma aldeia são eventos raros e marcantes.",
+            "display_name": "Sete"
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "cidade-portuaria-das-pradarias",
+      "versions": [
+        {
+          "ordinal": 21,
+          "set": {
+            "definition": "A Cidade Portuária das Pradarias é um local para onde Ethos e Durak chegam, sendo apresentada como destino de sua jornada.",
+            "display_name": "Cidade Portuária das Pradarias"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "cogumelos",
+      "versions": [
+        {
+          "ordinal": 21,
+          "set": {
+            "definition": "A Floresta de Cogumelos é um local que provoca entusiasmo intenso em alguém, que sai correndo duna abaixo ao mencioná-la.",
+            "display_name": "COGUMELOS"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "imperio",
+      "versions": [
+        {
+          "ordinal": 21,
+          "set": {
+            "definition": "O Império é uma entidade política cuja capital foi cenário de uma grande festa em honra a heróis que encerraram uma guerra e salvaram o mundo, conforme relatado por Durak.",
+            "display_name": "Império"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "cidade-portuaria",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "definition": "A Cidade Portuária é o cenário do Capítulo 19, onde Durak e Ethos caminham por ruas movimentadas. É onde a guilda onde eles estavam fica localizada.",
+            "display_name": "Cidade Portuária"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "portuaria",
+      "versions": [
+        {
+          "ordinal": 22,
+          "set": {
+            "definition": "Portuária refere-se à principal cidade portuária do reino, por onde navios chegam e saem constantemente, passando mercadorias de todo tipo — comida, minério, tecido, armas.",
+            "display_name": "Portuária"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "guilda",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "definition": "A Guilda é a organização que administra o sistema de ranks de aventureiros, sendo liderada por seu mestre, Valerius. Ela realiza exames periódicos como o de Rank C para certificar novos membros.",
+            "display_name": "Guilda"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "organization"
+    },
+    {
+      "slug": "rank-c",
+      "versions": [
+        {
+          "ordinal": 23,
+          "set": {
+            "definition": "Rank C é uma categoria de licença na Guilda que permite ao portador aceitar missões envolvendo monstros. O exame de Rank C deste ano consiste em enfrentar cinco monstros aleatórios, derrotando três para ser aprovado.",
+            "display_name": "Rank C"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "c",
+      "versions": [
+        {
+          "ordinal": 24,
+          "set": {
+            "definition": "Rank C é a classificação necessária para pegar o trem até a capital e para ser considerado pronto, mesmo após a aceitação na Academia.",
+            "display_name": "C"
+          },
+          "remove": [],
+          "changed": []
+        },
+        {
+          "ordinal": 25,
+          "set": {
+            "definition": "Rank C é a classificação de aventureiro que Ethos alcançou, sendo motivo de comemoração. Anteriormente, era a classificação necessária para pegar o trem até a capital e para ser considerado pronto."
+          },
+          "remove": [],
+          "changed": [
+            "definition"
+          ]
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "rank",
+      "versions": [
+        {
+          "ordinal": 24,
+          "set": {
+            "definition": "Rank é um sistema de classificação hierárquico; o Rank C é necessário para pegar o trem até a capital e para ser reconhecido como apto, mesmo que o indivíduo tenha sido aceito na Academia.",
+            "display_name": "Rank"
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "c1",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "definition": "C1 é um rank de missão de aventureiro, indicando que a tarefa requer pelo menos um aventureiro de Rank C. Uma missão de rank C1 envolvendo goblins atacando viajantes perto de uma estrada é considerada perto e fácil.",
+            "display_name": "C1"
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "other"
+    },
+    {
+      "slug": "cidade-ferroviaria",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "definition": "A Cidade Ferroviária é um local anunciado por grandes portões de metal, situado próximo à Cidade Portuária.",
+            "display_name": "Cidade Ferroviária"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "continente",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "definition": "O continente é a massa de terra onde se localiza o continente Imperial, para onde as mercadorias das pradarias são transportadas.",
+            "display_name": "continente"
+          },
+          "remove": [],
+          "changed": []
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "ferroviaria",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "definition": "A Ferroviária é um local próximo da Cidade Portuária, mencionada por Durak como estando perto o suficiente para encurtar a viagem.",
+            "display_name": "Ferroviária"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    },
+    {
+      "slug": "imperial",
+      "versions": [
+        {
+          "ordinal": 26,
+          "set": {
+            "definition": "O continente Imperial é uma região distante para onde as mercadorias produzidas nas pradarias são enviadas, passando pela cidade portuária.",
+            "display_name": "Imperial"
+          },
+          "remove": [],
+          "changed": [
+            "display_name"
+          ]
+        }
+      ],
+      "classification": "location"
+    }
+  ],
+  "mentions": [
+    {
+      "ordinal": 1,
+      "counts": {
+        "orc": 9,
+        "rainha-orc": 1
+      },
+      "present": [
+        "orc",
+        "rainha-orc"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "counts": {
+        "tempo": 1,
+        "virtudes": 3,
+        "cores": 2,
+        "pecados": 1,
+        "amor": 3,
+        "odio": 2,
+        "mal": 1,
+        "bem": 1,
+        "ophelia": 33,
+        "arnion": 28,
+        "ethos": 32,
+        "ethi": 5,
+        "emetiel": 1,
+        "tharion": 5,
+        "iris": 2
+      },
+      "present": [
+        "amor",
+        "arnion",
+        "bem",
+        "cores",
+        "emetiel",
+        "ethi",
+        "ethos",
+        "iris",
+        "mal",
+        "odio",
+        "ophelia",
+        "pecados",
+        "tempo",
+        "tharion",
+        "virtudes"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "counts": {
+        "arnion": 42,
+        "ethos": 52,
+        "math": 1,
+        "ethi": 8,
+        "velhote": 1,
+        "rosnando": 1,
+        "iris": 5,
+        "sete-herois": 5,
+        "ophelia": 4,
+        "deus-do-medo": 6,
+        "sete-deuses": 3,
+        "reino-das-trevas": 2,
+        "armas-sagradas": 1
+      },
+      "present": [
+        "armas-sagradas",
+        "arnion",
+        "deus-do-medo",
+        "ethi",
+        "ethos",
+        "iris",
+        "math",
+        "ophelia",
+        "reino-das-trevas",
+        "rosnando",
+        "sete-deuses",
+        "sete-herois",
+        "velhote"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "counts": {
+        "ethos": 45,
+        "ophelia": 6,
+        "arnion": 4,
+        "leo": 8,
+        "ethi": 5,
+        "math": 5,
+        "matho": 1,
+        "senhor-velho-bruxo": 1,
+        "magia": 1
+      },
+      "present": [
+        "arnion",
+        "ethi",
+        "ethos",
+        "leo",
+        "magia",
+        "math",
+        "matho",
+        "ophelia",
+        "senhor-velho-bruxo"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "counts": {
+        "leo": 46,
+        "ethos": 81,
+        "fedelho": 3,
+        "influencia-do-mal": 1
+      },
+      "present": [
+        "ethos",
+        "fedelho",
+        "influencia-do-mal",
+        "leo"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "counts": {
+        "ethi": 4,
+        "ophelia": 23,
+        "senhor-leo": 1,
+        "leo": 1,
+        "anil": 1,
+        "math": 1,
+        "helion": 26,
+        "potencial": 1,
+        "terra": 1,
+        "agua": 1,
+        "fogo": 1,
+        "arnion": 1,
+        "ethos": 54
+      },
+      "present": [
+        "agua",
+        "anil",
+        "arnion",
+        "ethi",
+        "ethos",
+        "fogo",
+        "helion",
+        "leo",
+        "math",
+        "ophelia",
+        "potencial",
+        "senhor-leo",
+        "terra"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "counts": {
+        "arnion": 27,
+        "ethi": 6,
+        "deus-do-medo": 2,
+        "ophelia": 3,
+        "iris": 2,
+        "leo": 1,
+        "professor": 1,
+        "carion": 5,
+        "durak": 11,
+        "dvergar": 1,
+        "arni": 1,
+        "senhor-durak": 1,
+        "senhor-carion": 1,
+        "pirralho": 1,
+        "ethos": 29
+      },
+      "present": [
+        "arni",
+        "arnion",
+        "carion",
+        "deus-do-medo",
+        "durak",
+        "dvergar",
+        "ethi",
+        "ethos",
+        "iris",
+        "leo",
+        "ophelia",
+        "pirralho",
+        "professor",
+        "senhor-carion",
+        "senhor-durak"
+      ]
+    },
+    {
+      "ordinal": 8,
+      "counts": {
+        "deus-do-medo": 2,
+        "arnion": 19,
+        "ethi": 1,
+        "durak": 13,
+        "carion": 10,
+        "arni": 1,
+        "orc": 5,
+        "orc-caido": 1,
+        "ethos": 33
+      },
+      "present": [
+        "arni",
+        "arnion",
+        "carion",
+        "deus-do-medo",
+        "durak",
+        "ethi",
+        "ethos",
+        "orc",
+        "orc-caido"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "counts": {
+        "carion": 28,
+        "durak": 34,
+        "arnion": 60,
+        "orc": 26,
+        "orc-restante": 1,
+        "orc-rei": 1,
+        "rainha": 5,
+        "ethos": 56
+      },
+      "present": [
+        "arnion",
+        "carion",
+        "durak",
+        "ethos",
+        "orc",
+        "orc-rei",
+        "orc-restante",
+        "rainha"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "counts": {},
+      "present": []
+    },
+    {
+      "ordinal": 11,
+      "counts": {
+        "ophelia": 20,
+        "ethi": 2,
+        "iris": 17,
+        "arni": 1,
+        "tharion": 22,
+        "ethos": 48
+      },
+      "present": [
+        "arni",
+        "ethi",
+        "ethos",
+        "iris",
+        "ophelia",
+        "tharion"
+      ]
+    },
+    {
+      "ordinal": 12,
+      "counts": {
+        "leo": 57,
+        "fedelho": 2,
+        "ethos": 49
+      },
+      "present": [
+        "ethos",
+        "fedelho",
+        "leo"
+      ]
+    },
+    {
+      "ordinal": 13,
+      "counts": {
+        "iris": 23,
+        "ophelia": 37,
+        "ethi": 3,
+        "tharion": 24,
+        "durak": 14
+      },
+      "present": [
+        "durak",
+        "ethi",
+        "iris",
+        "ophelia",
+        "tharion"
+      ]
+    },
+    {
+      "ordinal": 14,
+      "counts": {
+        "durak": 14,
+        "wyvern": 1,
+        "leo": 2,
+        "dvergar": 1,
+        "iris": 2
+      },
+      "present": [
+        "durak",
+        "dvergar",
+        "iris",
+        "leo",
+        "wyvern"
+      ]
+    },
+    {
+      "ordinal": 15,
+      "counts": {
+        "durak": 4,
+        "doran": 13,
+        "pirralho": 2,
+        "aurelion": 1,
+        "iluminado": 2,
+        "ethos": 45
+      },
+      "present": [
+        "aurelion",
+        "doran",
+        "durak",
+        "ethos",
+        "iluminado",
+        "pirralho"
+      ]
+    },
+    {
+      "ordinal": 16,
+      "counts": {
+        "durak": 1,
+        "sete-herois": 1,
+        "heroi": 2,
+        "dvergar": 1,
+        "digno": 1,
+        "aurelion": 27,
+        "doran": 8,
+        "ethos": 41
+      },
+      "present": [
+        "aurelion",
+        "digno",
+        "doran",
+        "durak",
+        "dvergar",
+        "ethos",
+        "heroi",
+        "sete-herois"
+      ]
+    },
+    {
+      "ordinal": 17,
+      "counts": {
+        "aurelion": 59,
+        "deus-do-medo": 1,
+        "doran": 1,
+        "fedelho": 1,
+        "pirralho": 1,
+        "ethos": 51
+      },
+      "present": [
+        "aurelion",
+        "deus-do-medo",
+        "doran",
+        "durak",
+        "ethos",
+        "fedelho",
+        "pirralho"
+      ]
+    },
+    {
+      "ordinal": 18,
+      "counts": {
+        "durak": 2,
+        "orcs": 1,
+        "carion": 1,
+        "doran": 1,
+        "aurelion": 1,
+        "escuridao": 1,
+        "ethos": 79
+      },
+      "present": [
+        "aurelion",
+        "carion",
+        "doran",
+        "durak",
+        "escuridao",
+        "ethos",
+        "orcs"
+      ]
+    },
+    {
+      "ordinal": 19,
+      "counts": {
+        "leo": 2,
+        "pirralho": 8,
+        "dunas": 1,
+        "deus-do-medo": 1
+      },
+      "present": [
+        "deus-do-medo",
+        "dunas",
+        "leo",
+        "pirralho"
+      ]
+    },
+    {
+      "ordinal": 20,
+      "counts": {
+        "pirralho": 8,
+        "o-digno": 1,
+        "grande-mar-de-areia": 1,
+        "varro": 41,
+        "arenitas": 6,
+        "sete-herois": 1,
+        "sete": 1,
+        "digno": 2,
+        "ophelia": 1,
+        "arnion": 1
+      },
+      "present": [
+        "arenitas",
+        "arnion",
+        "digno",
+        "durak",
+        "grande-mar-de-areia",
+        "o-digno",
+        "ophelia",
+        "pirralho",
+        "sete",
+        "sete-herois",
+        "varro"
+      ]
+    },
+    {
+      "ordinal": 21,
+      "counts": {
+        "pirralho": 7,
+        "ciclope": 9,
+        "leo": 1,
+        "cogumelos": 1,
+        "deus-do-medo": 1,
+        "imperio": 1,
+        "cidade-portuaria-das-pradarias": 1
+      },
+      "present": [
+        "ciclope",
+        "cidade-portuaria-das-pradarias",
+        "cogumelos",
+        "deus-do-medo",
+        "imperio",
+        "leo",
+        "pirralho"
+      ]
+    },
+    {
+      "ordinal": 22,
+      "counts": {
+        "cidade-portuaria": 2,
+        "pirralho": 3,
+        "portuaria": 1,
+        "kael": 20,
+        "chelly": 19,
+        "ethos": 59
+      },
+      "present": [
+        "chelly",
+        "cidade-portuaria",
+        "durak",
+        "ethos",
+        "kael",
+        "pirralho",
+        "portuaria"
+      ]
+    },
+    {
+      "ordinal": 23,
+      "counts": {
+        "rank-c": 3,
+        "kael": 29,
+        "mestre-valerius": 1,
+        "guilda": 2,
+        "valerius": 12,
+        "aurelion": 1,
+        "ethos": 60
+      },
+      "present": [
+        "aurelion",
+        "ethos",
+        "guilda",
+        "kael",
+        "mestre-valerius",
+        "rank-c",
+        "valerius"
+      ]
+    },
+    {
+      "ordinal": 24,
+      "counts": {
+        "kael": 2,
+        "valerius": 4,
+        "dvergar-2": 2,
+        "guilda": 1,
+        "rank-c": 1,
+        "rank": 2,
+        "c": 2,
+        "ethos": 71
+      },
+      "present": [
+        "c",
+        "dvergar-2",
+        "ethos",
+        "guilda",
+        "kael",
+        "rank",
+        "rank-c",
+        "valerius"
+      ]
+    },
+    {
+      "ordinal": 25,
+      "counts": {
+        "guilda": 2,
+        "valerius": 1,
+        "pirralho": 2,
+        "arnion": 1,
+        "rank-c": 3,
+        "c": 1,
+        "kael": 34,
+        "leo": 1,
+        "aurelion": 2
+      },
+      "present": [
+        "arnion",
+        "aurelion",
+        "c",
+        "guilda",
+        "kael",
+        "leo",
+        "pirralho",
+        "rank-c",
+        "valerius"
+      ]
+    },
+    {
+      "ordinal": 26,
+      "counts": {
+        "cidade-ferroviaria": 1,
+        "cidade-portuaria": 3,
+        "ferroviaria": 1,
+        "imperial": 1,
+        "continente": 1,
+        "pirralho": 2,
+        "rank-c": 5,
+        "guilda": 3,
+        "c1": 1,
+        "pathon": 27,
+        "hobgoblin": 1,
+        "ethos": 54
+      },
+      "present": [
+        "c1",
+        "cidade-ferroviaria",
+        "cidade-portuaria",
+        "continente",
+        "ethos",
+        "ferroviaria",
+        "guilda",
+        "hobgoblin",
+        "imperial",
+        "pathon",
+        "pirralho",
+        "rank-c"
+      ]
+    }
+  ],
+  "story": {
+    "main_pov": "ethos",
+    "scenes": [
+      {
+        "id": "sc.0001.01",
+        "ordinal": 1,
+        "index": 1,
+        "tension": 4,
+        "summary": "Sete figuras encapuzadas — um líder de duas espadas, um usuário de escudo, um de martelo, um de cajado, um de livro, um de arco e outro — corriam por uma floresta morta sob chuva negra, perseguidos por Orcs. Após dois dias de fuga, decidiram encarar os perseguidores e, em combate coordenado, derrotaram cinco Orcs, mas novos inimigos continuavam chegando.",
+        "cast": [
+          "orc"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0001.02",
+        "ordinal": 1,
+        "index": 2,
+        "tension": 4,
+        "summary": "O grupo se dividiu ao perseguir a rainha Orc, mas todos foram atraídos a uma clareira diante de um castelo gigantesco com portas escancaradas. Após descansarem, o das espadas confidenciou ao do martelo sua culpa por ter permitido que ela fosse levada, e os sete decidiram juntos avançar contra o anfitrião que os aguardava dentro do castelo.",
+        "cast": [
+          "rainha-orc"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0002.01",
+        "ordinal": 2,
+        "index": 1,
+        "tension": 2,
+        "summary": "Após uma criação cósmica sobre Luz, Escuridão e o eterno conflito entre Amor e Ódio, a cena se volta para a família de fazendeiros Árnion e Ophélia, cujo filho Ethos chega agitado do jantar; à noite, os pais preparam uma novidade que deixam o menino em suspense.",
+        "cast": [
+          "arnion",
+          "ethi",
+          "ethos",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0002.02",
+        "ordinal": 2,
+        "index": 2,
+        "tension": 2,
+        "summary": "Ophélia revela a Ethos que está grávida, e ele reage com empolgação, imaginando como será o irmão ou a irmã que está por vir. Nos meses seguintes, Ethos passa a conversar com o bebê na barriga da mãe e, ao sentir o primeiro chute, os pais explicam que é sinal de saúde, deixando todos ainda mais animados para a chegada do mais novo Emetiel.",
+        "cast": [
+          "arnion",
+          "emetiel",
+          "ethi",
+          "ethos",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0002.03",
+        "ordinal": 2,
+        "index": 3,
+        "tension": 2,
+        "summary": "Durante a gestação de Ophélia, Ethos se dedicava a ajudá-la da melhor forma que podia, levando água todas as manhãs com Árnion limpando os derramamentos e insistindo repetidamente no pai para que realizasse tarefas domésticas. Ao entardecer, o garoto se deitava sobre a barriga da mãe para conversar com o irmãozinho, às vezes até adormecer enquanto Ophélia acariciava seus cabelos.",
+        "cast": [
+          "arnion",
+          "ethos",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0002.04",
+        "ordinal": 2,
+        "index": 4,
+        "tension": 3,
+        "summary": "Ethos e seu avô Tharion aguardavam tensos na sala quando Árnion anunciou que Ophélia deu à luz uma menina. A família reuniu-se no quarto para conhecer a bebê, que foi batizada de Íris, e Ethos aceitou o novo papel de irmão mais velho.",
+        "cast": [
+          "arnion",
+          "ethi",
+          "ethos",
+          "iris",
+          "ophelia",
+          "tharion"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0003.01",
+        "ordinal": 3,
+        "index": 1,
+        "tension": 3,
+        "summary": "Árnion trabalhava na fazenda removendo ervas daninhas quando Ethos o encontrou e perguntou sobre a briga que ouvira entre os pais. Árnion tranquilizou o filho, explicando que amava a esposa e que pediria desculpas, e os dois juntos continuaram o trabalho e depois treinaram esgrima com espadas de madeira no quintal.",
+        "cast": [
+          "arnion",
+          "ethi",
+          "ethos",
+          "math",
+          "velhote"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.02",
+        "ordinal": 3,
+        "index": 2,
+        "tension": 3,
+        "summary": "Durante um treinamento com espadas de madeira, Ethos fracassa repetidamente contra seu pai Árnion, desabafa sobre sua frustração por não conseguir fazer o pai recuar mesmo após quatro anos e questiona como vencerá alguém realmente forte. A cena é interrompida quando Íris chega carregando água, e Ethos acaba sendo atingido por uma espada durante o embate.",
+        "cast": [
+          "arnion",
+          "ethi",
+          "ethos",
+          "iris",
+          "rosnando"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0003.03",
+        "ordinal": 3,
+        "index": 3,
+        "tension": 2,
+        "summary": "Durante uma pausa no campo, Árnion ensina a Ethos sobre o verdadeiro propósito da esgrima — proteger a si mesmo e a quem se ama — e reflete com o filho sobre a importância da palavra honrada, dos segredos e da confiança, recusando-se a deixar o garoto vencer para que sua vitória futura seja genuína.",
+        "cast": [
+          "arnion",
+          "ethi",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0003.04",
+        "ordinal": 3,
+        "index": 4,
+        "tension": 2,
+        "summary": "Na fazenda, à noite, Ophélia conta a história dos Sete Heróis para Íris e Ethos. A narrativa descreve como o Deus do Medo ameaçou o mundo, como os Sete Deuses escolheram sete heróis para restaurar a paz, e como, após uma grande batalha, o Deus do Medo foi selado no submundo ao custo do sacrifício dos próprios deuses. Quando Ophélia termina, as crianças já dormem.",
+        "cast": [
+          "deus-do-medo",
+          "ethi",
+          "ethos",
+          "iris",
+          "ophelia",
+          "sete-deuses",
+          "sete-herois"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0004.01",
+        "ordinal": 4,
+        "index": 1,
+        "tension": 2,
+        "summary": "Durante o café da manhã, Ethos comunica aos pais, Árnion e Ophélia, que vai à casa de Leo devolver os livros emprestados; após ser lembrado por Árnion de tirar o lixo, os pais conversam sobre a surpresa de Leo ter aceitado ensinar o filho e expressam a esperança de que ele possa um dia voltar para casa.",
+        "cast": [
+          "arnion",
+          "ethi",
+          "ethos",
+          "leo",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0004.02",
+        "ordinal": 4,
+        "index": 2,
+        "tension": 4,
+        "summary": "Três anos antes, os garotos Math e Ethos observam escondidos uma velha casa de madeira que, segundo a mãe de Math, seria assombrada; quando uma luz estranha e um chiado surgem atrás da janela, Ethos desafia o amigo e vai bater na porta, mas uma explosão sacode a construção e um homem coberto de fuligem os expulsa à força, após o que Ethos revela ter visto o teto da casa como uma noite estrelada enquanto Math, apavorado, insiste que aquilo era um fantasma.",
+        "cast": [
+          "ethi",
+          "ethos",
+          "math",
+          "matho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0004.03",
+        "ordinal": 4,
+        "index": 3,
+        "tension": 2,
+        "summary": "Após visitar a casa misteriosa com Math, Ethos volta repetidamente ao local, onde espia e conhece o homem que se revela ser um cientista chamado Leo; aos poucos, Leo se acostuma com a presença insistente do garoto, faz um curativo para ele e explica a diferença entre ciência e magia, enquanto Ethos o chama de \"senhor velho bruxo\" e pede para aprender a ser cientista.",
+        "cast": [
+          "ethi",
+          "ethos",
+          "leo",
+          "ophelia",
+          "senhor-velho-bruxo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0005.01",
+        "ordinal": 5,
+        "index": 1,
+        "tension": 3,
+        "summary": "Durante uma expedição na floresta, Leo leva Ethos para coletar amostras de criaturas infectadas pela influência do mal. Enquanto Leo dissecava um lobo infectado, Ethos perseguiu um coelho e se perdeu, acabando por avistar uma clareira.",
+        "cast": [
+          "ethos",
+          "fedelho",
+          "leo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0005.02",
+        "ordinal": 5,
+        "index": 2,
+        "tension": 4,
+        "summary": "Ethos persegue coelhos em um campo até cair de uma ribanceira, ferindo-se gravemente. Ele se arrasta pela floresta usando um galho como muleta até encontrar um lobo-monstro, que derrota com a ajuda de um dardo misterioso antes de Leo finalmente aparecer e resgatar o garoto desmaiado.",
+        "cast": [
+          "ethos",
+          "fedelho",
+          "leo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0005.03",
+        "ordinal": 5,
+        "index": 3,
+        "tension": 2,
+        "summary": "Ethos acorda na casa de Leo e descobre que o lobo morreu após a tentativa do cientista de reverter a Influência do Mal. Ao comentar que o animal já parecia \"podre\", Ethos inspira Leo a conceber a ideia de criar uma vacina para impedir a contaminação dos animais antes que ela aconteça, mas ambos são surpreendidos pela chegada da noite e temem a reação da mãe de Ethos.",
+        "cast": [
+          "ethos",
+          "leo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0006.01",
+        "ordinal": 6,
+        "index": 1,
+        "tension": 2,
+        "summary": "Ethos caminhava pela floresta ao lado de sua mãe, Ophélia, ainda ansioso e distraído antes de um exame; ela tentava consolá-lo lembrando que, como mãe e professora, confiava na preparação dele e em sua capacidade de ingressar na Academia.",
+        "cast": [
+          "ethi",
+          "ethos",
+          "ophelia",
+          "senhor-leo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0006.02",
+        "ordinal": 6,
+        "index": 2,
+        "tension": 3,
+        "summary": "Durante a caminhada até o vilarejo, Ophélia ensina a Ethos sobre os sete elementos mágicos, demonstrando cada um com magia. Ao chegarem à escola, Ophélia abraça o filho e o encoraja antes de ele entrar sozinho para o teste, onde o avaliador Hélion inicia uma prova escrita.",
+        "cast": [
+          "ethi",
+          "ethos",
+          "helion",
+          "leo",
+          "math",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0006.03",
+        "ordinal": 6,
+        "index": 3,
+        "tension": 3,
+        "summary": "Ethos Emetiel concluiu a prova escrita e, após ser chamado por Hélion, foi avaliado individualmente em outra sala, onde o professor detectou seu núcleo mágico — com predominância de ar — e reconheceu seu potencial como filho de Ophélia e Árnion, recomendando sua entrada na Academia Imperial. Ao sair, Ethos encontrou Ophélia à espera e celebrou juntos a boa notícia, combinando de comemorar com carne ensopada com batatas enquanto seguiam pela floresta ao pôr do sol.",
+        "cast": [
+          "arnion",
+          "ethi",
+          "ethos",
+          "helion",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0007.01",
+        "ordinal": 7,
+        "index": 1,
+        "tension": 3,
+        "summary": "Ethos treina espada com seu pai Árnion, animado para a caçada aos monstros contaminados que está por vir. Mais tarde, os dois partem para a floresta enquanto Ophélia e Íris se despedem deles.",
+        "cast": [
+          "arnion",
+          "deus-do-medo",
+          "ethi",
+          "ethos",
+          "iris",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0007.02",
+        "ordinal": 7,
+        "index": 2,
+        "tension": 2,
+        "summary": "Após a despedida da mãe, Ethos segue com Árnion pela trilha até encontrar Durak e Cárion na entrada da floresta; Árnion apresenta os dois ao garoto, que recebe duas espadas forjadas por Durak, e os quatro adentram a mata escura juntos.",
+        "cast": [
+          "arni",
+          "arnion",
+          "carion",
+          "durak",
+          "ethi",
+          "ethos",
+          "leo",
+          "pirralho",
+          "professor",
+          "senhor-carion",
+          "senhor-durak"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0008.01",
+        "ordinal": 8,
+        "index": 1,
+        "tension": 4,
+        "summary": "Na mata silenciosa, Ethos enfrentou um javali-monstro deixado vivo propositalmente pelos adultos e, após superar o medo com encorajamento de Árnion, desferiu um corte rápido que decapitou a criatura, impressionando Durak e Cárion.",
+        "cast": [
+          "arnion",
+          "carion",
+          "deus-do-medo",
+          "durak",
+          "ethi",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0008.02",
+        "ordinal": 8,
+        "index": 2,
+        "tension": 4,
+        "summary": "Ethos aprende rapidamente durante batalhas contínuas contra javalis, impressionando Cárion e Durak com seu progresso e combinando vento e terra em combate. Os monstros surgem sem parar enquanto a luz do dia desaparece, e tanto Ethos quanto os adultos começam a sentir o peso do cansaço.",
+        "cast": [
+          "arni",
+          "arnion",
+          "carion",
+          "durak",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0008.03",
+        "ordinal": 8,
+        "index": 3,
+        "tension": 4,
+        "summary": "Durante o pôr do sol, Árnion, Durak, Cárion e Ethos descansam após um combate, quando um rugido ensurdecedor ecoa pela floresta, derrubando árvores e fazendo o chão vibrar; os três adultos se levantam armados e Árnion ordena que Ethos fique atrás deles e fuja se necessário.",
+        "cast": [
+          "arnion",
+          "carion",
+          "durak",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0008.04",
+        "ordinal": 8,
+        "index": 4,
+        "tension": 4,
+        "summary": "Um Orc colossal emergiu da floresta, e Durak, Cárion e Árnion se prepararam para combatê-lo enquanto Ethos recuou, tremendo de medo e admiração ao ver Durak confronto o monstro com seu martelo.",
+        "cast": [
+          "arnion",
+          "carion",
+          "durak",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0008.05",
+        "ordinal": 8,
+        "index": 5,
+        "tension": 4,
+        "summary": "Durak e Árnion derrotaram o Orc com golpes coordenados de espadas, lança e martelo, enquanto Ethos observava impressionado; porém, um novo rugido alarmou a floresta e Árnion correu em direção a Ethos gritando para que ele fugisse.",
+        "cast": [
+          "arnion",
+          "durak",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0009.01",
+        "ordinal": 9,
+        "index": 1,
+        "tension": 5,
+        "summary": "Enquanto fugiam pela floresta à noite, Árnion, Durak, Cárion e Ethos foram encurralados por um penhasco e cercados por três enormes Orcs e dezenas de javalis-monstro; Ethos decidiu enfrentar os javalis menores sozinho enquanto os demais encarariam os Orcs.",
+        "cast": [
+          "arnion",
+          "carion",
+          "durak",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.02",
+        "ordinal": 9,
+        "index": 2,
+        "tension": 5,
+        "summary": "Enquanto Ethos combate javalis e observa Cárion dominar o maior Orc com velocidade sobrenatural do elemento vento, Árnion e Durak enfrentam os dois Orcs restantes, reconhecendo-os como Orcs-rei inteligentes que se protegem mutuamente, e percebem a necessidade de um plano.",
+        "cast": [
+          "arnion",
+          "carion",
+          "durak",
+          "ethos",
+          "orc"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0009.03",
+        "ordinal": 9,
+        "index": 3,
+        "tension": 5,
+        "summary": "Durak e Árnion coordenaram um ataque letal contra dois Orcs: Durak desviou o golpe fatal que Árnion ignorou deliberadamente, depois esmagou a clava de um dos Orcs com seu martelo energizado enquanto Árnion decapitava o primeiro. O segundo Orc avançou rugindo, mas Durak correu de encontro à criatura para enfrentá-la.",
+        "cast": [
+          "arnion",
+          "durak",
+          "ethos",
+          "orc",
+          "orc-restante"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.04",
+        "ordinal": 9,
+        "index": 4,
+        "tension": 4,
+        "summary": "Árnion avançou contra o Orc, que tentou desequilibrá-lo pisando com força no solo, mas Árnion manteve o equilíbrio e desferiu um corte com chamas brancas pelas espadas, carbonizando o monstro que desmoronou em cinzas. Ethos e Durak assistiram boquiabertos, e Cárion passou por eles em alta velocidade.",
+        "cast": [
+          "arnion",
+          "carion",
+          "durak",
+          "ethos",
+          "orc"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0009.05",
+        "ordinal": 9,
+        "index": 5,
+        "tension": 4,
+        "summary": "Após uma batalha coordenada em que Árnion, Durak e Cárion derrotaram o último Orc-rei e os javalis, Ethos sentiu o calor familiar do fogo branco de Árnion como um abraço do pai. A celebração foi abruptamente interrompida quando uma força invisível arremessou Durak e Cárion contra as árvores, e Árnion gritou a Ethos para correr, revelando que se tratava de uma Rainha.",
+        "cast": [
+          "arnion",
+          "carion",
+          "durak",
+          "ethos",
+          "orc",
+          "orc-rei"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0009.06",
+        "ordinal": 9,
+        "index": 6,
+        "tension": 5,
+        "summary": "Após ser atingido por uma clava e salvo por Árnion, que se jogou entre ele e o golpe, Ethos assistiu enquanto seu pai enfrentava um Orc menor e sorridente chamado a Rainha. Árnion, mesmo ferido, lutou contra a criatura, mas foi derrubado por um chute; então, pedindo a Ethos que cuidasse das meninas, liberou uma explosão de fogo branco que iluminou toda a noite antes que Ethos desmaiasse.",
+        "cast": [
+          "arnion",
+          "ethos",
+          "rainha"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0010.01",
+        "ordinal": 10,
+        "index": 1,
+        "tension": 5,
+        "summary": null,
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0011.01",
+        "ordinal": 11,
+        "index": 1,
+        "tension": 4,
+        "summary": "Enquanto os dias passavam com Ethos insone e Ophélia chorando atrás da parede, ele tentou manter a compostura ao lado de Íris e Ophélia, mas após explodir contra a menina por mencionar o pai morto, fugiu para treinar sob a chuva até as mãos sangrarem; Ophélia, já sem forças para continuar fingindo fortaleza, desabou de joelhos na lama chamando por Arni enquanto Íris chorava agarrada a ela.",
+        "cast": [
+          "arni",
+          "ethi",
+          "ethos",
+          "iris",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0011.02",
+        "ordinal": 11,
+        "index": 2,
+        "tension": 3,
+        "summary": "Após dias de luto e treinos obsessivos, Ethos confronta seu avô Tharion no quintal, desaba em lágrimas ao perceber sua própria fraqueza e recebe dele consolo e a orientação de seguir em frente, um passo de cada vez.",
+        "cast": [
+          "ethos",
+          "iris",
+          "ophelia",
+          "tharion"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0012.01",
+        "ordinal": 12,
+        "index": 1,
+        "tension": 2,
+        "summary": "Anos antes dos eventos principais, Leo explica ao jovem Ethos sua teoria sobre magia: a existência de partículas mágicas chamadas magículas que se armazenam no núcleo de mana e entram em sintonia com o ambiente ao qual a pessoa está exposta durante a formação do núcleo. Leo revela que, vindo de um lugar muito distante sem magículas e tendo chegado já adulto, acredita não possuir núcleo e por isso não consegue manipular magia sozinho, usando pedras mágicas como alternativa.",
+        "cast": [
+          "ethos",
+          "fedelho",
+          "leo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0012.02",
+        "ordinal": 12,
+        "index": 2,
+        "tension": 2,
+        "summary": "Na oficina, Leo explica a Ethos sua teoria do \"emaranhamento mágico\" usando o espelho como analogia para mostrar que magículas e partículas podem estar conectadas em dimensões diferentes, de forma simétrica. Ao perceber que Ethos compreendeu demais, Leo encerra a conversa e manda o garoto ir para casa.",
+        "cast": [
+          "ethos",
+          "fedelho",
+          "leo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.01",
+        "ordinal": 13,
+        "index": 1,
+        "tension": 2,
+        "summary": "Na manhã seguinte, Ethos, após uma noite de insônia, desce para a cozinha onde Ophélia lhe entrega moedas de bronze, prata e ouro para a viagem à academia, explicando-lhe os valores e a importância de ter cuidado com as pessoas lá fora.",
+        "cast": [
+          "ethi",
+          "iris",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.02",
+        "ordinal": 13,
+        "index": 2,
+        "tension": 2,
+        "summary": "Ethos se despede de Tharion, Ophélia e Íris antes de partir em viagem. Tharion lhe entrega uma mochila com suprimentos e uma pedra de amolar, enquanto Ophélia revela ter bordado nela uma runa que a torna leve e contém mais do que parece; Tharion adverte para não mostrar a mochila por aí. Íris desperta apressada para se despedir do irmão e fica chocada ao saber que a viagem até a capital deve durar pelo menos um mês.",
+        "cast": [
+          "durak",
+          "ethi",
+          "iris",
+          "ophelia",
+          "tharion"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.03",
+        "ordinal": 13,
+        "index": 3,
+        "tension": 2,
+        "summary": "Antes de partir para um teste, Ethos recebe de Íris e Ophélia um colar feito à mão com uma pedra translúcida, que a irmã coloca em seu pescoço como lembrete para que não os esqueça; a despedida é interrompida por uma voz rouca do lado de fora da casa.",
+        "cast": [
+          "iris",
+          "ophelia"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.04",
+        "ordinal": 13,
+        "index": 4,
+        "tension": 2,
+        "summary": "Antes da partida, Ophélia entrega a Ethos uma capa negra com runas de proteção contra frio e calor, feita por ela mesma, e Ethos a agradece com um abraço. Durak chega com sua mochila enorme, e o grupo se despede com abraços emocionados de Ophélia e Tharion, que pede ao neto que cuide das lâminas, escute Íris e volte para casa.",
+        "cast": [
+          "durak",
+          "iris",
+          "ophelia",
+          "tharion"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.05",
+        "ordinal": 13,
+        "index": 5,
+        "tension": 2,
+        "summary": "Ethos se despede de Íris e Tharion com uma conversa emocionada sobre voltar inteiro e contar histórias, então parte ao lado de Durak pela estrada entre as plantações, onde se despede até de uma cabra que reconhece.",
+        "cast": [
+          "durak",
+          "iris",
+          "tharion"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0013.06",
+        "ordinal": 13,
+        "index": 6,
+        "tension": 2,
+        "summary": "Ethos e Durak partem da propriedade onde Ophélia, Tharion e Íris os observam do portão; ao deixar para trás a casa e as plantações, Ethos sente uma estranha arrepiacão e reconhece que é assim que se sente saindo de casa pela primeira vez.",
+        "cast": [
+          "durak",
+          "iris",
+          "ophelia",
+          "tharion"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0014.01",
+        "ordinal": 14,
+        "index": 1,
+        "tension": 2,
+        "summary": "Em uma carta à mãe, o narrador descreve como Durak o levou para montar em um Wyvern e descer as montanhas, relatando o medo inicial da decolagem e a experiência incrível do voo sob o céu azul, protegido pela capa que a mãe lhe deu.",
+        "cast": [
+          "durak"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0014.02",
+        "ordinal": 14,
+        "index": 2,
+        "tension": 2,
+        "summary": "O narrador relata à mãe a viagem de wyvern com o Sr. Durak, descrevendo desde o susto da descida das montanhas até a chegada a uma grande cidade, onde se registrou como aventureiro rank E e embarcou numa escolta de suprimentos com outros aventureiros, incluindo Johan; durante a jornada em carroça, treinou defesa do estilo terra com Durak, enfrentou ladrões e viveu episódios divertidos com a bolsa mágica.",
+        "cast": [
+          "durak",
+          "dvergar",
+          "leo",
+          "wyvern"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0014.03",
+        "ordinal": 14,
+        "index": 3,
+        "tension": 2,
+        "summary": "Ethos descreve em uma carta sua experiência na cidade durante o festival das flores, a comida apimentada, as saídas noturnas do Sr. Durak aos bordéis e as compras diárias com o grupo. Ele antecipa a chegada à última cidade, onde a missão terminará, e a travessia pelo deserto que se segue, mandando saudades e notícias para Íris e o vovô.",
+        "cast": [
+          "durak",
+          "iris"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.01",
+        "ordinal": 15,
+        "index": 1,
+        "tension": 3,
+        "summary": "Ethos e Durak chegam a uma cidade pequena, empobrecida e com moradores desnutridos, onde alugam um quarto na pousada e criam defesas mágicas contra som e vibração. Durak explica que entrou fingindo normalidade para investigar a situação local sem atrair atenção, planeja procurar um velho amigo na cidade no dia seguinte, mas ao tentar jantar descobre que não há comida e apenas um copo de água disponível; Ethos divide a água com Durak e ambos sobem sem jantar.",
+        "cast": [
+          "durak",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0015.02",
+        "ordinal": 15,
+        "index": 2,
+        "tension": 3,
+        "summary": "Durak e Ethos deixam a pousada sob o sorriso silencioso dos moradores e, pelo caminho, notam que todos na cidade — magros, sujos e com olheiras — sorriem e os seguem com o olhar. Ao chegarem ao antigo forno de Doran, encontram o local em ruínas com portas fechadas e vidros quebrados; Durak pergunta o que aconteceu, mas não recebe resposta.",
+        "cast": [
+          "doran",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0015.03",
+        "ordinal": 15,
+        "index": 3,
+        "tension": 4,
+        "summary": "Durak e Ethos entraram na loja em ruínas de Doran, onde encontraram o velho morando esquelético e com um sorriso permanente, acreditando ter encontrado liberdade espiritual ao servir o novo rei, o Iluminado Aurélion. Durak ficou abalado ao ver uma lágrima no rosto sorridente do amigo, mas acabou se despedindo e partiu para investigar mais sobre Aurélion.",
+        "cast": [
+          "aurelion",
+          "doran",
+          "ethos",
+          "iluminado",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0015.04",
+        "ordinal": 15,
+        "index": 4,
+        "tension": 4,
+        "summary": "Durak e Ethos tentam deixar a cidade a pé, mas são cercados por moradores sorridentes e pelo atendente da pousada, que exige que visitem o \"rei\" local, chamado de O Iluminado; encurralados, ambos aceitam ir.",
+        "cast": [
+          "ethos",
+          "iluminado",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0016.01",
+        "ordinal": 16,
+        "index": 1,
+        "tension": 4,
+        "summary": "Ethos e Durak são levados pela multidão até um castelo recém-construído, onde um homem de trajes dourados e tiara se apresenta como alguém que os aguardava e lança um ataque mágico que afeta Ethos mas não Durak. O homem desce a escadaria revelando que conhece Durak como um dos Sete Heróis e o ex-rei de Dvergar, enquanto Durak exige saber quem ele é e o que está acontecendo.",
+        "cast": [
+          "digno",
+          "durak",
+          "ethos",
+          "sete-herois"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0016.02",
+        "ordinal": 16,
+        "index": 2,
+        "tension": 4,
+        "summary": "Durak, enfurecido com o discurso de Aurélion, desferiu um soco que acreditou ter atingido o líder, mas descobriu que havia sido enganado por magia ilusória — na verdade golpeou seu amigo Doran. Ethos tentou atacar Aurélion, mas foi facilmente derrotado e, quando o garoto conseguiu arranhar o rosto de Aurélion com uma pedra, este retaliou com um ataque mental devastador que derrubou Ethos inconsciente.",
+        "cast": [
+          "aurelion",
+          "doran",
+          "ethos",
+          "heroi"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0017.01",
+        "ordinal": 17,
+        "index": 1,
+        "tension": 3,
+        "summary": "Ethos desperta faminto e confuso num grande salão de castelo, ao lado de Durak desacordado e amarrado, diante de um banquete. Aurélion, que se apresenta como enviado do \"Verdadeiro Deus\", revela que a refeição será a última de Ethos e começa a narrar sua infância marcada pela fome, pelo abandono e pelo ódio ao mundo.",
+        "cast": [
+          "aurelion",
+          "deus-do-medo",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0017.02",
+        "ordinal": 17,
+        "index": 2,
+        "tension": 4,
+        "summary": "Ethos resiste à retórica de Aurélion, que glorifica a fome como libertação e salvação, e ao tentar comer sob pressão do anfitrião, é lembrado por seu pingente de Íris, sua mãe e o avô, e bate o punho na mesa recusando-se a participar.",
+        "cast": [
+          "aurelion",
+          "doran",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0017.03",
+        "ordinal": 17,
+        "index": 3,
+        "tension": 5,
+        "summary": "Durak rompe suas amarras e ataca Aurélion com ferocidade, ignorando as ilusões que o mago tenta erguer contra ele; a luta é esmagadora até que moradores manipulados invadem o salão e obrigam Durak a recuar. Aurélion, ensanguentado, tenta estrangular Ethos, mas uma figura encapuzada de manto negro aparece, ordena silêncio e todos os moradores desmoronam, enquanto Aurélion obedece pela primeira vez com medo.",
+        "cast": [
+          "aurelion",
+          "ethos",
+          "fedelho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0017.04",
+        "ordinal": 17,
+        "index": 4,
+        "tension": 3,
+        "summary": "Após o desaparecimento misterioso de Aurélion e da figura encapuzada, os moradores despertam lembrando tudo o que fizeram e dizem, enquanto Durak e Ethos recuperam armas e mantimentos no castelo e os distribuem pela cidade. Nos dias seguintes, Durak organiza a recuperação e os moradores se reúnem numa despedida simples e voluntária antes da partida de ambos.",
+        "cast": [
+          "aurelion",
+          "ethos",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.01",
+        "ordinal": 18,
+        "index": 1,
+        "tension": 2,
+        "summary": "Durante uma noite de celebração popular na praça, Ethos e Durak conversam à mesa; Ethos pergunta sobre os Sete Heróis e sobre magia mental, e Durak explica como funciona, revelando sua insegurança após o encontro na floresta e a culpa por ter deixado o pai de Ethos lutar sozinho.",
+        "cast": [
+          "durak",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.02",
+        "ordinal": 18,
+        "index": 2,
+        "tension": 3,
+        "summary": "Durak explica a Ethos como o pavão usou magia mental para iludir suas percepções e manipular as pessoas da cidade, fazendo-as acreditar genuinamente naquilo que desejava — uma magia tão perigosa porque não controlava corpos, mas sim mentes.",
+        "cast": [
+          "carion",
+          "doran",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.03",
+        "ordinal": 18,
+        "index": 3,
+        "tension": 3,
+        "summary": "Durak explica a Ethos como o inimigo usava manipulação psicológica para fazê-lo duvidar de suas crenças, e elogia sua resistência. Depois, discutem a possibilidade de magia primordial de espaço por trás do desaparecimento da pessoa mascarada com Aurélion, mencionando magias primordiais como luz, escuridão, espaço e tempo, e a lenda das fadas que as dominavam.",
+        "cast": [
+          "aurelion",
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0018.04",
+        "ordinal": 18,
+        "index": 4,
+        "tension": 2,
+        "summary": "Durak encerra a conversa séria com Ethos durante uma festa na praça, recusando-se a continuar deprimido e anunciando que no dia seguinte partirão para o deserto; Ethos, animado com a perspectiva, segue Durak em direção às bebidas e à comida.",
+        "cast": [
+          "ethos"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.01",
+        "ordinal": 19,
+        "index": 1,
+        "tension": 3,
+        "summary": "Ethos e Durak atravessam o deserto sob sol intenso, conversando sobre o professor Leo e a bússola que este deu a Ethos. À noite, Durak treina Ethos no sentido sísmico usando um cabo de madeira contra a areia instável, e no terceiro dia Ethos enfrenta um escorpião gigante enquanto Durak observa.",
+        "cast": [
+          "leo",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.02",
+        "ordinal": 19,
+        "index": 2,
+        "tension": 4,
+        "summary": "Durante o treino contra um enorme escorpião no deserto, Ethos aprendeu com Durak a adaptar seus movimentos à areia fofa e a mirar nas articulações da criatura, conseguindo finalmente derrotá-la. De volta ao acampamento, Durak elogiou seu progresso e contou que aquela região já foi uma das terras mais férteis do mundo.",
+        "cast": [
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.03",
+        "ordinal": 19,
+        "index": 3,
+        "tension": 4,
+        "summary": "Durak explicou a Ethos que o deserto foi criado pelos próprios humanos através de gerações de guerras mágicas entre oito reinos, e que os animais gigantes ali diferem dos monstros da floresta. Depois, durante a caminhada, uma criatura gigante semelhante a uma minhoca de cinquenta metros emergiu do solo, forçando Durak a fugir com Ethos enquanto a criatura perseguia ambos pelo deserto.",
+        "cast": [
+          "deus-do-medo"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.04",
+        "ordinal": 19,
+        "index": 4,
+        "tension": 2,
+        "summary": "Durak e Ethos descansam à noite ao redor de uma fogueira no deserto, discutindo como as criaturas cegas do deserto as rastreavam por vibrações sísmicas; a conversa leva Ethos a refletir sobre aprender magia observando os animais, enquanto Durak o provoca pelo seu desempenho no treino.",
+        "cast": [
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0019.05",
+        "ordinal": 19,
+        "index": 5,
+        "tension": 3,
+        "summary": "Enquanto caminhavam pelo deserto, Ethos avistou um arco-íris e correu para o topo de uma duna, onde os dois contemplaram um impressionante rio cristalino que serpenteava suspenso no céu sobre uma estreita faixa de floresta. A paisagem surpreendente foi subitamente interrompida quando Durak percebeu que estavam cercados.",
+        "cast": [
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0020.01",
+        "ordinal": 20,
+        "index": 1,
+        "tension": 3,
+        "summary": "Ethos e Durak foram cercados por dez Arenitas armados com lanças no deserto, mas o líder Varro os saúdam como Herói Durak e explica que seu povo protege os peixes alados que criam anualmente o rio suspenso necessário para manter a floresta viva, agora ameaçados por caçadores durante a época de desova.",
+        "cast": [
+          "arenitas",
+          "o-digno",
+          "pirralho",
+          "sete-herois",
+          "varro"
+        ],
+        "setting": null,
+        "setting_name": "Grande Mar de Areia",
+        "pov": null
+      },
+      {
+        "id": "sc.0020.02",
+        "ordinal": 20,
+        "index": 2,
+        "tension": 3,
+        "summary": "Varro convida Durak e Ethos a visitar a aldeia arenita, escondida sob as dunas do deserto. No topo de uma duna, Varro sopra um pequeno objeto e revela uma passagem secreta na areia, e os três descem por um túnel escuro, onde Durak guia Ethos pela escuridão enquanto este tenta desenvolver seu sentido sísmico.",
+        "cast": [
+          "arenitas",
+          "pirralho",
+          "varro"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0020.03",
+        "ordinal": 20,
+        "index": 3,
+        "tension": 3,
+        "summary": "Ethos compreendeu que a areia se comporta como um fluido e, em vez de buscar um ponto fixo, aprendeu a sentir seu movimento para enxergar pelo túnel. Ao chegarem ao destino, Varro abriu uma passagem revelando uma aldeia subterrânea construída com areia derretida, e guiou Ethos e Durak por suas construções translúcidas.",
+        "cast": [
+          "varro"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0020.04",
+        "ordinal": 20,
+        "index": 4,
+        "tension": 2,
+        "summary": "Varro apresenta Ethos e Durak à sua aldeia, mostrando primeiro a irmã — a santa da aldeia — que atrai o interesse de Durak, e depois conduzindo Ethos até uma oficina onde Areias derretem areia numa fornalha e a moldam soprando através de tubos de metal; Ethos fica fascinado com o processo, especialmente com a ideia de que o fogo precisa respirar, e ao final Varro anuncia uma grande celebração naquela noite.",
+        "cast": [
+          "arenitas",
+          "varro"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0020.05",
+        "ordinal": 20,
+        "index": 5,
+        "tension": 2,
+        "summary": "Durante a festa noturna na aldeia, Ethos comeu carne de Escorpião purificada com ervas da floresta e refletiu sobre como tudo ali depende dos peixes. Após uma noite de refeição abundante, um Arenita lhe presenteou com pranchas para atravessar o deserto, e Ethos se deitou exausto enquanto Durak continuava bebendo.",
+        "cast": [
+          "arenitas",
+          "sete"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0020.06",
+        "ordinal": 20,
+        "index": 6,
+        "tension": 4,
+        "summary": "No Dia 7, Durak acorda Ethos às pressas e os dois escapam furtivamente da aldeia de areia translúcida, atravessando os túneis enquanto evitam patrulhas. Após emergirem no deserto, Durak ensina Ethos a usar a prancha de areia vibrando os grãos para deslizarem, e ambos fogem até parar para montar acampamento, onde Ethos finalmente exige que Durak explique por que a aldeia inteira os persegue.",
+        "cast": [
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0020.07",
+        "ordinal": 20,
+        "index": 7,
+        "tension": 3,
+        "summary": "Ethos confronta Durak com fúria por ele ter passado a noite com a irmã de Varro, a \"santa da aldeia\", sem saber do voto de castidade que ela deveria manter; após desabafar, socar o anão e ouvi-lo tentar se justificar, Ethos o manda dormir do lado de fora da barraca e Durak fica sozinho diante da fogueira.",
+        "cast": [
+          "arnion",
+          "digno",
+          "ophelia",
+          "pirralho",
+          "varro"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.01",
+        "ordinal": 21,
+        "index": 1,
+        "tension": 3,
+        "summary": "Durak e Ethos caminham pelo deserto sob sol forte, com Ethos irritado por terem saído da rota. Ao subirem uma grande duna, Ethos avista no horizonte um Ciclope — uma criatura colossal de mais de trinta metros com um único olho gigante na testa — e sua irritação se dissolve em fascínio, enquanto Durak espera que a visão faça o garoto esquecer o assunto dos Arenitas e lhe perdoar.",
+        "cast": [
+          "ciclope",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.02",
+        "ordinal": 21,
+        "index": 2,
+        "tension": 4,
+        "summary": "Ethos e Durak sobreviveram ao pisão colossal de um Ciclope no deserto: Ethos molhou a areia com água da mochila e ergueu uma barreira inclinada que desviou grande parte do impacto, mas a estrutura desmoronou e ele caiu exausto; Durak riu e elogiou a ideia da inclinação como estratégia defensiva.",
+        "cast": [
+          "ciclope",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.03",
+        "ordinal": 21,
+        "index": 3,
+        "tension": 3,
+        "summary": "Ethos e Durak observam o Ciclope, um gigante que dá um passo a cada dois anos, e Ethos questiona por que o impacto de um movimento tão lento causou tanta destruição, sugerindo que o tempo passa mais devagar para a criatura. Após o diálogo, os dois retomam a viagem pelo deserto e avistam a Floresta de Cogumlos, animando Ethos.",
+        "cast": [
+          "ciclope",
+          "cogumelos",
+          "leo",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.04",
+        "ordinal": 21,
+        "index": 4,
+        "tension": 3,
+        "summary": "Ethos e Durak entram no santuário da floresta, um lugar de cogumelos gigantes luminosos onde os animais não são contaminados e onde demonstrar intenção de luta provocaria o ataque de todas as criaturas. Durante a travessia, Durak percebe que o caminho mudou desde sua última visita e os cogumelos começam a se mover, abrindo uma nova passagem misteriosamente.",
+        "cast": [
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.05",
+        "ordinal": 21,
+        "index": 5,
+        "tension": 3,
+        "summary": "Durak e Ethos seguiram o som de água corrente pela floresta até que um cogumelo gigante se moveu, revelando uma clareira com um tapete de grama verde e as ruínas de uma antiga construção com uma estátua de pedra partida, da qual brotava água cristalina.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.06",
+        "ordinal": 21,
+        "index": 6,
+        "tension": 3,
+        "summary": "Ethos e Durak exploram ruínas antigas cobertas de símbolos que Durak associa aos Deuses sem Nome, deuses que perderam seus nomes na guerra contra o Deus do Medo. Durak, visivelmente abalado, pede a Ethos que guarde um segredo e começa a revelar que, durante a guerra, os deuses fizeram um sacrifício para vencer.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.07",
+        "ordinal": 21,
+        "index": 7,
+        "tension": 3,
+        "summary": "Durak conta a Ethos que ninguém, inclusive ele, lembra do fim da guerra — apenas fragmentos de um castelo escuro sob chuva negra antes de acordarem em outra parte do continente. Com o tempo, perceberam que memórias e registros anteriores à guerra também haviam desaparecido, como se parte da história tivesse sido apagada do mundo, e Durak confessa que sente a falta de algo importante sem conseguir lembrar o que era.",
+        "cast": [],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0021.08",
+        "ordinal": 21,
+        "index": 8,
+        "tension": 3,
+        "summary": "Após o pingente de Ethos brilhar em vermelho e parar, Durak recusa contar-lhe sobre seus pais e diz que ele encontrará respostas na capital; os dois descansam na clareira do santuário e retomam a viagem pelo deserto até chegar à Cidade Portuária das Pradarias.",
+        "cast": [
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": "Cidade Portuária das Pradarias",
+        "pov": null
+      },
+      {
+        "id": "sc.0022.01",
+        "ordinal": 22,
+        "index": 1,
+        "tension": 2,
+        "summary": "Após descansarem na cidade portuária, Ethos e Durak saem para explorar as ruas movimentadas, onde Ethos se impressiona com os prédios altos e a multidão diversificada; Durak o avisa sobre ladrões e revela que planeja levá-lo à guilda para registrar seus trabalhos e tentar um teste para o rank C.",
+        "cast": [
+          "ethos",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0022.02",
+        "ordinal": 22,
+        "index": 2,
+        "tension": 3,
+        "summary": "Ethos e Durak caminham pelas ruas da Cidade Portuária até a guilda, onde Durak tenta inscrever Ethos no teste para o rank C com seu sorriso sedutor; a atendente informa que faltam requisitos, mas antes que Durak tente suborná-la, um garoto chamado Kael entra na guilda e cumprimenta todos à vontade.",
+        "cast": [
+          "chelly",
+          "ethos",
+          "kael"
+        ],
+        "setting": null,
+        "setting_name": "Cidade Portuária",
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0022.03",
+        "ordinal": 22,
+        "index": 3,
+        "tension": 4,
+        "summary": "Kael apresentou seus carimbos a Chelly e Durak para se inscrever no exame de rank C, mas foi recusado por não cumprir os requisitos; ele reagiu de forma rude e Ethos interviu para defendê-lo, chegando a encarar Kael frente a frente com ameaça de violência, o que surpreendeu Durak, que sentiu orgulho e preocupação ao ver o pirralho crescer.",
+        "cast": [
+          "chelly",
+          "ethos",
+          "kael"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0022.04",
+        "ordinal": 22,
+        "index": 4,
+        "tension": 3,
+        "summary": "Kael entregou a autorização e saiu da guilda após um breve olhar trocado com Ethos. Em seguida, Durak revelou a Chelly um brasão de ouro em forma de estrela de sete pontas com um martelo vermelho no centro, e ela aceitou discretamente preparar sua recomendação para o teste de rank C.",
+        "cast": [
+          "chelly",
+          "ethos",
+          "kael"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0022.05",
+        "ordinal": 22,
+        "index": 5,
+        "tension": 3,
+        "summary": "Enquanto Chelly preenchia documentos, Ethos perguntou-lhe sobre Kael, e ela revelou que ele cresceu na guilda após a morte do pai aventureiro, que é muito forte e recém-completou quatorze anos. Ethos ficou abalado ao perceber que Kael é mais novo que ele e possivelmente muito mais forte.",
+        "cast": [
+          "chelly",
+          "ethos",
+          "kael"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0023.01",
+        "ordinal": 23,
+        "index": 1,
+        "tension": 3,
+        "summary": "No dia do exame de Rank C, Ethos e Durak encontram Kael, que provoca a dupla antes de desejar que Ethos não morra na arena; mais tarde, o mestre da Guilda Valerius reúne os candidatos e explica que cada um deverá enfrentar cinco monstros, derrotando três para ser aprovado, enquanto Ethos reconhece o cheiro de carne podre vindo das gaiolas e Durak o tranquiliza.",
+        "cast": [
+          "ethos",
+          "kael",
+          "mestre-valerius",
+          "valerius"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0023.02",
+        "ordinal": 23,
+        "index": 2,
+        "tension": 4,
+        "summary": "Durante o exame na arena, Kael foi chamado para enfrentar cinco monstros-lobo e derrotou todos com habilidade notável, sendo aprovado por Valerius enquanto Ethos observava com desconforto e Durak assistia em silêncio.",
+        "cast": [
+          "ethos",
+          "kael",
+          "valerius"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0023.03",
+        "ordinal": 23,
+        "index": 3,
+        "tension": 0,
+        "summary": "Após Kael vencer seus combates e provocar Ethos, Valerius chama Ethos para a arena, onde ele enfrenta javalis-monstro mas é súbitamente envenenado ou afetado por algo desconhecido, perdendo completamente o controle do corpo, caindo e desmaiando enquanto Durak salta a cerca e Valerius entra na arena em socorro.",
+        "cast": [
+          "aurelion",
+          "ethos",
+          "kael",
+          "valerius"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0024.01",
+        "ordinal": 24,
+        "index": 1,
+        "tension": 2,
+        "summary": "Após acordar, Ethos descobre com Durak que o que sentiu na arena foi um ataque de pânico, não envenenamento, e confessa sua vergonha por ter decepcionado o anão; Durak ri da situação mas garante que tem orgulho dele e que não se decepcionaria, encorajando Ethos a tentar de novo. Ethos decide que quer uma segunda chance, e Durak parte para garantir isso, dizendo que vai \"incomodar um certo velhote\".",
+        "cast": [
+          "dvergar-2",
+          "ethos",
+          "kael",
+          "valerius"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0024.02",
+        "ordinal": 24,
+        "index": 2,
+        "tension": 3,
+        "summary": "Durak chega triunfante e informa a Ethos que convenceu Valerius, o mestre da Guilda, a lhe dar uma nova chance no teste. Durante a conversa, Ethos descobre que precisa alcançar o Rank C para poder pegar o trem até a capital e ser aceito na Academia.",
+        "cast": [
+          "ethos",
+          "valerius"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0024.03",
+        "ordinal": 24,
+        "index": 3,
+        "tension": 3,
+        "summary": "Durak informa a Ethos que Valerius o avaliará pessoalmente e aconselha que ele apenas continue avançando, um passo de cada vez. Após Durak sair, Ethos chora em silêncio e passa uma noite sem dormir; na manhã seguinte, já pronto, recusa enfaticamente adiar o teste.",
+        "cast": [
+          "dvergar-2",
+          "ethos",
+          "valerius"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0025.01",
+        "ordinal": 25,
+        "index": 1,
+        "tension": 4,
+        "summary": "Na arena, Ethos enfrenta o teste de Valerius, que exige que ele acerte um único golpe contra o mestre da Guilda em cinco minutos. Paralisado por uma crise de ansiedade, Ethos consegue se superar ao se morder o braço, mas seus ataques são todos bloqueados com facilidade por Valerius, que permanece imóvel e relaxado.",
+        "cast": [
+          "pirralho",
+          "valerius"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0025.02",
+        "ordinal": 25,
+        "index": 2,
+        "tension": 4,
+        "summary": "Ethos lutou contra Valerius na arena, usando vibração sensorial pelo chão para superar a vantagem do treinador e acertar um pequeno corte em seu rosto; Valerius aprovou seu progresso, reconhecendo que Ethos superou o medo e alcançou Rank C, e Durak celebrou a conquista convidando ambos para comemorar.",
+        "cast": [
+          "arnion",
+          "rank-c"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0025.03",
+        "ordinal": 25,
+        "index": 3,
+        "tension": 4,
+        "summary": "Kael desafiou Valerius, acusando-o de favorecer Ethos ao ignorar sua reprovação no teste; para provar seu valor, Ethos aceitou lutar contra Kael numa luta simulada com espadas de madeira, enquanto Durak e Valerius observavam.",
+        "cast": [
+          "kael",
+          "rank-c"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0025.04",
+        "ordinal": 25,
+        "index": 4,
+        "tension": 4,
+        "summary": "Durante um duelo de treino na arena, Ethos enfrentou Kael, que atacava com golpes pesados e agressivos. Ethos observou os padrões de luta de Kael, identificou suas fragilidades e, ao ser encurralado junto à cerca, contornou o último golpe vertical de Kael e posicionou sua espada na garganta dele, vencendo o combate. Kael saiu irritado da arena, mas Valerius e Durak comentaram o episódio após o término.",
+        "cast": [
+          "kael"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0025.05",
+        "ordinal": 25,
+        "index": 5,
+        "tension": 2,
+        "summary": "Mais tarde, enquanto arrumavam as coisas para partir, Ethos confessa a Durak que ficou decepcionado com Kael por não ter demonstrado nada além do esperado na luta, comparando-o a seu pai, sua mãe e Leo. Durak explica que Ethos se compara a pessoas com muito mais experiência e treinamento, mas Ethos admite que sua frustração real é se sentir indefeso em momentos decisivos, como na floresta e com Aurélion.",
+        "cast": [
+          "aurelion",
+          "kael",
+          "leo",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0025.06",
+        "ordinal": 25,
+        "index": 6,
+        "tension": 2,
+        "summary": "Durak senta-se diante de Ethos e o confronta sobre como passou tanto tempo cercado de exceções — Kael, seus pais, ele próprio — que passou a usá-las como régua para medir seu próprio valor. Confirma que Ethos é forte, mas inexperiente, e lembra que sobreviveu àqueles encontros sem precisar vencê-los; Ethos aceita a perspectiva, e a cena encerra com Durak rindo da camisa torta que Ethos dobra pela quarta vez antes de partirem em trem na manhã seguinte.",
+        "cast": [
+          "aurelion",
+          "kael"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": null
+      },
+      {
+        "id": "sc.0026.01",
+        "ordinal": 26,
+        "index": 1,
+        "tension": 3,
+        "summary": "Durak e Ethos chegam à Cidade Ferroviária, marcada pela fuligem e pelo silêncio, e Durak decide resolver assuntos pessoais na cidade, pedindo que Ethos espere na pousada. Sozinho, Ethos vai até a Guilda dos Aventureiros e, ao tentar aceitar uma missão Rank C de combater goblins, é surpreendido por um garoto loiro de roupas avermelhadas que também agarrou o papel; ambos decidem realizá-la em conjunto.",
+        "cast": [
+          "ethos",
+          "pirralho"
+        ],
+        "setting": null,
+        "setting_name": "Cidade Ferroviária",
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0026.02",
+        "ordinal": 26,
+        "index": 2,
+        "tension": 4,
+        "summary": "Pathon e Ethos saíram da cidade em direção a uma missão contra goblins; ao serem cercados por centenas dessas criaturas numa clareira, os dois travaram combate e transformaram a luta em competição de abates, até que uma trombeta fez os goblins recuarem e se organizarem diante de uma caverna enquanto o céu escurecia.",
+        "cast": [
+          "ethos",
+          "pathon"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      },
+      {
+        "id": "sc.0026.03",
+        "ordinal": 26,
+        "index": 3,
+        "tension": 4,
+        "summary": "Ethos e Pathon descobrem que estão em um Ninho do Abismo cercado por goblins e uma criatura imensa — um Hobgoblin de quase dois metros com uma enorme espada. Sem rota de fuga possível, os dois erguem suas armas diante da ameaça.",
+        "cast": [
+          "ethos",
+          "pathon"
+        ],
+        "setting": null,
+        "setting_name": null,
+        "pov": "ethos"
+      }
+    ],
+    "threads": [],
+    "arcs": [
+      {
+        "id": "arc.ethos.01",
+        "start": 1,
+        "end": 26,
+        "wn": "Capítulos 1–26",
+        "reveal": {
+          "wn": [
+            1,
+            1
+          ],
+          "name": [
+            26,
+            3
+          ],
+          "peak": [
+            10,
+            1
+          ]
+        },
+        "peak": 10
+      }
+    ],
+    "curve": [
+      {
+        "ordinal": 1,
+        "tension": 2.25
+      },
+      {
+        "ordinal": 2,
+        "tension": 2.5
+      },
+      {
+        "ordinal": 3,
+        "tension": 2.667
+      },
+      {
+        "ordinal": 4,
+        "tension": 3
+      },
+      {
+        "ordinal": 5,
+        "tension": 2.667
+      },
+      {
+        "ordinal": 6,
+        "tension": 2.5
+      },
+      {
+        "ordinal": 7,
+        "tension": 4
+      },
+      {
+        "ordinal": 8,
+        "tension": 4.667
+      },
+      {
+        "ordinal": 9,
+        "tension": 5
+      },
+      {
+        "ordinal": 10,
+        "tension": 3.5
+      },
+      {
+        "ordinal": 11,
+        "tension": 2
+      },
+      {
+        "ordinal": 12,
+        "tension": 2
+      },
+      {
+        "ordinal": 13,
+        "tension": 2
+      },
+      {
+        "ordinal": 14,
+        "tension": 3.5
+      },
+      {
+        "ordinal": 15,
+        "tension": 4
+      },
+      {
+        "ordinal": 16,
+        "tension": 3.75
+      },
+      {
+        "ordinal": 17,
+        "tension": 2.5
+      },
+      {
+        "ordinal": 18,
+        "tension": 3.2
+      },
+      {
+        "ordinal": 19,
+        "tension": 2.857
+      },
+      {
+        "ordinal": 20,
+        "tension": 3.125
+      },
+      {
+        "ordinal": 21,
+        "tension": 3
+      },
+      {
+        "ordinal": 22,
+        "tension": 3.5
+      },
+      {
+        "ordinal": 23,
+        "tension": 2.667
+      },
+      {
+        "ordinal": 24,
+        "tension": 3.333
+      },
+      {
+        "ordinal": 25,
+        "tension": 3.667
+      }
+    ]
+  }
+}
