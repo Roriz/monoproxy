@@ -74,6 +74,7 @@
       </a>
       <nav class="nav" aria-label="{{ T "nav_main" }}">
         <a href="{{ .Site.Home.RelPermalink }}#how-it-works">{{ T "how_title" }}</a>
+        <a href="{{ "/under-the-hood/" | relLangURL }}">{{ T "nav_under_the_hood" }}</a>
         <a href="{{ "/install/" | relLangURL }}">{{ T "nav_install" }}</a>
         <a href="{{ .Site.Home.RelPermalink }}#cloud">{{ T "cloud_name" }}</a>
         <a href="{{ .Site.Home.RelPermalink }}#questions">{{ T "faq_title" }}</a>
@@ -96,6 +97,8 @@
       <a href="{{ $p.repoUrl }}" rel="noopener">{{ T "footer_code" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
       <a href="{{ "/install/" | relLangURL }}">{{ T "nav_install" }}</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="{{ "/under-the-hood/" | relLangURL }}">{{ T "nav_under_the_hood" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
       <a href="{{ $p.issuesUrl }}" rel="noopener">{{ T "footer_help" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>

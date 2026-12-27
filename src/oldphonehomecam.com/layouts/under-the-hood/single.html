@@ -1,0 +1,296 @@
+{{ define "main" }}
+{{- $p := .Site.Params -}}
+<div class="uth-page">
+  <div class="doc-back">
+    <a href="{{ .Site.Home.RelPermalink }}">{{ T "site_back" (dict "siteName" $p.siteName) }}</a>
+  </div>
+
+  <!-- 1. Hero & Headline Numbers -->
+  <header class="uth-hero">
+    <div class="uth-eyebrow">
+      <span class="dot dot-ok" aria-hidden="true"></span>
+      <span>{{ T "uth_eyebrow" }}</span>
+    </div>
+    <h1>{{ .Params.heading | default .Title }}</h1>
+    <p class="uth-lead">{{ T "uth_lead" }}</p>
+  </header>
+
+  <section class="uth-section" aria-labelledby="uth-kpis-title">
+    <h2 id="uth-kpis-title" class="sr-only">{{ T "uth_kpis_title" }}</h2>
+    <ul class="uth-kpi-grid">
+      <li class="uth-kpi">
+        <span class="uth-kpi-value nums">{{ T "uth_kpi_pkg_val" }}</span>
+        <strong class="uth-kpi-label">{{ T "uth_kpi_pkg_label" }}</strong>
+        <p class="uth-kpi-note">{{ T "uth_kpi_pkg_note" }}</p>
+      </li>
+      <li class="uth-kpi">
+        <span class="uth-kpi-value nums">{{ T "uth_kpi_ram_val" }}</span>
+        <strong class="uth-kpi-label">{{ T "uth_kpi_ram_label" }}</strong>
+        <p class="uth-kpi-note">{{ T "uth_kpi_ram_note" }}</p>
+      </li>
+      <li class="uth-kpi">
+        <span class="uth-kpi-value nums">{{ T "uth_kpi_live_val" }}</span>
+        <strong class="uth-kpi-label">{{ T "uth_kpi_live_label" }}</strong>
+        <p class="uth-kpi-note">{{ T "uth_kpi_live_note" }}</p>
+      </li>
+      <li class="uth-kpi">
+        <span class="uth-kpi-value nums">{{ T "uth_kpi_ingest_val" }}</span>
+        <strong class="uth-kpi-label">{{ T "uth_kpi_ingest_label" }}</strong>
+        <p class="uth-kpi-note">{{ T "uth_kpi_ingest_note" }}</p>
+      </li>
+      <li class="uth-kpi">
+        <span class="uth-kpi-value nums">{{ T "uth_kpi_recap_val" }}</span>
+        <strong class="uth-kpi-label">{{ T "uth_kpi_recap_label" }}</strong>
+        <p class="uth-kpi-note">{{ T "uth_kpi_recap_note" }}</p>
+      </li>
+      <li class="uth-kpi">
+        <span class="uth-kpi-value nums">{{ T "uth_kpi_install_val" }}</span>
+        <strong class="uth-kpi-label">{{ T "uth_kpi_install_label" }}</strong>
+        <p class="uth-kpi-note">{{ T "uth_kpi_install_note" }}</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 2. How It Works Behind the Scenes -->
+  <section class="uth-section" id="architecture" aria-labelledby="uth-arch-title">
+    <h2 class="uth-section-title" id="uth-arch-title">{{ T "uth_arch_title" }}</h2>
+    <p class="uth-section-lead">{{ T "uth_arch_lead" }}</p>
+
+    <ol class="uth-pipeline" aria-label="{{ T "uth_pipeline_label" }}">
+      <li class="uth-stage">
+        <span class="uth-stage-num nums">01</span>
+        <strong>{{ T "uth_stage1_short" }}</strong>
+        <span class="uth-stage-meta">{{ T "uth_stage1_meta" }}</span>
+      </li>
+      <li class="uth-stage">
+        <span class="uth-stage-num nums">02</span>
+        <strong>{{ T "uth_stage2_short" }}</strong>
+        <span class="uth-stage-meta">{{ T "uth_stage2_meta" }}</span>
+      </li>
+      <li class="uth-stage">
+        <span class="uth-stage-num nums">03</span>
+        <strong>{{ T "uth_stage3_short" }}</strong>
+        <span class="uth-stage-meta">{{ T "uth_stage3_meta" }}</span>
+      </li>
+      <li class="uth-stage">
+        <span class="uth-stage-num nums">04</span>
+        <strong>{{ T "uth_stage4_short" }}</strong>
+        <span class="uth-stage-meta">{{ T "uth_stage4_meta" }}</span>
+      </li>
+    </ol>
+
+    <div class="uth-cards">
+      <article class="uth-card">
+        <h3>{{ T "uth_card1_title" }}</h3>
+        <p>{{ T "uth_card1_body" | safeHTML }}</p>
+        <p class="uth-card-stat nums">{{ T "uth_card1_stat" }}</p>
+      </article>
+      <article class="uth-card">
+        <h3>{{ T "uth_card2_title" }}</h3>
+        <p>{{ T "uth_card2_body" | safeHTML }}</p>
+        <p class="uth-card-stat nums">{{ T "uth_card2_stat" }}</p>
+      </article>
+      <article class="uth-card">
+        <h3>{{ T "uth_card3_title" }}</h3>
+        <p>{{ T "uth_card3_body" | safeHTML }}</p>
+        <p class="uth-card-stat nums">{{ T "uth_card3_stat" }}</p>
+      </article>
+      <article class="uth-card">
+        <h3>{{ T "uth_card4_title" }}</h3>
+        <p>{{ T "uth_card4_body" | safeHTML }}</p>
+        <p class="uth-card-stat nums">{{ T "uth_card4_stat" }}</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. Why It Runs Where Others Can't (Real-World Scale Visuals) -->
+  <section class="uth-section" id="proof" aria-labelledby="uth-proof-title">
+    <h2 class="uth-section-title" id="uth-proof-title">{{ T "uth_proof_title" }}</h2>
+    <p class="uth-section-lead">{{ T "uth_proof_lead" }}</p>
+
+    <div class="uth-bars">
+      <div class="uth-bar-card">
+        <div class="uth-bar-head">
+          <strong>{{ T "uth_scale_storage_title" }}</strong>
+          <span class="uth-badge-ok nums">{{ T "uth_scale_storage_badge" }}</span>
+        </div>
+        <div class="uth-bar-pair">
+          <div class="uth-bar-row"><span class="muted">{{ T "uth_scale_247" }}</span><div class="bar-track"><span class="bar-fill bar-fill-all" style="width:100%"></span></div><span class="nums muted">5.4 GB</span></div>
+          <div class="uth-bar-row"><span>{{ T "uth_scale_ours" }}</span><div class="bar-track"><span class="bar-fill bar-fill-ours" style="width:15%"></span></div><strong class="nums">0.5–0.9 GB</strong></div>
+        </div>
+      </div>
+
+      <div class="uth-bar-card">
+        <div class="uth-bar-head">
+          <strong>{{ T "uth_scale_ram_title" }}</strong>
+          <span class="uth-badge-ok nums">{{ T "uth_scale_ram_badge" }}</span>
+        </div>
+        <div class="uth-bar-pair">
+          <div class="uth-bar-row"><span class="muted">{{ T "uth_scale_1gb_pc" }}</span><div class="bar-track"><span class="bar-fill bar-fill-all" style="width:100%"></span></div><span class="nums muted">1,024 MB</span></div>
+          <div class="uth-bar-row"><span>{{ T "uth_scale_ours" }}</span><div class="bar-track"><span class="bar-fill bar-fill-ours" style="width:2%"></span></div><strong class="nums">7.7 MB</strong></div>
+        </div>
+      </div>
+
+      <div class="uth-bar-card">
+        <div class="uth-bar-head">
+          <strong>{{ T "uth_scale_live_title" }}</strong>
+          <span class="uth-badge-ok nums">{{ T "uth_scale_live_badge" }}</span>
+        </div>
+        <div class="uth-bar-pair">
+          <div class="uth-bar-row"><span class="muted">{{ T "uth_scale_1core" }}</span><div class="bar-track"><span class="bar-fill bar-fill-all" style="width:100%"></span></div><span class="nums muted">100%</span></div>
+          <div class="uth-bar-row"><span>{{ T "uth_scale_ours" }}</span><div class="bar-track"><span class="bar-fill bar-fill-ours" style="width:2%"></span></div><strong class="nums">0.3%</strong></div>
+        </div>
+      </div>
+
+      <div class="uth-bar-card">
+        <div class="uth-bar-head">
+          <strong>{{ T "uth_scale_ingest_title" }}</strong>
+          <span class="uth-badge-ok nums">{{ T "uth_scale_ingest_badge" }}</span>
+        </div>
+        <div class="uth-bar-pair">
+          <div class="uth-bar-row"><span class="muted">{{ T "uth_scale_8cams_rt" }}</span><div class="bar-track"><span class="bar-fill bar-fill-all" style="width:6%"></span></div><span class="nums muted">4 MB/s</span></div>
+          <div class="uth-bar-row"><span>{{ T "uth_scale_ours" }}</span><div class="bar-track"><span class="bar-fill bar-fill-ours" style="width:100%"></span></div><strong class="nums">333 MB/s</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Complete Measured Performance Ledger -->
+  <section class="uth-section" id="benchmarks" aria-labelledby="uth-bench-title">
+    <h2 class="uth-section-title" id="uth-bench-title">{{ T "uth_bench_title" }}</h2>
+    <p class="uth-section-lead">{{ T "uth_bench_lead" }}</p>
+
+    <div class="uth-table-wrap">
+      <table class="uth-table">
+        <thead>
+          <tr>
+            <th>{{ T "uth_col_metric" }}</th>
+            <th>{{ T "uth_col_result" }}</th>
+            <th>{{ T "uth_col_meaning" }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>{{ T "uth_row_pkg" }}</td>
+            <td class="nums strong">4.37 MB</td>
+            <td class="muted">{{ T "uth_mean_pkg" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_disk" }}</td>
+            <td class="nums strong">8.2 MB</td>
+            <td class="muted">{{ T "uth_mean_disk" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_see" }}</td>
+            <td class="nums strong">6.0 MB</td>
+            <td class="muted">{{ T "uth_mean_see" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_idle" }}</td>
+            <td class="nums strong">7.7 MB RAM · 3 threads · 0.00% CPU</td>
+            <td class="muted">{{ T "uth_mean_idle" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_start" }}</td>
+            <td class="nums strong">40.9 ms cold · 14.0 ms warm</td>
+            <td class="muted">{{ T "uth_mean_start" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_ingest" }}</td>
+            <td class="nums strong">333 MB/s · 12.9 MB peak RAM</td>
+            <td class="muted">{{ T "uth_mean_ingest" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_live" }}</td>
+            <td class="nums strong">0.57 ms p50 · 0.76 ms p95 · 0.3% CPU</td>
+            <td class="muted">{{ T "uth_mean_live" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_cam1080" }}</td>
+            <td class="nums strong">127.8 MB RAM · 12.2% enc + 0.4% Rust CPU</td>
+            <td class="muted">{{ T "uth_mean_cam1080" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_cam720" }}</td>
+            <td class="nums strong">88.6 MB RAM · 6.6% enc + 0.2% Rust CPU</td>
+            <td class="muted">{{ T "uth_mean_cam720" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_wifi" }}</td>
+            <td class="nums strong">73.2 MB RAM · 7 threads · 1 process</td>
+            <td class="muted">{{ T "uth_mean_wifi" }}</td>
+          </tr>
+          <tr>
+            <td>{{ T "uth_row_recap" }}</td>
+            <td class="nums strong">0 MB idle · 3.9 ms check · 0.94 s build</td>
+            <td class="muted">{{ T "uth_mean_recap" }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="uth-method small muted">{{ T "uth_method" }}</p>
+  </section>
+
+  <!-- 5. Install Fast Anywhere -->
+  <section class="uth-section" id="fast-install" aria-labelledby="uth-inst-title">
+    <h2 class="uth-section-title" id="uth-inst-title">{{ T "uth_inst_title" }}</h2>
+    <p class="uth-section-lead">{{ T "uth_inst_lead" }}</p>
+
+    <div class="uth-install-grid">
+      <div class="uth-install-box">
+        <h3>{{ T "uth_inst_linux_title" }}</h3>
+        <p class="small muted">{{ T "uth_inst_linux_note" }}</p>
+        <div class="terminal-card code-box">
+          <pre class="terminal-code" tabindex="0"><code>curl -fsSL https://raw.githubusercontent.com/oldphonehomecam/oldphonehomecam/main/get.sh | sh</code></pre>
+          <div class="code-copy">
+            <span class="copy-status term-status" role="status" aria-live="polite"></span>
+            <button type="button" class="term-copy-btn" data-copy-code>{{ T "install_copy" }}</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="uth-install-box">
+        <h3>{{ T "uth_inst_docker_title" }}</h3>
+        <p class="small muted">{{ T "uth_inst_docker_note" }}</p>
+        <div class="terminal-card code-box">
+          <pre class="terminal-code" tabindex="0"><code>docker build -t homecam https://github.com/oldphonehomecam/oldphonehomecam.git
+docker run -d --name homecam --network=host -v homecam-data:/data --restart=unless-stopped homecam</code></pre>
+          <div class="code-copy">
+            <span class="copy-status term-status" role="status" aria-live="polite"></span>
+            <button type="button" class="term-copy-btn" data-copy-code>{{ T "install_copy" }}</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="uth-cta-row">
+      <a class="uth-btn-primary" href="{{ "/install/" | relLangURL }}">{{ T "uth_cta_install" }}</a>
+      <a class="uth-btn-secondary" href="{{ $p.repoUrl }}" rel="noopener">{{ T "footer_code" }}</a>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  var L = {{ dict "selected" (T "install_selected") "copied" (T "js_copied") | jsonify | safeJS }};
+  document.querySelectorAll('[data-copy-code]').forEach(function (btn) {
+    var box = btn.closest('.code-box');
+    var code = box.querySelector('code');
+    var status = box.querySelector('[role=status]');
+    function say(msg) {
+      status.textContent = msg;
+      clearTimeout(status._t);
+      status._t = setTimeout(function () { status.textContent = ''; }, 4000);
+    }
+    function select() {
+      getSelection().selectAllChildren(code);
+      say(L.selected);
+    }
+    btn.addEventListener('click', function () {
+      if (!navigator.clipboard) return select();
+      navigator.clipboard.writeText(code.textContent.trim()).then(function () { say(L.copied); }, select);
+    });
+  });
+})();
+</script>
+{{ end }}

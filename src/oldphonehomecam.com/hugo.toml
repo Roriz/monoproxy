@@ -79,25 +79,25 @@ enableGitInfo = true
   source = 'content'
   target = 'content'
   lang = 'es'
-  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**']
+  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**', 'under-the-hood/**']
 
 [[module.mounts]]
   source = 'content'
   target = 'content'
   lang = 'pt'
-  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**']
+  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**', 'under-the-hood/**']
 
 [[module.mounts]]
   source = 'content'
   target = 'content'
   lang = 'de'
-  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**']
+  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**', 'under-the-hood/**']
 
 [[module.mounts]]
   source = 'content'
   target = 'content'
   lang = 'fr'
-  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**']
+  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**', 'under-the-hood/**']
 
 [params]
   siteName = 'Old Phone Home Cam'
