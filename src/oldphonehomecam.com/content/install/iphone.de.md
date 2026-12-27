@@ -17,7 +17,7 @@ gain: "Öffne die Seite in Safari und drück auf Start. Ab iOS 26."
 ## Was du brauchst
 
 - Ein iPhone oder iPad mit iOS oder iPadOS 26 oder neuer. Auf einem älteren Gerät kannst du ab iOS 17.1 noch zuschauen.
-- Das Ladegerät, weil der Bildschirm an bleibt.
+- Das Ladegerät. Der Bildschirm bleibt an.
 - [Einen Computer zu Hause](/install/home-computer/) im selben WLAN.
 
 ## So richtest du die Kamera ein
@@ -29,9 +29,9 @@ gain: "Öffne die Seite in Safari und drück auf Start. Ab iOS 26."
 
 ## So prüfst du, ob die Kamera aufnimmt
 
-Geh daran vorbei. Auf dem Gerät steht „Videoaufnahme läuft“, und das Video erscheint auf der Seite für dein Zuhause.
+Geh an der Kamera vorbei. Auf dem Gerät steht „Videoaufnahme läuft“, und das Video erscheint auf der Seite für dein Zuhause.
 
 ## Wenn etwas nicht klappt
 
-- **Die Kamera hört auf.** Das Handy wurde gesperrt oder Safari war im Hintergrund. Öffne die Seite und drück erneut auf **Kamera starten**.
+- **Die Kamera nimmt nicht mehr auf.** Das Handy wurde gesperrt oder Safari lief im Hintergrund. Öffne die Seite und drück erneut auf **Kamera starten**.
 - **Die Kamera startet nicht.** Schau unter „Einstellungen“, „Allgemein“, „Info“ nach. Die Version muss 26 oder neuer sein.

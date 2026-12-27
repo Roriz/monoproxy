@@ -1,40 +1,40 @@
 ---
 title: "Un ordinateur Linux"
 heading: "Installer l’ordinateur de la maison sous Linux"
-description: "Utilisez un vieil ordinateur portable ou un mini PC sous Linux pour garder les vidéos de vos caméras de surveillance. Installez le logiciel avec un agent IA de programmation ou à la main, avec un paquet prêt à installer."
+description: "Utilisez un vieil ordinateur portable ou un mini PC sous Linux pour garder les vidéos de vos caméras de surveillance. Installez le logiciel avec un assistant de programmation par IA ou à la main, à partir d’un paquet prêt à installer."
 job: home
 icon: computer
 weight: 10
 gain: "Garde toutes vos vidéos chez vous, gratuitement, et fonctionne sans Internet. Un vieil ordinateur portable suffit."
 ---
-L’ordinateur de la maison garde les vidéos, met la page à disposition de votre famille et prépare le résumé du jour. Installez-le avant d’ajouter une caméra.
+L’ordinateur de la maison garde les vidéos, permet à votre famille d’ouvrir la page des caméras et prépare le résumé du jour. Installez-le avant d’ajouter une caméra.
 
 ## Ce que vous pouvez faire
 
 - Garder vos vidéos chez vous, sous forme de simples fichiers dans des dossiers par caméra et par jour.
 - Enregistrer, regarder en direct et voir les résumés gratuitement, avec autant de caméras que votre ordinateur et son disque peuvent en gérer.
 - Enregistrer et regarder chez vous avec le Wi-Fi, même en cas de panne d’Internet.
-- Retrouver le logiciel en marche après un redémarrage. Quand la place manque, il efface d’abord les vidéos les plus anciennes.
+- Laisser le logiciel se relancer automatiquement au redémarrage. Quand la place manque, il efface d’abord les vidéos les plus anciennes.
 
 ## Ce qu’il vous faut
 
-- Un ordinateur Linux qui reste allumé, avec 1 GB de mémoire. Comptez environ 2 GB si vous compilez le logiciel vous-même.
-- Environ 0,5 à 0,9 GB d’espace disque par caméra et par jour.
+- Un ordinateur Linux qui reste allumé, avec 1 Go de mémoire. Comptez environ 2 Go si vous compilez le logiciel vous-même.
+- Environ 0,5 à 0,9 Go d’espace disque par caméra et par jour.
 - Le Wi-Fi de la maison ou un câble réseau.
 
-## Installer le logiciel avec un agent IA de programmation
+## Installer le logiciel avec un assistant de programmation par IA
 
-Sur cet ordinateur, collez le texte ci-dessous dans Claude Code, Codex ou un autre agent IA de programmation.
+Sur cet ordinateur, collez le texte ci-dessous dans Claude Code, Codex ou un autre assistant de programmation par IA.
 
 ```prompt
 Installe Old Phone Home Cam sur cet ordinateur Linux pour qu’il centralise les caméras de ma maison. Clone https://github.com/oldphonehomecam/oldphonehomecam et suis pas à pas la section "Setting up a home" de son fichier AGENTS.md. Parle-moi en français.
 ```
 
-L’agent vous demande le nom de la maison et où garder les vidéos, puis installe ce qui manque. Vous lancez les commandes qui demandent le mot de passe de votre ordinateur. Vous choisissez vous-même le mot de passe du propriétaire. L’IA ne le voit jamais.
+L’assistant vous demande le nom de la maison et où garder les vidéos, puis installe ce qui manque. Vous lancez les commandes qui demandent le mot de passe de votre ordinateur. Vous choisissez vous-même le mot de passe du propriétaire. L’IA ne le voit jamais.
 
 ## Installer le paquet à la main {#or-by-hand}
 
-Sur Debian à partir de la version 12 ou Ubuntu à partir de la version 24.04, téléchargez le paquet prêt à installer.
+Si vous utilisez Debian 12, Ubuntu 24.04 ou une version plus récente, téléchargez le paquet prêt à installer.
 
 ```sh
 sudo apt update && sudo apt install -y ffmpeg curl
@@ -72,6 +72,6 @@ La page affiche le nom de votre maison et les options « Voir les caméras » 
 
 ## En cas de problème
 
-- **Les téléphones ne peuvent pas ouvrir la page.** Le pare-feu de l’ordinateur est peut-être activé. Le programme d’installation affiche la commande qui autorise l’accès depuis le réseau de la maison uniquement. Un Wi-Fi invité empêche aussi les appareils de communiquer entre eux.
+- **La page ne s’ouvre pas sur les téléphones.** Le pare-feu de l’ordinateur est peut-être activé. Le programme d’installation affiche la commande qui autorise l’accès depuis le réseau de la maison uniquement. Un Wi-Fi invité empêche aussi les appareils de communiquer entre eux.
 - **Un vieil ordinateur portable s’arrête quand vous rabattez l’écran.** Dans les réglages d’alimentation, configurez-le pour qu’il reste allumé quand l’écran est rabattu.
-- **Pour faire une mise à jour plus tard,** décompressez un [nouveau paquet](https://github.com/oldphonehomecam/oldphonehomecam/releases) par-dessus l’ancien, ou lancez `git pull` si vous avez compilé le logiciel vous-même. Relancez ensuite `./install.sh`. Le programme ne vous pose aucune question.
+- **Pour faire une mise à jour plus tard,** décompressez un [nouveau paquet](https://github.com/oldphonehomecam/oldphonehomecam/releases) au même endroit pour remplacer l’ancien, ou lancez `git pull` si vous avez compilé le logiciel vous-même. Relancez ensuite `./install.sh`. Le programme ne vous pose aucune question.

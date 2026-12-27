@@ -11,7 +11,7 @@ Una Raspberry Pi hace todo lo que hace la computadora de la casa y cabe detrás 
 
 ## Qué te ofrece
 
-- Tus videos en casa, video en vivo y un resumen de cada día, sin suscripción.
+- Grabaciones en casa, cámaras en vivo y un resumen del día, sin suscripción.
 - Una computadora que consume poca energía y que puedes dejar encendida todo el año.
 - Una cámara más si conectas el módulo de cámara de la Pi o una cámara web USB.
 
@@ -41,7 +41,7 @@ Una Raspberry Pi hace todo lo que hace la computadora de la casa y cabe detrás 
    ./install.sh
    ```
 
-3. Responde lo que te pide el instalador: el nombre de la casa, dónde guardar los videos (`/mnt/video`) y la contraseña del dueño. Si quieres usar la cámara de la Pi, responde que **sí** cuando pregunte por la cámara web.
+3. Indícale al instalador el nombre de la casa, dónde guardar los videos (`/mnt/video`) y la contraseña del dueño. Si quieres usar la cámara de la Pi, responde que **sí** cuando pregunte por la cámara web.
 4. En un celular conectado al mismo Wi-Fi, abre la dirección que muestra el instalador, por ejemplo, `http://192.168.1.10:8766/`.
 
 ## Comprueba que funciona

@@ -83,9 +83,9 @@
       <span class="footer-sep" aria-hidden="true">·</span>
       <a href="{{ $portalHref }}"{{ if ne $p.stripePortalUrl "" }} rel="noopener"{{ end }}>{{ T "footer_billing" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="/privacy/">{{ T "footer_privacy" }}</a>
+      <a href="{{ "/privacy/" | relLangURL }}">{{ T "footer_privacy" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="/terms/">{{ T "footer_terms" }}</a>
+      <a href="{{ "/terms/" | relLangURL }}">{{ T "footer_terms" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
       <span>{{ T "footer_contact" (dict "hasRealEmail" $hasRealEmail "contact" ($contact | htmlEscape)) | safeHTML }}</span>
       <nav class="footer-languages" aria-label="{{ T "footer_language_menu" }}">

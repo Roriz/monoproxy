@@ -3,7 +3,7 @@ title: "Privacy Policy"
 description: "How Old Phone Home Cam handles data for free home names, the optional cloud plan, the website, and the apps."
 ---
 
-Last updated: {{< param "privacyDate" >}}
+Last updated: {{< date "privacyDate" >}}
 
 **In short:**
 - With the free services, your video stays on your own computer. My server only gives your home a free secure address. For that it keeps a random id and a hash of a secret, never video.

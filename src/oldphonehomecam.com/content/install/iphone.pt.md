@@ -33,5 +33,5 @@ Passe na frente da câmera. A página mostra “Gravando um vídeo”, e o víde
 
 ## Se algo der errado
 
-- **A câmera para.** O celular foi bloqueado ou o Safari ficou em segundo plano. Abra a página e toque em **Iniciar câmera** de novo.
-- **A câmera não inicia.** Vá em Ajustes, depois em Geral e em Sobre. A versão precisa ser 26 ou mais recente.
+- **A câmera para.** A tela foi bloqueada ou o Safari ficou em segundo plano. Abra a página e toque em **Iniciar câmera** de novo.
+- **A câmera não inicia.** Vá em Ajustes, depois em Geral e em Sobre. Você precisa da versão 26 ou mais recente.

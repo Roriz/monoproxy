@@ -5,9 +5,9 @@ noindex: true
 build:
   list: never
 ---
-Llegaste antes de tiempo. Por ahora la nube no está aceptando nuevas casas.
+Llegaste antes de tiempo. Por ahora el plan en la nube no admite casas nuevas.
 
-Mándame un correo y te escribo en cuanto puedas activar el primer mes gratis para tu casa. Después cuesta US$3 al mes o US$29 al año, con todas tus cámaras.
+Escríbeme y te aviso en cuanto puedas activar el primer mes gratis para tu casa. Después cuesta US$3 al mes o US$29 al año, con todas tus cámaras.
 
 {{< door subject="Nube: avísame cuando pueda activar el servicio para mi casa" label="Avísame por correo cuando pueda empezar" >}}
 

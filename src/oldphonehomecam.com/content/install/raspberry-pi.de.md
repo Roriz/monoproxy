@@ -5,7 +5,7 @@ description: "Nutze einen Raspberry Pi mit einem 64-Bit-System als Computer zu H
 job: home
 icon: board
 weight: 20
-gain: "Ein kleiner, leiser Computer für zu Hause, den du das ganze Jahr eingeschaltet lassen kannst. Seine eigene Kamera kann auch aufnehmen."
+gain: "Ein kleiner, leiser Computer für zu Hause, den du das ganze Jahr eingeschaltet lassen kannst. Du kannst auch sein Kameramodul zum Aufnehmen nutzen."
 ---
 Ein Raspberry Pi übernimmt alle Aufgaben des Computers zu Hause und passt in einem kleinen Gehäuse hinter den Router. Hat er eine Kamera, kannst du sie auch nutzen.
 
@@ -19,7 +19,7 @@ Ein Raspberry Pi übernimmt alle Aufgaben des Computers zu Hause und passt in ei
 
 - Einen Raspberry Pi mit **64-Bit**-Raspberry Pi OS. Im Terminal muss `getconf LONG_BIT` den Wert `64` ausgeben.
 - Mindestens 1 GB Arbeitsspeicher.
-- Einen USB-Datenträger mit mindestens 64 GB für die Videos. Das Programm lässt immer 20 GB frei. Speicherkarten nutzen sich ab, wenn den ganzen Tag darauf geschrieben wird.
+- Einen USB-Datenträger mit mindestens 64 GB für die Videos. Das Programm lässt immer 20 GB frei. Speicherkarten verschleißen, wenn du den ganzen Tag Daten darauf speicherst.
 
 ## So installierst du es auf dem Raspberry Pi
 
@@ -51,6 +51,6 @@ Die Seite zeigt den Namen deines Zuhauses. Wenn du die Kamera des Pi hinzugefüg
 ## Wenn etwas nicht klappt
 
 - **„Dieses System ist ein 32-Bit-System.“** Installiere die 64-Bit-Version von Raspberry Pi OS.
-- **Es wurde keine Webcam gefunden.** `rpicam-hello --list-cameras` muss deine Kamera auflisten. Falls sie fehlt, prüfe ihr Kabel.
+- **Es wurde keine Webcam gefunden.** `rpicam-hello --list-cameras` muss deine Kamera auflisten. Falls sie fehlt, prüfe das Kamerakabel.
 - **Für ein späteres Update** lädst du das neue Paket herunter, entpackst es über das alte und führst `./install.sh` erneut aus. Das Installationsprogramm stellt keine Fragen.
 - **Etwas anderes?** [Frag auf GitHub nach](https://github.com/oldphonehomecam/oldphonehomecam/issues) und schreib dazu, welchen Pi du hast.

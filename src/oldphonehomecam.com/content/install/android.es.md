@@ -1,7 +1,7 @@
 ---
 title: "Un celular o tablet Android"
 heading: "Usa un celular Android viejo como cámara de seguridad"
-description: "Convierte un celular Android viejo en una cámara de vigilancia para casa desde el navegador. Graba cuando algo se mueve y sigue grabando si se corta el Wi-Fi."
+description: "Puedes convertir un celular viejo en cámara de vigilancia para casa desde el navegador de Android. Graba cuando algo se mueve y sigue grabando si se corta el Wi-Fi."
 job: camera
 icon: phone
 weight: 10
@@ -16,12 +16,12 @@ Saca el celular del cajón, abre la página de tu casa y pulsa Iniciar. Ya tiene
 - Graba a máxima calidad cuando algo se mueve, incluidos los 10 segundos anteriores. El resto del tiempo guarda una foto por minuto.
 - Si se corta el Wi-Fi, sigue grabando hasta 2 GB. Cuando vuelve la conexión, lo envía todo.
 - Puedes hablarle a tu mascota por el altavoz del celular.
-- Te avisa si algo requiere tu atención, como una batería baja o si el celular se calienta demasiado.
+- Te avisa si queda poca batería o si el celular se calienta demasiado, por ejemplo.
 
 ## Qué necesitas
 
 - Un celular o tablet Android con Chrome actualizado.
-- Su cargador. La pantalla se queda encendida y, si usas la batería, graba a menor calidad.
+- Su cargador. La pantalla permanece encendida. Si el celular funciona con batería, graba con menor calidad.
 - [La computadora de la casa](/install/home-computer/) en el mismo Wi-Fi.
 
 ## Cómo configurarlo

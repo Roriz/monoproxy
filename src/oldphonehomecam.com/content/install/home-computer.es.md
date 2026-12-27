@@ -7,12 +7,12 @@ icon: computer
 weight: 10
 gain: "Guarda todos tus videos en casa, gratis, y funciona sin internet. Basta con una laptop vieja."
 ---
-La computadora de la casa guarda los videos, pone la página a disposición de tu familia y prepara el resumen de cada día. Configúrala antes de agregar cámaras.
+La computadora de la casa guarda los videos, le permite a tu familia acceder a la página y prepara el resumen del día. Configúrala antes de agregar cámaras.
 
 ## Qué puedes hacer
 
 - Tus videos se quedan en casa, como archivos normales en carpetas por cámara y por día.
-- Puedes grabar, ver en vivo y ver los resúmenes gratis, con tantas cámaras como permitan tu computadora y su disco.
+- Puedes grabar, ver las cámaras en vivo y consultar los resúmenes gratis, con tantas cámaras como permitan tu computadora y su disco.
 - Para grabar y ver las cámaras en casa basta con tu Wi-Fi. Funciona aunque se corte internet.
 - El programa vuelve a iniciarse después de reiniciar la computadora. Cuando queda poco espacio, borra primero los videos más antiguos.
 
@@ -73,5 +73,5 @@ La página muestra el nombre de tu casa y las opciones «Ver las cámaras» y «
 ## Si algo falla
 
 - **Los celulares no pueden abrir la página.** Puede que el firewall de la computadora esté activo. El instalador muestra el comando para permitir el acceso solo desde la red de tu casa. El Wi-Fi de invitados también aísla los dispositivos entre sí.
-- **Una laptop vieja se detiene cuando cierras la tapa.** En sus ajustes de energía, configura la laptop para que siga funcionando con la tapa cerrada.
+- **La laptop vieja se suspende al cerrar la tapa.** En sus ajustes de energía, configura la laptop para que siga funcionando con la tapa cerrada.
 - **Para actualizar más adelante,** descomprime un [paquete nuevo](https://github.com/oldphonehomecam/oldphonehomecam/releases) sobre el anterior. Si lo compilaste tú, ejecuta `git pull`. Luego vuelve a ejecutar `./install.sh`. Esta vez no te pide nada.

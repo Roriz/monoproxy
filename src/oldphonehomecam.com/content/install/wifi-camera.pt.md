@@ -13,12 +13,12 @@ O computador de casa encontra a câmera no Wi-Fi, pede a senha dela e grava os v
 
 - Os vídeos ficam na sua casa, sem precisar pagar uma assinatura do fabricante.
 - Todas as câmeras ficam em uma página, junto com os celulares antigos que você usa como câmeras.
-- Um gravador (DVR ou NVR) traz todas as suas câmeras de uma vez. Você escolhe quais quer usar.
+- Com um gravador (DVR ou NVR), você adiciona todas as câmeras dele de uma vez. Você escolhe quais quer usar.
 - A senha da câmera fica no computador de casa. Meu servidor nunca recebe essa senha.
 
 ## O que você precisa
 
-- Uma câmera compatível com **RTSP ou ONVIF**. Muitos modelos da Tapo, Reolink, Hikvision, Dahua e Amcrest aceitam esses protocolos. Câmeras a bateria geralmente não aceitam.
+- Uma câmera compatível com **RTSP ou ONVIF**. Muitos modelos da Tapo, Reolink, Hikvision, Dahua e Amcrest são compatíveis. Câmeras que funcionam com bateria geralmente não são.
 - [O computador de casa](/install/home-computer/) atualizado e na mesma rede. Cada câmera usa cerca de 160 MB da memória dele.
 - O nome de usuário e a senha da própria câmera.
 
@@ -39,8 +39,8 @@ Passe na frente da câmera. O vídeo aparece logo depois na página da sua casa.
 ## Se algo der errado
 
 - **A câmera não aparece na lista.** Ative o ONVIF no app da câmera ou digite o endereço dela. O Wi-Fi de convidados impede que a câmera se comunique com o computador de casa.
-- **A câmera recusa a senha.** Use o nome de usuário e a senha da própria câmera. A conta que você tem com o fabricante é outra. Depois de algumas tentativas com a senha errada, muitas câmeras bloqueiam o acesso por um tempo. Espere antes de tentar de novo.
+- **A câmera recusa a senha.** Use o nome de usuário e a senha da própria câmera. O login da própria câmera é diferente do login da sua conta com o fabricante. Depois de algumas tentativas com a senha errada, muitas câmeras bloqueiam o acesso por um tempo. Espere antes de tentar de novo.
 - **A câmera responde, mas não mostra vídeo.** Procure RTSP ou ONVIF nas configurações dela. Se não tiver nenhum dos dois, você não pode adicionar a câmera.
 - **A câmera ficou sem conexão depois de um tempo.** O endereço pode ter mudado. Defina um endereço fixo no roteador, remova a câmera e adicione de novo.
 
-Essas câmeras gravam sem som, e você não pode falar por elas pelo Old Phone Home Cam.
+Essas câmeras gravam sem som. O Old Phone Home Cam não permite falar por elas.

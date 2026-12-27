@@ -21,26 +21,52 @@ enableGitInfo = true
   languageCode = 'en'
   languageName = 'English'
   weight = 1
+  [languages.en.params]
+    currency = 'USD'   # the currency this language's page shows
 
 [languages.es]
   languageCode = 'es'
   languageName = 'Español'
   weight = 2
+  [languages.es.params]
+    currency = 'USD'   # the currency this language's page shows
+    country = 'Brasil'
+    emailProvider = 'Resend (Estados Unidos)'
+    mailboxProvider = 'Google Workspace (Estados Unidos)'
+    backupRule = 'Las copias de seguridad rotativas del servidor se sobrescriben automáticamente después de una semana, aproximadamente'
 
 [languages.pt]
   languageCode = 'pt-BR'
   languageName = 'Português'
   weight = 3
+  [languages.pt.params]
+    currency = 'BRL'   # the currency this language's page shows
+    country = 'Brasil'
+    emailProvider = 'Resend (Estados Unidos)'
+    mailboxProvider = 'Google Workspace (Estados Unidos)'
+    backupRule = 'Os backups rotativos do servidor são substituídos automaticamente depois de cerca de uma semana'
 
 [languages.de]
   languageCode = 'de'
   languageName = 'Deutsch'
   weight = 4
+  [languages.de.params]
+    currency = 'EUR'   # the currency this language's page shows
+    country = 'Brasilien'
+    emailProvider = 'Resend (USA)'
+    mailboxProvider = 'Google Workspace (USA)'
+    backupRule = 'Rotierende Sicherungen des Servers werden nach etwa einer Woche automatisch überschrieben'
 
 [languages.fr]
   languageCode = 'fr'
   languageName = 'Français'
   weight = 5
+  [languages.fr.params]
+    currency = 'EUR'   # the currency this language's page shows
+    country = 'Brésil'
+    emailProvider = 'Resend (États-Unis)'
+    mailboxProvider = 'Google Workspace (États-Unis)'
+    backupRule = "Les sauvegardes tournantes du serveur sont écrasées automatiquement au bout d’une semaine environ"
 
 # Mount the English install and join content as a fallback in each language.
 # Language-suffixed content takes precedence when added.
@@ -53,25 +79,25 @@ enableGitInfo = true
   source = 'content'
   target = 'content'
   lang = 'es'
-  includeFiles = ['install/**', 'join/**']
+  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**']
 
 [[module.mounts]]
   source = 'content'
   target = 'content'
   lang = 'pt'
-  includeFiles = ['install/**', 'join/**']
+  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**']
 
 [[module.mounts]]
   source = 'content'
   target = 'content'
   lang = 'de'
-  includeFiles = ['install/**', 'join/**']
+  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**']
 
 [[module.mounts]]
   source = 'content'
   target = 'content'
   lang = 'fr'
-  includeFiles = ['install/**', 'join/**']
+  includeFiles = ['install/**', 'join/**', 'privacy/**', 'terms/**']
 
 [params]
   siteName = 'Old Phone Home Cam'
@@ -96,9 +122,17 @@ enableGitInfo = true
   contactEmail = 'contact@oldphonehomecam.com'
   operatorName = 'Radamés Roriz (ENRICH DESENVOLVIMENTO DE SOFTWARES LTDA., CNPJ 65.786.669/0001-04)'
   country = 'Brazil'
-  legalDate = 'December 27, 2026'
-  privacyDate = 'December 26, 2026'
+  legalDate = 2026-12-27   # shown in each language's date format ({{< date "legalDate" >}})
+  privacyDate = 2026-12-26
   emailProvider = 'Resend (United States)'
   mailboxProvider = 'Google Workspace (United States)'
   backupRule = 'Rolling server backups are overwritten automatically after about a week'
   taxYears = '5'
+
+# Fixed cloud prices (monthly, yearly) by currency: the same numbers as the i18n price strings
+# and the Stripe prices (oldphonehomecam_server docs/STRIPE-SETUP.md, "Currencies"). Other
+# currencies get "about" prices from data/rates.toml.
+[params.prices]
+  USD = [3, 29]
+  BRL = [15, 149]
+  EUR = [3, 29]

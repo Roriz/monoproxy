@@ -1,19 +1,19 @@
 ---
 title: "Una segunda computadora de respaldo"
 heading: "Agrega una computadora de respaldo para tus cámaras de seguridad"
-description: "Agrega una segunda computadora con Linux a tu casa. Guarda una copia de todos los videos y toma el relevo en unos 30 segundos cuando se apaga la principal."
+description: "Agrega una segunda computadora con Linux a tu casa. Guarda una copia de todos los videos y sustituye a la principal en unos 30 segundos si esta se apaga."
 job: home
 icon: copies
 weight: 30
-gain: "Guarda una copia de todo y toma el relevo en unos 30 segundos cuando se apaga la computadora principal."
+gain: "Guarda una copia de todo y sustituye a la computadora principal en unos 30 segundos si esta se apaga."
 ---
 Si una computadora falla o se desenchufa, la otra sigue funcionando.
 
 ## Qué puedes hacer
 
 - Tienes una segunda copia de cada video, cada foto y la configuración.
-- Cuando se apaga la computadora principal, la de respaldo toma el relevo en unos 30 segundos y las cámaras se conectan a ella.
-- Cuando vuelve la principal, primero se pone al día y luego recupera su función. Tú no tienes que hacer nada.
+- Cuando se apaga la computadora principal, la de respaldo entra en funcionamiento en unos 30 segundos y las cámaras se conectan a ella.
+- Cuando vuelve la principal, primero se pone al día y luego vuelve a encargarse de las cámaras. Tú no tienes que hacer nada.
 
 ## Qué necesitas
 

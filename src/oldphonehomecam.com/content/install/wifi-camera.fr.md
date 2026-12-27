@@ -18,8 +18,8 @@ L’ordinateur de la maison trouve la caméra sur votre Wi-Fi, demande son mot d
 
 ## Ce qu’il vous faut
 
-- Une caméra compatible **RTSP ou ONVIF**. C’est le cas de nombreux modèles Tapo, Reolink, Hikvision, Dahua et Amcrest. Les caméras sur batterie sont rarement compatibles.
-- [L’ordinateur de la maison](/install/home-computer/) à jour, sur le même réseau. Chaque caméra utilise environ 160 MB de sa mémoire.
+- Une caméra compatible **RTSP ou ONVIF**. C’est le cas de nombreux modèles Tapo, Reolink, Hikvision, Dahua et Amcrest. Les caméras à batterie sont rarement compatibles.
+- [L’ordinateur de la maison](/install/home-computer/) à jour, sur le même réseau. Chaque caméra utilise environ 160 Mo de sa mémoire.
 - Le nom d’utilisateur et le mot de passe propres à la caméra.
 
 Les caméras Ring, Nest et les autres qui fonctionnent uniquement avec le cloud du fabricant ne peuvent pas être ajoutées.
@@ -40,7 +40,7 @@ Passez devant la caméra. La vidéo apparaît sur la page de votre maison un ins
 
 - **La caméra n’apparaît pas dans la liste.** Activez ONVIF dans l’appli du fabricant ou saisissez l’adresse de la caméra. Un Wi-Fi invité empêche la caméra de communiquer avec l’ordinateur de la maison.
 - **La caméra refuse le mot de passe.** Utilisez les identifiants propres à la caméra. Ceux de votre compte chez le fabricant ne conviennent pas. Après quelques essais ratés, beaucoup de caméras se bloquent un moment. Attendez avant de réessayer.
-- **La caméra répond mais ne donne pas de vidéo.** Cherchez RTSP ou ONVIF dans ses réglages. Sans l’un de ces deux protocoles, vous ne pouvez pas l’ajouter.
+- **La caméra répond, mais aucune vidéo ne s’affiche.** Cherchez RTSP ou ONVIF dans ses réglages. Sans l’un de ces deux protocoles, vous ne pouvez pas l’ajouter.
 - **La caméra s’est déconnectée au bout d’un moment.** Son adresse a peut-être changé. Attribuez-lui une adresse fixe dans votre routeur, puis retirez la caméra et ajoutez-la de nouveau.
 
-Ces caméras enregistrent sans son et vous ne pouvez pas parler par leur haut-parleur depuis cette page.
+Ces caméras enregistrent sans son et vous ne pouvez pas parler par leur haut-parleur depuis la page de votre maison.

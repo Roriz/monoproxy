@@ -5,10 +5,10 @@ noindex: true
 build:
   list: never
 ---
-Du bist früh dran. Die Cloud nimmt gerade keine neuen Haushalte auf.
+Du bist früh dran. Du kannst gerade noch kein Cloud-Abo abschließen.
 
-Schreib mir eine E-Mail. Ich antworte dir, sobald du mit deinem kostenlosen Monat starten kannst. Danach zahlst du 3 € im Monat oder 29 € im Jahr für alle deine Kameras.
+Schreib mir eine E-Mail. Ich antworte dir, sobald du deinen kostenlosen Monat starten kannst. Danach zahlst du 3 € im Monat oder 29 € im Jahr für alle deine Kameras.
 
 {{< door subject="Cloud: Sag mir, wann ich starten kann" label="Sag mir per E-Mail, wann ich starten kann" >}}
 
-Zu Hause ist bis dahin alles kostenlos. [Kopiere den Auftrag für die Einrichtung](/#setup) und deine alten Handys nehmen heute Abend schon auf.
+Zu Hause ist bis dahin alles kostenlos. [Kopiere den Auftrag für die Einrichtung](/#setup), dann können deine alten Handys schon heute Abend aufnehmen.

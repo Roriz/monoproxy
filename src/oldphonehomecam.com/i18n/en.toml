@@ -227,6 +227,9 @@ cloud_paid_price = '''$3<span class="small muted">/month or $29/year · first mo
 cloud_paid_record = "Record and keep video on your computer, or with me"
 cloud_offsite_feature = '''A copy away from home: <span class="nums">100</span> GB, kept up to <span class="nums">180</span> days'''
 cloud_extra_feature = '''More room: <span class="nums">$2</span>/month for each extra <span class="nums">100</span> GB'''
+cloud_local_exact = "In your currency: {m} a month or {y} a year."
+cloud_local_about = "In your currency: about {m} a month or {y} a year. The payment page shows the exact amount."
+cloud_pay_methods = '''You pay by card, Apple Pay or Google Pay on a Stripe payment page, and I never see your card. The Android app is free <a href="{{ .android }}">on Google Play</a>.'''
 cloud_currency_note = "Prices in US dollars. In Brazil it’s R$ 15 a month or R$ 149 a year, and in the euro area 3 € or 29 €. Anywhere else, the payment page shows the price in your own currency."
 cloud_cancellation = '''Cancel any time in the <a href="{{ .portalHref }}"{{ if .externalPortal }} rel="noopener"{{ end }}>billing portal</a>. When a subscription ends, its account is read-only for <span class="nums">30</span> days, then deleted. Video on your own computer is never touched.'''
 

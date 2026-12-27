@@ -24,7 +24,7 @@ Sua casa tem uma página própria, que abre em qualquer aparelho conectado ao se
 
 1. Abra o endereço da sua casa, como `http://192.168.1.10:8766/`. O instalador mostra o endereço.
 2. Escolha **Ver as câmeras**.
-3. Adicione a página à tela inicial ou aos favoritos para a família achar com facilidade.
+3. Adicione a página à tela inicial ou aos favoritos para sua família encontrá-la com facilidade.
 
 ## Como ver as câmeras de fora de casa
 
@@ -32,5 +32,5 @@ A página da sua casa só abre no seu Wi-Fi. Ver as câmeras de qualquer lugar �
 
 ## Se algo der errado
 
-- **A página não abre.** Confira se o aparelho não está no Wi-Fi de convidados ou nos dados móveis.
+- **A página não abre.** Confira se o aparelho está usando o Wi-Fi de casa. A rede de convidados e os dados móveis não dão acesso.
 - **“Este navegador não consegue reproduzir esses vídeos.”** Atualize o navegador ou tente outro.

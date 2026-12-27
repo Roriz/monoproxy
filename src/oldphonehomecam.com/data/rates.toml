@@ -1,0 +1,10 @@
+# US dollar to each currency: ECB reference rates (api.frankfurter.dev), 2026-12-24.
+# Only for the "about" price shown to visitors whose currency has no fixed price; Stripe's
+# Adaptive Pricing sets the real amount at payment. Refresh now and then.
+date = 2026-12-24
+[rates]
+  AUD = 1.5345
+  CAD = 1.4364
+  CHF = 0.8648
+  GBP = 0.78278
+  MXN = 19.9364

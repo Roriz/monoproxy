@@ -5,10 +5,10 @@ noindex: true
 build:
   list: never
 ---
-Vous êtes en avance. L’appli n’est pas encore accessible à tout le monde sur Google Play.
+Vous êtes en avance. L’appli n’est pas encore disponible pour tout le monde sur Google Play.
 
 Envoyez-moi un courriel et je vous enverrai le lien le jour où elle sera disponible.
 
 {{< door subject="Appli Android : envoyez-moi le lien" label="Recevoir le lien par courriel" >}}
 
-Le navigateur du téléphone fait déjà la même chose, avec la page ouverte et l’écran allumé. [Utilisez le navigateur](/install/android/).
+Vous pouvez déjà [utiliser le navigateur](/install/android/) du téléphone pour enregistrer. Laissez la page ouverte et l’écran allumé.

@@ -7,16 +7,16 @@ icon: phone
 weight: 10
 gain: "Nimm das Handy aus der Schublade. Stell es ins Regal, schließ es ans Ladegerät an, öffne die Seite und drück auf Start."
 image: phone-on-shelf.jpg
-imageAlt: "Ein altes Android-Handy auf einem Regal, am Ladegerät."
+imageAlt: "Ein altes Android-Handy steht auf einem Regal und ist ans Ladegerät angeschlossen."
 ---
 Hol das Handy aus der Schublade, öffne darauf die Seite für dein Zuhause und drück auf Start. Jetzt ist es eine Kamera.
 
 ## Was du bekommst
 
 - Volle Qualität, solange sich etwas bewegt, samt den 10 Sekunden davor. Sonst gibt es ein Bild pro Minute.
-- Fällt das WLAN aus, nimmt das Handy bis zu 2 GB weiter auf. Sobald die Verbindung wieder da ist, schickt es alles nach.
+- Fällt das WLAN aus, nimmt das Handy weiter auf und speichert bis zu 2 GB zwischen. Sobald die Verbindung wieder da ist, schickt es alles nach.
 - Du kannst über den Lautsprecher des Handys mit deinem Haustier sprechen.
-- Das Handy sagt dir, wenn du dich um etwas kümmern musst, etwa wenn der Akku fast leer oder das Handy zu heiß ist.
+- Das Handy zeigt dir an, wenn du dich um etwas kümmern musst, etwa wenn der Akku fast leer oder das Handy zu heiß ist.
 
 ## Was du brauchst
 
@@ -39,7 +39,7 @@ Geh an der Kamera vorbei. Auf dem Handy steht „Videoaufnahme läuft“. Das Vi
 ## Wenn etwas nicht klappt
 
 - **Das Handy kann die Adresse nicht öffnen.** Prüfe, ob es im Gast-WLAN ist oder mobile Daten nutzt.
-- **Die Kamera hat aufgehört.** Die Seite wurde geschlossen oder der Bildschirm gesperrt. Öffne die Seite wieder und drück auf **Kamera starten**.
+- **Die Kamera nimmt nicht mehr auf.** Die Seite wurde geschlossen oder der Bildschirm gesperrt. Öffne die Seite wieder und drück auf **Kamera starten**.
 - **„Dieser Browser konnte das Video nicht aufnehmen.“** Aktualisiere Chrome im Play Store und versuch es noch einmal.
 
 Für Aufnahmen bei ausgeschaltetem Bildschirm [hol dir die App bei Google Play](/join/android/).

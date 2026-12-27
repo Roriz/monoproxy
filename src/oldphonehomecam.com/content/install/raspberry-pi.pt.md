@@ -7,7 +7,7 @@ icon: board
 weight: 20
 gain: "Um computador pequeno e silencioso para deixar ligado o ano todo. A câmera dele também pode gravar."
 ---
-Um Raspberry Pi faz tudo que o computador de casa faz e cabe atrás do roteador. Se ele tiver uma câmera, ela também pode ser uma das câmeras da casa.
+Um Raspberry Pi faz tudo que o computador de casa faz e cabe atrás do roteador. Se ele tiver uma câmera, você também pode usá-la para gravar a casa.
 
 ## O que o Raspberry Pi oferece
 
@@ -46,11 +46,11 @@ Um Raspberry Pi faz tudo que o computador de casa faz e cabe atrás do roteador.
 
 ## Confira se está funcionando
 
-A página mostra o nome da sua casa. Se você adicionou a câmera do Pi, entre como dono para ver a câmera. Passe na frente dela e um vídeo aparece na página.
+A página mostra o nome da sua casa. Se você adicionou a câmera do Pi, entre como dono para vê-la. Passe na frente dela. Um vídeo aparece na página.
 
 ## Se algo der errado
 
 - **“Este sistema é de 32 bits.”** Instale o Raspberry Pi OS de 64 bits.
 - **O instalador diz que não encontrou a webcam.** O comando `rpicam-hello --list-cameras` precisa listar sua câmera. Se ela não aparecer, confira o cabo.
-- **Para atualizar depois,** baixe o pacote novo, descompacte por cima do atual e rode `./install.sh` de novo. Ele não faz nenhuma pergunta.
+- **Para atualizar depois,** baixe o pacote novo, descompacte-o por cima do atual e rode `./install.sh` de novo. Ele não faz nenhuma pergunta.
 - **É outro problema?** [Pergunte no GitHub](https://github.com/oldphonehomecam/oldphonehomecam/issues) e diga qual Pi você tem.

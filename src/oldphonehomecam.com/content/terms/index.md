@@ -3,7 +3,7 @@ title: "Terms of Use"
 description: "Terms of Use for Old Phone Home Cam's free home names service, optional cloud plan, and website."
 ---
 
-Last updated: {{< param "legalDate" >}}
+Last updated: {{< date "legalDate" >}}
 
 **In short:**
 - The software is free and open source under the AGPL-3.0. These terms cover only my services: home names, the cloud plan, and the website.

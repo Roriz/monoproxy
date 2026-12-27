@@ -1,20 +1,20 @@
 ---
 title: "Computador com Linux para as câmeras"
-heading: "Como instalar o computador de casa no Linux"
+heading: "Como preparar o computador de casa com Linux"
 description: "Use um notebook antigo ou mini PC com Linux para guardar os vídeos das câmeras de segurança da sua casa. Instale com um agente de programação com IA ou à mão, com um pacote pronto."
 job: home
 icon: computer
 weight: 10
 gain: "Guarda todos os vídeos na sua casa de graça e funciona sem internet. Um notebook antigo já serve."
 ---
-O computador de casa guarda os vídeos, disponibiliza a página que sua família abre e monta o resumo do dia. Instale antes de adicionar qualquer câmera.
+O computador de casa guarda os vídeos, mantém no ar a página que sua família usa para ver as câmeras e monta o resumo do dia. Instale o programa antes de adicionar qualquer câmera.
 
 ## O que o computador de casa faz
 
 - Seus vídeos ficam na sua casa como arquivos comuns, em pastas por câmera e por dia.
 - Você pode gravar, ver as câmeras ao vivo e ver os resumos de graça, com quantas câmeras o computador e o disco aguentarem.
 - Para gravar e ver as câmeras em casa, basta o Wi-Fi. Funciona mesmo quando a internet cai.
-- O programa inicia de novo quando o computador reinicia e apaga primeiro os vídeos mais antigos quando falta espaço.
+- O programa abre sozinho quando o computador reinicia. Quando falta espaço, ele apaga primeiro os vídeos mais antigos.
 
 ## O que você precisa
 
@@ -48,7 +48,7 @@ O instalador pergunta o nome da casa, onde guardar os vídeos e a senha de dono.
 
 ## Como compilar o programa
 
-Use estes passos em outra distribuição Linux ou se quiser ter sempre o código mais recente:
+Siga estes passos se usar outra distribuição Linux ou quiser ter sempre o código mais recente:
 
 1. Baixe o código e confira o que falta:
 

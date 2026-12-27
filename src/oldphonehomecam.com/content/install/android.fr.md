@@ -1,11 +1,11 @@
 ---
 title: "Un téléphone ou une tablette Android"
 heading: "Utiliser un vieux téléphone Android comme caméra de surveillance"
-description: "Transformez un vieux smartphone Android en caméra de sécurité depuis son navigateur. Il enregistre quand ça bouge et continue même si le Wi-Fi se coupe."
+description: "Transformez un vieux smartphone Android en caméra de sécurité avec son navigateur. Il enregistre quand il y a du mouvement, même si le Wi-Fi se coupe."
 job: camera
 icon: phone
 weight: 10
-gain: "Celui qui est dans votre tiroir. Posez-le sur une étagère, branchez-le, ouvrez la page et appuyez sur « Démarrer »."
+gain: "Celui qui dort dans votre tiroir. Posez-le sur une étagère, branchez-le, ouvrez la page et appuyez sur « Démarrer »."
 image: phone-on-shelf.jpg
 imageAlt: "Un vieux téléphone Android posé sur une étagère et branché à son chargeur."
 ---
@@ -13,15 +13,15 @@ Sortez le téléphone du tiroir, ouvrez la page de votre maison et appuyez sur �
 
 ## Ce que vous pouvez faire
 
-- Enregistrer en pleine qualité quand ça bouge, y compris les 10 secondes qui précèdent. Le reste du temps, la caméra prend une image par minute.
-- Continuer à enregistrer si le Wi-Fi se coupe, jusqu’à 2 GB. Le téléphone envoie tout quand la connexion revient.
-- Parler à votre animal par le haut-parleur du téléphone.
-- Voir quand il faut intervenir, par exemple si la batterie est faible ou si le téléphone chauffe trop.
+- Enregistrer en qualité maximale quand il y a du mouvement, y compris les 10 secondes qui précèdent. Le reste du temps, la caméra prend une image par minute.
+- Continuer à enregistrer si le Wi-Fi se coupe, jusqu’à 2 Go. Le téléphone envoie tout quand la connexion revient.
+- Parler à votre animal grâce au haut-parleur du téléphone.
+- Savoir quand intervenir, par exemple si la batterie est faible ou si le téléphone chauffe trop.
 
 ## Ce qu’il vous faut
 
 - Un téléphone ou une tablette Android avec Chrome à jour.
-- Son chargeur. L’écran reste allumé, et sur batterie la qualité d’enregistrement baisse.
+- Son chargeur. L’écran reste allumé et la qualité d’enregistrement baisse sur batterie.
 - [L’ordinateur de la maison](/install/home-computer/) sur le même Wi-Fi.
 
 ## Configurer le téléphone comme caméra
@@ -38,7 +38,7 @@ Passez devant la caméra. Le téléphone affiche « Enregistrement d’une vid�
 
 ## En cas de problème
 
-- **Le téléphone ne peut pas ouvrir l’adresse.** Vérifiez qu’il n’est ni sur un Wi-Fi invité ni sur les données mobiles.
+- **L’adresse ne s’ouvre pas sur le téléphone.** Vérifiez qu’il n’est ni sur un Wi-Fi invité ni sur les données mobiles.
 - **La caméra s’est arrêtée.** La page a été fermée ou l’écran a été verrouillé. Rouvrez la page et appuyez sur **Démarrer la caméra**.
 - **« Ce navigateur n’a pas pu créer la vidéo. »** Mettez Chrome à jour depuis le Play Store et réessayez.
 

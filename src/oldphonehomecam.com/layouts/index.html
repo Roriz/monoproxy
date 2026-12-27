@@ -577,7 +577,37 @@ cd oldphonehomecam
     </div>
   </div>
 
+  <p class="plan-note local-price" data-local-price hidden></p>
+  <p class="plan-note">{{ T "cloud_pay_methods" (dict "android" ($android | htmlEscape)) | safeHTML }}</p>
   <p class="plan-note">{{ T "cloud_currency_note" }}</p>
+  <script>
+  // The cloud price in the visitor's currency, guessed from the browser's language setting
+  // (es-MX → pesos). Nothing is stored or sent. Fixed prices are exact; others are "about",
+  // since Stripe sets the converted amount (with its 2–4% conversion) at payment.
+  (function () {
+    var el = document.querySelector('[data-local-price]');
+    var C = {{ dict "page" site.Params.currency "fixed" site.Params.prices "rates" site.Data.rates.rates "exact" (T "cloud_local_exact") "about" (T "cloud_local_about") | jsonify | safeJS }};
+    var euro = 'AT BE HR CY EE FI FR DE GR IE IT LV LT LU MT NL PT SK SI ES MC SM VA AD ME XK'.split(' ');
+    var other = { BR: 'BRL', MX: 'MXN', GB: 'GBP', CA: 'CAD', AU: 'AUD', CH: 'CHF', LI: 'CHF', US: 'USD', PR: 'USD', EC: 'USD', SV: 'USD', PA: 'USD' };
+    var region = (navigator.languages || [navigator.language]).map(function (l) {
+      var m = /^[a-z]{2,3}-([a-z]{2})(-|$)/i.exec(l || '');
+      return m && m[1].toUpperCase();
+    }).filter(Boolean)[0];
+    var cur = euro.indexOf(region) >= 0 ? 'EUR' : other[region];
+    if (!cur || cur === C.page) return;
+    function money(v, exact) {
+      var cents = !exact && v < 10;
+      return new Intl.NumberFormat(document.documentElement.lang, { style: 'currency', currency: cur,
+        minimumFractionDigits: cents ? 2 : 0, maximumFractionDigits: cents ? 2 : 0 }).format(v);
+    }
+    var fixed = C.fixed[cur.toLowerCase()], rate = C.rates[cur], text; // Hugo lowercases param keys
+    if (fixed) text = C.exact.replace('{m}', money(fixed[0], true)).replace('{y}', money(fixed[1], true));
+    else if (rate) text = C.about.replace('{m}', money(C.fixed.usd[0] * rate * 1.03)).replace('{y}', money(C.fixed.usd[1] * rate * 1.03));
+    if (!text) return;
+    el.textContent = text;
+    el.hidden = false;
+  })();
+  </script>
   <p class="plan-note">{{ T "cloud_cancellation" (dict "portalHref" ($portalHref | htmlEscape) "externalPortal" (ne $p.stripePortalUrl "")) | safeHTML }}</p>
 </section>
 

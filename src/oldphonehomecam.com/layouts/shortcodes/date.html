@@ -1,0 +1,2 @@
+{{- /* A date param (ISO in hugo.toml), in the page language's long format. */ -}}
+{{- time.Format ":date_long" (index .Site.Params (lower (.Get 0))) -}}

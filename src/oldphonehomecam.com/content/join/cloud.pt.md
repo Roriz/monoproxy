@@ -7,7 +7,7 @@ build:
 ---
 Você chegou cedo. A nuvem ainda não está aceitando novas casas.
 
-Me mande um e-mail. Eu respondo assim que você puder ativar o primeiro mês grátis para sua casa. Depois, são R$ 15 por mês ou R$ 149 por ano para todas as suas câmeras.
+Me mande um e-mail. Eu respondo assim que você puder ativar o primeiro mês grátis para sua casa. Depois do mês grátis, o plano custa R$ 15 por mês ou R$ 149 por ano para todas as suas câmeras.
 
 {{< door subject="Nuvem: me avise quando eu puder ativar para minha casa" label="Me avise por e-mail quando eu puder começar" >}}
 

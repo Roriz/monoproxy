@@ -17,14 +17,14 @@ Dein Zuhause hat eine eigene Seite. Jedes Gerät in deinem WLAN kann sie öffnen
 
 ## Was du brauchst
 
-- Einen aktuellen Browser wie Chrome, Edge, Firefox oder Safari. Ein iPhone braucht mindestens iOS 17.1.
+- Einen aktuellen Browser wie Chrome, Edge, Firefox oder Safari. Auf dem iPhone brauchst du mindestens iOS 17.1.
 - Dasselbe WLAN wie [dein Computer zu Hause](/install/home-computer/).
 
 ## So öffnest du die Kameraübersicht
 
 1. Öffne die Adresse für dein Zuhause, zum Beispiel `http://192.168.1.10:8766/`. Das Installationsprogramm zeigt sie dir an.
 2. Wähle **Kameras ansehen**.
-3. Leg die Seite auf dem Startbildschirm oder als Lesezeichen ab, damit deine Familie sie findet.
+3. Füge die Seite zum Startbildschirm hinzu oder speichere sie als Lesezeichen, damit deine Familie sie findet.
 
 ## Von unterwegs
 

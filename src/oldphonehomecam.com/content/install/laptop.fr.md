@@ -1,21 +1,21 @@
 ---
 title: "Un ordinateur portable ou un PC"
 heading: "Utiliser un vieil ordinateur portable comme caméra de surveillance"
-description: "Transformez votre ordinateur portable ou votre PC équipé d’une webcam en caméra de surveillance dans son navigateur. Rien à installer sur Windows, Mac, Linux ou Chromebook."
+description: "Transformez un ordinateur portable ou un PC équipé d’une webcam en caméra de surveillance depuis le navigateur. Vous n’avez rien à installer sous Windows, macOS ou Linux, ni sur un Chromebook."
 job: camera
 icon: laptop
 weight: 20
-gain: "Rien à installer. Ouvrez une page et appuyez sur « Démarrer ». Compatible avec Windows, Mac, Linux et les Chromebook."
+gain: "Rien à installer. Ouvrez une page et appuyez sur « Démarrer ». Fonctionne sous Windows, macOS ou Linux et sur les Chromebook."
 image: laptop-camera.jpg
-imageAlt: "Un ordinateur portable affiche la page caméra d’Old Phone Home Cam dans son navigateur."
+imageAlt: "La page de la caméra d’Old Phone Home Cam est ouverte dans le navigateur d’un ordinateur portable."
 ---
 Ouvrez la page de votre maison sur l’ordinateur portable et appuyez sur « Démarrer ». Sa webcam devient l’une de vos caméras.
 
 ## Ce que vous pouvez faire
 
 - Utiliser la caméra sans rien installer ni créer de compte.
-- Enregistrer en pleine qualité quand ça bouge, y compris les 10 secondes qui précèdent. Le reste du temps, la caméra prend une image par minute.
-- Continuer à enregistrer si le Wi-Fi se coupe, jusqu’à 2 GB. La caméra envoie tout quand la connexion revient.
+- Enregistrer en qualité maximale quand il y a du mouvement, y compris les 10 secondes qui précèdent. Le reste du temps, la caméra prend une image par minute.
+- Continuer à enregistrer si le Wi-Fi se coupe, jusqu’à 2 Go. La caméra envoie tout quand la connexion revient.
 
 ## Ce qu’il vous faut
 
@@ -26,7 +26,7 @@ Ouvrez la page de votre maison sur l’ordinateur portable et appuyez sur « D�
 ## Configurer l’ordinateur portable ou le PC comme caméra
 
 1. Sur l’ordinateur portable, ouvrez l’adresse de votre maison, par exemple `http://192.168.1.10:8766/`.
-2. Choisissez **Utiliser cet appareil comme caméra**. La page s’ouvre à l’adresse sécurisée de votre maison, car le navigateur autorise l’accès à la caméra seulement à cette adresse.
+2. Choisissez **Utiliser cet appareil comme caméra**. La page s’ouvre à l’adresse sécurisée de votre maison. Le navigateur n’autorise l’accès à la caméra qu’à cette adresse.
 3. Donnez un nom à la caméra, appuyez sur **Démarrer la caméra** et autorisez l’accès quand le navigateur le demande.
 4. Sur la page de votre maison, connectez-vous en tant que propriétaire et approuvez la caméra.
 5. Branchez l’ordinateur et désactivez la mise en veille dans ses réglages d’alimentation.
@@ -39,7 +39,7 @@ Bougez devant la caméra. La page affiche « Enregistrement d’une vidéo ».
 ## En cas de problème
 
 - **La caméra s’est arrêtée pendant la nuit.** L’ordinateur s’est mis en veille ou l’écran a été rabattu.
-- **Le navigateur affiche un avertissement sur l’adresse.** Votre routeur bloque le nom sécurisé de votre maison. Acceptez l’avertissement une fois sur cet ordinateur portable.
+- **Le navigateur affiche un avertissement sur l’adresse.** Votre routeur bloque le nom sécurisé de votre maison. Passez outre l’avertissement une seule fois sur cet ordinateur portable.
 - **« La caméra est déjà utilisée. »** Un autre programme utilise la webcam, par exemple pour un appel vidéo. Fermez-le et réessayez.
 
-Votre ordinateur Linux reste déjà allumé ? [Utilisez sa webcam depuis l’ordinateur de la maison](/install/webcam/). Vous n’aurez aucune page à garder ouverte.
+Vous laissez déjà votre ordinateur Linux allumé ? [Utilisez sa webcam depuis l’ordinateur de la maison](/install/webcam/). Vous n’aurez pas à garder de page ouverte.

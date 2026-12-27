@@ -1,6 +1,6 @@
 ---
 title: "Una laptop o PC"
-heading: "Usa una laptop vieja o una PC como cámara de seguridad"
+heading: "Usa una laptop vieja como cámara de seguridad. También sirve una PC."
 description: "Convierte una laptop o PC con cámara web en una cámara de seguridad para casa desde el navegador. Sin instalar nada en Windows, Mac, Linux o Chromebook."
 job: camera
 icon: laptop
@@ -9,7 +9,7 @@ gain: "Sin instalar nada. Abre la página y pulsa Iniciar. Para Windows, Mac, Li
 image: laptop-camera.jpg
 imageAlt: "Una laptop con la página de la cámara de Old Phone Home Cam abierta en el navegador."
 ---
-Abre la página de tu casa en la laptop y pulsa Iniciar. Su cámara web ya es una de tus cámaras.
+Abre la página de tu casa en la laptop y pulsa Iniciar. Ya puedes usar su cámara web como cámara de seguridad.
 
 ## Qué puedes hacer
 
@@ -26,7 +26,7 @@ Abre la página de tu casa en la laptop y pulsa Iniciar. Su cámara web ya es un
 ## Cómo configurarlo
 
 1. En la laptop, abre la dirección de tu casa, por ejemplo, `http://192.168.1.10:8766/`.
-2. Elige **Usar este dispositivo como cámara**. Se abre la dirección segura de tu casa, porque el navegador solo permite usar la cámara ahí.
+2. Elige **Usar este dispositivo como cámara**. Se abre la dirección segura de tu casa, porque el navegador solo permite acceder a la cámara desde esa dirección.
 3. Ponle un nombre a la cámara y pulsa **Iniciar cámara**. Permite el acceso a la cámara cuando te lo pida el navegador.
 4. En la página de tu casa, inicia sesión como dueño y aprueba la cámara.
 5. Enchufa la laptop y desactiva la suspensión en los ajustes de energía.
@@ -42,4 +42,4 @@ Muévete frente a la cámara. La página muestra «Grabando un video» y en el t
 - **El navegador muestra un aviso sobre la dirección.** Tu router bloquea el nombre seguro de tu casa. Acepta el aviso una vez en esa laptop.
 - **«La cámara está ocupada».** Otro programa está usando la cámara web. Puede ser una videollamada. Ciérralo y vuelve a intentarlo.
 
-¿Es una computadora con Linux que ya dejas encendida? Puedes [usar su cámara web desde la computadora de la casa](/install/webcam/) sin tener que dejar una página abierta.
+¿Es una computadora con Linux que ya dejas encendida? Puedes [usar su cámara web como cámara de seguridad](/install/webcam/) sin tener que dejar una página abierta.

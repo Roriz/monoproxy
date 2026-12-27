@@ -1,26 +1,26 @@
 ---
 title: "Laptop oder PC als Überwachungskamera"
 heading: "Einen alten Laptop oder PC als Überwachungskamera nutzen"
-description: "Nutze einen Laptop oder PC mit Webcam im Browser als Überwachungskamera für zu Hause. Ohne Installation unter Windows, Mac und Linux oder auf einem Chromebook."
+description: "Nutze einen Laptop oder PC mit Webcam im Browser als Überwachungskamera für zu Hause. Ohne Installation unter Windows, macOS oder Linux sowie auf einem Chromebook."
 job: camera
 icon: laptop
 weight: 20
-gain: "Öffne die Seite und drück auf Start. Ohne Installation unter Windows, Mac und Linux oder auf einem Chromebook."
+gain: "Öffne die Seite und drück auf Start. Ohne Installation unter Windows, macOS oder Linux sowie auf einem Chromebook."
 image: laptop-camera.jpg
 imageAlt: "Ein Laptop mit der Kameraseite von Old Phone Home Cam im Browser."
 ---
-Öffne auf dem Laptop die Seite für dein Zuhause und drück auf Start. Jetzt ist seine Webcam eine deiner Kameras.
+Öffne auf dem Laptop die Seite für dein Zuhause und drück auf Start. Jetzt kannst du die Webcam als Überwachungskamera nutzen.
 
 ## Was du bekommst
 
 - Du brauchst nichts zu installieren und kein Konto anzulegen.
 - Volle Qualität, solange sich etwas bewegt, samt den 10 Sekunden davor. Sonst gibt es ein Bild pro Minute.
-- Fällt das WLAN aus, nimmt der Laptop bis zu 2 GB weiter auf. Sobald die Verbindung wieder da ist, schickt er alles nach.
+- Fällt das WLAN aus, nimmt der Laptop weiter auf und speichert bis zu 2 GB zwischen. Sobald die Verbindung wieder da ist, schickt er alles nach.
 
 ## Was du brauchst
 
 - Eine eingebaute Webcam oder eine USB-Webcam.
-- Ein aktuelles Chrome oder Edge. Firefox brauchst du ab Version 130, Safari ab Version 26.
+- Eine aktuelle Version von Chrome oder Edge, Firefox ab Version 130 oder Safari ab Version 26.
 - [Einen Computer zu Hause](/install/home-computer/) im selben WLAN.
 
 ## So richtest du die Kamera ein
@@ -30,7 +30,7 @@ imageAlt: "Ein Laptop mit der Kameraseite von Old Phone Home Cam im Browser."
 3. Gib der Kamera einen Namen, drück auf **Kamera starten** und erlaube den Kamerazugriff, wenn der Browser danach fragt.
 4. Melde dich auf der Seite für dein Zuhause als Besitzer an und gib die Kamera frei.
 5. Schließ den Laptop ans Netzteil an und schalte den Ruhezustand in den Energieeinstellungen aus.
-6. Lass die Seite offen und im Vordergrund. Lass den Laptop aufgeklappt.
+6. Lass die Seite offen und im Vordergrund und klapp den Laptop nicht zu.
 
 ## So prüfst du, ob die Kamera aufnimmt
 
@@ -38,7 +38,7 @@ Beweg dich vor der Kamera. Auf der Seite steht „Videoaufnahme läuft“. Solan
 
 ## Wenn etwas nicht klappt
 
-- **Die Kamera hat über Nacht aufgehört.** Der Computer ist in den Ruhezustand gegangen oder der Laptop wurde zugeklappt.
+- **Die Kamera hat über Nacht nicht weiter aufgenommen.** Der Computer ist in den Ruhezustand gegangen oder der Laptop wurde zugeklappt.
 - **Der Browser warnt vor der Adresse.** Dein Router blockiert den sicheren Namen deines Zuhauses. Bestätige die Warnung einmal auf diesem Laptop.
 - **„Die Kamera wird bereits verwendet.“** Ein anderes Programm nutzt die Webcam, etwa für einen Videoanruf. Schließ es und versuch es noch einmal.
 

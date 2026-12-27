@@ -7,7 +7,7 @@ build:
 ---
 Llegaste antes de tiempo. La app todavía no está disponible para todos en Google Play.
 
-Mándame un correo y te envío el enlace el día que esté disponible.
+Escríbeme y te envío el enlace el día que esté disponible.
 
 {{< door subject="App para Android: mándame el enlace" label="Mándame el enlace por correo" >}}
 

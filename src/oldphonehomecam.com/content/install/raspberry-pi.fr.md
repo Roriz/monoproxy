@@ -5,7 +5,7 @@ description: "Utilisez un Raspberry Pi avec un système 64 bits comme ordinateur
 job: home
 icon: board
 weight: 20
-gain: "Un petit ordinateur silencieux que vous pouvez laisser allumé toute l’année. Sa propre caméra peut aussi enregistrer."
+gain: "Un petit ordinateur silencieux que vous pouvez laisser allumé toute l’année. Il peut aussi enregistrer avec sa propre caméra."
 ---
 Un Raspberry Pi fait tout ce que fait l’ordinateur de la maison, dans un boîtier qui tient derrière le routeur. Si vous y raccordez une caméra, elle peut servir de caméra de surveillance.
 
@@ -18,12 +18,12 @@ Un Raspberry Pi fait tout ce que fait l’ordinateur de la maison, dans un boît
 ## Ce qu’il vous faut
 
 - Un Raspberry Pi avec Raspberry Pi OS **64 bits**. Dans un terminal, `getconf LONG_BIT` doit afficher `64`.
-- Au moins 1 GB de mémoire.
-- Un disque USB d’au moins 64 GB pour les vidéos. Le logiciel laisse toujours 20 GB libres. Les cartes mémoire s’usent quand on y écrit toute la journée.
+- Au moins 1 Go de mémoire.
+- Un disque USB d’au moins 64 Go pour les vidéos. Le logiciel laisse toujours 20 Go libres. Les cartes mémoire s’usent quand on y écrit toute la journée.
 
 ## Installer le logiciel sur le Raspberry Pi
 
-1. Branchez le disque USB et configurez-le pour qu’il soit disponible à chaque redémarrage. Voici les commandes pour un disque avec une seule partition Linux, `/dev/sda1`, affichée dans la liste de `lsblk`.
+1. Branchez le disque USB et configurez-le pour qu’il soit monté à chaque redémarrage. Voici les commandes pour un disque avec une seule partition Linux, `/dev/sda1`, repérée avec `lsblk`.
 
    ```sh
    sudo mkdir -p /mnt/video
@@ -52,5 +52,5 @@ La page affiche le nom de votre maison. Si vous avez ajouté la caméra du Pi, c
 
 - **« Ce système est en 32 bits. »** Installez Raspberry Pi OS en 64 bits.
 - **Le programme indique qu’il n’a trouvé aucune webcam.** La commande `rpicam-hello --list-cameras` doit afficher la caméra. Si elle n’apparaît pas, vérifiez son câble.
-- **Pour faire une mise à jour plus tard,** téléchargez le nouveau paquet, décompressez-le par-dessus celui-ci et relancez `./install.sh`. Le programme ne vous pose aucune question.
+- **Pour faire une mise à jour plus tard,** téléchargez le nouveau paquet, décompressez-le au même endroit pour remplacer l’ancien et relancez `./install.sh`. Le programme ne vous pose aucune question.
 - **Un autre problème ?** [Posez votre question sur GitHub](https://github.com/oldphonehomecam/oldphonehomecam/issues) en indiquant votre modèle de Pi.

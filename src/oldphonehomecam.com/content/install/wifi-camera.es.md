@@ -12,13 +12,13 @@ La computadora de la casa encuentra la cámara en tu Wi-Fi, te pide la contrase�
 ## Qué puedes hacer
 
 - Los videos de la cámara se quedan en casa. No tienes que pagar una suscripción al fabricante.
-- Ves todas tus cámaras en una sola página, junto a tus celulares viejos.
+- Ves todas tus cámaras en una sola página, incluidas las de tus celulares viejos.
 - Puedes agregar todas las cámaras de un grabador (DVR o NVR) a la vez y elegir las que quieres usar.
 - La contraseña de la cámara se queda en la computadora de la casa. Mi servidor nunca la recibe.
 
 ## Qué necesitas
 
-- Una cámara compatible con **RTSP u ONVIF**. Muchos modelos de Tapo, Reolink, Hikvision, Dahua y Amcrest son compatibles. Las cámaras de batería normalmente no lo son.
+- Una cámara compatible con **RTSP u ONVIF**. Muchos modelos de Tapo, Reolink, Hikvision, Dahua y Amcrest son compatibles. Las cámaras que funcionan con batería normalmente no lo son.
 - [La computadora de la casa](/install/home-computer/) en la misma red, con el programa actualizado. Cada cámara usa unos 160 MB de su memoria.
 - El nombre de usuario y la contraseña de la propia cámara.
 
@@ -39,8 +39,8 @@ Pasa frente a la cámara. Un momento después aparece un video en la página de 
 ## Si algo falla
 
 - **La cámara no aparece en la lista.** Activa ONVIF en su propia app o escribe su dirección. El Wi-Fi de invitados impide que la cámara se comunique con la computadora de la casa.
-- **La cámara rechaza la contraseña.** Usa el usuario y la contraseña de la propia cámara. La cuenta del fabricante es distinta. Muchas cámaras se bloquean por un rato después de varios intentos fallidos, así que espera antes de volver a intentarlo.
+- **La cámara rechaza la contraseña.** Usa el usuario y la contraseña de la propia cámara. La cuenta del fabricante es distinta. Muchas cámaras se bloquean por un tiempo después de varios intentos fallidos, así que espera antes de volver a intentarlo.
 - **La cámara responde, pero no muestra video.** Busca RTSP u ONVIF en sus ajustes. Si no tiene ninguno de los dos, no puedes agregarla.
-- **La cámara se desconectó al rato.** Puede que su dirección haya cambiado. Asígnale una dirección fija en el router. Luego elimina la cámara y agrégala otra vez.
+- **La cámara se desconectó después de un tiempo.** Puede que su dirección haya cambiado. Asígnale una dirección fija en el router. Luego elimina la cámara y agrégala otra vez.
 
 Estas cámaras graban sin sonido y no puedes hablar por ellas desde aquí.

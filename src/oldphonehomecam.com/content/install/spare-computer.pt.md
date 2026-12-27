@@ -7,7 +7,7 @@ icon: copies
 weight: 30
 gain: "Guarda uma cópia de tudo e assume em cerca de 30 segundos quando o computador principal desliga."
 ---
-Se um computador quebrar ou for tirado da tomada, o outro assume.
+Se um computador quebrar ou alguém o desligar da tomada, o outro assume.
 
 ## O que o computador de reserva faz
 
@@ -18,7 +18,7 @@ Se um computador quebrar ou for tirado da tomada, o outro assume.
 ## O que você precisa
 
 - Uma casa [já configurada](/install/home-computer/) e atualizada, com a senha de dono.
-- Outro computador com Linux que fique ligado na mesma rede e tenha espaço para a própria cópia dos vídeos.
+- Outro computador com Linux que fique ligado na mesma rede e tenha espaço para guardar uma cópia dos vídeos.
 
 ## Como instalar o computador de reserva
 
@@ -39,7 +39,7 @@ Se um computador quebrar ou for tirado da tomada, o outro assume.
 
    Antes do último comando, instale o que o `--check` listar. Depois, o instalador encontra sua casa pelo Wi-Fi e mostra um código.
 
-3. Abra a página da sua casa e entre como dono. A página avisa que o segundo computador quer entrar. **Só aprove se os dois mostrarem o mesmo código.**
+3. Abra a página da sua casa e entre como dono. A página avisa que o segundo computador pediu para se juntar à sua casa. **Só aprove se os dois mostrarem o mesmo código.**
 
 ## Confira se está funcionando
 

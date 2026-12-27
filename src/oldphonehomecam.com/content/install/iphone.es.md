@@ -5,7 +5,7 @@ description: "Usa un iPhone o iPad con iOS 26 como cámara de seguridad para cas
 job: camera
 icon: phone
 weight: 40
-gain: "Abre la página en Safari y pulsa Iniciar. Para iOS 26 y versiones posteriores."
+gain: "Abre la página en Safari y pulsa Iniciar. Para iOS 26 o posterior."
 ---
 Abre la página de tu casa en Safari y tu iPhone se convierte en una cámara. No tienes que instalar nada.
 
@@ -16,7 +16,7 @@ Abre la página de tu casa en Safari y tu iPhone se convierte en una cámara. No
 
 ## Qué necesitas
 
-- Un iPhone o iPad con iOS o iPadOS 26 o posterior. Con uno más antiguo puedes ver las cámaras a partir de iOS 17.1.
+- Un iPhone o iPad con iOS o iPadOS 26 o posterior. En versiones anteriores, puedes ver las cámaras desde iOS 17.1.
 - Su cargador, porque la pantalla se queda encendida.
 - [La computadora de la casa](/install/home-computer/) en el mismo Wi-Fi.
 

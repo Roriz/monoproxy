@@ -13,7 +13,7 @@ Wenn ein Computer kaputtgeht oder vom Strom getrennt wird, macht der andere weit
 
 - Eine zweite Kopie aller Videos, Bilder und Einstellungen.
 - Wenn der Hauptcomputer aus ist, übernimmt der Ersatzcomputer in etwa 30 Sekunden. Die Kameras wechseln zu ihm.
-- Sobald der Hauptcomputer wieder da ist, holt er nach, was fehlt, und übernimmt wieder. Du brauchst nichts zu tun.
+- Sobald der Hauptcomputer wieder läuft, holt er die fehlenden Daten nach und übernimmt wieder. Du brauchst nichts zu tun.
 
 ## Was du brauchst
 
@@ -39,11 +39,11 @@ Wenn ein Computer kaputtgeht oder vom Strom getrennt wird, macht der andere weit
 
    Installiere vor dem letzten Befehl alles, was `--check` auflistet. Danach findet das Programm dein Zuhause im WLAN und zeigt einen Code an.
 
-3. Öffne die Seite für dein Zuhause und melde dich als Besitzer an. Dort steht, dass der Computer beitreten möchte. **Lass ihn nur zu, wenn beide denselben Code zeigen.**
+3. Öffne die Seite für dein Zuhause und melde dich als Besitzer an. Dort steht, dass der Computer beitreten möchte. **Gib ihn nur frei, wenn auf beiden Geräten derselbe Code steht.**
 
 ## So prüfst du die Einrichtung
 
-In den Einstellungen stehen unter „Computer zu Hause“ beide Computer. Die erste Kopie kann eine Weile dauern, wenn du viele Videos hast.
+In den Einstellungen stehen unter „Computer zu Hause“ beide Computer. Das erste Kopieren kann eine Weile dauern, wenn du viele Videos hast.
 
 ## Wenn etwas nicht klappt
 

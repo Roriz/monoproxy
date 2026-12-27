@@ -13,11 +13,11 @@ Ein Computer macht beides. Er nimmt selbst auf und speichert die Videos aller Ka
 
 - Die Kamera startet mit dem Computer.
 - Sie nimmt auch ohne WLAN auf. Kamera und Speicher sind auf demselben Computer.
-- Du brauchst keine Seite offen zu lassen. Auf dem Desktop zeigt ein roter Punkt in der Leiste die Aufnahme an. Ein Klick stoppt sie.
+- Du musst dafür keine Seite offen lassen. Auf dem Desktop zeigt ein roter Punkt in der Leiste die Aufnahme an. Ein Klick stoppt sie.
 
 ## Was du brauchst
 
-- [Den Computer zu Hause](/install/home-computer/) mit einer eingebauten Webcam oder einer USB-Webcam. Beim Raspberry Pi geht auch sein eigenes Kameramodul.
+- [Den Computer zu Hause](/install/home-computer/) mit einer eingebauten Webcam oder einer USB-Webcam. Beim Raspberry Pi kannst du auch das eigene Kameramodul nutzen.
 
 ## Wenn du dein Zuhause gerade einrichtest
 
@@ -56,5 +56,5 @@ systemctl --user status homecam-camera
 
 ## Wenn etwas nicht klappt
 
-- **Die Webcam startet immer wieder neu.** Ein anderes Programm nutzt die Webcam oder sie unterstützt keine Auflösung von 1280x720. Probier `SIZE=640x480` aus und führe dann `systemctl --user restart homecam-camera` aus.
+- **Die Webcam startet immer wieder neu.** Ein anderes Programm nutzt die Webcam oder die Webcam unterstützt die Auflösung 1280 × 720 nicht. Probier `SIZE=640x480` aus und führe dann `systemctl --user restart homecam-camera` aus.
 - **Zum Stoppen** führst du `systemctl --user disable --now homecam-camera` aus.

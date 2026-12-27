@@ -19,13 +19,13 @@ Un seul ordinateur fait les deux. Il enregistre et garde les vidéos de toutes l
 
 - [L’ordinateur de la maison](/install/home-computer/), avec une webcam intégrée ou USB. Le module caméra du Raspberry Pi fonctionne aussi.
 
-## Si vous installez la maison maintenant
+## Si vous configurez votre maison pour la première fois
 
-Répondez **oui** quand le programme vous demande si vous voulez utiliser la webcam de cet ordinateur. Donnez-lui le nom de l’endroit où elle se trouve, par exemple « Bureau ». Si vous utilisez un agent IA, dites-lui que vous voulez aussi utiliser la webcam.
+Répondez **oui** quand le programme vous demande si vous voulez utiliser la webcam de cet ordinateur. Donnez-lui le nom de l’endroit où elle se trouve, par exemple « Bureau ». Si vous utilisez un assistant IA, dites-lui que vous voulez aussi utiliser la webcam.
 
 ## Si votre maison fonctionne déjà
 
-1. Vérifiez que l’ordinateur détecte la webcam. La commande doit afficher `/dev/video0`. Pour le module caméra d’un Raspberry Pi, sautez cette étape et utilisez `INPUT_DEV=rpicam` ci-dessous.
+1. Vérifiez que l’ordinateur détecte la webcam. La commande doit afficher `/dev/video0`. Pour le module caméra d’un Raspberry Pi, passez cette étape et utilisez `INPUT_DEV=rpicam` ci-dessous.
 
    ```sh
    ls /dev/video*

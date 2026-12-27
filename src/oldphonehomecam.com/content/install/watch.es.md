@@ -5,13 +5,13 @@ description: "Mira las cámaras de tu casa desde cualquier celular, tablet o com
 job: watch
 icon: eye
 weight: 10
-gain: "En casa puedes ver las cámaras en vivo, los videos del día y un resumen de cada día. Sin instalar nada ni iniciar sesión."
+gain: "En casa puedes ver las cámaras en vivo, los videos del día y el resumen del día. Sin instalar nada ni iniciar sesión."
 ---
 Tu casa tiene su propia página y puedes abrirla desde cualquier dispositivo conectado a tu Wi-Fi.
 
 ## Qué puedes hacer
 
-- Mira las cámaras en vivo, los videos del día y un resumen breve de cada día.
+- Mira las cámaras en vivo, los videos del día y un resumen breve del día.
 - Tu familia puede ver las cámaras en casa sin iniciar sesión. Solo el dueño inicia sesión para aprobar cámaras, cambiar los ajustes y borrar videos.
 - Puedes guardar cualquier video como un archivo normal.
 
@@ -28,7 +28,7 @@ Tu casa tiene su propia página y puedes abrirla desde cualquier dispositivo con
 
 ## Fuera de casa
 
-La página de tu casa solo responde en tu propio Wi-Fi. Ver las cámaras desde cualquier lugar es parte de [la nube](/#cloud).
+La página de tu casa solo se abre desde tu Wi-Fi. Ver las cámaras desde cualquier lugar es parte de [la nube](/#cloud).
 
 ## Si algo falla
 

@@ -26,11 +26,11 @@ Abra a página da sua casa no notebook e clique em Iniciar. A webcam vira uma da
 ## Como configurar a câmera no notebook ou PC
 
 1. No notebook, abra o endereço da sua casa, como `http://192.168.1.10:8766/`.
-2. Escolha **Usar este dispositivo como câmera**. A página vai para o endereço seguro da sua casa, porque o navegador só permite usar a câmera nesse endereço.
+2. Escolha **Usar este dispositivo como câmera**. O navegador abre o endereço seguro da sua casa, porque o navegador só permite usar a câmera nesse endereço.
 3. Dê um nome à câmera, clique em **Iniciar câmera** e permita o acesso quando o navegador pedir.
 4. Na página da sua casa, entre como dono e aprove a câmera.
 5. Ligue o notebook na tomada e desative a suspensão nas configurações de energia.
-6. Deixe a página aberta em primeiro plano e a tampa do notebook aberta.
+6. Mantenha a página em primeiro plano e deixe a tampa do notebook aberta.
 
 ## Confira se está funcionando
 

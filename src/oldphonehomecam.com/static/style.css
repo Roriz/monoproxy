@@ -2012,3 +2012,9 @@ thead th.col-ours {
 .footer-languages a[aria-current] {
   font-weight: 700;
 }
+
+/* The cloud price in the visitor's own currency (filled by the page script) */
+.plan-note.local-price {
+  color: var(--text);
+  font-weight: 600;
+}

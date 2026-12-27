@@ -5,14 +5,14 @@ description: "Use uma webcam USB ou integrada ao computador de casa com Linux co
 job: camera
 icon: webcam
 weight: 30
-gain: "Inicia com o computador, funciona sem Wi-Fi e não precisa ficar com uma página aberta."
+gain: "Inicia com o computador, funciona sem Wi-Fi e grava sem precisar de uma página aberta."
 ---
 Um computador faz as duas coisas: grava com a própria webcam e guarda os vídeos de todas as câmeras.
 
 ## O que a webcam faz
 
 - Começa a gravar quando o computador liga.
-- Grava sem Wi-Fi, porque a câmera e o computador de casa são o mesmo aparelho.
+- Grava sem Wi-Fi, porque a webcam está ligada diretamente ao computador de casa.
 - Funciona sem deixar uma página aberta. Na área de trabalho, um ponto vermelho na barra indica que a webcam está gravando. Você pode parar a gravação com um clique.
 
 ## O que você precisa
@@ -21,7 +21,7 @@ Um computador faz as duas coisas: grava com a própria webcam e guarda os vídeo
 
 ## Se você ainda está instalando o computador de casa
 
-Responda **sim** quando o instalador perguntar sobre a webcam deste computador. Dê um nome de acordo com o lugar, como “Escritório”. Se estiver usando um agente de IA, diga que você quer usar a webcam também.
+Responda **sim** quando o instalador perguntar sobre a webcam deste computador. Dê à câmera um nome de acordo com o lugar, como “Escritório”. Se estiver usando um agente de IA, diga que você quer usar a webcam também.
 
 ## Se o computador de casa já está funcionando
 

@@ -1,19 +1,19 @@
 ---
 title: "Tout téléphone, tablette ou ordinateur"
 heading: "Regarder vos caméras de surveillance sur un téléphone ou un ordinateur"
-description: "Regardez les caméras de votre maison sur n’importe quel téléphone, tablette ou ordinateur connecté à votre Wi-Fi. Chez vous, aucune appli à installer ni compte à utiliser."
+description: "Regardez les caméras de votre maison sur un téléphone, une tablette ou un ordinateur connecté à votre Wi-Fi. Chez vous, il n’y a rien à installer et vous n’avez pas besoin de vous connecter à un compte."
 job: watch
 icon: eye
 weight: 10
-gain: "Rien à installer ni besoin de se connecter chez vous. Regardez en direct, consultez les vidéos du jour et le résumé de chaque journée."
+gain: "Chez vous, vous n’avez rien à installer et pas besoin de vous connecter. Regardez en direct ou retrouvez les vidéos du jour et le résumé du jour."
 ---
 Votre maison a sa propre page. Tout appareil connecté à votre Wi-Fi peut l’ouvrir.
 
 ## Ce que vous pouvez faire
 
-- Regarder en direct, voir les vidéos du jour et le court résumé de chaque journée.
+- Regarder en direct, retrouver les vidéos du jour et voir le bref résumé du jour.
 - Regarder en famille à la maison sans compte. Seul le propriétaire se connecte pour approuver les caméras, modifier les réglages et effacer les vidéos.
-- Sauvegarder n’importe quelle vidéo sous forme de fichier ordinaire.
+- Sauvegarder n’importe quelle vidéo sous forme de simple fichier vidéo.
 
 ## Ce qu’il vous faut
 
@@ -28,7 +28,7 @@ Votre maison a sa propre page. Tout appareil connecté à votre Wi-Fi peut l’o
 
 ## Regarder hors de chez vous
 
-La page de votre maison répond seulement sur votre Wi-Fi. Pour regarder d’où vous voulez, vous pouvez passer par [le cloud](/#cloud).
+La page de votre maison est accessible uniquement sur votre Wi-Fi. Pour regarder d’où vous voulez, vous pouvez passer par [le cloud](/#cloud).
 
 ## En cas de problème
 

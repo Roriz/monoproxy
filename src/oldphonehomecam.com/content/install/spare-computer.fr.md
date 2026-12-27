@@ -1,5 +1,5 @@
 ---
-title: "Un deuxième ordinateur, en secours"
+title: "Un deuxième ordinateur de secours"
 heading: "Ajouter un ordinateur de secours pour vos caméras"
 description: "Ajoutez un deuxième ordinateur Linux à votre maison. Il garde une copie de toutes les vidéos et prend le relais en environ 30 secondes si l’ordinateur principal s’éteint."
 job: home
@@ -11,13 +11,13 @@ Si un ordinateur tombe en panne ou est débranché, l’autre prend le relais.
 
 ## Ce que fait l’ordinateur de secours
 
-- Il garde une deuxième copie de chaque vidéo, image et réglage.
+- Il garde une copie de toutes les vidéos, de toutes les images et de tous les réglages.
 - Si l’ordinateur principal est éteint, le deuxième prend le relais en environ 30 secondes et les caméras s’y connectent.
-- Quand l’ordinateur principal revient, il récupère d’abord ce qui lui manque, puis reprend sa place. Vous n’avez rien à faire.
+- Quand l’ordinateur principal est de nouveau disponible, il récupère d’abord ce qui lui manque, puis reprend le relais. Vous n’avez rien à faire.
 
 ## Ce qu’il vous faut
 
-- Une maison [déjà configurée](/install/home-computer/) et à jour, avec son mot de passe propriétaire.
+- Une maison [déjà configurée](/install/home-computer/) et à jour, avec son mot de passe de propriétaire.
 - Un deuxième ordinateur Linux qui reste allumé, sur le même réseau, avec assez de place pour sa propre copie des vidéos.
 
 ## Installer l’ordinateur de secours
@@ -37,7 +37,7 @@ Si un ordinateur tombe en panne ou est débranché, l’autre prend le relais.
    ./install.sh --join
    ```
 
-   Installez ce que `--check` indique avant de lancer la dernière commande. Le programme trouve alors votre maison sur le Wi-Fi et affiche un code.
+   Installez les éléments indiqués par `--check` avant de lancer la dernière commande. Le programme trouve alors votre maison sur le Wi-Fi et affiche un code.
 
 3. Ouvrez la page de votre maison et connectez-vous en tant que propriétaire. La page vous indique que cet ordinateur veut rejoindre la maison. **Acceptez seulement si les deux affichent le même code.**
 

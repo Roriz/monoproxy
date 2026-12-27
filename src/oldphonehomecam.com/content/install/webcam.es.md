@@ -7,7 +7,7 @@ icon: webcam
 weight: 30
 gain: "Se inicia con la computadora, no necesita Wi-Fi y no tienes que dejar una página abierta."
 ---
-La misma computadora hace las dos cosas: graba y guarda los videos de todas las cámaras.
+La misma computadora graba con su propia cámara y guarda los videos de todas las cámaras.
 
 ## Qué puedes hacer
 
