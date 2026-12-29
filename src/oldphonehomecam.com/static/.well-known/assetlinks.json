@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.oldphonehomecam.app",
+      "sha256_cert_fingerprints": [
+        "80:BB:0A:0C:5A:8C:EE:57:43:EC:D0:88:4D:8F:BC:67:0C:62:99:82:3E:D8:70:3A:6C:E5:97:B3:E6:FD:56:E0"
+      ]
+    }
+  }
+]

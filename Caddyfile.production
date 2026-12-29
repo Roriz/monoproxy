@@ -125,7 +125,15 @@ app.activegenie.ai {
 # homecam cloud (homecam-cloud on 127.0.0.1:8790): app., api., and the old name
 homecam.roriz.dev, api.oldphonehomecam.com, app.oldphonehomecam.com {
 	encode zstd gzip
-	reverse_proxy 127.0.0.1:8790
+	@assetlinks path /.well-known/assetlinks.json
+	handle @assetlinks {
+		root * {$MONOPROXY_ROOT:/apps/monoproxy}/public/oldphonehomecam.com
+		header Content-Type "application/json"
+		file_server
+	}
+	handle {
+		reverse_proxy 127.0.0.1:8790
+	}
 }
 
 # Old Phone Home Cam landing site
@@ -186,7 +194,15 @@ oldphonehomecam.com {
 # real one) and a demo home linked to it. demo-home passes only what a camera uses.
 demo.oldphonehomecam.com {
 	encode zstd gzip
-	reverse_proxy 127.0.0.1:8791
+	@assetlinks path /.well-known/assetlinks.json
+	handle @assetlinks {
+		root * {$MONOPROXY_ROOT:/apps/monoproxy}/public/oldphonehomecam.com
+		header Content-Type "application/json"
+		file_server
+	}
+	handle {
+		reverse_proxy 127.0.0.1:8791
+	}
 }
 
 demo-home.oldphonehomecam.com {
