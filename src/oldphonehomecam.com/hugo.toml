@@ -109,9 +109,9 @@ enableGitInfo = true
   # The home computer's release that the pages download ({release} in the pages' commands)
   release = 'v0.1.4'
   issuesUrl = 'https://github.com/oldphonehomecam/oldphonehomecam/issues'
-  # Stripe Payment Link & Customer Portal — leave empty until ready
-  stripePaymentUrl = ''
-  stripePortalUrl = ''
+  # The server's sign-up page (makes the Stripe Checkout) and Stripe's live customer portal
+  stripePaymentUrl = 'https://app.oldphonehomecam.com/signup'
+  stripePortalUrl = 'https://billing.stripe.com/p/login/dRm14mbale7x6Ua5fB3Ru00'
   # Google Play listing and free outside-watching link page — empty: the fake doors in content/join
   androidAppUrl = ''
   outsideUrl = 'https://app.oldphonehomecam.com/link'
