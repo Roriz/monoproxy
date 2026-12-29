@@ -92,7 +92,7 @@ A Stripe recebe os pagamentos na própria página. Nunca vejo nem guardo o núme
 
 **O site** não usa cookies, anúncios nem rastreadores. O servidor web não guarda registros de acesso. Ele conta as visitas com o Umami, que roda no meu próprio servidor, então nenhuma empresa de análise as recebe. De cada página, registra o endereço e o título, a página de onde você veio, seu navegador, sistema, tipo de dispositivo, tamanho de tela e idioma, e o país, a região e a cidade deduzidos do seu endereço de internet. Seu endereço não é guardado: ele é misturado com o seu navegador num código de visitante que muda todo mês. Se o seu navegador envia Global Privacy Control ou Do Not Track, nada é contado.
 
-**O app da nuvem no navegador** usa um cookie, `hc_session`, para manter você na sua conta por 30 dias. Para abrir mais rápido, ele também guarda o que você viu por último no armazenamento do navegador no seu dispositivo: o e-mail e o plano da sua conta, os nomes e as configurações das suas casas e câmeras e listas de vídeos e resumos. Nenhuma foto ou vídeo. Sair da conta apaga esses dados, e abrir o app apaga o que tiver mais de 7 dias.
+**O app da nuvem no navegador** usa um cookie, `__Host-hc_session`, para manter você na sua conta por 30 dias. Para abrir mais rápido, ele também guarda o que você viu por último no armazenamento do navegador no seu dispositivo: o e-mail e o plano da sua conta, os nomes e as configurações das suas casas e câmeras e listas de vídeos e resumos. Nenhuma foto ou vídeo. Sair da conta apaga esses dados, e abrir o app apaga o que tiver mais de 7 dias.
 
 **A página da câmera** guarda a chave da câmera e os vídeos que ainda não foram enviados no armazenamento do navegador no seu dispositivo.
 

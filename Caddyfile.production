@@ -122,8 +122,8 @@ app.activegenie.ai {
 	reverse_proxy 127.0.0.1:3001
 }
 
-# homecam server (homecamd-server on 127.0.0.1:8790): api.oldphonehomecam.com, and the old name
-homecam.roriz.dev, api.oldphonehomecam.com {
+# homecam cloud (homecam-cloud on 127.0.0.1:8790): app., api., and the old name
+homecam.roriz.dev, api.oldphonehomecam.com, app.oldphonehomecam.com {
 	encode zstd gzip
 	reverse_proxy 127.0.0.1:8790
 }
