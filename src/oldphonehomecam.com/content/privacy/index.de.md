@@ -18,7 +18,7 @@ Dies ist eine Übersetzung, für die bei Abweichungen die englische Fassung maß
 
 Hinter Old Phone Home Cam (oldphonehomecam.com) steht eine Person: Ich, {{< param "operatorName" >}}, habe den Dienst entwickelt und betreibe ihn in {{< param "country" >}}. Für vertrauliche Anliegen erreichst du mich unter **{{< param "contactEmail" >}}**.
 
-Diese Erklärung gilt für meine kostenlosen Dienste (Zuhause-Namen, die Website und den App-Download), das Cloud-Abo und für die Android-App und die Kameraseite, soweit sie Daten an mich senden. Sie gilt nicht für die Software, sobald sie auf deinem eigenen Computer läuft: Was sie dort speichert, sehe ich nie.
+Diese Erklärung gilt für meine kostenlosen Dienste (Zuhause-Namen, kostenloses Ansehen von unterwegs, die Website und den App-Download), das Cloud-Abo und für die Android-App und die Kameraseite, soweit sie Daten an mich senden. Sie gilt nicht für die Software, sobald sie auf deinem eigenen Computer läuft: Was sie dort speichert, sehe ich nie.
 
 ## 2. Deine Daten und deine Aufnahmen
 
@@ -53,6 +53,10 @@ Das erhält mein Server:
 **Öffentliche Zertifikatsprotokolle.** Jedes Webzertifikat wird in öffentlichen Protokollen aufgeführt. Das Zertifikat deines Zuhauses gilt für `*.<id>.home.oldphonehomecam.com`. Es zeigt die zufällige ID, aber keine Adresse und keine Angaben zu dir.
 
 **Let's Encrypt.** Dein Zuhause verbindet sich direkt mit Let's Encrypt, ohne Umweg über mich, und sendet keine E-Mail-Adresse dorthin. Let's Encrypt sieht die öffentliche Internetadresse deines Zuhauses. Es gilt die eigene Datenschutzerklärung von Let's Encrypt: <https://letsencrypt.org/privacy/>.
+
+### Kostenloses Ansehen von unterwegs
+
+Wenn du einen Computer zu Hause mit einem kostenlosen Konto verbindest (`./install.sh link`), speichert mein Server deine E-Mail-Adresse, deine Anmeldedaten, dein monatliches Übertragungsvolumen sowie Namen, ID, Zeitzone, Hash des Verbindungsschlüssels, Kameraliste und Zustand deines Zuhauses (dieselben Konto- und Zuhause-Daten wie in Abschnitt 4). **Auf meinem Server werden keine Videos oder Bilder gespeichert:** Live-Video und auf deinem Computer gespeicherte Aufnahmen laufen nur während des Ansehens über meinen Server an deinen Browser durch.
 
 ## 4. Das Cloud-Abo
 

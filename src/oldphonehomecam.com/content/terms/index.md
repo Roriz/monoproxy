@@ -19,10 +19,11 @@ Old Phone Home Cam (oldphonehomecam.com) is made and run by one person: me, {{< 
 
 These terms cover my services:
 - **home names:** the free secure address my server gives each home;
+- **watching from outside (free):** linking one home computer to a free account to watch from away from home;
 - **the cloud plan:** the paid service on my server;
 - **the website** and the app download.
 
-Home names, the website and the app download are **the free services**.
+Home names, free watching from outside, the website and the app download are **the free services**.
 
 **The code is different.** The home computer software, the Android app, the camera page and the web app are open source under the **GNU Affero General Public License, version 3 (AGPL-3.0)**. For the code, only the AGPL applies. These terms add no conditions to it. As the AGPL says, the code comes with no warranty. If you run it yourself, your video stays on your computer, and keeping it safe is up to you.
 
@@ -37,6 +38,13 @@ My server answers name lookups for `home.oldphonehomecam.com`, so each home's pa
 - Your home gets its certificate from **Let's Encrypt** directly. In doing so it accepts the Let's Encrypt Subscriber Agreement, as Let's Encrypt's subscriber, on your behalf (<https://letsencrypt.org/repository/>). If you don't accept it, turn home names off.
 - Let's Encrypt limits how many certificates it issues, so a new home may have to wait.
 - Names point only to addresses inside a home network.
+
+### Watching from outside (free)
+
+You can link **one** home computer to a free account at `app.oldphonehomecam.com` (`./install.sh link`) to watch your cameras from away from home.
+- **Your video stays on your computer.** Nothing is stored on my server; live video and recordings pass through my server to your browser only while you watch.
+- **Limits:** one linked home per free account, up to **10 GB a month** of streaming traffic, and a per-stream live time limit (30 minutes by default).
+- It's free and comes **as it is**. I may change or limit it. If I plan to stop it, I'll give 60 days' notice on the website and on GitHub when I can. Without it, your home still works on your home Wi-Fi.
 
 ## 3. The cloud plan
 

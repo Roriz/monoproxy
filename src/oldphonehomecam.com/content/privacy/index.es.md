@@ -19,7 +19,7 @@ Esta es una traducción y, si difiere de la versión en inglés, se aplica la ve
 
 Una sola persona desarrolla y mantiene Old Phone Home Cam (oldphonehomecam.com): yo, {{< param "operatorName" >}}, en {{< param "country" >}}. Para cualquier asunto privado, escríbeme a **{{< param "contactEmail" >}}**.
 
-Esta política cubre mis servicios gratuitos (los nombres de casa, el sitio web y la descarga de la app), el plan en la nube y, en lo que respecta a los datos que me envían, la app para Android y la página de la cámara. No cubre el software cuando funciona en tu propia computadora. Nunca veo lo que guarda allí.
+Esta política cubre mis servicios gratuitos (los nombres de casa, ver desde fuera de forma gratuita, el sitio web y la descarga de la app), el plan en la nube y, en lo que respecta a los datos que me envían, la app para Android y la página de la cámara. No cubre el software cuando funciona en tu propia computadora. Nunca veo lo que guarda allí.
 
 ## 2. Tus datos y tus grabaciones
 
@@ -54,6 +54,10 @@ Lo que recibe mi servidor:
 **Registros públicos de certificados.** Todos los certificados web figuran en registros públicos. El certificado de tu casa es para `*.<id>.home.oldphonehomecam.com`. Muestra el ID aleatorio, pero ninguna dirección ni ningún dato sobre ti.
 
 **Let's Encrypt.** Tu casa se comunica directamente con Let's Encrypt, sin pasar por mí, y no le envía ninguna dirección de correo. Let's Encrypt ve la dirección pública de internet de tu casa. Se aplica su propia política de privacidad: <https://letsencrypt.org/privacy/>.
+
+### Ver desde fuera (gratuito)
+
+Si vinculas una computadora de casa a una cuenta gratuita (`./install.sh link`), mi servidor guarda tu correo electrónico, tus datos de inicio de sesión, tu consumo mensual de tráfico y el nombre, ID, zona horaria, hash de la clave de vínculo, lista de cámaras y estado de tu casa (los mismos datos de cuenta y casa descritos en la sección 4). **No se guardan videos ni fotos en mi servidor:** el video en vivo y las grabaciones guardadas en tu computadora solo pasan por mi servidor hacia tu navegador mientras los ves.
 
 ## 4. El plan en la nube
 

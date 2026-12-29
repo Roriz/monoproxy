@@ -18,7 +18,7 @@ Ceci est une traduction et, en cas de divergence, la version anglaise s’appliq
 
 Old Phone Home Cam (oldphonehomecam.com) est créé et géré par une seule personne : moi, {{< param "operatorName" >}}, au {{< param "country" >}}. Pour toute question confidentielle, écrivez-moi à **{{< param "contactEmail" >}}**.
 
-Cette politique couvre mes services gratuits (les noms de maison, le site et le téléchargement de l’application), le forfait cloud, ainsi que l’appli Android et la page de la caméra lorsqu’elles m’envoient des données. Elle ne couvre pas le logiciel une fois qu’il tourne sur votre ordinateur : je ne vois jamais ce qu’il y conserve.
+Cette politique couvre mes services gratuits (les noms de maison, l’accès gratuit depuis l’extérieur, le site et le téléchargement de l’application), le forfait cloud, ainsi que l’appli Android et la page de la caméra lorsqu’elles m’envoient des données. Elle ne couvre pas le logiciel une fois qu’il tourne sur votre ordinateur : je ne vois jamais ce qu’il y conserve.
 
 ## 2. Vos données et vos enregistrements
 
@@ -53,6 +53,10 @@ Ce que reçoit mon serveur :
 **Journaux publics des certificats.** Chaque certificat web figure dans des journaux publics. Le certificat de votre maison est établi pour `*.<id>.home.oldphonehomecam.com`. Il indique l’identifiant aléatoire, sans adresse ni information sur vous.
 
 **Let's Encrypt.** Votre maison communique directement avec Let's Encrypt, sans passer par moi, et ne lui envoie aucune adresse courriel. Let's Encrypt voit l’adresse Internet publique de votre maison. Sa propre politique de confidentialité s’applique : <https://letsencrypt.org/privacy/>.
+
+### Regarder de l’extérieur (gratuit)
+
+Si vous liez un ordinateur de maison à un compte gratuit (`./install.sh link`), mon serveur conserve votre adresse e-mail, vos données de connexion, votre volume de trafic mensuel, ainsi que le nom, l’identifiant, le fuseau horaire, l’empreinte de la clé de liaison, la liste des caméras et l’état de votre maison (les mêmes informations de compte et de maison que celles listées à la section 4). **Aucune vidéo ni image n’est stockée sur mon serveur :** la vidéo en direct et les enregistrements gardés sur votre ordinateur transitent par mon serveur vers votre navigateur uniquement pendant que vous regardez.
 
 ## 4. Le forfait cloud
 

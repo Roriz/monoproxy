@@ -19,7 +19,7 @@ Esta é uma tradução. Se houver divergência em relação à versão em inglê
 
 Sou a única pessoa que desenvolve e mantém o Old Phone Home Cam (oldphonehomecam.com): {{< param "operatorName" >}}, no Brasil. Meu contato para qualquer assunto privado é **{{< param "contactEmail" >}}**.
 
-Esta política se aplica aos meus serviços gratuitos (nomes de casa, site e download do app), ao plano na nuvem e ao app para Android e à página da câmera quando me enviam dados. Ela não se aplica ao programa quando roda no seu computador: nunca vejo o que ele guarda lá.
+Esta política se aplica aos meus serviços gratuitos (nomes de casa, acesso gratuito de fora de casa, site e download do app), ao plano na nuvem e ao app para Android e à página da câmera quando me enviam dados. Ela não se aplica ao programa quando roda no seu computador: nunca vejo o que ele guarda lá.
 
 ## 2. Seus dados e suas gravações
 
@@ -54,6 +54,10 @@ O que meu servidor recebe:
 **Registros públicos de certificados.** Todos os certificados da web constam de registros públicos. O certificado da sua casa é emitido para `*.<id>.home.oldphonehomecam.com`. Ele mostra o identificador aleatório, mas nenhum endereço e nada sobre você.
 
 **Let's Encrypt.** Sua casa se comunica diretamente com a Let's Encrypt, sem passar por mim, e não envia nenhum endereço de e-mail a ela. A Let's Encrypt vê o endereço público da sua casa na internet. Vale a política de privacidade da própria Let's Encrypt: <https://letsencrypt.org/privacy/>.
+
+### Assistir de fora (gratuito)
+
+Se você vincular um computador de casa a uma conta gratuita (`./install.sh link`), meu servidor guarda seu e-mail, dados de acesso, total mensal de tráfego e o nome, identificador, fuso horário, hash da chave de vínculo, lista de câmeras e estado da sua casa (os mesmos dados de conta e casa listados na seção 4). **Nenhum vídeo ou foto é guardado no meu servidor:** o vídeo ao vivo e as gravações mantidas no seu computador passam pelo meu servidor até o seu navegador apenas enquanto você assiste.
 
 ## 4. O plano na nuvem
 

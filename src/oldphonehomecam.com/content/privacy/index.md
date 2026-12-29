@@ -17,7 +17,7 @@ Last updated: {{< date "privacyDate" >}}
 
 Old Phone Home Cam (oldphonehomecam.com) is made and run by one person: me, {{< param "operatorName" >}}, in {{< param "country" >}}. My contact for anything private is **{{< param "contactEmail" >}}**.
 
-This policy covers my free services (home names, the website and the app download), the cloud plan, and the Android app and camera page where they send data to me. It doesn't cover the software once it runs on your own computer: what it keeps there, I never see.
+This policy covers my free services (home names, free watching from outside, the website and the app download), the cloud plan, and the Android app and camera page where they send data to me. It doesn't cover the software once it runs on your own computer: what it keeps there, I never see.
 
 ## 2. Your data and your footage
 
@@ -52,6 +52,10 @@ What my server gets:
 **Public certificate logs.** Every web certificate is listed in public logs. Your home's certificate is for `*.<id>.home.oldphonehomecam.com`. It shows the random id, but no address and nothing about you.
 
 **Let's Encrypt.** Your home talks to Let's Encrypt directly, not through me, and sends it no email address. Let's Encrypt sees your home's public internet address. Its own privacy policy applies: <https://letsencrypt.org/privacy/>.
+
+### Free watching from outside
+
+If you link one home computer to a free account (`./install.sh link`), my server keeps your email, login data, monthly traffic total, and your home's name, id, time zone, link-key hash, camera list and health (the same account and home details listed in section 4). **No video or pictures are stored on my server:** live video and recordings kept on your home computer pass through my server to your browser only while you watch.
 
 ## 4. The cloud plan
 

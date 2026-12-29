@@ -20,10 +20,11 @@ Hinter Old Phone Home Cam (oldphonehomecam.com) steht eine Person: Ich, {{< para
 
 Diese Bedingungen gelten für meine Dienste:
 - **Zuhause-Namen:** die kostenlose sichere Adresse, die mein Server jedem Zuhause gibt.
+- **Von unterwegs ansehen (kostenlos):** einen Computer zu Hause mit einem kostenlosen Konto verbinden, um von unterwegs zuzusehen.
 - **Das Cloud-Abo:** der kostenpflichtige Dienst auf meinem Server.
 - **Die Website** und der App-Download.
 
-Zuhause-Namen, die Website und der App-Download sind **die kostenlosen Dienste**.
+Zuhause-Namen, das kostenlose Ansehen von unterwegs, die Website und der App-Download sind **die kostenlosen Dienste**.
 
 **Für den Code gelten andere Regeln.** Die Software für den Computer zu Hause, die Android-App, die Kameraseite und die Web-App stehen unter der Open-Source-Lizenz **GNU Affero General Public License, Version 3 (AGPL-3.0)**. Für den Code gilt nur die AGPL. Diese Nutzungsbedingungen stellen keine zusätzlichen Anforderungen an den Code. Wie in der AGPL beschrieben, wird der Code ohne Gewährleistung bereitgestellt. Wenn du ihn selbst ausführst, bleiben deine Videos auf deinem Computer, und du bist dafür zuständig, sie zu schützen.
 
@@ -39,6 +40,14 @@ Mein Server beantwortet Namensabfragen für `home.oldphonehomecam.com`, damit di
 - Dein Zuhause erhält sein Zertifikat direkt von **Let's Encrypt**. Dabei akzeptiert es in deinem Namen als Teilnehmer von Let's Encrypt dessen Teilnehmervereinbarung (<https://letsencrypt.org/repository/>). Wenn du die Vereinbarung nicht akzeptierst, schalte Zuhause-Namen aus.
 - Let's Encrypt begrenzt die Zahl der Zertifikate, die es ausstellt. Ein neues Zuhause muss deshalb eventuell warten.
 - Die Namen verweisen nur auf Adressen innerhalb eines Heimnetzes.
+
+### Von unterwegs ansehen (kostenlos)
+
+Du kannst **einen** Computer zu Hause mit einem kostenlosen Konto unter `app.oldphonehomecam.com` verbinden (`./install.sh link`), um deine Kameras von unterwegs anzusehen.
+
+- **Deine Videos bleiben auf deinem Computer.** Auf meinem Server wird nichts gespeichert; Live-Video und Aufnahmen laufen nur während des Ansehens über meinen Server an deinen Browser durch.
+- **Grenzen:** ein verbundenes Zuhause pro kostenlosem Konto, bis zu **10 GB im Monat** Übertragungsvolumen und ein Zeitlimit pro Live-Stream (standardmäßig 30 Minuten).
+- Der Dienst ist kostenlos und wird **wie besehen** bereitgestellt. Ich kann ihn ändern oder einschränken. Wenn ich vorhabe, ihn einzustellen, kündige ich das nach Möglichkeit 60 Tage vorher auf der Website und auf GitHub an. Ohne ihn funktioniert dein Zuhause in deinem Heim-WLAN weiterhin.
 
 ## 3. Das Cloud-Abo
 

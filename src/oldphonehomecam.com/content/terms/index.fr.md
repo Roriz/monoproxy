@@ -20,10 +20,11 @@ Old Phone Home Cam (oldphonehomecam.com) est créé et géré par une seule pers
 
 Ces conditions couvrent mes services :
 - **les noms de maison** : l’adresse sécurisée gratuite que mon serveur donne à chaque maison ;
+- **regarder de l’extérieur (gratuit)** : lier un ordinateur de maison à un compte gratuit pour regarder vos caméras hors de chez vous ;
 - **le forfait cloud** : le service payant sur mon serveur ;
 - **le site** et le téléchargement de l’application.
 
-Les noms de maison, le site et le téléchargement de l’application sont **les services gratuits**.
+Les noms de maison, l’accès gratuit depuis l’extérieur, le site et le téléchargement de l’application sont **les services gratuits**.
 
 **Le code est soumis à des règles distinctes.** Le logiciel de l’ordinateur de la maison, l’appli Android, la page de la caméra et l’application web sont open source sous licence **GNU Affero General Public License, version 3 (AGPL-3.0)**. Seule l’AGPL s’applique au code. Les présentes conditions n’ajoutent rien aux exigences de l’AGPL. Comme le prévoit l’AGPL, le code est fourni sans garantie. Si vous faites tourner le logiciel vous-même, vos vidéos restent sur votre ordinateur et il vous appartient de les protéger.
 
@@ -38,6 +39,13 @@ Mon serveur répond aux requêtes sur les noms sous `home.oldphonehomecam.com`, 
 - Votre maison obtient son certificat directement auprès de **Let's Encrypt**. Ce faisant, elle accepte en votre nom le contrat d’abonnement de Let's Encrypt, en tant qu’abonnée à Let's Encrypt (<https://letsencrypt.org/repository/>). Si vous ne l’acceptez pas, désactivez les noms de maison.
 - Let's Encrypt limite le nombre de certificats qu’il délivre. Une nouvelle maison peut donc devoir attendre.
 - Les noms pointent uniquement vers des adresses à l’intérieur d’un réseau domestique.
+
+### Regarder de l’extérieur (gratuit)
+
+Vous pouvez lier **un** ordinateur de maison à un compte gratuit sur `app.oldphonehomecam.com` (`./install.sh link`) pour regarder vos caméras hors de chez vous.
+- **Vos vidéos restent sur votre ordinateur.** Rien n’est stocké sur mon serveur ; la vidéo en direct et les enregistrements transitent seulement par mon serveur vers votre navigateur pendant que vous regardez.
+- **Limites :** une maison liée par compte gratuit, jusqu’à **10 Go par mois** de trafic de diffusion et une durée maximale par flux en direct (30 minutes par défaut).
+- Le service est gratuit et fourni **tel quel**. Je peux le modifier ou le limiter. Si je prévois d’y mettre fin, je le signalerai 60 jours à l’avance sur le site et sur GitHub quand je le pourrai. Sans ce service, votre maison continue de fonctionner sur votre Wi-Fi domestique.
 
 ## 3. Le forfait cloud
 

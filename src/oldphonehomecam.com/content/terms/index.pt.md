@@ -21,10 +21,11 @@ Sou a única pessoa que desenvolve e mantém o Old Phone Home Cam (oldphonehomec
 
 Estes termos se aplicam aos meus serviços:
 - **nomes de casa:** o endereço seguro que meu servidor fornece de graça para cada casa;
+- **assistir de fora (gratuito):** vincular um computador de casa a uma conta gratuita para ver suas câmeras fora de casa;
 - **plano na nuvem:** o serviço pago no meu servidor;
 - **site** e download do app.
 
-Os nomes de casa, o site e o download do app são **os serviços gratuitos**.
+Os nomes de casa, o acesso gratuito de fora de casa, o site e o download do app são **os serviços gratuitos**.
 
 **O código segue outras regras.** O programa do computador de casa, o app para Android, a página da câmera e o app no navegador são de código aberto sob a **GNU Affero General Public License, versão 3 (AGPL-3.0)**. Ao código, só se aplica a AGPL. Estes termos não acrescentam condições à licença. Como diz a AGPL, o código é fornecido sem garantia. Se você rodar o programa por conta própria, seus vídeos ficam no seu computador, e mantê-los em segurança é responsabilidade sua.
 
@@ -39,6 +40,13 @@ Meu servidor responde a consultas de nomes de `home.oldphonehomecam.com`. Assim,
 - Sua casa recebe o certificado diretamente da **Let's Encrypt**. Ao fazer isso, sua casa, como assinante da Let's Encrypt, aceita em seu nome o Contrato de Assinante da Let's Encrypt (<https://letsencrypt.org/repository/>). Se você não aceitar o contrato, desative os nomes de casa.
 - A Let's Encrypt limita a quantidade de certificados que emite, então uma casa nova pode ter que esperar.
 - Os nomes apontam apenas para endereços dentro de uma rede doméstica.
+
+### Assistir de fora (gratuito)
+
+Você pode vincular **um** computador de casa a uma conta gratuita em `app.oldphonehomecam.com` (`./install.sh link`) para assistir às suas câmeras fora de casa.
+- **Seus vídeos ficam no seu computador.** Nada é guardado no meu servidor; o vídeo ao vivo e as gravações só passam pelo meu servidor até o seu navegador enquanto você assiste.
+- **Limites:** uma casa vinculada por conta gratuita, até **10 GB por mês** de tráfego de transmissão e um limite de tempo por transmissão ao vivo (30 minutos por padrão).
+- O serviço é gratuito e fornecido **no estado em que se encontra**. Posso alterá-lo ou limitá-lo. Se eu planejar encerrá-lo, avisarei no site e no GitHub com 60 dias de antecedência, quando for possível. Sem ele, sua casa continua funcionando normalmente no Wi-Fi de casa.
 
 ## 3. O plano na nuvem
 
