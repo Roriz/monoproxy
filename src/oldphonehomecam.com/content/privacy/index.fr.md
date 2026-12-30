@@ -107,7 +107,7 @@ Stripe encaisse les paiements sur sa propre page. Je ne vois ni ne conserve jama
 
 - Je ne vends ni ne partage vos données à des fins publicitaires et je n’affiche pas de publicité.
 - Je n’utilise pas vos vidéos ni vos images pour entraîner une IA.
-- Je ne regarde pas vos enregistrements. Ils sont stockés sans chiffrement, donc je *peux* les consulter. Je les ouvre seulement à votre demande (par exemple pour résoudre un problème), si la loi l’exige ou pour faire cesser une violation manifeste des Conditions d’utilisation qui m’a été signalée. Je ne regarde que ce qui est nécessaire et je vous en informe, sauf si la loi me l’interdit.
+- Je ne regarde pas vos enregistrements. Ils sont stockés sur un serveur que j’exploite, donc je *peux* les consulter. Je les ouvre seulement à votre demande (par exemple pour résoudre un problème), si la loi l’exige ou pour faire cesser une violation manifeste des Conditions d’utilisation qui m’a été signalée. Je ne regarde que ce qui est nécessaire et je vous en informe, sauf si la loi me l’interdit.
 - Je ne prends aucune décision automatisée à votre sujet qui produise des effets juridiques ou vous affecte de façon significative de manière comparable.
 
 ## 8. Pourquoi j’utilise vos données
@@ -188,7 +188,6 @@ Vous devez avoir 18 ans pour avoir un compte cloud, et l’appli Android est des
 - Les mots de passe, les clés de session, les clés d’association et les secrets des noms de maison sont uniquement stockés sous forme d’empreintes non réversibles. Le mot de passe temporaire dans votre courriel de bienvenue ne fonctionne qu’une fois, jusqu’à ce que vous choisissiez le vôtre.
 - La connexion en deux étapes est disponible. Les tentatives répétées avec un mot de passe incorrect sont ralenties, puis bloquées.
 - Je suis le seul à pouvoir me connecter au serveur.
-- Sur mon serveur, les vidéos sont stockées sous forme de fichiers non chiffrés, et le disque du serveur n’est pas chiffré non plus.
 - Sur le Wi-Fi de votre maison, toute personne connectée au réseau peut regarder vos caméras sans ouvrir de session.
 
 Si une violation met vos données en danger, je vous en informerai et j’en informerai les autorités comme l’exige la loi.

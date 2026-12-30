@@ -1,0 +1,207 @@
+{{ define "main" }}
+{{- $p := .Site.Params -}}
+{{- /* Prefilled email. urlquery writes spaces as "+", which mail apps show as is, so they become %20. */ -}}
+{{- $subject := replace (T "ent_mail_subject" | urlquery) "+" "%20" -}}
+{{- $body := replace (replace (T "ent_mail_body") "\n" "\r\n" | urlquery) "+" "%20" -}}
+{{- $mailto := printf "mailto:%s?subject=%s&body=%s" $p.contactEmail $subject $body -}}
+<div class="uth-page">
+  <div class="ent-hero">
+    <header>
+      <h1>{{ .Params.heading | default .Title }}</h1>
+      <p class="uth-lead">{{ T "ent_lead" }}</p>
+      <div class="uth-cta-row">
+        <a class="uth-btn-primary" href="{{ $mailto | safeURL }}">{{ T "ent_cta" }}</a>
+        <a class="uth-btn-secondary" href="#what">{{ T "ent_cta_what" }}</a>
+      </div>
+      {{ partial "enterprise-email.html" . }}
+      <p class="ent-works small">{{ T "ent_works_with" }} {{ T "ent_base" }}</p>
+    </header>
+
+    <figure class="ent-example">
+      <div class="ent-example-head">
+        <strong>{{ T "ent_ex_title" }}</strong>
+        <span class="ent-example-tag">{{ T "ent_ex_tag" }}</span>
+      </div>
+      <ol class="ent-timeline">
+        {{- range slice
+          (dict "time" "09:14:02" "what" "ent_ex_1" "cam" "ent_ex_cam_bench" "state" "done")
+          (dict "time" "09:14:31" "what" "ent_ex_2" "cam" "ent_ex_cam_bench" "state" "missed")
+          (dict "time" "09:14:35" "what" "ent_ex_3" "cam" "" "state" "alert")
+          (dict "time" "09:15:20" "what" "ent_ex_4" "cam" "ent_ex_cam_bench" "state" "done")
+          (dict "time" "09:16:11" "what" "ent_ex_5" "cam" "ent_ex_cam_belt" "state" "followed")
+          (dict "time" "09:21:40" "what" "ent_ex_6" "cam" "ent_ex_cam_dock" "state" "done") }}
+        <li class="ent-event is-{{ .state }}">
+          <span class="ent-event-time nums">{{ .time }}</span>
+          <span class="ent-event-what">{{ T .what }}{{ with .cam }}<span class="ent-event-cam">{{ T . }}</span>{{ end }}</span>
+          <span class="ent-event-state">{{ T (printf "ent_ex_%s" .state) }}</span>
+        </li>
+        {{- end }}
+      </ol>
+      <figcaption class="small muted">{{ T "ent_ex_caption" }}</figcaption>
+    </figure>
+  </div>
+
+  <section class="uth-section ent-section" id="what" aria-labelledby="ent-what-title">
+    <h2 class="uth-section-title" id="ent-what-title">{{ T "ent_what_title" }}</h2>
+    <p class="uth-section-lead">{{ T "ent_what_lead" }}</p>
+    <p class="ent-ask-label">{{ T "ent_ask_label" }}</p>
+    <ul class="ent-asks">
+      {{- range slice 1 2 3 4 }}
+      <li>{{ T (printf "ent_ask_%d" .) }}</li>
+      {{- end }}
+    </ul>
+    <div class="uth-card ent-main-offer">
+      <div>
+        <h3>{{ T "ent_ai_title" }}</h3>
+        <ul class="ent-list">
+          {{- range slice 1 2 3 }}
+          <li>{{ T (printf "ent_ai_%d" .) | safeHTML }}</li>
+          {{- end }}
+        </ul>
+      </div>
+      <div>
+        <h3>{{ T "ent_get_title" }}</h3>
+        <ul class="ent-list">
+          {{- range slice 1 2 3 4 }}
+          <li>{{ T (printf "ent_get_%d" .) | safeHTML }}</li>
+          {{- end }}
+        </ul>
+      </div>
+    </div>
+    <div class="ent-aside">
+      <h3>{{ T "ent_scale_title" }}</h3>
+      <p>{{ T "ent_scale_body" }} <a href="mailto:{{ $p.contactEmail }}?subject={{ replace (T "ent_scale_subject" | urlquery) "+" "%20" | safeURL }}">{{ T "ent_scale_cta" }}</a></p>
+    </div>
+  </section>
+
+  <section class="uth-section ent-section" id="today" aria-labelledby="ent-today-title">
+    <h2 class="uth-section-title" id="ent-today-title">{{ T "ent_today_title" }}</h2>
+    <p class="uth-section-lead">{{ T "ent_today_lead" }}</p>
+    <div class="uth-cards">
+      {{- range slice "now" "build" }}
+      {{- $col := . }}
+      <div class="uth-card">
+        <h3>{{ T (printf "ent_today_%s" $col) }}</h3>
+        <ul class="ent-list ent-list-{{ $col }}">
+          {{- range slice 1 2 3 4 5 }}
+          <li>{{ T (printf "ent_today_%s_%d" $col .) }}</li>
+          {{- end }}
+        </ul>
+        {{- if eq $col "now" }}
+        <p class="small"><a href="{{ $p.repoUrl }}" rel="noopener">{{ T "ent_today_code" }}</a> · <a href="{{ "/under-the-hood/" | relLangURL }}">{{ T "ent_today_link" }}</a></p>
+        {{- end }}
+      </div>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="uth-section ent-section" id="how" aria-labelledby="ent-how-title">
+    <h2 class="uth-section-title" id="ent-how-title">{{ T "ent_how_title" }}</h2>
+    <p class="uth-section-lead">{{ T "ent_how_lead" }}</p>
+    <ol class="uth-pipeline">
+      {{- range $n := slice 1 2 3 4 }}
+      <li class="uth-stage">
+        <span class="uth-stage-num nums" aria-hidden="true">{{ $n }}</span>
+        <strong>{{ T (printf "ent_how%d" $n) }}</strong>
+        <span class="uth-stage-meta">{{ T (printf "ent_how%d_body" $n) }}</span>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+
+  <section class="uth-section ent-section" id="pilot" aria-labelledby="ent-pilot-title">
+    <h2 class="uth-section-title" id="ent-pilot-title">{{ T "ent_pilot_title" }}</h2>
+    <p class="uth-section-lead">{{ T "ent_pilot_lead" }}</p>
+    <dl class="ent-terms">
+      {{- range slice 1 2 3 4 5 }}
+      <div>
+        <dt>{{ T (printf "ent_pilot_%d_t" .) }}</dt>
+        <dd>{{ T (printf "ent_pilot_%d" .) }}</dd>
+      </div>
+      {{- end }}
+    </dl>
+    <div class="ent-people">
+      <h3>{{ T "ent_who_title" }}</h3>
+      <p>{{ T "ent_who_body" }}</p>
+    </div>
+    <p class="ent-next">{{ T "ent_pilot_next" }}</p>
+    <div class="uth-cta-row">
+      <a class="uth-btn-primary" href="{{ $mailto | safeURL }}">{{ T "ent_cta" }}</a>
+    </div>
+  </section>
+
+  <section class="uth-section ent-section" id="where" aria-labelledby="ent-where-title">
+    <h2 class="uth-section-title" id="ent-where-title">{{ T "ent_where_title" }}</h2>
+    <p class="uth-section-lead">{{ T "ent_where_lead" }}</p>
+    <div class="uth-table-wrap ent-where">
+      <table class="uth-table">
+        <thead>
+          <tr>
+            <th scope="col">{{ T "ent_where_question" }}</th>
+            <th scope="col">{{ T "ent_where_site" }}</th>
+            <th scope="col">{{ T "ent_where_hosted" }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">{{ T "ent_where_video" }}</th>
+            <td data-label="{{ T "ent_where_site" }}">{{ T "ent_where_video_site" }}</td>
+            <td data-label="{{ T "ent_where_hosted" }}">{{ T "ent_where_video_hosted" }}</td>
+          </tr>
+          <tr>
+            <th scope="row">{{ T "ent_where_ai" }}</th>
+            <td data-label="{{ T "ent_where_site" }}">{{ T "ent_where_ai_site" }}</td>
+            <td data-label="{{ T "ent_where_hosted" }}">{{ T "ent_where_ai_hosted" }}</td>
+          </tr>
+          <tr>
+            <th scope="row">{{ T "ent_where_out" }}</th>
+            <td data-label="{{ T "ent_where_site" }}">{{ T "ent_where_no" }}</td>
+            <td data-label="{{ T "ent_where_hosted" }}">{{ T "ent_where_no" }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="ent-people">
+      <h3>{{ T "ent_people_title" }}</h3>
+      <p>{{ T "ent_people_body" }}</p>
+    </div>
+  </section>
+
+  <section class="uth-section ent-section" id="questions" aria-labelledby="ent-faq-title">
+    <h2 class="uth-section-title" id="ent-faq-title">{{ T "ent_faq_title" }}</h2>
+    <div class="ent-faq">
+      {{- range slice 1 2 3 4 5 6 }}
+      <article>
+        <h3>{{ T (printf "ent_faq_%d_q" .) }}</h3>
+        <p>{{ T (printf "ent_faq_%d_a" .) }}</p>
+      </article>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="uth-section ent-contact" id="contact" aria-labelledby="ent-contact-title">
+    <h2 class="uth-section-title" id="ent-contact-title">{{ T "ent_contact_title" }}</h2>
+    <p>{{ T "ent_contact_body" }}</p>
+    <div class="uth-cta-row">
+      <a class="uth-btn-primary" href="{{ $mailto | safeURL }}">{{ T "ent_cta" }}</a>
+    </div>
+    {{ partial "enterprise-email.html" . }}
+    <p class="ent-company small muted">{{ T "ent_contact_company" (dict "operator" $p.operatorName) }}</p>
+  </section>
+</div>
+
+<script>
+(function () {
+  var copied = {{ T "js_copied" | jsonify | safeJS }};
+  document.querySelectorAll('[data-copy-email]').forEach(function (btn) {
+    if (!navigator.clipboard) return;
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      navigator.clipboard.writeText(btn.dataset.copyEmail).then(function () {
+        btn.nextElementSibling.textContent = copied;
+      });
+    });
+  });
+})();
+</script>
+{{ end }}

@@ -30,14 +30,16 @@
   <meta property="og:description" content="{{ $pageDesc }}">
   <meta property="og:type" content="{{ cond .IsHome "website" "article" }}">
   <meta property="og:url" content="{{ .Permalink }}">
-  <meta property="og:image" content="{{ "images/og-image.jpg" | absURL }}">
+  {{- $isEnterprise := eq .Type "enterprise" }}
+  {{- $ogImage := cond $isEnterprise "images/og-enterprise.jpg" "images/og-image.jpg" | absURL }}
+  <meta property="og:image" content="{{ $ogImage }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="{{ T "site_og_image_alt" }}">
+  <meta property="og:image:alt" content="{{ T (cond $isEnterprise "ent_og_alt" "site_og_image_alt") }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ $pageTitle }}">
   <meta name="twitter:description" content="{{ $pageDesc }}">
-  <meta name="twitter:image" content="{{ "images/og-image.jpg" | absURL }}">
+  <meta name="twitter:image" content="{{ $ogImage }}">
   {{- $cssHash := substr (readFile "static/style.css" | md5) 0 8 }}
   <link rel="stylesheet" href="/style.css?v={{ $cssHash }}">
   {{- /* Visit counting with Umami on our own server, from this site's address (Caddy: /stats/):
@@ -70,14 +72,21 @@
           <circle cx="10" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
           <circle cx="10" cy="10" r="1.5" fill="currentColor"/>
         </svg>
-        <span>{{ $siteName }}</span>
+        <span>{{ $siteName }}{{ if $isEnterprise }} <span class="brand-part">{{ T "nav_enterprise" }}</span>{{ end }}</span>
       </a>
       <nav class="nav" aria-label="{{ T "nav_main" }}">
+        {{- if $isEnterprise }}
+        <a href="#what">{{ T "ent_nav_what" }}</a>
+        <a href="#pilot">{{ T "ent_nav_pilot" }}</a>
+        <a href="#questions">{{ T "ent_nav_faq" }}</a>
+        <a href="#contact">{{ T "ent_nav_email" }}</a>
+        {{- else }}
         <a href="{{ .Site.Home.RelPermalink }}#how-it-works">{{ T "how_title" }}</a>
         <a href="{{ "/under-the-hood/" | relLangURL }}">{{ T "nav_under_the_hood" }}</a>
         <a href="{{ "/install/" | relLangURL }}">{{ T "nav_install" }}</a>
         <a href="{{ .Site.Home.RelPermalink }}#cloud">{{ T "cloud_name" }}</a>
         <a href="{{ .Site.Home.RelPermalink }}#questions">{{ T "faq_title" }}</a>
+        {{- end }}
       </nav>
     </div>
   </header>
@@ -96,19 +105,27 @@
       <span class="footer-sep" aria-hidden="true">·</span>
       <a href="{{ $p.repoUrl }}" rel="noopener">{{ T "footer_code" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
+      {{- if not $isEnterprise }}
       <a href="{{ "/install/" | relLangURL }}">{{ T "nav_install" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
       <a href="{{ "/under-the-hood/" | relLangURL }}">{{ T "nav_under_the_hood" }}</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="{{ "/enterprise/" | relLangURL }}">{{ T "nav_enterprise" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
       <a href="{{ $p.issuesUrl }}" rel="noopener">{{ T "footer_help" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
       <a href="{{ $portalHref }}"{{ if ne $p.stripePortalUrl "" }} rel="noopener"{{ end }}>{{ T "footer_billing" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
+      {{- end }}
       <a href="{{ "/privacy/" | relLangURL }}">{{ T "footer_privacy" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
       <a href="{{ "/terms/" | relLangURL }}">{{ T "footer_terms" }}</a>
       <span class="footer-sep" aria-hidden="true">·</span>
+      {{- if $isEnterprise }}
+      <a href="mailto:{{ $contact }}">{{ $contact }}</a>
+      {{- else }}
       <span>{{ T "footer_contact" (dict "hasRealEmail" $hasRealEmail "contact" ($contact | htmlEscape)) | safeHTML }}</span>
+      {{- end }}
       <nav class="footer-languages" aria-label="{{ T "footer_language_menu" }}">
         {{- $current := .Language.Lang }}
         {{- range .Site.Sites }}

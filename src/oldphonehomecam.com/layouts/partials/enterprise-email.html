@@ -1,0 +1,6 @@
+{{- /* The address in plain sight, for computers where a mailto link opens nothing. */ -}}
+{{- $email := .Site.Params.contactEmail -}}
+<p class="ent-email small">{{ T "ent_or_write" }} <span class="ent-address"><strong>{{ $email }}</strong>
+  <button type="button" class="ent-copy" data-copy-email="{{ $email }}" hidden>{{ T "install_copy" }}</button></span>
+  <span role="status" aria-live="polite"></span>
+  <span class="ent-reply">{{ T "ent_reply_short" }}</span></p>

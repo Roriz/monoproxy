@@ -108,7 +108,7 @@ A Stripe recebe os pagamentos na própria página. Nunca vejo nem guardo o núme
 
 - Não vendo nem compartilho seus dados para publicidade e não mostro anúncios.
 - Não uso seus vídeos nem suas fotos para treinar IA.
-- Não vejo suas gravações. Elas são guardadas sem criptografia, então eu *posso* vê-las. Só abro as gravações se você pedir (por exemplo, para resolver um problema), se a lei exigir ou para interromper uma violação clara dos Termos que tenha sido denunciada. Só vejo o que for necessário e aviso você, a menos que a lei proíba.
+- Não vejo suas gravações. Elas são guardadas em um servidor que eu opero, então eu *posso* vê-las. Só abro as gravações se você pedir (por exemplo, para resolver um problema), se a lei exigir ou para interromper uma violação clara dos Termos que tenha sido denunciada. Só vejo o que for necessário e aviso você, a menos que a lei proíba.
 - Não tomo decisões automatizadas sobre você que tenham efeitos jurídicos ou efeitos de importância semelhante para você.
 
 ## 8. Por que uso seus dados
@@ -189,7 +189,6 @@ Você precisa ter pelo menos 18 anos para ter uma conta na nuvem, e o app para A
 - Senhas, chaves de sessão, chaves de vínculo e segredos dos nomes de casa são guardados apenas como hashes unidirecionais. A senha temporária no e-mail de boas-vindas só funciona uma vez, até você escolher sua própria senha.
 - O login em duas etapas está disponível. Tentativas repetidas com senhas erradas ficam mais lentas e depois são bloqueadas.
 - Só eu posso entrar no servidor.
-- Os vídeos no meu servidor são guardados como arquivos sem criptografia, e o disco do servidor também não é criptografado.
 - No Wi-Fi de casa, qualquer pessoa conectada pode ver suas câmeras sem fazer login.
 
 Se um incidente de segurança colocar seus dados em risco, vou avisar você e as autoridades conforme a lei exige.

@@ -106,7 +106,7 @@ Stripe takes payments on its own page. I never see or store your card number. St
 
 - I don't sell or share your data for advertising, and I don't show ads.
 - I don't use your video or pictures to train AI.
-- I don't look at your footage. It's stored unencrypted, so I *can*. I open it only if you ask me to (for example, to fix a problem), if the law requires it, or to stop a reported, clear breach of the Terms. I look only at what's needed, and I tell you unless the law forbids it.
+- I don't look at your footage. It's stored on a server I run, so I *can*. I open it only if you ask me to (for example, to fix a problem), if the law requires it, or to stop a reported, clear breach of the Terms. I look only at what's needed, and I tell you unless the law forbids it.
 - I make no automated decisions about you that have legal or similarly significant effects on you.
 
 ## 8. Why I use your data
@@ -187,7 +187,6 @@ You must be 18 to have a cloud account, and the Android app is for people aged 1
 - Passwords, session keys, link keys and home-name secrets are stored only as one-way hashes. The temporary password in your welcome email works only once, until you choose your own.
 - Two-step login is available. Repeated wrong passwords are slowed down, then blocked.
 - Only I can log in to the server.
-- Video on my server is stored as plain files, and the server's disk isn't encrypted either.
 - On your home Wi-Fi, anyone connected can watch your cameras without a login.
 
 If a breach puts your data at risk, I'll tell you and the authorities as the law requires.

@@ -107,7 +107,7 @@ Stripe nimmt Zahlungen auf seiner eigenen Seite entgegen. Ich sehe und speichere
 
 - Ich verkaufe oder teile deine Daten nicht für Werbezwecke und zeige keine Werbung.
 - Ich trainiere keine KI mit deinen Videos oder Bildern.
-- Ich sehe mir deine Aufnahmen nicht an. Sie sind unverschlüsselt gespeichert. Ich *kann* sie also ansehen. Ich öffne sie nur, wenn du mich darum bittest (zum Beispiel, um ein Problem zu beheben), wenn das Gesetz es verlangt oder um einen gemeldeten, eindeutigen Verstoß gegen die Nutzungsbedingungen zu unterbinden. Ich sehe nur das Nötige an und sage dir Bescheid, sofern das Gesetz es mir nicht verbietet.
+- Ich sehe mir deine Aufnahmen nicht an. Sie sind auf einem Server gespeichert, den ich betreibe. Ich *kann* sie also ansehen. Ich öffne sie nur, wenn du mich darum bittest (zum Beispiel, um ein Problem zu beheben), wenn das Gesetz es verlangt oder um einen gemeldeten, eindeutigen Verstoß gegen die Nutzungsbedingungen zu unterbinden. Ich sehe nur das Nötige an und sage dir Bescheid, sofern das Gesetz es mir nicht verbietet.
 - Ich treffe keine automatisierten Entscheidungen über dich, die dir gegenüber rechtliche oder ähnlich erhebliche Auswirkungen haben.
 
 ## 8. Warum ich deine Daten verwende
@@ -188,7 +188,6 @@ Für ein Cloud-Konto musst du mindestens 18 Jahre alt sein. Die Android-App ist 
 - Passwörter, Sitzungsschlüssel, Verknüpfungsschlüssel und Geheimwerte für Zuhause-Namen werden nur als Einweg-Hashes gespeichert. Das vorläufige Passwort in deiner Willkommens-E-Mail funktioniert nur einmal, bis du ein eigenes festlegst.
 - Die Anmeldung in zwei Schritten ist möglich. Wiederholte Anmeldeversuche mit falschen Passwörtern werden zuerst verlangsamt, dann gesperrt.
 - Nur ich kann mich auf dem Server anmelden.
-- Videos liegen als unverschlüsselte Dateien auf meinem Server. Auch die Festplatte des Servers ist nicht verschlüsselt.
 - Jeder in deinem WLAN zu Hause kann ohne Anmeldung über deine Kameras zuschauen.
 
 Wenn eine Datenschutzverletzung deine Daten gefährdet, informiere ich dich und die Behörden, wie es das Gesetz verlangt.
