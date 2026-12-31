@@ -8,7 +8,8 @@
       "namespace": "android_app",
       "package_name": "com.oldphonehomecam.app",
       "sha256_cert_fingerprints": [
-        "80:BB:0A:0C:5A:8C:EE:57:43:EC:D0:88:4D:8F:BC:67:0C:62:99:82:3E:D8:70:3A:6C:E5:97:B3:E6:FD:56:E0"
+        "80:BB:0A:0C:5A:8C:EE:57:43:EC:D0:88:4D:8F:BC:67:0C:62:99:82:3E:D8:70:3A:6C:E5:97:B3:E6:FD:56:E0",
+        "E1:98:D6:CF:90:03:B8:E9:1E:EF:68:28:77:91:24:C6:BF:FB:4A:B2:E1:3D:81:A0:60:5A:C6:C7:C9:99:0A:6C"
       ]
     }
   }
