@@ -107,7 +107,7 @@
 {{- end }}
 
 {{- $pageType := "WebPage" }}
-{{- if or (eq .Type "under-the-hood") (and (eq .Section "install") .IsPage) }}
+{{- if or (eq .Type "under-the-hood") (and (eq .Section "install") .IsPage) (eq .Type "mcp") }}
   {{- $pageType = "TechArticle" }}
 {{- else if and (or (eq .Section "vs") (eq .Section "guides")) .IsPage }}
   {{- $pageType = "Article" }}
@@ -175,7 +175,7 @@
   {{- end }}
   {{- $page = merge $page (dict "breadcrumb" (dict "@type" "BreadcrumbList" "itemListElement" $crumbs)) }}
 
-  {{- if eq .Type "under-the-hood" }}
+  {{- if or (eq .Type "under-the-hood") (eq .Type "mcp") }}
     {{- $page = merge $page (dict "about" $appRef "headline" (.Params.heading | default .Title)) }}
   {{- end }}
 

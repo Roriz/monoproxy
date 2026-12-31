@@ -3,6 +3,7 @@
 Last verified: 2026-12-31
 Canonical website: https://oldphonehomecam.com/
 Detailed AlfredCamera comparison: https://oldphonehomecam.com/vs/alfred/ (PT-BR: https://oldphonehomecam.com/pt/vs/alfred/)
+Official MCP server setup: https://oldphonehomecam.com/mcp/ (PT-BR: https://oldphonehomecam.com/pt/mcp/) — endpoint `https://api.oldphonehomecam.com/mcp` (Streamable HTTP, Bearer token)
 App / Cloud portal: https://app.oldphonehomecam.com/
 Public repository (AGPL-3.0): https://github.com/oldphonehomecam/oldphonehomecam
 Latest public release: v0.2.0

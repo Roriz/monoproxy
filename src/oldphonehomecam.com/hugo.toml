@@ -85,7 +85,7 @@ enableGitInfo = true
   source = 'content'
   target = 'content'
   lang = 'pt'
-  includeFiles = ['enterprise/**', 'guides/**', 'install/**', 'join/**', 'privacy/**', 'terms/**', 'under-the-hood/**', 'vs/**']
+  includeFiles = ['enterprise/**', 'guides/**', 'install/**', 'join/**', 'mcp/**', 'privacy/**', 'terms/**', 'under-the-hood/**', 'vs/**']
 
 [[module.mounts]]
   source = 'content'
