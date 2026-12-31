@@ -95,7 +95,7 @@ Stripe encaisse les paiements sur sa propre page. Je ne vois ni ne conserve jama
 
 **Le site** ne dépose aucun témoin de connexion (cookie) et n’utilise ni publicité ni traceur. Le serveur web ne tient aucun journal d’accès. Il compte les visites avec Umami, qui tourne sur mon propre serveur : aucune société de mesure d’audience ne les reçoit. Pour chaque page, il enregistre l’adresse et le titre, la page d’où vous venez, votre navigateur, système, type d’appareil, taille d’écran et langue, ainsi que le pays, la région et la ville déduits de votre adresse internet. Votre adresse n’est pas conservée : elle est combinée avec votre navigateur en un code de visiteur qui change chaque mois. Si votre navigateur envoie Global Privacy Control ou Do Not Track, rien n’est compté.
 
-**L’application web du cloud** dépose un seul cookie, `__Host-hc_session`, pour garder votre session ouverte pendant 30 jours. Pour s’ouvrir plus vite, elle garde aussi ce que vous avez vu en dernier dans l’espace de stockage du navigateur sur votre appareil : l’adresse courriel et le forfait de votre compte, les noms et réglages de vos maisons et caméras, ainsi que les listes de vidéos et de résumés. Aucune image ni vidéo. La déconnexion efface ces données, et l’ouverture de l’application efface celles qui datent de plus de 7 jours.
+**L’application web du cloud** dépose un seul cookie, `__Host-hc_session`, pour garder votre session ouverte pendant 30 jours. Pour s’ouvrir plus vite, elle garde aussi ce que vous avez vu en dernier dans l’espace de stockage du navigateur sur votre appareil : l’adresse courriel et le forfait de votre compte, les noms et réglages de vos maisons et caméras, ainsi que les listes de vidéos et de résumés. Aucune image ni vidéo. La déconnexion efface ces données, et l’ouverture de l’application efface celles qui datent de plus de 7 jours. Utilisée dans un navigateur sur `app.oldphonehomecam.com`, elle compte aussi les écrans visités avec le même Umami auto-hébergé (uniquement le chemin de la page — jamais de paramètres, codes, jetons ni les noms de vos maisons ou caméras ; jamais sur votre ordinateur local ni dans l’appli Android ; désactivé avec Global Privacy Control ou Do Not Track).
 
 **La page de la caméra** conserve la clé de la caméra et les vidéos qui n’ont pas encore été envoyées dans l’espace de stockage du navigateur sur votre appareil.
 
@@ -117,7 +117,7 @@ Stripe encaisse les paiements sur sa propre page. Je ne vois ni ne conserve jama
 | Noms de maison, forfait cloud, stockage de vos enregistrements | Contrat |
 | Paiements et documents fiscaux | Contrat et obligation légale |
 | Limites, journaux, lutte contre les abus | Intérêt légitime à fournir un service sûr et fonctionnel |
-| Compter les visites du site | Intérêt légitime à savoir combien de personnes le visitent et ce qu’elles lisent. Pour vous y opposer, activez Global Privacy Control ou Do Not Track |
+| Compter les visites du site et de l’application web du cloud | Intérêt légitime à savoir combien de personnes les visitent et quels écrans elles utilisent. Pour vous y opposer, activez Global Privacy Control ou Do Not Track |
 | Accorder le mois gratuit une seule fois | Intérêt légitime à éviter les abus liés à cette offre |
 | Vous répondre | Intérêt légitime ou contrat |
 
@@ -151,7 +151,7 @@ Les données qui quittent l’UE, le Royaume-Uni ou le Brésil sont couvertes pa
 | Traces des personnes qui ont bénéficié d’un mois gratuit | 3 ans après ce mois gratuit, même si le compte est supprimé |
 | Votre compte cloud après la fin de votre abonnement | En lecture seule pendant 30 jours, puis supprimé définitivement. Pendant la période de lecture seule, rien n’est supprimé en raison de son ancienneté |
 | Journaux du serveur | 14 jours |
-| Comptage des visites du site | Tant que le site existe. Passé le mois où elles ont été faites, personne, pas même moi, ne peut les relier à un visiteur |
+| Comptage des visites du site et de l’application web du cloud | Tant que le site existe. Passé le mois où elles ont été faites, personne, pas même moi, ne peut les relier à un visiteur |
 | Sauvegardes | {{< param "backupRule" >}} |
 | Documents de paiement et documents fiscaux | {{< param "taxYears" >}} ans, comme l’exige la législation fiscale |
 | Courriels échangés avec vous | 2 ans après le dernier courriel |

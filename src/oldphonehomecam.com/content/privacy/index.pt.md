@@ -96,7 +96,7 @@ A Stripe recebe os pagamentos na própria página. Nunca vejo nem guardo o núme
 
 **O site** não usa cookies, anúncios nem rastreadores. O servidor web não guarda registros de acesso. Ele conta as visitas com o Umami, que roda no meu próprio servidor, então nenhuma empresa de análise as recebe. De cada página, registra o endereço e o título, a página de onde você veio, seu navegador, sistema, tipo de dispositivo, tamanho de tela e idioma, e o país, a região e a cidade deduzidos do seu endereço de internet. Seu endereço não é guardado: ele é misturado com o seu navegador num código de visitante que muda todo mês. Se o seu navegador envia Global Privacy Control ou Do Not Track, nada é contado.
 
-**O app da nuvem no navegador** usa um cookie, `__Host-hc_session`, para manter você na sua conta por 30 dias. Para abrir mais rápido, ele também guarda o que você viu por último no armazenamento do navegador no seu dispositivo: o e-mail e o plano da sua conta, os nomes e as configurações das suas casas e câmeras e listas de vídeos e resumos. Nenhuma foto ou vídeo. Sair da conta apaga esses dados, e abrir o app apaga o que tiver mais de 7 dias.
+**O app da nuvem no navegador** usa um cookie, `__Host-hc_session`, para manter você na sua conta por 30 dias. Para abrir mais rápido, ele também guarda o que você viu por último no armazenamento do navegador no seu dispositivo: o e-mail e o plano da sua conta, os nomes e as configurações das suas casas e câmeras e listas de vídeos e resumos. Nenhuma foto ou vídeo. Sair da conta apaga esses dados, e abrir o app apaga o que tiver mais de 7 dias. Quando aberto no navegador em `app.oldphonehomecam.com`, ele também conta as visitas às telas com o mesmo Umami no meu servidor (só o caminho da tela — nunca parâmetros, códigos, links nem os nomes das suas casas ou câmeras; nunca no computador de casa nem no app para Android; desativado com Global Privacy Control ou Do Not Track).
 
 **A página da câmera** guarda a chave da câmera e os vídeos que ainda não foram enviados no armazenamento do navegador no seu dispositivo.
 
@@ -118,7 +118,7 @@ A Stripe recebe os pagamentos na própria página. Nunca vejo nem guardo o núme
 | Nomes de casa, plano na nuvem e armazenamento das suas gravações | Contrato |
 | Pagamentos e registros fiscais | Contrato e obrigação legal |
 | Limites, registros e prevenção de abusos | Legítimo interesse em manter o serviço seguro e funcionando |
-| Contar as visitas ao site | Legítimo interesse em saber quantas pessoas visitam e o que leem. Para se opor, ative Global Privacy Control ou Do Not Track |
+| Contar as visitas ao site e ao app da nuvem no navegador | Legítimo interesse em saber quantas pessoas visitam e quais telas usam. Para se opor, ative Global Privacy Control ou Do Not Track |
 | Dar o primeiro mês grátis uma única vez | Legítimo interesse em evitar abusos da oferta |
 | Responder a você | Legítimo interesse ou contrato |
 
@@ -152,7 +152,7 @@ Os dados que saem da UE, do Reino Unido ou do Brasil são protegidos pelas garan
 | Registros de quem já teve o primeiro mês grátis | 3 anos após esse mês grátis, mesmo se a conta for excluída |
 | Sua conta na nuvem após o fim da assinatura | Só para consulta por 30 dias. Depois, é excluída de vez. Enquanto está disponível só para consulta, nada é apagado por ter passado do prazo de armazenamento |
 | Registros do servidor | 14 dias |
-| Contagem de visitas ao site | Enquanto o site existir. Depois do mês em que foram feitas, ninguém, nem eu, consegue ligá-las a um visitante |
+| Contagem de visitas ao site e ao app da nuvem | Enquanto o site existir. Depois do mês em que foram feitas, ninguém, nem eu, consegue ligá-las a um visitante |
 | Backups | {{< param "backupRule" >}} |
 | Registros de pagamentos e registros fiscais | {{< param "taxYears" >}} anos, conforme exige a legislação tributária |
 | E-mails trocados com você | 2 anos após o último e-mail |

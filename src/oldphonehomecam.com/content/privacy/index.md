@@ -94,7 +94,7 @@ Stripe takes payments on its own page. I never see or store your card number. St
 
 **The website** sets no cookies and has no ads or trackers. The web server keeps no access logs. It counts visits with Umami, which runs on my own server, so no analytics company gets them. For each page it records the address and title, the page you came from, your browser, system, device type, screen size and language, and the country, region and city worked out from your internet address. Your address isn't kept: it's mixed with your browser into a visitor code that changes every month. If your browser sends Global Privacy Control or Do Not Track, nothing is counted.
 
-**The cloud web app** sets one cookie, `__Host-hc_session`, to keep you logged in for 30 days. To open faster, it also keeps what you last saw in your browser's storage on your device: your account's email and plan, your homes' and cameras' names and settings, and lists of videos and recaps. No pictures or video. Logging out deletes it, and opening the app deletes what is over 7 days old.
+**The cloud web app** sets one cookie, `__Host-hc_session`, to keep you logged in for 30 days. To open faster, it also keeps what you last saw in your browser's storage on your device: your account's email and plan, your homes' and cameras' names and settings, and lists of videos and recaps. No pictures or video. Logging out deletes it, and opening the app deletes what is over 7 days old. When used in a browser at `app.oldphonehomecam.com`, it also counts screen visits with the same self-hosted Umami (only the screen path—never query strings, links, tokens, or your home or camera names; never on your home computer or in the Android app; off when Global Privacy Control or Do Not Track is set).
 
 **The camera page** keeps the camera's key, and video not yet sent, in your browser's storage on your device.
 
@@ -116,7 +116,7 @@ Stripe takes payments on its own page. I never see or store your card number. St
 | Home names, the cloud plan, storing your footage | Contract |
 | Payments and tax records | Contract and legal obligation |
 | Limits, logs, stopping abuse | Legitimate interest in a safe, working service |
-| Counting website visits | Legitimate interest in knowing how many people visit and what they read. To object, turn on Global Privacy Control or Do Not Track |
+| Counting website and cloud web app visits | Legitimate interest in knowing how many people visit and which screens they use. To object, turn on Global Privacy Control or Do Not Track |
 | Giving the free month only once | Legitimate interest in an offer that isn't abused |
 | Answering you | Legitimate interest, or contract |
 
@@ -150,7 +150,7 @@ Data that leaves the EU, the UK or Brazil is covered by the safeguards the law a
 | Notes of who had a free month | 3 years after that free month, even if the account is deleted |
 | Your cloud account after your subscription ends | Read-only for 30 days, then deleted for good. While it's read-only, nothing is deleted for age |
 | Server logs | 14 days |
-| Website visit counts | As long as the site runs. After the month they were made in, nobody, not even me, can link them to a visitor |
+| Website and cloud web app visit counts | As long as the site runs. After the month they were made in, nobody, not even me, can link them to a visitor |
 | Backups | {{< param "backupRule" >}} |
 | Payment and tax records | {{< param "taxYears" >}} years, as tax law requires |
 | Emails with you | 2 years after the last one |

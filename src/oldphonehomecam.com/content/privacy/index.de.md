@@ -95,7 +95,7 @@ Stripe nimmt Zahlungen auf seiner eigenen Seite entgegen. Ich sehe und speichere
 
 **Die Website** setzt keine Cookies und nutzt weder Werbung noch Tracker. Der Webserver führt keine Zugriffsprotokolle. Sie zählt Besuche mit Umami, das auf meinem eigenen Server läuft, sodass kein Analyseunternehmen sie erhält. Für jede Seite erfasst es die Adresse und den Titel, die Seite, von der du kommst, deinen Browser, dein System, deinen Gerätetyp, deine Bildschirmgröße und Sprache sowie Land, Region und Stadt, abgeleitet aus deiner Internetadresse. Deine Adresse wird nicht gespeichert: Sie wird mit deinem Browser zu einem Besuchercode verrechnet, der sich jeden Monat ändert. Sendet dein Browser Global Privacy Control oder Do Not Track, wird nichts gezählt.
 
-**Die Cloud-Web-App** setzt ein Cookie namens `__Host-hc_session`, damit du 30 Tage lang angemeldet bleibst. Damit sie schneller öffnet, legt sie auch die zuletzt angezeigten Daten im Browserspeicher auf deinem Gerät ab: die E-Mail-Adresse und das Abo deines Kontos, die Namen und Einstellungen deiner Zuhause und Kameras sowie Listen der Videos und Tagesrückblicke. Bilder und Videos speichert sie dort nicht. Wenn du dich abmeldest, werden diese Daten gelöscht. Beim Öffnen der App werden Daten gelöscht, die älter als 7 Tage sind.
+**Die Cloud-Web-App** setzt ein Cookie namens `__Host-hc_session`, damit du 30 Tage lang angemeldet bleibst. Damit sie schneller öffnet, legt sie auch die zuletzt angezeigten Daten im Browserspeicher auf deinem Gerät ab: die E-Mail-Adresse und das Abo deines Kontos, die Namen und Einstellungen deiner Zuhause und Kameras sowie Listen der Videos und Tagesrückblicke. Bilder und Videos speichert sie dort nicht. Wenn du dich abmeldest, werden diese Daten gelöscht. Beim Öffnen der App werden Daten gelöscht, die älter als 7 Tage sind. Bei der Nutzung im Browser unter `app.oldphonehomecam.com` zählt sie Seitenaufrufe mit demselben selbst betriebenen Umami (nur den Pfad – nie Parameter, Codes, Links oder Namen deiner Zuhause und Kameras; nie auf deinem Heimcomputer oder in der Android-App; deaktiviert bei Global Privacy Control oder Do Not Track).
 
 **Die Kameraseite** legt den Schlüssel der Kamera und noch nicht gesendete Videos im Browserspeicher auf deinem Gerät ab.
 
@@ -117,7 +117,7 @@ Stripe nimmt Zahlungen auf seiner eigenen Seite entgegen. Ich sehe und speichere
 | Zuhause-Namen, das Cloud-Abo, das Speichern deiner Aufnahmen | Vertrag |
 | Zahlungen und Steuerunterlagen | Vertrag und rechtliche Verpflichtung |
 | Begrenzungen, Protokolle, Eindämmung von Missbrauch | Berechtigtes Interesse an einem sicheren, funktionierenden Dienst |
-| Besuche der Website zählen | Berechtigtes Interesse daran, zu wissen, wie viele Menschen sie besuchen und was sie lesen. Zum Widerspruch schalte Global Privacy Control oder Do Not Track ein |
+| Besuche der Website und der Cloud-Web-App zählen | Berechtigtes Interesse daran, zu wissen, wie viele Menschen sie besuchen und welche Ansichten sie nutzen. Zum Widerspruch schalte Global Privacy Control oder Do Not Track ein |
 | Den kostenlosen Monat nur einmal anbieten | Berechtigtes Interesse daran, dass das Angebot nicht missbraucht wird |
 | Dir antworten | Berechtigtes Interesse oder Vertrag |
 
@@ -151,7 +151,7 @@ Für Daten, die die EU, das Vereinigte Königreich oder Brasilien verlassen, gel
 | Vermerke darüber, wer einen kostenlosen Monat hatte | 3 Jahre nach diesem kostenlosen Monat, auch wenn das Konto gelöscht wird |
 | Dein Cloud-Konto nach Ablauf deines Abos | 30 Tage lang nur Lesezugriff, danach wird es endgültig gelöscht. Solange nur Lesezugriff besteht, wird nichts aufgrund seines Alters gelöscht |
 | Serverprotokolle | 14 Tage |
-| Besuchszahlen der Website | Solange es die Website gibt. Nach dem Monat, in dem sie entstanden sind, kann sie niemand, auch ich nicht, einem Besucher zuordnen |
+| Besuchszahlen der Website und Cloud-Web-App | Solange es die Website gibt. Nach dem Monat, in dem sie entstanden sind, kann sie niemand, auch ich nicht, einem Besucher zuordnen |
 | Sicherungskopien | {{< param "backupRule" >}} |
 | Zahlungs- und Steuerunterlagen | {{< param "taxYears" >}} Jahre, wie es das Steuerrecht verlangt |
 | E-Mail-Verkehr mit dir | 2 Jahre nach der letzten E-Mail |

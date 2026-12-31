@@ -131,6 +131,13 @@ homecam.roriz.dev, api.oldphonehomecam.com, app.oldphonehomecam.com {
 		header Content-Type "application/json"
 		file_server
 	}
+	@stats path /stats/script.js /stats/api/send
+	handle @stats {
+		uri strip_prefix /stats
+		reverse_proxy 127.0.0.1:3004 {
+			header_down -Content-Security-Policy
+		}
+	}
 	handle {
 		reverse_proxy 127.0.0.1:8790
 	}
@@ -173,7 +180,9 @@ oldphonehomecam.com {
 	@stats path /stats/script.js /stats/api/send
 	handle @stats {
 		uri strip_prefix /stats
-		reverse_proxy 127.0.0.1:3004
+		reverse_proxy 127.0.0.1:3004 {
+			header_down -Content-Security-Policy
+		}
 	}
 
 	handle {
