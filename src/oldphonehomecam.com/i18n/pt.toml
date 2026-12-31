@@ -193,6 +193,7 @@ compared_no = "Não"
 compared_open_source = "Código aberto"
 compared_our_license = "Sim (AGPL-3.0)"
 compared_price_note = '''Preços dos Estados Unidos, consultados em ring.com e alfred.camera em <span class="nums">27</span> de dezembro de <span class="nums">2026</span>.'''
+compared_alfred_link = "Veja a comparação completa: Old Phone Home Cam vs AlfredCamera →"
 
 # Free and cloud plans
 cloud_title = "Grátis em casa ou com um plano na nuvem"

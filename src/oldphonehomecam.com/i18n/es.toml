@@ -193,6 +193,7 @@ compared_no = "No"
 compared_open_source = "Código abierto"
 compared_our_license = "Sí (AGPL-3.0)"
 compared_price_note = '''Precios de Estados Unidos, consultados en ring.com y alfred.camera el <span class="nums">27</span> de diciembre de <span class="nums">2026</span>.'''
+compared_alfred_link = "Ver la comparación completa con AlfredCamera →"
 
 # Free and cloud plans
 cloud_title = "Gratis o en la nube"

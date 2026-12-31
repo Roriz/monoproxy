@@ -1,0 +1,227 @@
+{{/* Structured data, one @graph per indexable page. The organization, site and app are described
+   on the home page and referenced from other pages by @id. Every value matches what the page or
+   footer visibly says: no ratings, reviews, partners or claims readers cannot see. */}}
+{{- if not (or .Params.noindex (eq .Kind "404")) }}
+{{- $p := .Site.Params }}
+{{- $rootURL := printf "%s/" (strings.TrimRight "/" .Site.BaseURL) }}
+{{- $orgID := printf "%s#organization" $rootURL }}
+{{- $webID := printf "%s#website" $rootURL }}
+{{- $appID := printf "%s#app" $rootURL }}
+{{- $orgRef := dict "@id" $orgID }}
+{{- $webRef := dict "@id" $webID }}
+{{- $appRef := dict "@id" $appID }}
+{{- $siteName := $p.siteName }}
+{{- $langCode := .Language.LanguageCode }}
+{{- $pageTitle := cond .IsHome (T "home_title") (printf "%s · %s" (.Params.heading | default .Title) $siteName) }}
+{{- $pageDesc := .Description | default (T "home_description") }}
+{{- $portalHref := cond (ne $p.stripePortalUrl "") $p.stripePortalUrl (printf "%s#help" .Site.Home.Permalink) }}
+{{- $signup := cond (ne $p.stripePaymentUrl "") $p.stripePaymentUrl ("/join/cloud/" | absLangURL) }}
+{{- $android := cond (ne $p.androidAppUrl "") $p.androidAppUrl ("/join/android/" | absLangURL) }}
+{{- $outside := cond (ne $p.outsideUrl "") $p.outsideUrl ("/join/outside/" | absLangURL) }}
+{{- $contact := $p.contactEmail }}
+{{- $hasRealEmail := and (ne $contact "") (not (hasPrefix $contact "[")) }}
+{{- $graph := slice }}
+
+{{- if .IsHome }}
+  {{- $founder := dict "@type" "Person" "name" "Radamés Roriz" }}
+  {{- $org := dict
+    "@type" "Organization"
+    "@id" $orgID
+    "name" $siteName
+    "legalName" "ENRICH DESENVOLVIMENTO DE SOFTWARES LTDA."
+    "taxID" "65.786.669/0001-04"
+    "url" $rootURL
+    "email" $contact
+    "founder" $founder
+    "sameAs" (slice "https://github.com/oldphonehomecam")
+  }}
+  {{- $website := dict
+    "@type" "WebSite"
+    "@id" $webID
+    "name" $siteName
+    "url" $rootURL
+    "description" (T "home_description")
+    "inLanguage" (slice "en" "es" "pt-BR" "de" "fr")
+    "publisher" $orgRef
+  }}
+  {{- $currency := .Language.Params.currency | default "USD" }}
+  {{- $pair := index $p.prices (lower $currency) | default (slice 3 29) }}
+  {{- $monthly := index $pair 0 }}
+  {{- $yearly := index $pair 1 }}
+  {{- $offers := slice
+    (dict
+      "@type" "Offer"
+      "name" (T "cloud_free")
+      "price" "0"
+      "priceCurrency" $currency
+      "url" .Permalink
+    )
+    (dict
+      "@type" "Offer"
+      "name" (T "cloud_name")
+      "price" (printf "%v" $monthly)
+      "priceCurrency" $currency
+      "url" $signup
+      "priceSpecification" (dict
+        "@type" "UnitPriceSpecification"
+        "price" (printf "%v" $monthly)
+        "priceCurrency" $currency
+        "referenceQuantity" (dict "@type" "QuantitativeValue" "value" 1 "unitCode" "MON")
+      )
+    )
+    (dict
+      "@type" "Offer"
+      "name" (T "cloud_name")
+      "price" (printf "%v" $yearly)
+      "priceCurrency" $currency
+      "url" $signup
+      "priceSpecification" (dict
+        "@type" "UnitPriceSpecification"
+        "price" (printf "%v" $yearly)
+        "priceCurrency" $currency
+        "referenceQuantity" (dict "@type" "QuantitativeValue" "value" 1 "unitCode" "ANN")
+      )
+    )
+  }}
+  {{- $appSameAs := slice $p.repoUrl }}
+  {{- if ne $p.androidAppUrl "" }}
+    {{- $appSameAs = $appSameAs | append $p.androidAppUrl }}
+  {{- end }}
+  {{- $app := dict
+    "@type" "SoftwareApplication"
+    "@id" $appID
+    "name" $siteName
+    "applicationCategory" "SecurityApplication"
+    "operatingSystem" "Linux, Android, Web"
+    "softwareVersion" $p.release
+    "license" "https://www.gnu.org/licenses/agpl-3.0.html"
+    "isAccessibleForFree" true
+    "description" (T "home_description")
+    "url" .Permalink
+    "downloadUrl" (printf "%s/releases/tag/%s" $p.repoUrl $p.release)
+    "sameAs" $appSameAs
+    "offers" $offers
+    "publisher" $orgRef
+  }}
+  {{- $graph = slice $org $website $app }}
+{{- end }}
+
+{{- $pageType := "WebPage" }}
+{{- if or (eq .Type "under-the-hood") (and (eq .Section "install") .IsPage) }}
+  {{- $pageType = "TechArticle" }}
+{{- else if and (or (eq .Section "vs") (eq .Section "guides")) .IsPage }}
+  {{- $pageType = "Article" }}
+{{- else if and (eq .Section "install") .IsSection }}
+  {{- $pageType = "CollectionPage" }}
+{{- end }}
+
+{{- $page := dict
+  "@type" $pageType
+  "@id" (print .Permalink "#webpage")
+  "url" .Permalink
+  "name" $pageTitle
+  "description" $pageDesc
+  "inLanguage" $langCode
+  "isPartOf" $webRef
+  "publisher" $orgRef
+}}
+{{- if not .Lastmod.IsZero }}
+  {{- $page = merge $page (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05-07:00")) }}
+{{- end }}
+
+{{- if .IsHome }}
+  {{- $page = merge $page (dict "about" $appRef) }}
+  {{- $homeFAQs := slice
+    (dict "q" (T "faq_phone_q") "a" (T "faq_phone_a" (dict "androidInstall" ("/install/android/" | absLangURL))))
+    (dict "q" (T "faq_laptop_q") "a" (T "faq_laptop_a" (dict "laptop" ("/install/laptop/" | absLangURL) "webcam" ("/install/webcam/" | absLangURL))))
+    (dict "q" (T "faq_wifi_camera_q") "a" (T "faq_wifi_camera_a" (dict "wifiCamera" ("/install/wifi-camera/" | absLangURL))))
+    (dict "q" (T "faq_iphone_q") "a" (T "faq_iphone_a" (dict "iphone" ("/install/iphone/" | absLangURL))))
+    (dict "q" (T "faq_home_computer_q") "a" (T "faq_home_computer_a" (dict "homeComputer" ("/install/home-computer/" | absLangURL) "raspberryPi" ("/install/raspberry-pi/" | absLangURL))))
+    (dict "q" (T "faq_app_q") "a" (T "faq_app_a" (dict "android" $android)))
+    (dict "q" (T "faq_talk_q") "a" (T "faq_talk_a"))
+    (dict "q" (T "faq_recap_q") "a" (T "faq_recap_a"))
+    (dict "q" (T "faq_share_q") "a" (T "faq_share_a"))
+    (dict "q" (T "faq_multiple_homes_q") "a" (T "faq_multiple_homes_a"))
+    (dict "q" (T "faq_detection_q") "a" (T "faq_detection_a"))
+    (dict "q" (T "faq_remote_q") "a" (T "faq_remote_a" (dict "outside" $outside)))
+    (dict "q" (T "faq_alerts_q") "a" (T "faq_alerts_a"))
+    (dict "q" (T "faq_audio_q") "a" (T "faq_audio_a"))
+    (dict "q" (T "faq_outage_q") "a" (T "faq_outage_a"))
+    (dict "q" (T "faq_battery_q") "a" (T "faq_battery_a"))
+    (dict "q" (T "faq_spare_q") "a" (T "faq_spare_a"))
+    (dict "q" (T "faq_offline_q") "a" (T "faq_offline_a"))
+    (dict "q" (T "faq_storage_q") "a" (T "faq_storage_a"))
+    (dict "q" (T "faq_help_q") "a" (T "faq_help_a" (dict "issuesUrl" $p.issuesUrl "portalHref" $portalHref "hasRealEmail" $hasRealEmail "contact" $contact "externalPortal" (ne $p.stripePortalUrl ""))))
+    (dict "q" (T "faq_server_q") "a" (T "faq_server_a"))
+    (dict "q" (T "faq_visible_q") "a" (T "faq_visible_a"))
+    (dict "q" (T "faq_free_q") "a" (T "faq_free_a"))
+  }}
+  {{- $questions := slice }}
+  {{- range $homeFAQs }}
+    {{- $cleanA := .a | plainify | htmlUnescape | replaceRE `\s+` " " | replaceRE `^\s+|\s+$` "" }}
+    {{- $questions = $questions | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" $cleanA)) }}
+  {{- end }}
+  {{- $page = merge $page (dict "@type" (slice "WebPage" "FAQPage") "mainEntity" $questions) }}
+{{- else }}
+  {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" $siteName "item" .Site.Home.Permalink) }}
+  {{- if and (eq .Section "install") .IsPage }}
+    {{- $crumbs = $crumbs | append
+      (dict "@type" "ListItem" "position" 2 "name" (T "nav_install") "item" .CurrentSection.Permalink)
+      (dict "@type" "ListItem" "position" 3 "name" (.Params.heading | default .Title) "item" .Permalink)
+    }}
+    {{- $page = merge $page (dict "about" $appRef "headline" (.Params.heading | default .Title)) }}
+  {{- else }}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" (.Params.heading | default .Title) "item" .Permalink) }}
+  {{- end }}
+  {{- $page = merge $page (dict "breadcrumb" (dict "@type" "BreadcrumbList" "itemListElement" $crumbs)) }}
+
+  {{- if eq .Type "under-the-hood" }}
+    {{- $page = merge $page (dict "about" $appRef "headline" (.Params.heading | default .Title)) }}
+  {{- end }}
+
+  {{- if and (or (eq .Section "vs") (eq .Section "guides")) .IsPage }}
+    {{- $page = merge $page (dict "about" $appRef "headline" (.Params.heading | default .Title)) }}
+  {{- end }}
+
+  {{- with .Params.faqs }}
+    {{- $questions := slice }}
+    {{- range . }}
+      {{- $cleanA := .a | plainify | htmlUnescape | replaceRE `\s+` " " | replaceRE `^\s+|\s+$` "" }}
+      {{- $questions = $questions | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" $cleanA)) }}
+    {{- end }}
+    {{- $page = merge $page (dict "@type" (slice $pageType "FAQPage") "mainEntity" $questions) }}
+  {{- end }}
+
+  {{- if and (eq .Section "install") .IsSection }}
+    {{- $items := slice }}
+    {{- $pos := 0 }}
+    {{- range slice "home" "camera" "watch" }}
+      {{- range (where $.RegularPages "Params.job" .).ByWeight }}
+        {{- $pos = add $pos 1 }}
+        {{- $items = $items | append (dict "@type" "ListItem" "position" $pos "url" .Permalink "name" (.Params.heading | default .Title)) }}
+      {{- end }}
+    {{- end }}
+    {{- $page = merge $page (dict "about" $appRef "mainEntity" (dict "@type" "ItemList" "itemListElement" $items)) }}
+  {{- end }}
+
+  {{- if eq .Type "enterprise" }}
+    {{- $entFAQs := slice
+      (dict "q" (T "ent_faq_1_q") "a" (T "ent_faq_1_a"))
+      (dict "q" (T "ent_faq_2_q") "a" (T "ent_faq_2_a"))
+      (dict "q" (T "ent_faq_3_q") "a" (T "ent_faq_3_a"))
+      (dict "q" (T "ent_faq_4_q") "a" (T "ent_faq_4_a"))
+      (dict "q" (T "ent_faq_5_q") "a" (T "ent_faq_5_a"))
+      (dict "q" (T "ent_faq_6_q") "a" (T "ent_faq_6_a"))
+    }}
+    {{- $questions := slice }}
+    {{- range $entFAQs }}
+      {{- $cleanA := .a | plainify | htmlUnescape | replaceRE `\s+` " " | replaceRE `^\s+|\s+$` "" }}
+      {{- $questions = $questions | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" $cleanA)) }}
+    {{- end }}
+    {{- $page = merge $page (dict "@type" (slice "WebPage" "FAQPage") "mainEntity" $questions) }}
+  {{- end }}
+{{- end }}
+
+{{- $graph = $graph | append $page }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
+{{- end }}

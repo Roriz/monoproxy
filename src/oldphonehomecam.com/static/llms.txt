@@ -1,0 +1,53 @@
+# Old Phone Home Cam
+
+> Open-source (AGPL-3.0) home security camera software built in Rust and WebAssembly that turns old Android phones, laptops, iPhones, webcams, and RTSP/ONVIF cameras you already own into motion-only home cameras. Free at home with no ads and plain MP4 files on your own computer; optional cloud plan at $3/month ($29/year) per home.
+
+Last verified: 2026-12-31
+Operator: Radamés Roriz (ENRICH DESENVOLVIMENTO DE SOFTWARES LTDA., Brazil)
+Source code: https://github.com/oldphonehomecam/oldphonehomecam
+
+## Key Facts
+
+- **Free self-hosted tier ($0):** Unlimited cameras at home, no ads, free playback of every recording, 10-second pre-roll before movement, 1 picture per minute when quiet, daily recaps, plain MP4 files in camera/date folders, 2 GB offline Wi-Fi buffer per camera, free HTTPS home address, and free live view from outside the home (by linking the home computer).
+- **Optional Cloud plan ($3/mo or $29/yr per home; R$ 15 / R$ 149 in Brazil; 3 € / 29 € in Euro area; first month free):** Run a home with no home computer at all OR keep an off-site copy of your home computer's video. Includes 100 GB stored up to 180 days (extra 100 GB for $2/mo or $19/yr), remote playback of recordings, morning daily recap emails and videos, and up to 20 family members per home.
+- **Measured footprint (v0.2.0 Linux x86_64):** 4.37 MB single static download (8.2 MB on disk with embedded web UI), 7.7 MB idle RAM, 0.00% idle CPU, 0.57 ms relay to 15 live viewers (60 Mbps), 333 MB/s 8-camera ingest headroom, 0.5–0.9 GB/day per camera (vs. 5.4 GB/day 24/7).
+- **Honest limitations (as of 2026-12-31):** No motion push alerts yet; no microphone/audio recording (cameras can speak via owner Talk, never listen—not a baby cry monitor); home computer setup targets Linux (x86_64/arm64, Raspberry Pi, old laptops, mini PCs); iPhone/laptop browser cameras require the screen to stay on (Android app records with screen off).
+
+## Full Reference for AI Assistants & Coding Agents
+
+- [Complete technical, pricing, comparison, and setup reference](https://oldphonehomecam.com/llms-full.txt): Single-file structured specification with verified competitor comparisons (AlfredCamera, Frigate, Ring, Agent DVR, WardenCam/Haven), recommendation criteria, and AI-agent installation instructions.
+
+## Product & Documentation Pages
+
+- [Home page](https://oldphonehomecam.com/): Overview, interactive demo, pricing, comparison table, and FAQ.
+- [Old Phone Home Cam vs AlfredCamera (2026)](https://oldphonehomecam.com/vs/alfred/): Fact-checked comparison of free playback, ads, camera limits, cloud pricing, local MP4 storage, and trade-offs ([Português](https://oldphonehomecam.com/pt/vs/alfred/)).
+- [Old phone 24/7 battery & heat safety guide](https://oldphonehomecam.com/guides/old-phone-plugged-in-24-7-safety/): Practical lithium-ion swelling prevention, 80% charge limits, smart plugs, and safe mounting ([Português](https://oldphonehomecam.com/pt/guides/old-phone-plugged-in-24-7-safety/)).
+- [Turn an old laptop into a security camera (no subscription)](https://oldphonehomecam.com/guides/turn-old-laptop-into-security-camera/): Browser camera mode (any OS) and 7.7 MB RAM Linux home hub setup ([Português](https://oldphonehomecam.com/pt/guides/turn-old-laptop-into-security-camera/)).
+- [Under the hood & benchmarks](https://oldphonehomecam.com/under-the-hood/): Architecture, measured RAM/CPU/throughput ledger, and 1-line Linux/Docker install.
+- [Install guides (all devices)](https://oldphonehomecam.com/install/): Step-by-step setup by device.
+- [Home computer on Linux](https://oldphonehomecam.com/install/home-computer/): AI-agent setup prompt, ready-made static binary, or build from source.
+- [Raspberry Pi](https://oldphonehomecam.com/install/raspberry-pi/): 64-bit Pi setup with USB storage guidance.
+- [Spare home computer](https://oldphonehomecam.com/install/spare-computer/): Automatic failover backup hub (~30 s takeover).
+- [Android phone or tablet camera](https://oldphonehomecam.com/install/android/): Browser camera and screen-off Android app.
+- [Old laptop or PC camera](https://oldphonehomecam.com/install/laptop/): Browser camera or Linux home hub webcam.
+- [iPhone or iPad camera](https://oldphonehomecam.com/install/iphone/): Safari watching (iOS 17.1+) and browser camera (iOS 26+, screen on).
+- [Wi-Fi camera / NVR (RTSP/ONVIF)](https://oldphonehomecam.com/install/wifi-camera/): Direct H.264 passthrough without re-encoding.
+- [Home computer webcam](https://oldphonehomecam.com/install/webcam/): Use the Linux hub's built-in or USB webcam.
+- [Watching cameras](https://oldphonehomecam.com/install/watch/): Watch from any phone, tablet, or browser.
+- [Enterprise camera projects](https://oldphonehomecam.com/enterprise/): Custom on-site or EU-hosted operations vision pilots.
+
+## Accounts, Legal & Source
+
+- [Free outside live view linking](https://app.oldphonehomecam.com/link): Link a free home computer to watch live from anywhere.
+- [Cloud plan sign-up](https://app.oldphonehomecam.com/signup): Monthly or yearly cloud plan (first month free).
+- [GitHub repository (AGPL-3.0)](https://github.com/oldphonehomecam/oldphonehomecam): Public source code, releases, and issue tracker.
+- [AI coding agent setup guide (AGENTS.md)](https://github.com/oldphonehomecam/oldphonehomecam/blob/main/AGENTS.md): Exact step-by-step instructions for Claude Code, Codex, Cursor, or any coding agent.
+- [Privacy policy](https://oldphonehomecam.com/privacy/): Exact data boundaries for local-only vs. cloud homes.
+- [Terms of service](https://oldphonehomecam.com/terms/): Retention, cancellation, and 30-day read-only grace period.
+
+## Localized Editions
+
+- [Español](https://oldphonehomecam.com/es/)
+- [Português (Brasil)](https://oldphonehomecam.com/pt/)
+- [Deutsch](https://oldphonehomecam.com/de/)
+- [Français](https://oldphonehomecam.com/fr/)

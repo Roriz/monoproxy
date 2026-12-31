@@ -462,6 +462,9 @@ cd oldphonehomecam
     </table>
   </div>
   <p class="plan-note">{{ T "compared_price_note" | safeHTML }}</p>
+  {{- with site.GetPage "/vs/alfred" }}
+  <p class="plan-note"><a href="{{ .RelPermalink }}">{{ T "compared_alfred_link" }}</a></p>
+  {{- end }}
 </section>
 
 <!-- 8. Free or cloud (Cumulus ledger header + comparison) -->

@@ -40,6 +40,7 @@
   <meta name="twitter:title" content="{{ $pageTitle }}">
   <meta name="twitter:description" content="{{ $pageDesc }}">
   <meta name="twitter:image" content="{{ $ogImage }}">
+  {{ partial "schema.html" . }}
   {{- $cssHash := substr (readFile "static/style.css" | md5) 0 8 }}
   <link rel="stylesheet" href="/style.css?v={{ $cssHash }}">
   {{- /* Visit counting with Umami on our own server, from this site's address (Caddy: /stats/):
